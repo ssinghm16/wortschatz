@@ -1,0 +1,5 @@
+# The published site is build output: keep it byte for byte as tools/build_site.py writes it,
+# whatever line-ending setting a computer has, so a fresh clone rebuilds to identical files.
+docs/** -text
+*.png binary
+*.json -text

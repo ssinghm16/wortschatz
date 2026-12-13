@@ -13,8 +13,8 @@ account or data was used. "Real build" means the `docs/` folder served by
 
 | # | Test | Result |
 |---|---|---|
-| 1 | Build from a clean checkout with the documented commands | **Passed**: `python tools/build_site.py` needs only the Python standard library; two builds give byte-identical output. (Clean clone test: see below.) |
-| 2 | Open the deployed app in iPhone Safari and a desktop browser; install it on the iPhone Home Screen | Desktop: see "After publishing" below. **iPhone: not yet tested.** |
+| 1 | Build from a clean checkout with the documented commands | **Passed**: a fresh `git clone` of github.com/ssinghm16/wortschatz, then `python tools/build_site.py` (Python standard library only), produced files byte-for-byte identical to the committed `docs/`. |
+| 2 | Open the deployed app in iPhone Safari and a desktop browser; install it on the iPhone Home Screen | **Desktop passed** (see "Live site" below). **iPhone: not yet tested.** |
 | 3 | After the first load, go offline, reopen, create/edit/delete records, close and reopen | **Passed** (real build, desktop): the server was stopped; the app opened from the device copy; a word typed in by hand (Zahnrad) and a dictionary word (Werkzeug) were added, Zahnrad's meaning, genitive and example were edited, Schlüssel was deleted; after a reload, still offline, all three changes were there. **iPhone airplane mode: not yet tested.** |
 | 4 | Deploy an update and confirm existing records remain intact | **Passed** (real build, desktop): an origin running the previous version (with a saved word) received the new version: the new service worker took over, old caches were removed, the saved word was still there. |
 | 5 | Export data, import it into a fresh instance and confirm integrity | **Passed** (fake servers): backup → restore showed a summary first ("1 new word, 1 story, 7 already up to date…"), applied only on Restore, kept hand-edited fields, dropped a broken story sentence and an invalid field name. **Fresh instance passed** (real build): a backup exported at `localhost:8767` was restored into an empty copy at `127.0.0.1:8767` (a different web address, so separate storage); after a reload both words were there with the edited meaning, genitive and example. |
@@ -32,6 +32,16 @@ account or data was used. "Real build" means the `docs/` folder served by
 | Phone width (375 px) | **Passed** for the chatbot sheet and Settings. |
 | Light and dark | **Passed**: Light / Dark / Automatic switch the colours at once and are remembered on the device. |
 | Personal data in the repository | **Passed**: a scan of every committed file found no e-mail address, user name, token or key (only input placeholders such as "ghp_…"). |
+
+## Live site (https://ssinghm16.github.io/wortschatz/, 13 December 2026)
+
+| Check | Result |
+|---|---|
+| Site served by GitHub Pages from `main` / `docs` | **Passed**: HTTP 200, offline worker version 775e135034df (same as the local build). |
+| Manifest, icons, Apple tags, data files | **Passed**: manifest (name, start, scope, 3 icons, 3 shortcuts), all icons and the three data files load with the right types. |
+| Dictionary lookup and links | **Passed**: `#lookup/Schraube` showed die Schraube (screw) from the built-in dictionary; a mistyped address (`/wortschatz/does-not-exist#words`) landed on My words. |
+| LanguageTool from the live address | **Passed**: "Ich habe mit meine Kollege gesprochen." → "meine → meinem / meiner / meinen". |
+| Offline worker on the live site | **Not verified here**: the Claude app's built-in browser refuses to install offline workers for any internet site (Google's own squoosh.app fails the same way), while it allows them on localhost, where the identical files passed the offline tests above. To be checked on the iPhone (step 1 below) or in Chrome/Edge. |
 
 ## Code review rounds
 
