@@ -1,0 +1,25 @@
+# build output other than docs/ (docs/ is the published site and is committed)
+site/
+site.zip
+buildtest*/
+
+# Python
+__pycache__/
+*.pyc
+
+# downloaded sources for rebuilding dict.json (see README)
+*.jsonl.gz
+de_50k.txt
+dictdata/
+
+# your own exports: never commit these
+wortschatz-backup-*.json
+wortschatz-*.csv
+wortschatz-widget.json
+
+# local tools and editors
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Mein Wortschatz</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+(function () {
+  var seg = location.pathname.split('/')[1] || '';
+  // project sites live at /<repository>/ on *.github.io; anywhere else the app is at the site root
+  var base = /\.github\.io$/.test(location.hostname) && seg && seg !== '404.html' ? '/' + seg + '/' : '/';
+  location.replace(base + location.hash);
+})();
+</script></head>
+<body><p><a href="./">Open Mein Wortschatz</a></p></body></html>

@@ -1,0 +1,108 @@
+"""Rebuild grammar.json and extras.json from the source files in grammar/ and content/, and check them."""
+import json, os, re, sys
+
+SRC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # the project folder (this file is in tools/)
+J = lambda p: json.load(open(os.path.join(SRC, p), encoding='utf-8'))
+SKIP = [a.split('=',1)[1].split(',') for a in sys.argv if a.startswith('--skip=')]
+SKIP = SKIP[0] if SKIP else []
+have = lambda p: os.path.exists(os.path.join(SRC, p)) and os.path.basename(p)[:-5] not in SKIP
+problems = []
+
+# ---- grammar lessons
+lessons = []
+for f in ['grammar/A1.json', 'grammar/A2.json', 'grammar/B1.json', 'grammar/B2-1.json', 'grammar/B2-2.json', 'grammar/B2-3.json', 'grammar/C1-1.json', 'grammar/C1-2.json']:
+    if have(f):
+        lessons += J(f)
+ids = [c['id'] for c in lessons]
+dup = {i for i in ids if ids.count(i) > 1}
+if dup: problems.append('duplicate lesson ids: %s' % dup)
+LB = {'h', 'p', 'ul', 'table', 'ex', 'tip', 'note'}
+for c in lessons:
+    for k in ('id', 'level', 'order', 'title', 'blocks'):
+        if k not in c: problems.append('lesson %s lacks %s' % (c.get('id'), k))
+    for b in c.get('blocks', []):
+        if not (set(b) & {'h', 'p', 'ul', 'table', 'ex', 'tip'}) or set(b) - LB:
+            problems.append('lesson %s odd block keys %s' % (c['id'], sorted(b)))
+    for q in c.get('quiz', []):
+        if not (isinstance(q.get('answer'), int) and 0 <= q['answer'] < len(q.get('options', []))):
+            problems.append('lesson %s bad quiz answer: %s' % (c['id'], q.get('q', '')[:50]))
+lesson_ids = set(ids)
+
+# ---- extras
+practice = []
+for lv in ('A1', 'A2', 'B1', 'B2', 'C1'):
+    if have('content/practice-%s.json' % lv):
+        practice += J('content/practice-%s.json' % lv)
+cards = []
+for lv in ('A1', 'A2', 'B1', 'B2', 'C1'):
+    if have('content/cards-%s.json' % lv):
+        cards += J('content/cards-%s.json' % lv)
+rede = []
+for n in range(1, 10):
+    if have('content/redemittel-%d.json' % n):
+        rede += J('content/redemittel-%d.json' % n)
+cheats = []
+for n in range(1, 7):
+    if have('content/cheats-%d.json' % n):
+        cheats += J('content/cheats-%d.json' % n)
+
+for name, arr in (('cards', cards), ('rede', rede), ('cheats', cheats)):
+    ii = [x.get('id') for x in arr]
+    d = {i for i in ii if ii.count(i) > 1}
+    if d: problems.append('duplicate %s ids: %s' % (name, d))
+for c in cards:
+    if c.get('lesson') and c['lesson'] not in lesson_ids: problems.append('card %s -> unknown lesson %s' % (c['id'], c['lesson']))
+CB = {'h', 'p', 'table', 'list', 'ex', 'note'}
+for c in cheats:
+    for k in ('id', 'group', 'title', 'idea', 'blocks'):
+        if k not in c: problems.append('cheat %s lacks %s' % (c.get('id'), k))
+    for b in c.get('blocks', []):
+        if not (set(b) & {'h', 'p', 'table', 'list', 'ex'}) or set(b) - CB:
+            problems.append('cheat %s odd block keys %s' % (c['id'], sorted(b)))
+    for l in c.get('lessons', []):
+        if l not in lesson_ids: problems.append('cheat %s -> unknown lesson %s' % (c['id'], l))
+for c in rede:
+    for p in c.get('phrases', []):
+        if not p.get('de') or p.get('level') not in ('A1', 'A2', 'B1', 'B2', 'C1'):
+            problems.append('rede %s phrase odd: %s %s' % (c['id'], p.get('de', '')[:40], p.get('level')))
+
+# colour tokens: every { must open a well-formed token
+TOK = re.compile(r'\{[vsadgekmfnp]:[^{}]+?\}')
+def walk(o, where):
+    if isinstance(o, str):
+        rest = TOK.sub('', o)
+        if '{' in rest or '}' in rest: problems.append('bad token in %s: %s' % (where, o[:90]))
+    elif isinstance(o, list):
+        for i, v in enumerate(o): walk(v, where)
+    elif isinstance(o, dict):
+        for v in o.values(): walk(v, where)
+for c in cheats: walk(c, 'cheat ' + c['id'])
+for c in cards: walk(c, 'card ' + c['id'])
+for c in lessons: walk(c, 'lesson ' + c['id'])
+
+frames = J('content/frames.json')
+terms = J('content/terms.json')
+
+def dump_arr(items):
+    return '[\n' + ',\n'.join(json.dumps(x, ensure_ascii=False, separators=(',', ':')) for x in items) + '\n]'
+
+if '--write' in sys.argv:
+    open(os.path.join(SRC, 'grammar.json'), 'w', encoding='utf-8').write(dump_arr(lessons) + '\n')
+    keys = [('frames', frames), ('practice', practice), ('cards', cards), ('terms', terms), ('rede', rede), ('cheats', cheats)]
+    out = '{\n' + ',\n'.join('"%s": %s' % (k, dump_arr(v)) for k, v in keys) + '\n}\n'
+    open(os.path.join(SRC, 'extras.json'), 'w', encoding='utf-8').write(out)
+    json.load(open(os.path.join(SRC, 'extras.json'), encoding='utf-8'))
+    json.load(open(os.path.join(SRC, 'grammar.json'), encoding='utf-8'))
+
+lv = {}
+for c in lessons: lv[c['level']] = lv.get(c['level'], 0) + 1
+rl = {}
+for c in rede:
+    for p in c['phrases']: rl[p['level']] = rl.get(p['level'], 0) + 1
+print('lessons', len(lessons), lv)
+from collections import Counter
+print('practice', Counter(p.get('level') for p in practice), 'cards', Counter(c.get('level') for c in cards))
+print('cards', len(cards), 'cheats', len(cheats), 'rede', len(rede), 'categories,', sum(len(c['phrases']) for c in rede), 'phrases', rl)
+print('sizes: grammar %d KB, extras %d KB' % (os.path.getsize(os.path.join(SRC, 'grammar.json')) // 1024, os.path.getsize(os.path.join(SRC, 'extras.json')) // 1024))
+print('PROBLEMS (%d):' % len(problems))
+for p in problems[:60]: print(' -', p.encode('ascii', 'backslashreplace').decode())
