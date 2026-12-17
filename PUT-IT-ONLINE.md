@@ -39,11 +39,18 @@ which keeps its storage apart from any other sites you publish (see section 6).
   1. Open the link in **Chrome** or **Edge** → install icon in the address bar (or menu →
      *Install Mein Wortschatz*). Safari on Mac: File → *Add to Dock*.
 
-## 3. Bring your words over from the claude.ai version
+## 3. Bring your words over from the version inside Claude
 
-1. In the claude.ai version: Settings → **Download a backup (.json)**.
-2. In the new app: Settings → Your data → **Restore a backup** → choose the file → check the
+The two versions keep their words apart: the one inside Claude in your Claude account, the new app on
+the device (and in your sync file).
+
+1. In the version inside Claude: Settings → **Copy all my words**.
+2. In the new app: the start page shows **Paste my words** (also in Settings → Your data). Check the
    summary → **Restore**.
+3. Added more words in the old version later? Do the same again: only new and newer words are taken.
+
+Or with a file: *Download a backup (.json)* there, *Restore a backup* here. With sync on (section 5) you
+do this on one device only.
 
 ## 4. Connect an AI (optional; Settings → AI connections)
 
@@ -53,6 +60,11 @@ which keeps its storage apart from any other sites you publish (see section 6).
 | ChatGPT (OpenAI) | Paid per use from prepaid credit, separate from ChatGPT Plus | https://platform.openai.com/api-keys |
 | Claude (Anthropic) | Paid per use from prepaid credit, separate from a Claude subscription | https://platform.claude.com/settings/keys |
 
+- **Gemini, step by step:** open https://aistudio.google.com/apikey and sign in with your Google account →
+  *Create API key* → copy the key (it starts with `AQ.`; older ones with `AIza`) → in the app: Settings → AI connections →
+  Gemini → paste → **Save**. A brand-new key can need up to a minute before it works; the
+  app tries again by itself. This is the free developer access, separate from a Gemini app subscription.
+- Never send a key to anyone or paste it into a chat. If one gets out, delete it on the same page and make a new one.
 - Paste the key and press Save; it tests itself. *Use first* sets the order the AIs are tried in.
 - *Use my AI in the background* (finishing dictionary words, explaining example sentences
   automatically) is on for Gemini and off for the paid ones; change it in the same place.

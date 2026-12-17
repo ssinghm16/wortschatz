@@ -1,0 +1,1438 @@
+[
+ {
+  "id": "s-001",
+  "lv": "A1",
+  "when": "Someone speaks too fast",
+  "say": [
+   {
+    "de": "Können Sie bitte langsamer sprechen?",
+    "en": "Can you speak more slowly, please?",
+    "f": "Sie"
+   },
+   {
+    "de": "Nicht so schnell, bitte. Ich lerne noch Deutsch.",
+    "en": "Not so fast, please. I'm still learning German.",
+    "f": ""
+   }
+  ],
+  "tip": "Say it with a smile. Most people slow down at once."
+ },
+ {
+  "id": "s-002",
+  "lv": "A1",
+  "when": "You did not hear or understand something",
+  "say": [
+   {
+    "de": "Wie bitte?",
+    "en": "Sorry, what was that?",
+    "f": ""
+   },
+   {
+    "de": "Können Sie das bitte wiederholen?",
+    "en": "Can you repeat that, please?",
+    "f": "Sie"
+   },
+   {
+    "de": "Kannst du das noch mal sagen?",
+    "en": "Can you say that again?",
+    "f": "du"
+   }
+  ],
+  "tip": "**Wie bitte?** is polite. A short **Was?** can sound rude to strangers."
+ },
+ {
+  "id": "s-003",
+  "lv": "A1",
+  "when": "You do not know a word that someone used",
+  "say": [
+   {
+    "de": "Was bedeutet das Wort?",
+    "en": "What does the word mean?",
+    "f": ""
+   },
+   {
+    "de": "Das Wort kenne ich nicht.",
+    "en": "I don't know that word.",
+    "f": ""
+   },
+   {
+    "de": "Wie schreibt man das?",
+    "en": "How do you spell that?",
+    "f": ""
+   }
+  ],
+  "tip": "Knowing a word is **kennen**, knowing a fact is **wissen**."
+ },
+ {
+  "id": "s-004",
+  "lv": "A1",
+  "when": "You order at the bakery counter",
+  "say": [
+   {
+    "de": "Ich hätte gern zwei Brötchen.",
+    "en": "I'd like two rolls, please.",
+    "f": ""
+   },
+   {
+    "de": "Das ist alles, danke.",
+    "en": "That's all, thank you.",
+    "f": ""
+   }
+  ],
+  "tip": "**Ich hätte gern** is the friendly standard for ordering. Learn it as one block."
+ },
+ {
+  "id": "s-005",
+  "lv": "A1",
+  "when": "You cannot find something in the supermarket",
+  "say": [
+   {
+    "de": "Entschuldigung, wo finde ich die Milch?",
+    "en": "Excuse me, where can I find the milk?",
+    "f": ""
+   },
+   {
+    "de": "Haben Sie auch Reis?",
+    "en": "Do you have rice as well?",
+    "f": "Sie"
+   }
+  ],
+  "tip": "Start with **Entschuldigung**, then ask your question."
+ },
+ {
+  "id": "s-006",
+  "lv": "A1",
+  "when": "You want to pay by card in a shop",
+  "say": [
+   {
+    "de": "Kann ich mit Karte zahlen?",
+    "en": "Can I pay by card?",
+    "f": ""
+   },
+   {
+    "de": "Mit Karte, bitte.",
+    "en": "By card, please.",
+    "f": ""
+   }
+  ],
+  "tip": "Some small shops and bakeries only take cash: **nur Barzahlung**."
+ },
+ {
+  "id": "s-007",
+  "lv": "A1",
+  "when": "You want the bill in a restaurant",
+  "say": [
+   {
+    "de": "Die Rechnung, bitte.",
+    "en": "The bill, please.",
+    "f": ""
+   },
+   {
+    "de": "Wir möchten bitte zahlen.",
+    "en": "We'd like to pay, please.",
+    "f": ""
+   },
+   {
+    "de": "Zusammen, bitte.",
+    "en": "All together, please.",
+    "f": ""
+   }
+  ],
+  "tip": "You will often hear **Zusammen oder getrennt?** (together or separately?)."
+ },
+ {
+  "id": "s-008",
+  "lv": "A1",
+  "when": "You want to give a tip while paying",
+  "say": [
+   {
+    "de": "Stimmt so.",
+    "en": "Keep the change.",
+    "f": ""
+   },
+   {
+    "de": "Machen Sie 20 Euro, bitte.",
+    "en": "Make it 20 euros, please.",
+    "f": "Sie"
+   }
+  ],
+  "tip": "You say the total including the tip. Rounding up by five to ten percent is common."
+ },
+ {
+  "id": "s-009",
+  "lv": "A1",
+  "when": "You meet a new colleague for the first time",
+  "say": [
+   {
+    "de": "Hallo, ich bin neu hier. Ich heiße Arun.",
+    "en": "Hello, I'm new here. My name is Arun.",
+    "f": ""
+   },
+   {
+    "de": "Freut mich!",
+    "en": "Nice to meet you!",
+    "f": ""
+   },
+   {
+    "de": "In welcher Abteilung arbeiten Sie?",
+    "en": "Which department do you work in?",
+    "f": "Sie"
+   }
+  ],
+  "tip": "Put your own name in. A short handshake is still common at work."
+ },
+ {
+  "id": "s-010",
+  "lv": "A1",
+  "when": "You want to know if this is the right train",
+  "say": [
+   {
+    "de": "Fährt dieser Zug nach Stuttgart?",
+    "en": "Does this train go to Stuttgart?",
+    "f": ""
+   },
+   {
+    "de": "Hält der Zug in Ulm?",
+    "en": "Does the train stop in Ulm?",
+    "f": ""
+   }
+  ],
+  "tip": "For cities use **nach** with fahren: nach Berlin, nach Köln."
+ },
+ {
+  "id": "s-011",
+  "lv": "A1",
+  "when": "You want to know if a seat is free",
+  "say": [
+   {
+    "de": "Ist hier noch frei?",
+    "en": "Is this seat free?",
+    "f": ""
+   },
+   {
+    "de": "Entschuldigung, ist der Platz besetzt?",
+    "en": "Excuse me, is this seat taken?",
+    "f": ""
+   }
+  ],
+  "tip": "Careful with the answer: **Ja** to the first question means free, **Ja** to the second means taken."
+ },
+ {
+  "id": "s-012",
+  "lv": "A1",
+  "when": "You bump into someone by accident",
+  "say": [
+   {
+    "de": "Oh, Entschuldigung!",
+    "en": "Oh, sorry!",
+    "f": ""
+   },
+   {
+    "de": "Tut mir leid, das war keine Absicht.",
+    "en": "I'm sorry, that wasn't on purpose.",
+    "f": ""
+   }
+  ],
+  "tip": "Possible answers: **Kein Problem** or **Nichts passiert**."
+ },
+ {
+  "id": "s-013",
+  "lv": "A1",
+  "when": "Someone says sorry to you and it is no big deal",
+  "say": [
+   {
+    "de": "Kein Problem!",
+    "en": "No problem!",
+    "f": ""
+   },
+   {
+    "de": "Alles gut!",
+    "en": "It's all fine!",
+    "f": ""
+   },
+   {
+    "de": "Macht nichts.",
+    "en": "It doesn't matter.",
+    "f": ""
+   }
+  ],
+  "tip": ""
+ },
+ {
+  "id": "s-014",
+  "lv": "A1",
+  "when": "You arrive at the doctor's reception",
+  "say": [
+   {
+    "de": "Guten Morgen, ich habe einen Termin um neun Uhr.",
+    "en": "Good morning, I have an appointment at nine o'clock.",
+    "f": ""
+   },
+   {
+    "de": "Hier ist meine Versichertenkarte.",
+    "en": "Here is my health insurance card.",
+    "f": ""
+   }
+  ],
+  "tip": "They may say **Nehmen Sie bitte im Wartezimmer Platz**: take a seat in the waiting room."
+ },
+ {
+  "id": "s-015",
+  "lv": "A1",
+  "when": "The doctor asks what is wrong",
+  "say": [
+   {
+    "de": "Ich habe seit drei Tagen Halsschmerzen.",
+    "en": "I've had a sore throat for three days.",
+    "f": ""
+   },
+   {
+    "de": "Mein Rücken tut weh.",
+    "en": "My back hurts.",
+    "f": ""
+   },
+   {
+    "de": "Ich habe Fieber.",
+    "en": "I have a temperature.",
+    "f": ""
+   }
+  ],
+  "tip": "Use the **present** with **seit**, because the problem is still there."
+ },
+ {
+  "id": "s-016",
+  "lv": "A1",
+  "when": "You meet a neighbour on the stairs",
+  "say": [
+   {
+    "de": "Hallo, wie geht es Ihnen?",
+    "en": "Hello, how are you?",
+    "f": "Sie"
+   },
+   {
+    "de": "Schönen Tag noch!",
+    "en": "Have a nice day!",
+    "f": ""
+   }
+  ],
+  "tip": "A short **Hallo** or **Guten Morgen** on the stairs is simply good manners."
+ },
+ {
+  "id": "s-017",
+  "lv": "A1",
+  "when": "A colleague wishes you a nice weekend",
+  "say": [
+   {
+    "de": "Danke, gleichfalls!",
+    "en": "Thanks, same to you!",
+    "f": ""
+   },
+   {
+    "de": "Danke, dir auch!",
+    "en": "Thanks, you too!",
+    "f": "du"
+   },
+   {
+    "de": "Danke, Ihnen auch!",
+    "en": "Thanks, you too!",
+    "f": "Sie"
+   }
+  ],
+  "tip": "**Gleichfalls** always works, also for **Guten Appetit**."
+ },
+ {
+  "id": "s-018",
+  "lv": "A1",
+  "when": "You do not know the German name of a tool or part",
+  "say": [
+   {
+    "de": "Wie heißt das auf Deutsch?",
+    "en": "What is this called in German?",
+    "f": ""
+   },
+   {
+    "de": "Was ist das hier?",
+    "en": "What is this here?",
+    "f": ""
+   }
+  ],
+  "tip": "Point at the thing and ask. Ask for the article too: **der, die oder das?**"
+ },
+ {
+  "id": "s-019",
+  "lv": "A1",
+  "when": "You need a colleague's help for a moment",
+  "say": [
+   {
+    "de": "Hast du kurz Zeit?",
+    "en": "Do you have a moment?",
+    "f": "du"
+   },
+   {
+    "de": "Kannst du mir bitte helfen?",
+    "en": "Can you help me, please?",
+    "f": "du"
+   },
+   {
+    "de": "Können Sie mir bitte helfen?",
+    "en": "Can you help me, please?",
+    "f": "Sie"
+   }
+  ],
+  "tip": "**helfen** takes the dative: hilf **mir**, not mich."
+ },
+ {
+  "id": "s-020",
+  "lv": "A1",
+  "when": "You need a minute before you can answer",
+  "say": [
+   {
+    "de": "Einen Moment, bitte.",
+    "en": "One moment, please.",
+    "f": ""
+   },
+   {
+    "de": "Ich komme gleich.",
+    "en": "I'll be right there.",
+    "f": ""
+   }
+  ],
+  "tip": "**gleich** means in a few minutes, so do not use it for tomorrow."
+ },
+ {
+  "id": "s-021",
+  "lv": "A1",
+  "when": "You answer the phone at work",
+  "say": [
+   {
+    "de": "Sharma, guten Tag.",
+    "en": "Sharma speaking, hello.",
+    "f": ""
+   },
+   {
+    "de": "Mit wem spreche ich, bitte?",
+    "en": "Who am I speaking to, please?",
+    "f": ""
+   },
+   {
+    "de": "Auf Wiederhören!",
+    "en": "Goodbye! (on the phone)",
+    "f": ""
+   }
+  ],
+  "tip": "Germans often answer with the **family name**. Put your own name in."
+ },
+ {
+  "id": "s-022",
+  "lv": "A1",
+  "when": "You would like to switch the conversation to English",
+  "say": [
+   {
+    "de": "Sprechen Sie Englisch?",
+    "en": "Do you speak English?",
+    "f": "Sie"
+   },
+   {
+    "de": "Mein Deutsch ist noch nicht so gut.",
+    "en": "My German isn't that good yet.",
+    "f": ""
+   },
+   {
+    "de": "Geht das auch auf Englisch?",
+    "en": "Would English be okay too?",
+    "f": ""
+   }
+  ],
+  "tip": "Try one German sentence first. People are usually happy to help after that."
+ },
+ {
+  "id": "s-023",
+  "lv": "A2",
+  "when": "You want to keep German going when people switch to English",
+  "say": [
+   {
+    "de": "Wir können gern Deutsch sprechen. Ich möchte üben.",
+    "en": "We can speak German if that's okay. I'd like to practise.",
+    "f": ""
+   },
+   {
+    "de": "Korrigier mich bitte, wenn ich etwas falsch sage.",
+    "en": "Please correct me if I say something wrong.",
+    "f": "du"
+   }
+  ],
+  "tip": "People switch to English to be kind. One friendly sentence is enough to switch back."
+ },
+ {
+  "id": "s-024",
+  "lv": "A2",
+  "when": "You understood only half of an explanation",
+  "say": [
+   {
+    "de": "Ich habe nicht alles verstanden. Können Sie das noch einmal erklären?",
+    "en": "I didn't understand everything. Can you explain it once more?",
+    "f": "Sie"
+   },
+   {
+    "de": "Den letzten Teil habe ich nicht verstanden.",
+    "en": "I didn't understand the last part.",
+    "f": ""
+   }
+  ],
+  "tip": "Say **which part** was unclear. Then the other person does not start from zero."
+ },
+ {
+  "id": "s-025",
+  "lv": "A2",
+  "when": "You want to check that you understood correctly",
+  "say": [
+   {
+    "de": "Habe ich das richtig verstanden?",
+    "en": "Did I understand that correctly?",
+    "f": ""
+   },
+   {
+    "de": "Also, ich soll zuerst die Zeichnung ändern, richtig?",
+    "en": "So I should change the drawing first, right?",
+    "f": ""
+   }
+  ],
+  "tip": "Repeat the task in your own words and add **richtig?** at the end."
+ },
+ {
+  "id": "s-026",
+  "lv": "A2",
+  "when": "Your train is late and you will not be on time",
+  "say": [
+   {
+    "de": "Mein Zug hat Verspätung. Ich komme ungefähr zwanzig Minuten später.",
+    "en": "My train is delayed. I'll be about twenty minutes late.",
+    "f": ""
+   },
+   {
+    "de": "Fangt bitte schon ohne mich an.",
+    "en": "Please start without me.",
+    "f": "du"
+   }
+  ],
+  "tip": "**Fangt an** is for a group you call du. For one person say **Fang bitte schon an**."
+ },
+ {
+  "id": "s-027",
+  "lv": "A2",
+  "when": "You missed your connecting train",
+  "say": [
+   {
+    "de": "Ich habe meinen Anschluss verpasst. Was kann ich jetzt machen?",
+    "en": "I've missed my connection. What can I do now?",
+    "f": ""
+   },
+   {
+    "de": "Wann fährt der nächste Zug nach München?",
+    "en": "When does the next train to Munich leave?",
+    "f": ""
+   },
+   {
+    "de": "Gilt mein Ticket auch für diesen Zug?",
+    "en": "Is my ticket valid for this train too?",
+    "f": ""
+   }
+  ],
+  "tip": "At the station, ask at the desk called **Reisezentrum** or **DB Information**."
+ },
+ {
+  "id": "s-028",
+  "lv": "A2",
+  "when": "You call to make a doctor's appointment",
+  "say": [
+   {
+    "de": "Guten Tag, ich hätte gern einen Termin.",
+    "en": "Hello, I'd like an appointment.",
+    "f": ""
+   },
+   {
+    "de": "Haben Sie diese Woche noch etwas frei?",
+    "en": "Do you have anything free this week?",
+    "f": "Sie"
+   },
+   {
+    "de": "Am Nachmittag passt es mir besser.",
+    "en": "The afternoon suits me better.",
+    "f": ""
+   }
+  ],
+  "tip": "They will ask **Waren Sie schon einmal bei uns?** (Have you been here before?)."
+ },
+ {
+  "id": "s-029",
+  "lv": "A2",
+  "when": "You are ill and cannot come to work",
+  "say": [
+   {
+    "de": "Ich bin krank und kann heute leider nicht kommen.",
+    "en": "I'm ill and unfortunately can't come in today.",
+    "f": ""
+   },
+   {
+    "de": "Ich gehe heute zum Arzt und melde mich danach.",
+    "en": "I'm seeing the doctor today and I'll get in touch afterwards.",
+    "f": ""
+   }
+  ],
+  "tip": "Tell your boss **before work starts**. This is called **sich krankmelden**."
+ },
+ {
+  "id": "s-030",
+  "lv": "A2",
+  "when": "You need something for a cold at the pharmacy",
+  "say": [
+   {
+    "de": "Ich brauche etwas gegen Husten.",
+    "en": "I need something for a cough.",
+    "f": ""
+   },
+   {
+    "de": "Wie oft muss ich das nehmen?",
+    "en": "How often do I have to take this?",
+    "f": ""
+   }
+  ],
+  "tip": "Germans say **gegen** (against) an illness: etwas **gegen** Kopfschmerzen."
+ },
+ {
+  "id": "s-031",
+  "lv": "A2",
+  "when": "You want to try on clothes or need another size",
+  "say": [
+   {
+    "de": "Kann ich das anprobieren?",
+    "en": "Can I try this on?",
+    "f": ""
+   },
+   {
+    "de": "Haben Sie das auch eine Nummer größer?",
+    "en": "Do you have this one size bigger too?",
+    "f": "Sie"
+   },
+   {
+    "de": "Danke, ich schaue mich nur um.",
+    "en": "Thanks, I'm just looking around.",
+    "f": ""
+   }
+  ],
+  "tip": "The fitting room is **die Umkleidekabine**, or just **die Umkleide**."
+ },
+ {
+  "id": "s-032",
+  "lv": "A2",
+  "when": "You want to return something to a shop",
+  "say": [
+   {
+    "de": "Ich möchte das gern zurückgeben. Hier ist der Kassenbon.",
+    "en": "I'd like to return this. Here is the receipt.",
+    "f": ""
+   },
+   {
+    "de": "Kann ich das umtauschen?",
+    "en": "Can I exchange this?",
+    "f": ""
+   }
+  ],
+  "tip": "**zurückgeben** means you want your money back, **umtauschen** means you want a different one."
+ },
+ {
+  "id": "s-033",
+  "lv": "A2",
+  "when": "The waiter brings the wrong dish",
+  "say": [
+   {
+    "de": "Entschuldigung, das habe ich nicht bestellt.",
+    "en": "Excuse me, I didn't order this.",
+    "f": ""
+   },
+   {
+    "de": "Ich hatte die Suppe bestellt, nicht den Salat.",
+    "en": "I ordered the soup, not the salad.",
+    "f": ""
+   }
+  ],
+  "tip": "Say it calmly and with **Entschuldigung**. No long explanation is needed."
+ },
+ {
+  "id": "s-034",
+  "lv": "A2",
+  "when": "You do not eat certain things and want to ask",
+  "say": [
+   {
+    "de": "Ist da Fleisch drin?",
+    "en": "Is there meat in it?",
+    "f": ""
+   },
+   {
+    "de": "Ich esse kein Fleisch. Was können Sie empfehlen?",
+    "en": "I don't eat meat. What can you recommend?",
+    "f": "Sie"
+   },
+   {
+    "de": "Ich vertrage keine Nüsse.",
+    "en": "I can't tolerate nuts.",
+    "f": ""
+   }
+  ],
+  "tip": "If it is a real allergy, say it clearly: **Ich bin allergisch gegen Nüsse**."
+ },
+ {
+  "id": "s-035",
+  "lv": "A2",
+  "when": "The neighbours are too loud at night",
+  "say": [
+   {
+    "de": "Entschuldigung, könnten Sie bitte etwas leiser sein?",
+    "en": "Excuse me, could you be a bit quieter, please?",
+    "f": "Sie"
+   },
+   {
+    "de": "Ich muss morgen früh aufstehen.",
+    "en": "I have to get up early tomorrow.",
+    "f": ""
+   }
+  ],
+  "tip": "In most places quiet time at night, **die Nachtruhe**, starts at 10 pm."
+ },
+ {
+  "id": "s-036",
+  "lv": "A2",
+  "when": "A neighbour has accepted a parcel for you",
+  "say": [
+   {
+    "de": "Guten Abend, ich glaube, Sie haben ein Paket für mich.",
+    "en": "Good evening, I think you have a parcel for me.",
+    "f": "Sie"
+   },
+   {
+    "de": "Vielen Dank, dass Sie es angenommen haben!",
+    "en": "Thank you very much for accepting it!",
+    "f": "Sie"
+   }
+  ],
+  "tip": "The delivery card from the postman tells you which neighbour has it."
+ },
+ {
+  "id": "s-037",
+  "lv": "A2",
+  "when": "The heating in your flat is broken and you call the landlord",
+  "say": [
+   {
+    "de": "Meine Heizung funktioniert seit gestern nicht mehr.",
+    "en": "My heating hasn't worked since yesterday.",
+    "f": ""
+   },
+   {
+    "de": "Wann kann jemand vorbeikommen?",
+    "en": "When can someone come round?",
+    "f": ""
+   }
+  ],
+  "tip": "Also send a short email, so that you have the date in writing."
+ },
+ {
+  "id": "s-038",
+  "lv": "A2",
+  "when": "You want to speak to a certain person on the phone",
+  "say": [
+   {
+    "de": "Guten Tag, kann ich bitte mit Frau Keller sprechen?",
+    "en": "Hello, may I speak to Ms Keller, please?",
+    "f": ""
+   },
+   {
+    "de": "Wann ist sie wieder erreichbar?",
+    "en": "When can she be reached again?",
+    "f": ""
+   },
+   {
+    "de": "Ich rufe später noch einmal an.",
+    "en": "I'll call again later.",
+    "f": ""
+   }
+  ],
+  "tip": "First say your name and company: **Hier ist ... von der Firma ...**"
+ },
+ {
+  "id": "s-039",
+  "lv": "A2",
+  "when": "The phone line is bad",
+  "say": [
+   {
+    "de": "Ich höre Sie leider sehr schlecht.",
+    "en": "I'm afraid I can hardly hear you.",
+    "f": "Sie"
+   },
+   {
+    "de": "Die Verbindung ist schlecht. Ich rufe Sie gleich zurück.",
+    "en": "The connection is bad. I'll call you right back.",
+    "f": "Sie"
+   }
+  ],
+  "tip": "**zurückrufen** splits up: Ich **rufe** Sie **zurück**."
+ },
+ {
+  "id": "s-040",
+  "lv": "A2",
+  "when": "In a video call nobody can hear a colleague",
+  "say": [
+   {
+    "de": "Dein Mikro ist noch aus.",
+    "en": "Your mic is still off.",
+    "f": "du"
+   },
+   {
+    "de": "Wir können Sie leider nicht hören.",
+    "en": "I'm afraid we can't hear you.",
+    "f": "Sie"
+   },
+   {
+    "de": "Könnt ihr mich hören?",
+    "en": "Can you all hear me?",
+    "f": "du"
+   }
+  ],
+  "tip": "**Mikro** is the normal short form of **das Mikrofon**."
+ },
+ {
+  "id": "s-041",
+  "lv": "A2",
+  "when": "You want to share your screen in a video call",
+  "say": [
+   {
+    "de": "Ich teile mal kurz meinen Bildschirm.",
+    "en": "I'll just share my screen.",
+    "f": ""
+   },
+   {
+    "de": "Seht ihr jetzt die Zeichnung?",
+    "en": "Can you see the drawing now?",
+    "f": "du"
+   },
+   {
+    "de": "Sehen Sie meinen Bildschirm?",
+    "en": "Can you see my screen?",
+    "f": "Sie"
+   }
+  ],
+  "tip": "The little word **mal** makes the sentence sound relaxed and friendly."
+ },
+ {
+  "id": "s-042",
+  "lv": "A2",
+  "when": "Someone asks you something and you have to check first",
+  "say": [
+   {
+    "de": "Das weiß ich gerade nicht. Ich schaue nach und melde mich.",
+    "en": "I don't know right now. I'll check and get back to you.",
+    "f": ""
+   },
+   {
+    "de": "Das muss ich erst prüfen.",
+    "en": "I have to check that first.",
+    "f": ""
+   }
+  ],
+  "tip": "**Ich melde mich** is a very useful phrase for: I'll get back to you."
+ },
+ {
+  "id": "s-043",
+  "lv": "A2",
+  "when": "You want to ask a busy colleague a quick question",
+  "say": [
+   {
+    "de": "Störe ich gerade?",
+    "en": "Am I disturbing you?",
+    "f": ""
+   },
+   {
+    "de": "Ich habe eine kurze Frage zu diesem Bauteil.",
+    "en": "I have a quick question about this part.",
+    "f": ""
+   },
+   {
+    "de": "Wann passt es dir besser?",
+    "en": "When would be a better time for you?",
+    "f": "du"
+   }
+  ],
+  "tip": "A question about a topic is **eine Frage zu** plus dative."
+ },
+ {
+  "id": "s-044",
+  "lv": "A2",
+  "when": "You show someone an important dimension on a drawing",
+  "say": [
+   {
+    "de": "Hier siehst du das Maß: zwanzig Millimeter.",
+    "en": "Here you can see the dimension: twenty millimetres.",
+    "f": "du"
+   },
+   {
+    "de": "Die Bohrung hat einen Durchmesser von acht Millimetern.",
+    "en": "The hole has a diameter of eight millimetres.",
+    "f": ""
+   }
+  ],
+  "tip": "A drilled hole is **die Bohrung**, a general hole is **das Loch**."
+ },
+ {
+  "id": "s-045",
+  "lv": "A2",
+  "when": "A machine is not working and you report it",
+  "say": [
+   {
+    "de": "Die Maschine läuft nicht mehr.",
+    "en": "The machine has stopped running.",
+    "f": ""
+   },
+   {
+    "de": "Auf dem Display steht eine Fehlermeldung.",
+    "en": "There is an error message on the display.",
+    "f": ""
+   },
+   {
+    "de": "Können Sie bitte jemanden schicken?",
+    "en": "Can you send someone, please?",
+    "f": "Sie"
+   }
+  ],
+  "tip": "Say first **what** happened, then **where** the machine is."
+ },
+ {
+  "id": "s-046",
+  "lv": "A2",
+  "when": "You want to know when something has to be ready",
+  "say": [
+   {
+    "de": "Bis wann brauchst du das?",
+    "en": "When do you need it by?",
+    "f": "du"
+   },
+   {
+    "de": "Bis wann muss das fertig sein?",
+    "en": "When does it have to be finished by?",
+    "f": ""
+   }
+  ],
+  "tip": "**bis** is the end point: **bis Freitag** means Friday at the latest."
+ },
+ {
+  "id": "s-047",
+  "lv": "A2",
+  "when": "You want to cancel or move an appointment",
+  "say": [
+   {
+    "de": "Ich kann am Dienstag leider nicht. Geht es auch am Donnerstag?",
+    "en": "I'm afraid I can't on Tuesday. Would Thursday work too?",
+    "f": ""
+   },
+   {
+    "de": "Können wir den Termin verschieben?",
+    "en": "Can we move the appointment?",
+    "f": ""
+   }
+  ],
+  "tip": "**verschieben** means to move it, **absagen** means to cancel it."
+ },
+ {
+  "id": "s-048",
+  "lv": "A2",
+  "when": "Small talk in the kitchen on Monday morning",
+  "say": [
+   {
+    "de": "Na, wie war dein Wochenende?",
+    "en": "So, how was your weekend?",
+    "f": "du"
+   },
+   {
+    "de": "Ganz entspannt. Ich habe nicht viel gemacht. Und du?",
+    "en": "Pretty relaxed. I didn't do much. And you?",
+    "f": "du"
+   }
+  ],
+  "tip": "One or two sentences plus a question back: that is all small talk needs."
+ },
+ {
+  "id": "s-049",
+  "lv": "A2",
+  "when": "A colleague invites you and you cannot come",
+  "say": [
+   {
+    "de": "Das ist nett, aber am Samstag habe ich leider keine Zeit.",
+    "en": "That's kind, but I'm afraid I have no time on Saturday.",
+    "f": ""
+   },
+   {
+    "de": "Vielleicht klappt es beim nächsten Mal.",
+    "en": "Maybe it will work out next time.",
+    "f": ""
+   }
+  ],
+  "tip": "**Es klappt** means it works out. You will hear it every day."
+ },
+ {
+  "id": "s-050",
+  "lv": "A2",
+  "when": "You forgot to do something you had promised",
+  "say": [
+   {
+    "de": "Tut mir leid, das habe ich ganz vergessen.",
+    "en": "I'm sorry, I completely forgot about that.",
+    "f": ""
+   },
+   {
+    "de": "Ich mache es jetzt sofort.",
+    "en": "I'll do it right now.",
+    "f": ""
+   }
+  ],
+  "tip": "Say sorry once, then say what you will do now. That works better than long excuses."
+ },
+ {
+  "id": "s-051",
+  "lv": "B1",
+  "when": "You need time to think in a conversation",
+  "say": [
+   {
+    "de": "Gute Frage. Da muss ich kurz überlegen.",
+    "en": "Good question. I need to think for a moment.",
+    "f": ""
+   },
+   {
+    "de": "Wie soll ich das sagen?",
+    "en": "How shall I put it?",
+    "f": ""
+   },
+   {
+    "de": "Lassen Sie mich kurz nachdenken.",
+    "en": "Let me think for a moment.",
+    "f": "Sie"
+   }
+  ],
+  "tip": "These phrases fill the silence, and your brain gets five extra seconds."
+ },
+ {
+  "id": "s-052",
+  "lv": "B1",
+  "when": "You disagree in a meeting but want to stay polite",
+  "say": [
+   {
+    "de": "Das sehe ich ein bisschen anders.",
+    "en": "I see that a little differently.",
+    "f": ""
+   },
+   {
+    "de": "Da bin ich mir nicht so sicher.",
+    "en": "I'm not so sure about that.",
+    "f": ""
+   },
+   {
+    "de": "Ich verstehe Ihren Punkt, aber das Teil wird dann zu schwer.",
+    "en": "I understand your point, but then the part will be too heavy.",
+    "f": "Sie"
+   }
+  ],
+  "tip": "Give a reason straight after it. Open, factual disagreement is normal in German meetings."
+ },
+ {
+  "id": "s-053",
+  "lv": "B1",
+  "when": "You want to interrupt in a meeting",
+  "say": [
+   {
+    "de": "Darf ich kurz etwas dazu sagen?",
+    "en": "May I quickly say something about that?",
+    "f": ""
+   },
+   {
+    "de": "Entschuldigung, wenn ich kurz unterbreche.",
+    "en": "Sorry to interrupt for a moment.",
+    "f": ""
+   }
+  ],
+  "tip": "The word **kurz** makes it polite: it promises that you will not take long."
+ },
+ {
+  "id": "s-054",
+  "lv": "B1",
+  "when": "You want to suggest an idea in a meeting",
+  "say": [
+   {
+    "de": "Ich hätte da einen Vorschlag.",
+    "en": "I have a suggestion.",
+    "f": ""
+   },
+   {
+    "de": "Wie wäre es, wenn wir zuerst einen Prototyp bauen?",
+    "en": "How about we build a prototype first?",
+    "f": ""
+   },
+   {
+    "de": "Wir könnten auch Aluminium nehmen.",
+    "en": "We could also use aluminium.",
+    "f": ""
+   }
+  ],
+  "tip": "**Wie wäre es, wenn ...** sends the verb to the end."
+ },
+ {
+  "id": "s-055",
+  "lv": "B1",
+  "when": "You explain what a part does",
+  "say": [
+   {
+    "de": "Dieses Teil sorgt dafür, dass die Welle nicht verrutscht.",
+    "en": "This part makes sure that the shaft doesn't slip out of place.",
+    "f": ""
+   },
+   {
+    "de": "Es wird mit vier Schrauben am Gehäuse befestigt.",
+    "en": "It is fastened to the housing with four screws.",
+    "f": ""
+   }
+  ],
+  "tip": "**dafür sorgen, dass** means to make sure that something happens. It is great for technical talk."
+ },
+ {
+  "id": "s-056",
+  "lv": "B1",
+  "when": "You have found a mistake in a drawing",
+  "say": [
+   {
+    "de": "Mir ist aufgefallen, dass hier ein Maß fehlt.",
+    "en": "I noticed that a dimension is missing here.",
+    "f": ""
+   },
+   {
+    "de": "Kann es sein, dass die Toleranz nicht stimmt?",
+    "en": "Could it be that the tolerance isn't right?",
+    "f": ""
+   }
+  ],
+  "tip": "**Kann es sein, dass ...** lets the other person check without feeling attacked."
+ },
+ {
+  "id": "s-057",
+  "lv": "B1",
+  "when": "You report a technical fault and describe when it happens",
+  "say": [
+   {
+    "de": "Der Fehler tritt immer auf, wenn die Pumpe startet.",
+    "en": "The fault always occurs when the pump starts.",
+    "f": ""
+   },
+   {
+    "de": "Seit dem Umbau wird der Motor zu heiß.",
+    "en": "Since the conversion, the motor has been getting too hot.",
+    "f": ""
+   },
+   {
+    "de": "Ich habe schon den Filter gewechselt, aber das hat nicht geholfen.",
+    "en": "I have already changed the filter, but that didn't help.",
+    "f": ""
+   }
+  ],
+  "tip": "Give three facts: what happens, since when, and what you have already tried."
+ },
+ {
+  "id": "s-058",
+  "lv": "B1",
+  "when": "You will not finish on time and need a later deadline",
+  "say": [
+   {
+    "de": "Ich schaffe es leider nicht bis Freitag.",
+    "en": "I'm afraid I won't manage it by Friday.",
+    "f": ""
+   },
+   {
+    "de": "Wäre es möglich, die Frist bis Mittwoch zu verlängern?",
+    "en": "Would it be possible to extend the deadline until Wednesday?",
+    "f": ""
+   }
+  ],
+  "tip": "Say it early and offer a **new date**. That is seen as reliable."
+ },
+ {
+  "id": "s-059",
+  "lv": "B1",
+  "when": "You remind someone who has not answered your email",
+  "say": [
+   {
+    "de": "Ich wollte kurz nachfragen, ob Sie meine Mail gesehen haben.",
+    "en": "I just wanted to ask whether you have seen my email.",
+    "f": "Sie"
+   },
+   {
+    "de": "Könnten Sie mir bis morgen Bescheid geben?",
+    "en": "Could you let me know by tomorrow?",
+    "f": "Sie"
+   }
+  ],
+  "tip": "**Bescheid geben** means to let someone know. At work you need it all the time."
+ },
+ {
+  "id": "s-060",
+  "lv": "B1",
+  "when": "You hand over your work before your holiday",
+  "say": [
+   {
+    "de": "Ab Montag bin ich im Urlaub, Lisa übernimmt das Projekt.",
+    "en": "I'm on holiday from Monday, Lisa is taking over the project.",
+    "f": ""
+   },
+   {
+    "de": "Alle Unterlagen liegen im Projektordner.",
+    "en": "All the documents are in the project folder.",
+    "f": ""
+   },
+   {
+    "de": "Offen ist nur noch die Freigabe vom Kunden.",
+    "en": "The only thing still open is the customer's approval.",
+    "f": ""
+   }
+  ],
+  "tip": "Three points are enough: who takes over, where things are, what is still open."
+ },
+ {
+  "id": "s-061",
+  "lv": "B1",
+  "when": "Your boss asks how far you are with a task",
+  "say": [
+   {
+    "de": "Ich bin fast fertig, es fehlt nur noch die Stückliste.",
+    "en": "I'm almost done, only the parts list is missing.",
+    "f": ""
+   },
+   {
+    "de": "Ich bin noch dabei, die Zeichnung zu ändern.",
+    "en": "I'm still busy changing the drawing.",
+    "f": ""
+   }
+  ],
+  "tip": "**Ich bin dabei, ... zu ...** means you are in the middle of doing it."
+ },
+ {
+  "id": "s-062",
+  "lv": "B1",
+  "when": "You have too much work and get another task",
+  "say": [
+   {
+    "de": "Im Moment habe ich sehr viel auf dem Tisch. Was ist am wichtigsten?",
+    "en": "I have a lot on my plate right now. What is most important?",
+    "f": ""
+   },
+   {
+    "de": "Das kann ich gern machen, aber erst nächste Woche.",
+    "en": "I'm happy to do that, but not until next week.",
+    "f": ""
+   }
+  ],
+  "tip": "**erst nächste Woche** means not before next week. It is a friendly, clear limit."
+ },
+ {
+  "id": "s-063",
+  "lv": "B1",
+  "when": "You made a mistake at work",
+  "say": [
+   {
+    "de": "Das war mein Fehler. Ich korrigiere es sofort.",
+    "en": "That was my mistake. I'll correct it immediately.",
+    "f": ""
+   },
+   {
+    "de": "Ich habe die falsche Version geschickt. Hier ist die richtige.",
+    "en": "I sent the wrong version. Here is the right one.",
+    "f": ""
+   }
+  ],
+  "tip": "Short and direct is respected. Say the mistake, then the solution."
+ },
+ {
+  "id": "s-064",
+  "lv": "B1",
+  "when": "The landlord does nothing although you complained",
+  "say": [
+   {
+    "de": "Ich habe Ihnen das Problem schon vor zwei Wochen gemeldet.",
+    "en": "I already reported the problem to you two weeks ago.",
+    "f": "Sie"
+   },
+   {
+    "de": "Ich bitte Sie, den Schaden bis Ende des Monats reparieren zu lassen.",
+    "en": "I ask you to have the damage repaired by the end of the month.",
+    "f": "Sie"
+   }
+  ],
+  "tip": "**reparieren lassen** means to have it repaired by somebody else. Name a clear date."
+ },
+ {
+  "id": "s-065",
+  "lv": "B1",
+  "when": "A colleague looks stressed or sad",
+  "say": [
+   {
+    "de": "Ist alles in Ordnung bei dir?",
+    "en": "Is everything all right with you?",
+    "f": "du"
+   },
+   {
+    "de": "Wenn du reden möchtest, sag einfach Bescheid.",
+    "en": "If you'd like to talk, just let me know.",
+    "f": "du"
+   },
+   {
+    "de": "Kann ich dir etwas abnehmen?",
+    "en": "Can I take something off your hands?",
+    "f": "du"
+   }
+  ],
+  "tip": "**jemandem etwas abnehmen** here means to take over some of the work."
+ },
+ {
+  "id": "s-066",
+  "lv": "B1",
+  "when": "You want to switch from Sie to du with a colleague",
+  "say": [
+   {
+    "de": "Wollen wir uns duzen?",
+    "en": "Shall we call each other du?",
+    "f": ""
+   },
+   {
+    "de": "Wir können uns gern duzen. Ich bin Arun.",
+    "en": "Sure, let's use du. I'm Arun.",
+    "f": ""
+   }
+  ],
+  "tip": "Usually the older person or the boss offers **du** first. If you are unsure, stay with **Sie**."
+ },
+ {
+  "id": "s-067",
+  "lv": "B1",
+  "when": "You lost the thread or forgot a word while speaking",
+  "say": [
+   {
+    "de": "Mir fällt das Wort gerade nicht ein.",
+    "en": "I can't think of the word right now.",
+    "f": ""
+   },
+   {
+    "de": "Das ist so ein Ding, mit dem man Schrauben festzieht.",
+    "en": "It's one of those things you use to tighten screws.",
+    "f": ""
+   },
+   {
+    "de": "Wo war ich stehen geblieben?",
+    "en": "Where was I?",
+    "f": ""
+   }
+  ],
+  "tip": "Do not stop: describe the thing with **so ein Ding, mit dem man ...** and others will help."
+ },
+ {
+  "id": "s-068",
+  "lv": "B2",
+  "when": "You want to criticise a plan without blocking it",
+  "say": [
+   {
+    "de": "Grundsätzlich finde ich den Ansatz gut, ich sehe allerdings ein Risiko bei den Kosten.",
+    "en": "Basically I like the approach, but I see a risk with the costs.",
+    "f": ""
+   },
+   {
+    "de": "Wir sollten auch bedenken, dass der Lieferant länger braucht.",
+    "en": "We should also bear in mind that the supplier needs longer.",
+    "f": ""
+   }
+  ],
+  "tip": "**Grundsätzlich** often announces a **but**. Listen for it when others speak too."
+ },
+ {
+  "id": "s-069",
+  "lv": "B2",
+  "when": "A discussion goes round in circles and you want to move on",
+  "say": [
+   {
+    "de": "Ich glaube, wir drehen uns gerade im Kreis.",
+    "en": "I think we're going round in circles.",
+    "f": ""
+   },
+   {
+    "de": "Ich schlage vor, dass wir das auf den nächsten Termin verschieben.",
+    "en": "I suggest that we postpone this to the next meeting.",
+    "f": ""
+   },
+   {
+    "de": "Können wir festhalten, worauf wir uns geeinigt haben?",
+    "en": "Can we note down what we have agreed on?",
+    "f": ""
+   }
+  ],
+  "tip": "**etwas festhalten** here means to put a result on record."
+ },
+ {
+  "id": "s-070",
+  "lv": "B2",
+  "when": "A customer complains about a faulty delivery",
+  "say": [
+   {
+    "de": "Ich kann Ihren Ärger gut nachvollziehen.",
+    "en": "I can well understand your annoyance.",
+    "f": "Sie"
+   },
+   {
+    "de": "Wir gehen der Sache nach und melden uns spätestens morgen bei Ihnen.",
+    "en": "We'll look into the matter and contact you by tomorrow at the latest.",
+    "f": "Sie"
+   }
+  ],
+  "tip": "First show that you understand, then promise a **next step with a date**."
+ },
+ {
+  "id": "s-071",
+  "lv": "B2",
+  "when": "You cannot give a firm promise yet",
+  "say": [
+   {
+    "de": "Das kann ich Ihnen im Moment noch nicht fest zusagen.",
+    "en": "I can't give you a firm commitment on that at the moment.",
+    "f": "Sie"
+   },
+   {
+    "de": "Das hängt davon ab, ob die Teile rechtzeitig ankommen.",
+    "en": "That depends on whether the parts arrive in time.",
+    "f": ""
+   }
+  ],
+  "tip": "**zusagen** is a promise people will remember, so use this phrase when you are unsure."
+ },
+ {
+  "id": "s-072",
+  "lv": "B2",
+  "when": "You ask for more money in a talk with your boss",
+  "say": [
+   {
+    "de": "Ich würde gern über mein Gehalt sprechen.",
+    "en": "I'd like to talk about my salary.",
+    "f": ""
+   },
+   {
+    "de": "Seit einem Jahr trage ich deutlich mehr Verantwortung als am Anfang.",
+    "en": "For a year now I've had much more responsibility than at the beginning.",
+    "f": ""
+   },
+   {
+    "de": "Deshalb halte ich eine Anpassung für angemessen.",
+    "en": "That is why I consider an adjustment appropriate.",
+    "f": ""
+   }
+  ],
+  "tip": "Bring two or three concrete results. Facts count more than **I need more money**."
+ }
+]

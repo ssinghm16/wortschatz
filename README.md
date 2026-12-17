@@ -8,6 +8,14 @@ paid service is needed.
 
 - Look up words: article, plural, forms, separable verbs, example sentences. A built-in
   dictionary of about 22,600 words works offline; you can also type in your own words.
+- **Learn today:** a five-minute session made from your words, a trick ("-ung is always die"), what to
+  say when something happens, a mistake to fix, a one-minute read and a sentence to write.
+- **Flashcards** to look at: word, sentence, meaning; by hand or changing by themselves. On a PC
+  (Chrome, Edge) a small card can stay on top of your other programs.
+- **Translate** both ways: with your AI, with the browser's own offline translator where it has one,
+  and always word by word from the built-in dictionary.
+- 100 tricks, 72 "when this happens, say that" situations, 90 common mistakes and 36 short reads,
+  all offline.
 - Review with spaced repetition (FSRS), drills, comparison and verb-form practice.
 - Grammar: 67 lessons A1 to C1, grammar cards, cheat sheets, word-order practice, 742 phrases.
 - Check your sentences: free LanguageTool check, plus a full explanation if you connect an AI.
@@ -36,7 +44,8 @@ browsers get a simpler colour scheme.
 - **Backup:** Settings → Your data → *Download a backup (.json)*. **Restore:** *Restore a
   backup*: the app shows what will change and asks before it changes anything. Restoring
   merges: words you changed more recently on this device are kept.
-- **Moving from the claude.ai version:** download a backup there, restore it here.
+- **Moving from the version inside Claude:** Settings → *Copy all my words* there, then *Paste my
+  words* here (or use a backup file).
 - **Sync:** Settings → *Sync between your devices*. See [PUT-IT-ONLINE.md](PUT-IT-ONLINE.md#5-sync-between-devices).
 - Browsers can clear website data (for example when you delete website data, remove the app,
   or the device runs out of space). Keep a backup now and then, or turn on sync.

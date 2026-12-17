@@ -1,0 +1,812 @@
+[
+ {
+  "id": "f-001",
+  "lv": "A1",
+  "wrong": "Morgen ich gehe zum Arzt.",
+  "right": "Morgen gehe ich zum Arzt.",
+  "en": "Tomorrow I'm going to the doctor.",
+  "why": "The verb is always in **position 2**. If the time comes first, the subject moves behind the verb.",
+  "lesson": "a1-word-order"
+ },
+ {
+  "id": "f-002",
+  "lv": "A1",
+  "wrong": "Ich bin Hunger.",
+  "right": "Ich habe Hunger.",
+  "en": "I'm hungry.",
+  "why": "In German you **have** hunger and thirst: ich **habe** Hunger, ich **habe** Durst.",
+  "lesson": "a1-pronouns-sein-haben"
+ },
+ {
+  "id": "f-003",
+  "lv": "A1",
+  "wrong": "Ich habe 30 Jahre alt.",
+  "right": "Ich bin 30 Jahre alt.",
+  "en": "I am 30 years old.",
+  "why": "In German you **are** an age, you do not have it. Use **sein**, like in English.",
+  "lesson": "a1-pronouns-sein-haben"
+ },
+ {
+  "id": "f-004",
+  "lv": "A1",
+  "wrong": "Ich habe nicht Auto.",
+  "right": "Ich habe kein Auto.",
+  "en": "I don't have a car.",
+  "why": "A noun without article or with **ein** is made negative with **kein**, not with nicht.",
+  "lesson": "a1-negation"
+ },
+ {
+  "id": "f-005",
+  "lv": "A1",
+  "wrong": "Ich arbeite am Samstag kein.",
+  "right": "Ich arbeite am Samstag nicht.",
+  "en": "I don't work on Saturday.",
+  "why": "**kein** only stands before a noun. For the rest of the sentence use **nicht**.",
+  "lesson": "a1-negation"
+ },
+ {
+  "id": "f-006",
+  "lv": "A1",
+  "wrong": "Ich mag einen Kaffee, bitte.",
+  "right": "Ich möchte einen Kaffee, bitte.",
+  "en": "I'd like a coffee, please.",
+  "why": "**ich mag** = I like it in general. **ich möchte** = I would like it now.",
+  "lesson": "a1-modals"
+ },
+ {
+  "id": "f-007",
+  "lv": "A1",
+  "wrong": "Ich muss zu arbeiten.",
+  "right": "Ich muss arbeiten.",
+  "en": "I have to work.",
+  "why": "After modal verbs (können, müssen, wollen, dürfen, sollen) the infinitive comes **without zu**.",
+  "lesson": "a1-modals"
+ },
+ {
+  "id": "f-008",
+  "lv": "A1",
+  "wrong": "Ich kann sprechen Deutsch.",
+  "right": "Ich kann Deutsch sprechen.",
+  "en": "I can speak German.",
+  "why": "With a modal verb, the second verb goes to the very **end** of the sentence.",
+  "lesson": "a1-modals"
+ },
+ {
+  "id": "f-009",
+  "lv": "A1",
+  "wrong": "Ich aufstehe um sechs Uhr.",
+  "right": "Ich stehe um sechs Uhr auf.",
+  "en": "I get up at six o'clock.",
+  "why": "**aufstehen** is separable: the verb stays in position 2 and **auf** goes to the end.",
+  "lesson": "a1-separable"
+ },
+ {
+  "id": "f-010",
+  "lv": "A1",
+  "wrong": "Ich rufe an dich später.",
+  "right": "Ich rufe dich später an.",
+  "en": "I'll call you later.",
+  "why": "The little word of a separable verb goes to the very **end**, after everything else.",
+  "lesson": "a1-separable"
+ },
+ {
+  "id": "f-011",
+  "lv": "A1",
+  "wrong": "Er fahrt jeden Tag mit dem Bus.",
+  "right": "Er fährt jeden Tag mit dem Bus.",
+  "en": "He goes by bus every day.",
+  "why": "Some verbs change their vowel with du and er/sie/es: ich fahre, **du fährst, er fährt**.",
+  "lesson": "a1-stem-change"
+ },
+ {
+  "id": "f-012",
+  "lv": "A1",
+  "wrong": "Meine Frau arbeite in Ulm.",
+  "right": "Meine Frau arbeitet in Ulm.",
+  "en": "My wife works in Ulm.",
+  "why": "With er, sie, es or one person the verb ends in **-t**. If the stem already ends in t or d, it is **-et**.",
+  "lesson": "a1-present"
+ },
+ {
+  "id": "f-013",
+  "lv": "A1",
+  "wrong": "Ich habe ein Bruder.",
+  "right": "Ich habe einen Bruder.",
+  "en": "I have a brother.",
+  "why": "**haben** takes the accusative. Masculine **ein** becomes **einen**.",
+  "lesson": "a1-accusative"
+ },
+ {
+  "id": "f-014",
+  "lv": "A1",
+  "wrong": "Ich sehe der Mann.",
+  "right": "Ich sehe den Mann.",
+  "en": "I see the man.",
+  "why": "The person you see is the object (accusative). Only masculine changes: **der** becomes **den**.",
+  "lesson": "a1-accusative"
+ },
+ {
+  "id": "f-015",
+  "lv": "A1",
+  "wrong": "Das Kaffee ist heiß.",
+  "right": "Der Kaffee ist heiß.",
+  "en": "The coffee is hot.",
+  "why": "**Kaffee** is masculine: **der** Kaffee. Learn every noun together with its article.",
+  "lesson": "a1-gender"
+ },
+ {
+  "id": "f-016",
+  "lv": "A1",
+  "wrong": "Das ist die Zimmer von Anna.",
+  "right": "Das ist das Zimmer von Anna.",
+  "en": "That is Anna's room.",
+  "why": "**Zimmer** is neuter: **das** Zimmer. The plural is die Zimmer, so **die** would mean several rooms.",
+  "lesson": "a1-gender"
+ },
+ {
+  "id": "f-017",
+  "lv": "A1",
+  "wrong": "Ich habe zwei Kinds.",
+  "right": "Ich habe zwei Kinder.",
+  "en": "I have two children.",
+  "why": "The plural with **-s** is mostly for foreign words: Autos, Hotels. Learn the plural with the noun: das Kind, die **Kinder**.",
+  "lesson": "a1-plural"
+ },
+ {
+  "id": "f-018",
+  "lv": "A1",
+  "wrong": "Wir brauchen vier Stuhl.",
+  "right": "Wir brauchen vier Stühle.",
+  "en": "We need four chairs.",
+  "why": "After a number above one you need the plural: der Stuhl, die **Stühle**.",
+  "lesson": "a1-plural"
+ },
+ {
+  "id": "f-019",
+  "lv": "A1",
+  "wrong": "Ich habe heute keine zeit.",
+  "right": "Ich habe heute keine Zeit.",
+  "en": "I have no time today.",
+  "why": "Every noun starts with a **capital letter**, everywhere in the sentence.",
+  "lesson": "cs-spelling-sound"
+ },
+ {
+  "id": "f-020",
+  "lv": "A1",
+  "wrong": "Ich komme aus Indien und Ich wohne in Ulm.",
+  "right": "Ich komme aus Indien und ich wohne in Ulm.",
+  "en": "I come from India and I live in Ulm.",
+  "why": "Unlike English I, **ich** is small. It is only big at the start of a sentence.",
+  "lesson": "cs-spelling-sound"
+ },
+ {
+  "id": "f-021",
+  "lv": "A1",
+  "wrong": "Wann du kommst nach Hause?",
+  "right": "Wann kommst du nach Hause?",
+  "en": "When are you coming home?",
+  "why": "After a question word the **verb comes next**, then the subject: Wann **kommst du**?",
+  "lesson": "cs-questions"
+ },
+ {
+  "id": "f-022",
+  "lv": "A1",
+  "wrong": "Ich habe im Montag einen Termin.",
+  "right": "Ich habe am Montag einen Termin.",
+  "en": "I have an appointment on Monday.",
+  "why": "Days take **am**, months and seasons take **im**, clock times take **um**.",
+  "lesson": "a1-time"
+ },
+ {
+  "id": "f-023",
+  "lv": "A1",
+  "wrong": "Der Kurs beginnt am neun Uhr.",
+  "right": "Der Kurs beginnt um neun Uhr.",
+  "en": "The course starts at nine o'clock.",
+  "why": "Clock times always take **um**.",
+  "lesson": "a1-time"
+ },
+ {
+  "id": "f-024",
+  "lv": "A1",
+  "wrong": "Das ist mein Schwester.",
+  "right": "Das ist meine Schwester.",
+  "en": "This is my sister.",
+  "why": "**Schwester** is feminine, so mein gets an **-e**: meine Schwester.",
+  "lesson": "a1-possessives"
+ },
+ {
+  "id": "f-025",
+  "lv": "A1",
+  "wrong": "Das ist Anna, und das ist sein Mann.",
+  "right": "Das ist Anna, und das ist ihr Mann.",
+  "en": "This is Anna, and this is her husband.",
+  "why": "**sein** = his, **ihr** = her. Look at the owner: Anna is a woman, so it is **ihr**.",
+  "lesson": "a1-possessives"
+ },
+ {
+  "id": "f-026",
+  "lv": "A1",
+  "wrong": "Ich spiele gern nicht Fußball.",
+  "right": "Ich spiele nicht gern Fußball.",
+  "en": "I don't like playing football.",
+  "why": "**nicht** stands before the word it makes negative. Here that is **gern**: nicht gern.",
+  "lesson": "a1-negation"
+ },
+ {
+  "id": "f-027",
+  "lv": "A1",
+  "wrong": "Ich jetzt gehe nach Hause.",
+  "right": "Ich gehe jetzt nach Hause.",
+  "en": "I'm going home now.",
+  "why": "Only **one** element may stand before the verb. Here it is ich, so jetzt comes after the verb.",
+  "lesson": "a1-word-order"
+ },
+ {
+  "id": "f-028",
+  "lv": "A1",
+  "wrong": "Ich bin nach Hause und koche.",
+  "right": "Ich bin zu Hause und koche.",
+  "en": "I'm at home and I'm cooking.",
+  "why": "**zu Hause** = at home (you are there). **nach Hause** = on the way home.",
+  "lesson": "cs-prepositions"
+ },
+ {
+  "id": "f-029",
+  "lv": "A1",
+  "wrong": "Kannst du mich helfen?",
+  "right": "Kannst du mir helfen?",
+  "en": "Can you help me?",
+  "why": "**helfen** always takes the dative: ich helfe dir, du hilfst **mir**.",
+  "lesson": "a1-dative-intro"
+ },
+ {
+  "id": "f-030",
+  "lv": "A1",
+  "wrong": "Helfe mir bitte!",
+  "right": "Hilf mir bitte!",
+  "en": "Help me, please!",
+  "why": "Verbs that change e to i with du also do it in the command: du hilfst, **hilf!** It has no -e at the end.",
+  "lesson": "a1-imperative"
+ },
+ {
+  "id": "f-031",
+  "lv": "A2",
+  "wrong": "Ich fahre mit meine Kollegin zur Arbeit.",
+  "right": "Ich fahre mit meiner Kollegin zur Arbeit.",
+  "en": "I travel to work with my colleague.",
+  "why": "**mit** always takes the dative. Feminine **meine** becomes **meiner**.",
+  "lesson": "a2-dative"
+ },
+ {
+  "id": "f-032",
+  "lv": "A2",
+  "wrong": "Ich komme gerade von die Arbeit.",
+  "right": "Ich komme gerade von der Arbeit.",
+  "en": "I'm just coming from work.",
+  "why": "**von** always takes the dative, and feminine die becomes **der**.",
+  "lesson": "a2-dative"
+ },
+ {
+  "id": "f-033",
+  "lv": "A2",
+  "wrong": "Das Geschenk ist für meinem Vater.",
+  "right": "Das Geschenk ist für meinen Vater.",
+  "en": "The present is for my father.",
+  "why": "**für** always takes the accusative: mein**en** Vater.",
+  "lesson": "a1-accusative"
+ },
+ {
+  "id": "f-034",
+  "lv": "A2",
+  "wrong": "Ich lege das Werkzeug in der Schublade.",
+  "right": "Ich lege das Werkzeug in die Schublade.",
+  "en": "I'm putting the tool in the drawer.",
+  "why": "Something moves to a place (**wohin?**), so in takes the accusative: in **die** Schublade.",
+  "lesson": "a2-two-way"
+ },
+ {
+  "id": "f-035",
+  "lv": "A2",
+  "wrong": "Das Werkzeug liegt auf den Tisch.",
+  "right": "Das Werkzeug liegt auf dem Tisch.",
+  "en": "The tool is lying on the table.",
+  "why": "Position without movement (**wo?**) takes the dative after auf: auf **dem** Tisch.",
+  "lesson": "a2-two-way"
+ },
+ {
+  "id": "f-036",
+  "lv": "A2",
+  "wrong": "Ich habe gestern nach Berlin gefahren.",
+  "right": "Ich bin gestern nach Berlin gefahren.",
+  "en": "I went to Berlin yesterday.",
+  "why": "Verbs of movement from A to B build the Perfekt with **sein**: ich **bin** gefahren.",
+  "lesson": "a2-perfekt"
+ },
+ {
+  "id": "f-037",
+  "lv": "A2",
+  "wrong": "Ich bin gestern viel gearbeitet.",
+  "right": "Ich habe gestern viel gearbeitet.",
+  "en": "I worked a lot yesterday.",
+  "why": "Most verbs build the Perfekt with **haben**. Only movement from A to B, a change of state, and a few verbs like bleiben take sein.",
+  "lesson": "a2-perfekt"
+ },
+ {
+  "id": "f-038",
+  "lv": "A2",
+  "wrong": "Ich habe zu Hause geblieben.",
+  "right": "Ich bin zu Hause geblieben.",
+  "en": "I stayed at home.",
+  "why": "**bleiben** is an exception: no movement, but still with **sein**.",
+  "lesson": "a2-perfekt"
+ },
+ {
+  "id": "f-039",
+  "lv": "A2",
+  "wrong": "Ich habe den Brief geschreibt.",
+  "right": "Ich habe den Brief geschrieben.",
+  "en": "I have written the letter.",
+  "why": "**schreiben** is irregular: the participle ends in -en and the vowel changes: geschr**ie**ben.",
+  "lesson": "a2-perfekt"
+ },
+ {
+  "id": "f-040",
+  "lv": "A2",
+  "wrong": "Ich habe das Teil schon gebestellt.",
+  "right": "Ich habe das Teil schon bestellt.",
+  "en": "I have already ordered the part.",
+  "why": "Verbs with **be-, ver-, er-, ent-, ge-, zer-** get no extra ge- in the participle.",
+  "lesson": "a2-perfekt"
+ },
+ {
+  "id": "f-041",
+  "lv": "A2",
+  "wrong": "Wir haben lange telefoniert und dann geeinkauft.",
+  "right": "Wir haben lange telefoniert und dann eingekauft.",
+  "en": "We talked on the phone for a long time and then went shopping.",
+  "why": "With separable verbs **ge** goes in the middle: ein-**ge**-kauft.",
+  "lesson": "a2-perfekt"
+ },
+ {
+  "id": "f-042",
+  "lv": "A2",
+  "wrong": "Ich habe gesehen den Film schon.",
+  "right": "Ich habe den Film schon gesehen.",
+  "en": "I've already seen the film.",
+  "why": "In the Perfekt the participle stands at the very **end**.",
+  "lesson": "a2-perfekt"
+ },
+ {
+  "id": "f-043",
+  "lv": "A2",
+  "wrong": "Ich bleibe zu Hause, weil ich bin krank.",
+  "right": "Ich bleibe zu Hause, weil ich krank bin.",
+  "en": "I'm staying at home because I'm ill.",
+  "why": "**weil** sends the verb to the end of its part of the sentence.",
+  "lesson": "a2-subordinate"
+ },
+ {
+  "id": "f-044",
+  "lv": "A2",
+  "wrong": "Ich glaube, dass er kommt heute nicht.",
+  "right": "Ich glaube, dass er heute nicht kommt.",
+  "en": "I think that he isn't coming today.",
+  "why": "After **dass** the verb goes to the end.",
+  "lesson": "a2-subordinate"
+ },
+ {
+  "id": "f-045",
+  "lv": "A2",
+  "wrong": "Wenn ich Zeit habe, ich koche gern.",
+  "right": "Wenn ich Zeit habe, koche ich gern.",
+  "en": "When I have time, I like to cook.",
+  "why": "The whole wenn part counts as position 1. So the **verb comes right after the comma**.",
+  "lesson": "a2-subordinate"
+ },
+ {
+  "id": "f-046",
+  "lv": "A2",
+  "wrong": "Ich bin müde, deshalb ich gehe ins Bett.",
+  "right": "Ich bin müde, deshalb gehe ich ins Bett.",
+  "en": "I'm tired, so I'm going to bed.",
+  "why": "**deshalb** takes position 1, so the verb comes next and then the subject.",
+  "lesson": "a2-conjunctions"
+ },
+ {
+  "id": "f-047",
+  "lv": "A2",
+  "wrong": "Ich habe seit zwei Jahren in Deutschland gewohnt.",
+  "right": "Ich wohne seit zwei Jahren in Deutschland.",
+  "en": "I've been living in Germany for two years.",
+  "why": "It started in the past and is still true. German uses the **present** with **seit**.",
+  "lesson": "cs-time"
+ },
+ {
+  "id": "f-048",
+  "lv": "A2",
+  "wrong": "Ich arbeite seit drei Monate hier.",
+  "right": "Ich arbeite seit drei Monaten hier.",
+  "en": "I've been working here for three months.",
+  "why": "**seit** takes the dative. In the dative plural most nouns add **-n**: drei Monate, seit drei Monate**n**.",
+  "lesson": "a2-dative"
+ },
+ {
+  "id": "f-049",
+  "lv": "A2",
+  "wrong": "Mein Bruder ist größer wie ich.",
+  "right": "Mein Bruder ist größer als ich.",
+  "en": "My brother is taller than me.",
+  "why": "Different: comparative + **als**. Equal: **so groß wie**.",
+  "lesson": "a2-comparison"
+ },
+ {
+  "id": "f-050",
+  "lv": "A2",
+  "wrong": "Das neue Teil ist so schwer als das alte.",
+  "right": "Das neue Teil ist so schwer wie das alte.",
+  "en": "The new part is as heavy as the old one.",
+  "why": "With **so ...** for two equal things you need **wie**, not als.",
+  "lesson": "a2-comparison"
+ },
+ {
+  "id": "f-051",
+  "lv": "A2",
+  "wrong": "Heute ist es mehr kalt als gestern.",
+  "right": "Heute ist es kälter als gestern.",
+  "en": "Today it's colder than yesterday.",
+  "why": "German makes the comparative with **-er**, never with mehr: kalt, **kälter**.",
+  "lesson": "a2-comparison"
+ },
+ {
+  "id": "f-052",
+  "lv": "A2",
+  "wrong": "Ich trinke gern Kaffee, aber ich trinke mehr gern Tee.",
+  "right": "Ich trinke gern Kaffee, aber ich trinke lieber Tee.",
+  "en": "I like drinking coffee, but I prefer tea.",
+  "why": "The comparative of **gern** is **lieber**: gern, lieber, am liebsten.",
+  "lesson": "a2-comparison"
+ },
+ {
+  "id": "f-053",
+  "lv": "A2",
+  "wrong": "Ich freue auf das Wochenende.",
+  "right": "Ich freue mich auf das Wochenende.",
+  "en": "I'm looking forward to the weekend.",
+  "why": "**sich freuen** needs its reflexive pronoun: ich freue **mich**, du freust **dich**.",
+  "lesson": "a2-reflexive"
+ },
+ {
+  "id": "f-054",
+  "lv": "A2",
+  "wrong": "Wir treffen sich um acht vor dem Kino.",
+  "right": "Wir treffen uns um acht vor dem Kino.",
+  "en": "We're meeting at eight in front of the cinema.",
+  "why": "**sich** only goes with er, sie, es and Sie (and sie = they). With wir it is **uns**.",
+  "lesson": "a2-reflexive"
+ },
+ {
+  "id": "f-055",
+  "lv": "A2",
+  "wrong": "Ich wasche mich die Hände.",
+  "right": "Ich wasche mir die Hände.",
+  "en": "I'm washing my hands.",
+  "why": "If there is another object (die Hände), the reflexive pronoun is dative: **mir**, dir.",
+  "lesson": "a2-reflexive"
+ },
+ {
+  "id": "f-056",
+  "lv": "A2",
+  "wrong": "Ich warte für den Bus.",
+  "right": "Ich warte auf den Bus.",
+  "en": "I'm waiting for the bus.",
+  "why": "It is **warten auf** + accusative. Learn the verb together with its preposition.",
+  "lesson": "a2-verbs-prepositions-intro"
+ },
+ {
+  "id": "f-057",
+  "lv": "A2",
+  "wrong": "Ich interessiere mich in Technik.",
+  "right": "Ich interessiere mich für Technik.",
+  "en": "I'm interested in technology.",
+  "why": "It is **sich interessieren für**, not in as in English.",
+  "lesson": "a2-verbs-prepositions-intro"
+ },
+ {
+  "id": "f-058",
+  "lv": "A2",
+  "wrong": "Wir haben einen neuer Drucker im Büro.",
+  "right": "Wir haben einen neuen Drucker im Büro.",
+  "en": "We have a new printer in the office.",
+  "why": "**haben** takes the accusative. In the masculine accusative both words end in **-en**: einen neuen.",
+  "lesson": "a2-adjective-endings"
+ },
+ {
+  "id": "f-059",
+  "lv": "A2",
+  "wrong": "Das ist ein gut Vorschlag.",
+  "right": "Das ist ein guter Vorschlag.",
+  "en": "That's a good suggestion.",
+  "why": "An adjective before a noun needs an ending. **ein** does not show der, so the adjective does: gut**er**.",
+  "lesson": "a2-adjective-endings"
+ },
+ {
+  "id": "f-060",
+  "lv": "A2",
+  "wrong": "Der Kaffee ist kalter.",
+  "right": "Der Kaffee ist kalt.",
+  "en": "The coffee is cold.",
+  "why": "After **sein** the adjective has **no ending**. Endings only come before a noun.",
+  "lesson": "a2-adjective-endings"
+ },
+ {
+  "id": "f-061",
+  "lv": "A2",
+  "wrong": "Die neuen Maschine ist sehr leise.",
+  "right": "Die neue Maschine ist sehr leise.",
+  "en": "The new machine is very quiet.",
+  "why": "After **der, die, das** in the nominative singular the adjective ends in **-e**.",
+  "lesson": "a2-adjective-endings"
+ },
+ {
+  "id": "f-062",
+  "lv": "A2",
+  "wrong": "Ich bekomme im Sommer Vater.",
+  "right": "Ich werde im Sommer Vater.",
+  "en": "I'm becoming a father in the summer.",
+  "why": "**bekommen** = to get. **werden** = to become. It is a classic false friend.",
+  "lesson": "a2-future-werden"
+ },
+ {
+  "id": "f-063",
+  "lv": "A2",
+  "wrong": "Ich habe heute viel Termine.",
+  "right": "Ich habe heute viele Termine.",
+  "en": "I have a lot of appointments today.",
+  "why": "Things you can count take **viele**: viele Termine. Things you cannot count take **viel**: viel Zeit.",
+  "lesson": "a1-plural"
+ },
+ {
+  "id": "f-064",
+  "lv": "A2",
+  "wrong": "Ich weiß diesen Mann nicht.",
+  "right": "Ich kenne diesen Mann nicht.",
+  "en": "I don't know this man.",
+  "why": "People, places and things: **kennen**. Facts and information: **wissen**.",
+  "lesson": ""
+ },
+ {
+  "id": "f-065",
+  "lv": "A2",
+  "wrong": "Können Sie mir sagen, wo ist der Bahnhof?",
+  "right": "Können Sie mir sagen, wo der Bahnhof ist?",
+  "en": "Can you tell me where the station is?",
+  "why": "A question inside another sentence has the **verb at the end**.",
+  "lesson": "a2-subordinate"
+ },
+ {
+  "id": "f-066",
+  "lv": "A2",
+  "wrong": "Wenn haben wir die nächste Besprechung?",
+  "right": "Wann haben wir die nächste Besprechung?",
+  "en": "When do we have the next meeting?",
+  "why": "To ask for a time use **wann**. **wenn** means if or whenever.",
+  "lesson": "cs-questions"
+ },
+ {
+  "id": "f-067",
+  "lv": "B1",
+  "wrong": "Ich versuche, jeden Tag zehn Wörter lernen.",
+  "right": "Ich versuche, jeden Tag zehn Wörter zu lernen.",
+  "en": "I try to learn ten words every day.",
+  "why": "After verbs like **versuchen, vergessen, anfangen** the infinitive needs **zu**.",
+  "lesson": "b1-zu-infinitive"
+ },
+ {
+  "id": "f-068",
+  "lv": "B1",
+  "wrong": "Ich habe vergessen, dich zu anrufen.",
+  "right": "Ich habe vergessen, dich anzurufen.",
+  "en": "I forgot to call you.",
+  "why": "With separable verbs **zu** goes in the middle and it is one word: an**zu**rufen.",
+  "lesson": "b1-zu-infinitive"
+ },
+ {
+  "id": "f-069",
+  "lv": "B1",
+  "wrong": "Ich lerne Deutsch, für mit den Kollegen zu sprechen.",
+  "right": "Ich lerne Deutsch, um mit den Kollegen zu sprechen.",
+  "en": "I'm learning German in order to talk to my colleagues.",
+  "why": "A purpose with a verb is **um ... zu** + infinitive, never für.",
+  "lesson": "b1-zu-infinitive"
+ },
+ {
+  "id": "f-070",
+  "lv": "B1",
+  "wrong": "Wenn ich gestern nach Hause kam, war das Licht an.",
+  "right": "Als ich gestern nach Hause kam, war das Licht an.",
+  "en": "When I came home yesterday, the light was on.",
+  "why": "One single moment in the past: **als**. Something repeated, or now and future: **wenn**.",
+  "lesson": "b1-temporal-clauses"
+ },
+ {
+  "id": "f-071",
+  "lv": "B1",
+  "wrong": "Ich findete die Präsentation sehr gut.",
+  "right": "Ich fand die Präsentation sehr gut.",
+  "en": "I thought the presentation was very good.",
+  "why": "**finden** is irregular in the simple past: ich **fand**. Only regular verbs add -te.",
+  "lesson": "b1-praeteritum"
+ },
+ {
+  "id": "f-072",
+  "lv": "B1",
+  "wrong": "Wenn ich mehr Zeit habe, würde ich einen Kurs machen.",
+  "right": "Wenn ich mehr Zeit hätte, würde ich einen Kurs machen.",
+  "en": "If I had more time, I would do a course.",
+  "why": "Both parts are unreal, so both need Konjunktiv II: **hätte** and **würde**.",
+  "lesson": "b1-konjunktiv2"
+ },
+ {
+  "id": "f-073",
+  "lv": "B1",
+  "wrong": "Das ist der Kollege, der ich gestern getroffen habe.",
+  "right": "Das ist der Kollege, den ich gestern getroffen habe.",
+  "en": "That's the colleague I met yesterday.",
+  "why": "The relative pronoun takes its case from its own part: ich treffe **den** Kollegen, so **den**.",
+  "lesson": "b1-relative"
+ },
+ {
+  "id": "f-074",
+  "lv": "B1",
+  "wrong": "Das ist die Firma, für die arbeite ich.",
+  "right": "Das ist die Firma, für die ich arbeite.",
+  "en": "That's the company I work for.",
+  "why": "In a relative clause the **verb goes to the end**.",
+  "lesson": "b1-relative"
+ },
+ {
+  "id": "f-075",
+  "lv": "B1",
+  "wrong": "Trotzdem es regnet, fahre ich mit dem Rad.",
+  "right": "Obwohl es regnet, fahre ich mit dem Rad.",
+  "en": "Although it's raining, I'm going by bike.",
+  "why": "**obwohl** (although) opens a side clause. **trotzdem** (still, anyway) starts a main clause.",
+  "lesson": "b1-connectors"
+ },
+ {
+  "id": "f-076",
+  "lv": "B1",
+  "wrong": "Die Teile werden morgen liefern.",
+  "right": "Die Teile werden morgen geliefert.",
+  "en": "The parts will be delivered tomorrow.",
+  "why": "The passive is **werden + participle**: the parts do not deliver, they are delivered.",
+  "lesson": "b1-passive"
+ },
+ {
+  "id": "f-077",
+  "lv": "B1",
+  "wrong": "Wegen des Wetter kommen wir später.",
+  "right": "Wegen des Wetters kommen wir später.",
+  "en": "Because of the weather we're coming later.",
+  "why": "In the genitive, most masculine and neuter nouns get **-s** or **-es**: des Wetter**s**.",
+  "lesson": "b1-genitive"
+ },
+ {
+  "id": "f-078",
+  "lv": "B1",
+  "wrong": "Ich habe den Kunde schon angerufen.",
+  "right": "Ich habe den Kunden schon angerufen.",
+  "en": "I've already called the customer.",
+  "why": "**der Kunde** gets an **-n** in every case except the nominative (n-declension).",
+  "lesson": "b1-n-declension"
+ },
+ {
+  "id": "f-079",
+  "lv": "B1",
+  "wrong": "Ich freue mich auf das, dass du kommst.",
+  "right": "Ich freue mich darauf, dass du kommst.",
+  "en": "I'm looking forward to you coming.",
+  "why": "Before a dass clause, auf + das becomes **darauf**.",
+  "lesson": "b1-da-wo-compounds"
+ },
+ {
+  "id": "f-080",
+  "lv": "B1",
+  "wrong": "Ich habe mich noch nicht an das neue System gewohnt.",
+  "right": "Ich habe mich noch nicht an das neue System gewöhnt.",
+  "en": "I haven't got used to the new system yet.",
+  "why": "To get used to something is **sich gewöhnen an**, participle **gewöhnt** with ö. **gewohnt** is from wohnen, or an adjective: ich bin es gewohnt.",
+  "lesson": "a2-verbs-prepositions-intro"
+ },
+ {
+  "id": "f-081",
+  "lv": "B1",
+  "wrong": "Wir haben entweder am Montag und am Dienstag Zeit.",
+  "right": "Wir haben entweder am Montag oder am Dienstag Zeit.",
+  "en": "We have time either on Monday or on Tuesday.",
+  "why": "The pair is **entweder ... oder**. For both things say **sowohl ... als auch**.",
+  "lesson": "b1-two-part-conjunctions"
+ },
+ {
+  "id": "f-082",
+  "lv": "B1",
+  "wrong": "Ich lasse mein Auto zu reparieren.",
+  "right": "Ich lasse mein Auto reparieren.",
+  "en": "I'm having my car repaired.",
+  "why": "**lassen** works like a modal verb: the second verb comes **without zu**.",
+  "lesson": "b1-indirect-lassen"
+ },
+ {
+  "id": "f-083",
+  "lv": "B1",
+  "wrong": "Nachdem ich gegessen habe, ging ich spazieren.",
+  "right": "Nachdem ich gegessen hatte, ging ich spazieren.",
+  "en": "After I had eaten, I went for a walk.",
+  "why": "The earlier action needs the earlier tense: with ging you need **hatte gegessen** (Plusquamperfekt).",
+  "lesson": "b1-plusquamperfekt"
+ },
+ {
+  "id": "f-084",
+  "lv": "B1",
+  "wrong": "Ich frage mich, wenn der Lieferant heute noch kommt.",
+  "right": "Ich frage mich, ob der Lieferant heute noch kommt.",
+  "en": "I wonder whether the supplier is still coming today.",
+  "why": "If you can say whether in English, use **ob**. **wenn** is for conditions.",
+  "lesson": "a2-subordinate"
+ },
+ {
+  "id": "f-085",
+  "lv": "B1",
+  "wrong": "Wir müssen heute eine Entscheidung machen.",
+  "right": "Wir müssen heute eine Entscheidung treffen.",
+  "en": "We have to make a decision today.",
+  "why": "In German you **meet** a decision: eine Entscheidung **treffen**. Learn it as a pair.",
+  "lesson": "b2-nomen-verb"
+ },
+ {
+  "id": "f-086",
+  "lv": "B1",
+  "wrong": "Ich kann mich nicht an den Name erinnern.",
+  "right": "Ich kann mich nicht an den Namen erinnern.",
+  "en": "I can't remember the name.",
+  "why": "**der Name** belongs to the n-declension: den Name**n**, dem Name**n**.",
+  "lesson": "b1-n-declension"
+ },
+ {
+  "id": "f-087",
+  "lv": "B2",
+  "wrong": "Je länger ich hier arbeite, desto ich verstehe mehr.",
+  "right": "Je länger ich hier arbeite, desto mehr verstehe ich.",
+  "en": "The longer I work here, the more I understand.",
+  "why": "After **desto** comes the comparative, then the verb at once: desto **mehr verstehe** ich.",
+  "lesson": "b1-two-part-conjunctions"
+ },
+ {
+  "id": "f-088",
+  "lv": "B2",
+  "wrong": "Das hättest du mir früher gesagt sollen.",
+  "right": "Das hättest du mir früher sagen sollen.",
+  "en": "You should have told me that earlier.",
+  "why": "With hätte + modal verb you need **two infinitives** at the end: sagen sollen.",
+  "lesson": "b2-konjunktiv2-past"
+ },
+ {
+  "id": "f-089",
+  "lv": "B2",
+  "wrong": "Der Fehler konnte nicht finden werden.",
+  "right": "Der Fehler konnte nicht gefunden werden.",
+  "en": "The fault could not be found.",
+  "why": "Passive with a modal verb: **participle + werden** at the end.",
+  "lesson": "b2-passive-advanced"
+ },
+ {
+  "id": "f-090",
+  "lv": "B2",
+  "wrong": "Die in Ulm gefertigte Teile sind heute angekommen.",
+  "right": "Die in Ulm gefertigten Teile sind heute angekommen.",
+  "en": "The parts made in Ulm arrived today.",
+  "why": "A participle before a noun takes normal adjective endings. After plural **die** it is **-en**.",
+  "lesson": "b2-participles"
+ }
+]

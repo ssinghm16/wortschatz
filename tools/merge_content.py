@@ -82,13 +82,21 @@ for c in lessons: walk(c, 'lesson ' + c['id'])
 
 frames = J('content/frames.json')
 terms = J('content/terms.json')
+# short daily content (Learn today, the widget): tricks, situations, common mistakes, one-minute reads
+tips, sits, fixes, reads = (J('content/%s.json' % k) for k in ('tips', 'sits', 'fixes', 'reads'))
+known = {c['id'] for c in lessons} | {c['id'] for c in cheats}
+for kind in (tips, sits, fixes, reads):
+    ids = [x['id'] for x in kind]
+    if len(ids) != len(set(ids)): problems.append('double id in daily content: ' + ids[0])
+    for x in kind:
+        if x.get('lesson') and x['lesson'] not in known: problems.append('%s: unknown lesson %s' % (x['id'], x['lesson']))
 
 def dump_arr(items):
     return '[\n' + ',\n'.join(json.dumps(x, ensure_ascii=False, separators=(',', ':')) for x in items) + '\n]'
 
 if '--write' in sys.argv:
     open(os.path.join(SRC, 'grammar.json'), 'w', encoding='utf-8').write(dump_arr(lessons) + '\n')
-    keys = [('frames', frames), ('practice', practice), ('cards', cards), ('terms', terms), ('rede', rede), ('cheats', cheats)]
+    keys = [('frames', frames), ('practice', practice), ('cards', cards), ('terms', terms), ('rede', rede), ('cheats', cheats), ('tips', tips), ('sits', sits), ('fixes', fixes), ('reads', reads)]
     out = '{\n' + ',\n'.join('"%s": %s' % (k, dump_arr(v)) for k, v in keys) + '\n}\n'
     open(os.path.join(SRC, 'extras.json'), 'w', encoding='utf-8').write(out)
     json.load(open(os.path.join(SRC, 'extras.json'), encoding='utf-8'))
@@ -103,6 +111,7 @@ print('lessons', len(lessons), lv)
 from collections import Counter
 print('practice', Counter(p.get('level') for p in practice), 'cards', Counter(c.get('level') for c in cards))
 print('cards', len(cards), 'cheats', len(cheats), 'rede', len(rede), 'categories,', sum(len(c['phrases']) for c in rede), 'phrases', rl)
+print('daily: %d tips, %d situations, %d mistakes, %d reads' % (len(tips), len(sits), len(fixes), len(reads)))
 print('sizes: grammar %d KB, extras %d KB' % (os.path.getsize(os.path.join(SRC, 'grammar.json')) // 1024, os.path.getsize(os.path.join(SRC, 'extras.json')) // 1024))
 print('PROBLEMS (%d):' % len(problems))
 for p in problems[:60]: print(' -', p.encode('ascii', 'backslashreplace').decode())

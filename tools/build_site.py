@@ -188,6 +188,13 @@ def main():
     io.open(os.path.join(out, 'index.html'), 'w', encoding='utf-8', newline='\n').write(page)
     for f in DATA:
         shutil.copyfile(os.path.join(ROOT, f), os.path.join(out, f))
+    # tricks and phrases for the iPhone widget: a small file of its own, so the widget never loads the whole lesson file
+    x = json.load(io.open(os.path.join(ROOT, 'extras.json'), encoding='utf-8'))
+    daily = {'v': dv, 'tips': [{'t': t['t'].replace('**', ''), 'say': t['say'].replace('**', '')} for t in x['tips']],
+             'sits': [{'when': t['when'], 'say': [{'de': y['de'], 'en': y['en']} for y in t['say']]} for t in x['sits']]}
+    io.open(os.path.join(out, 'daily.json'), 'w', encoding='utf-8', newline='\n').write(json.dumps(daily, ensure_ascii=False, separators=(',', ':')))
+    # the widget script, so the app can copy it to the clipboard on the phone
+    shutil.copyfile(os.path.join(ROOT, 'widgets', 'Wortschatz-Widget.js'), os.path.join(out, 'widget.js'))
     shortcut_icon = [{'src': 'icons/icon-192.png', 'sizes': '192x192', 'type': 'image/png'}]
     manifest = {
         'name': NAME, 'short_name': SHORT, 'start_url': './', 'scope': './',
@@ -201,16 +208,18 @@ def main():
         ],
         # long-press the app icon on Android (and right-click in Windows) for these
         'shortcuts': [
-            {'name': 'Review', 'short_name': 'Review', 'url': './#review', 'icons': shortcut_icon},
             {'name': 'Look up a word', 'short_name': 'Look up', 'url': './#lookup', 'icons': shortcut_icon},
-            {'name': 'My words', 'short_name': 'Words', 'url': './#words', 'icons': shortcut_icon},
+            {'name': 'Check a sentence', 'short_name': 'Check', 'url': './#check', 'icons': shortcut_icon},
+            {'name': 'Translate', 'short_name': 'Translate', 'url': './#translate', 'icons': shortcut_icon},
+            {'name': 'Learn today', 'short_name': 'Learn', 'url': './#today', 'icons': shortcut_icon},
+            {'name': 'Flashcards', 'short_name': 'Cards', 'url': './#flash', 'icons': shortcut_icon},
         ],
     }
     io.open(os.path.join(out, 'manifest.webmanifest'), 'w', encoding='utf-8', newline='\n').write(json.dumps(manifest, indent=1, ensure_ascii=False))
     io.open(os.path.join(out, '404.html'), 'w', encoding='utf-8', newline='\n').write(NOT_FOUND)
     core = ['./', 'manifest.webmanifest'] + ['icons/' + n for n in ICONS] + [f'{f}?v={dv}' for f in DATA]
     h = hashlib.sha256()
-    for name in ['index.html', 'manifest.webmanifest', '404.html'] + DATA + ['icons/' + n for n in ICONS]:
+    for name in ['index.html', 'manifest.webmanifest', '404.html', 'daily.json', 'widget.js'] + DATA + ['icons/' + n for n in ICONS]:
         h.update(name.encode()); h.update(open(os.path.join(out, name), 'rb').read())
     ver = h.hexdigest()[:12]
     io.open(os.path.join(out, 'sw.js'), 'w', encoding='utf-8', newline='\n').write(SW.replace('__V__', ver).replace('__CORE__', json.dumps(core)))

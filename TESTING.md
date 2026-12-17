@@ -43,6 +43,19 @@ account or data was used. "Real build" means the `docs/` folder served by
 | LanguageTool from the live address | **Passed**: "Ich habe mit meine Kollege gesprochen." → "meine → meinem / meiner / meinen". |
 | Offline worker on the live site | **Not verified here**: the Claude app's built-in browser refuses to install offline workers for any internet site (Google's own squoosh.app fails the same way), while it allows them on localhost, where the identical files passed the offline tests above. To be checked on the iPhone (step 1 below) or in Chrome/Edge. |
 
+## Learn today, flashcards, translate, widget (17 December 2026)
+
+| Check | Result |
+|---|---|
+| Moving 147 real words from the version inside Claude | **Passed** in local test copies of both versions: 147 restored, 0 skipped; copy and paste through the clipboard finds the same words "already up to date"; no keys or token in the copied text. |
+| Learn today, full session of 14 steps | **Passed** with and without saved words, no errors, no sideways scrolling at 402 px. |
+| Flashcards and the small floating card | **Passed**: next, "Not yet", "I know it", both cards stay in step. The floating window itself was replaced by a stand-in (the test browser has none). **In real Chrome or Edge: not yet tested.** |
+| Translate | **Passed** with a stand-in AI, and without any AI (word list and links). The browser's own offline translator: **not yet tested**. |
+| Widget: all sizes, `quiz`, `tip`, `stats`, reminders, offline copy, no setup | **Logic passed** in Node with a stand-in for Scriptable. **On a real iPhone: not yet tested.** |
+| Widget set-up with one button (Connect the widget, then Paste from the app) | **Passed** in Node with 147 real words: words arrive, reminders are planned, the clipboard is emptied; also with a sync connection, and with nothing copied. Same steps on iPhone and iPad. **On real devices: not yet tested.** |
+| New Gemini keys (starting with `AQ.`) | Google's server accepts calls from the app's address with this kind of key (tested with made-up keys: refused as "not valid", not blocked). **With a real key: not yet tested.** |
+| Learning content (298 items) | Structure checked by script; German checked by a second AI pass, 31 items corrected. **Not checked by a human teacher.** |
+
 ## Code review rounds
 
 Two rounds of independent review, each followed by a separate check that tried to disprove
@@ -62,6 +75,10 @@ every finding:
    Each fix was proved with the reviewers' own reproduction scripts (Node, running the real
    code from `index.html` against fake storage and a fake GitHub): they failed before the fix
    and pass after it. 46 + 30 + 19 regression checks pass on the final file.
+
+3. **Of the December 17 additions:** one reviewer, 15 findings (8 important), all fixed: for example a word
+   could be graded twice after Back, removed words could block the flashcards, and the widget's reminders
+   could skip a day when planned late in the evening.
 
 ## Still to test on real devices (please do after installing)
 

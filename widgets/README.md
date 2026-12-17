@@ -9,20 +9,30 @@ needs a paid Apple developer membership. Scriptable is free and runs this script
 
 ## What it shows
 
+A flashcard: one of your words with its meaning and its sentence. It changes about every half
+hour; words that are due come first, then new ones.
+
 | Size | Shows |
 |---|---|
-| Small | Words due today, new words left today, reviews done today, streak |
-| Medium | The same numbers, plus a word of the day from your own list |
-| Large | The same, plus the word's example sentence and the next words due |
-| Lock screen (circular, rectangular, inline) | Due count; due · new · streak; word of the day |
+| Small | Word, meaning, sentence |
+| Medium | Word, meaning, sentence in German and English, and buttons: Look up, Check, Translate, Learn |
+| Large | The same, plus a trick or a "when this happens, say that" phrase |
+| Lock screen | Word with meaning (one line), or word, meaning and sentence |
 
-Tapping the widget opens the app (`#review/start` when something is due, otherwise `#words`).
-Tapping the word of the day or a listed word opens that word (`#word/<id>`).
+Tap the word to open it in the app; the buttons open that page directly.
+
+**Word reminders:** run the script and choose *Word reminders*: your phone then shows a few of your
+words a day as notifications (for example 6 between 9:00 and 20:00), each with its sentence. They
+are planned for the next days and renew themselves while the widget is on your Home Screen.
+
+**Widget parameter** (long-press the widget, *Edit Widget*, *Parameter*), optional: `quiz` hides the
+meaning, `tip` shows a trick or phrase instead of a word, `stats` shows the numbers (due, new,
+streak, next words). You can add several widgets with different parameters.
 
 ## Install (about 3 minutes)
 
 1. Install **Scriptable** from the App Store (free).
-2. In Scriptable tap **+**. Paste the whole content of `Wortschatz-Widget.js`, tap the title and name it `Wortschatz`.
+2. In the app: *Settings → A word on your iPhone or iPad Home Screen → Copy the widget script* (or copy the whole content of `Wortschatz-Widget.js`). In Scriptable tap **+**, paste, tap the title and name it `Wortschatz`.
    - If your app is not at `https://ssinghm16.github.io/wortschatz/`, change `APP_URL` near the top.
 3. Tap ▶ (run). Choose where the numbers come from:
    - **Use GitHub sync**: works if you turned on *Settings → Sync between your devices* in the app.
@@ -34,7 +44,7 @@ Tapping the word of the day or a listed word opens that word (`#word/<id>`).
      **Save to Files → iCloud Drive → Scriptable** (keep the name `wortschatz-widget.json`), or
      choose *Pick the file now* in the script. This works without GitHub and without internet.
      Make a new snapshot whenever you want fresher words.
-4. Choose *Preview small / medium / large* to check it.
+4. Choose *Word reminders* if you want a few words a day as notifications (choose *Allow* when iOS asks), and *Preview small / medium / large* to check the widget.
 5. Add it: long-press the Home Screen → **+** (or **Edit → Add Widget**) → **Scriptable** → pick a size →
    **Add Widget**. Long-press the new widget → **Edit Widget** → **Script: Wortschatz**.
    For the lock screen: long-press the lock screen → **Customize → Lock Screen → widgets → Scriptable**.

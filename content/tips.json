@@ -1,0 +1,3170 @@
+[
+ {
+  "id": "t-001",
+  "lv": "A1",
+  "cat": "gender",
+  "t": "Ends in -ung? Always die.",
+  "say": "Nouns made with the ending **-ung** are always **die**. You never have to guess. Only short words where -ung is not an ending, like der Sprung (jump), are different.",
+  "ex": [
+   {
+    "de": "die Wohnung",
+    "en": "the flat"
+   },
+   {
+    "de": "Die Rechnung ist da.",
+    "en": "The invoice is here."
+   },
+   {
+    "de": "Die Übung ist leicht.",
+    "en": "The exercise is easy."
+   }
+  ],
+  "q": {
+   "ask": "Which article? ___ Zeitung",
+   "opts": [
+    "der",
+    "die",
+    "das"
+   ],
+   "a": 1,
+   "why": "Zeitung has the ending -ung, so it is die Zeitung (newspaper)."
+  },
+  "lesson": "a1-gender"
+ },
+ {
+  "id": "t-002",
+  "lv": "A1",
+  "cat": "gender",
+  "t": "Make it small, make it das.",
+  "say": "The ending **-chen** makes a thing small or cute, and the word becomes **das**. The old gender does not matter: der Hund, but das Hündchen. The plural looks the same as the singular. In der Kuchen (cake), -chen is not an ending, so it stays der.",
+  "ex": [
+   {
+    "de": "das Brötchen",
+    "en": "the bread roll"
+   },
+   {
+    "de": "Das Mädchen lernt Deutsch.",
+    "en": "The girl is learning German."
+   },
+   {
+    "de": "Ich nehme zwei Brötchen.",
+    "en": "I'll take two bread rolls."
+   }
+  ],
+  "q": {
+   "ask": "der Tisch (table), but: ___ Tischchen (little table)",
+   "opts": [
+    "der",
+    "die",
+    "das"
+   ],
+   "a": 2,
+   "why": "Every noun with the ending -chen is das."
+  },
+  "lesson": "cs-gender"
+ },
+ {
+  "id": "t-003",
+  "lv": "A1",
+  "cat": "gender",
+  "t": "-heit and -keit: die, with no exceptions",
+  "say": "Words with the endings **-heit** and **-keit** are always **die**. They are often made from an adjective: gesund (healthy) becomes die Gesundheit (health).",
+  "ex": [
+   {
+    "de": "die Krankheit",
+    "en": "the illness"
+   },
+   {
+    "de": "Die Sicherheit ist wichtig.",
+    "en": "Safety is important."
+   },
+   {
+    "de": "Gibt es eine Möglichkeit?",
+    "en": "Is there a possibility?"
+   }
+  ],
+  "q": {
+   "ask": "Which article? ___ Freiheit (freedom)",
+   "opts": [
+    "die",
+    "das",
+    "der"
+   ],
+   "a": 0,
+   "why": "The ending -heit always means die: die Freiheit."
+  },
+  "lesson": "cs-gender"
+ },
+ {
+  "id": "t-004",
+  "lv": "A1",
+  "cat": "gender",
+  "t": "-schaft belongs to die too",
+  "say": "Nouns with the ending **-schaft** are always **die**. Many of them name a group or a relationship between people, like a team or a friendship.",
+  "ex": [
+   {
+    "de": "die Mannschaft",
+    "en": "the team (in sport)"
+   },
+   {
+    "de": "Unsere Freundschaft ist mir wichtig.",
+    "en": "Our friendship is important to me."
+   },
+   {
+    "de": "Die Nachbarschaft ist ruhig.",
+    "en": "The neighbourhood is quiet."
+   }
+  ],
+  "q": {
+   "ask": "Which article belongs to Wirtschaft (basic form)?",
+   "opts": [
+    "das Wirtschaft",
+    "der Wirtschaft",
+    "die Wirtschaft"
+   ],
+   "a": 2,
+   "why": "The ending -schaft is always die: die Wirtschaft (economy)."
+  },
+  "lesson": "cs-gender"
+ },
+ {
+  "id": "t-005",
+  "lv": "A1",
+  "cat": "gender",
+  "t": "A person or machine that does something: der",
+  "say": "Take a verb, add **-er**, and you get the person or machine that does it. These words are **der**: drucken (to print), der Drucker. Careful: not every word in -er works like this, for example das Fenster and die Butter.",
+  "ex": [
+   {
+    "de": "der Fahrer",
+    "en": "the driver"
+   },
+   {
+    "de": "Der Drucker ist kaputt.",
+    "en": "The printer is broken."
+   },
+   {
+    "de": "Der Verkäufer ist nett.",
+    "en": "The salesman is nice."
+   }
+  ],
+  "q": {
+   "ask": "lehren means 'to teach'. Who is the (male) teacher?",
+   "opts": [
+    "der Lehrer",
+    "die Lehrer",
+    "das Lehrer"
+   ],
+   "a": 0,
+   "why": "Verb + -er gives a person or machine, and it is der. die Lehrer would be several teachers."
+  },
+  "lesson": "cs-gender"
+ },
+ {
+  "id": "t-006",
+  "lv": "A1",
+  "cat": "gender",
+  "t": "Long word? Only the last part counts.",
+  "say": "German joins nouns into one long word. The **last noun decides the article**. Der Kaffee + die Tasse gives die Kaffeetasse, because it is a kind of cup.",
+  "ex": [
+   {
+    "de": "die Haustür",
+    "en": "the front door"
+   },
+   {
+    "de": "Das Wörterbuch ist neu.",
+    "en": "The dictionary is new."
+   },
+   {
+    "de": "der Bahnhof",
+    "en": "the train station"
+   }
+  ],
+  "q": {
+   "ask": "die Arbeit + der Platz = ___ Arbeitsplatz",
+   "opts": [
+    "die",
+    "der",
+    "das"
+   ],
+   "a": 1,
+   "why": "The last noun is der Platz, so it is der Arbeitsplatz (workplace)."
+  },
+  "lesson": "a1-gender"
+ },
+ {
+  "id": "t-007",
+  "lv": "A1",
+  "cat": "spelling",
+  "t": "A capital letter in the middle? It is a noun.",
+  "say": "German writes **every noun with a capital letter**, not only names. This helps you when you read: you see at once which words are things or people.",
+  "ex": [
+   {
+    "de": "Der Hund schläft im Garten.",
+    "en": "The dog is sleeping in the garden."
+   },
+   {
+    "de": "Ich habe heute keine Zeit.",
+    "en": "I have no time today."
+   }
+  ],
+  "q": {
+   "ask": "Which sentence is written correctly?",
+   "opts": [
+    "Ich trinke einen kaffee.",
+    "Ich Trinke einen Kaffee.",
+    "Ich trinke einen Kaffee."
+   ],
+   "a": 2,
+   "why": "Kaffee is a noun, so it gets a capital letter. The verb trinke stays small."
+  },
+  "lesson": "cs-spelling-sound"
+ },
+ {
+  "id": "t-008",
+  "lv": "A1",
+  "cat": "pronunciation",
+  "t": "ie or ei? Say the second letter in English.",
+  "say": "Look at the second letter and say its English name. **ie** sounds like the English letter E, **ei** sounds like the English letter I. It works in almost every word.",
+  "ex": [
+   {
+    "de": "Wie viel?",
+    "en": "How much? (ie sounds like 'ee')"
+   },
+   {
+    "de": "Mein Name ist Kim.",
+    "en": "My name is Kim. (ei sounds like 'eye')"
+   },
+   {
+    "de": "Wir bleiben hier.",
+    "en": "We are staying here. (both sounds)"
+   }
+  ],
+  "q": {
+   "ask": "Which word has the same sound as English 'eye'?",
+   "opts": [
+    "Liebe",
+    "drei",
+    "Bier"
+   ],
+   "a": 1,
+   "why": "ei sounds like the English letter I: drei. Liebe and Bier have the 'ee' sound."
+  },
+  "lesson": "a1-sounds"
+ },
+ {
+  "id": "t-009",
+  "lv": "A1",
+  "cat": "pronunciation",
+  "t": "Vater sounds like 'Fah-ter'",
+  "say": "In normal German words the letter **v sounds like f**: Vater, vier, viel. In many words from other languages it sounds like the English v: Vase, Video, November.",
+  "ex": [
+   {
+    "de": "Es ist vier Uhr.",
+    "en": "It is four o'clock. (f sound)"
+   },
+   {
+    "de": "Mein Vater kocht gern.",
+    "en": "My father likes cooking. (f sound)"
+   },
+   {
+    "de": "Das Video ist kurz.",
+    "en": "The video is short. (English v sound)"
+   }
+  ],
+  "q": {
+   "ask": "Which word starts with an f sound?",
+   "opts": [
+    "Vogel",
+    "Vase",
+    "Video"
+   ],
+   "a": 0,
+   "why": "Vogel (bird) is an old German word, so v sounds like f. The other two come from other languages."
+  },
+  "lesson": "a1-sounds"
+ },
+ {
+  "id": "t-010",
+  "lv": "A1",
+  "cat": "pronunciation",
+  "t": "Z is never soft: say 'ts'",
+  "say": "The German **z sounds like ts**, as at the end of the English word 'cats'. Say it at the start of a word too: zehn is 'tsehn'.",
+  "ex": [
+   {
+    "de": "zehn Züge",
+    "en": "ten trains"
+   },
+   {
+    "de": "Die Zeit ist kurz.",
+    "en": "Time is short."
+   },
+   {
+    "de": "Mein Zimmer ist klein.",
+    "en": "My room is small."
+   }
+  ],
+  "q": {
+   "ask": "How does 'Zug' (train) start?",
+   "opts": [
+    "like English 'zoo'",
+    "like the end of 'cats'",
+    "like English 'shoe'"
+   ],
+   "a": 1,
+   "why": "z is always ts, like the end of the English word 'cats'."
+  },
+  "lesson": "a1-sounds"
+ },
+ {
+  "id": "t-011",
+  "lv": "A1",
+  "cat": "pronunciation",
+  "t": "St and Sp at the start: add a 'sh'",
+  "say": "At the start of a word, **st sounds like 'sht'** and **sp sounds like 'shp'**. This stays the same inside a compound: Bleistift. In the middle or at the end of a simple word it is a normal st: Fenster, Post.",
+  "ex": [
+   {
+    "de": "Die Straße ist lang.",
+    "en": "The street is long. ('sht')"
+   },
+   {
+    "de": "Ich spreche Deutsch.",
+    "en": "I speak German. ('shp')"
+   },
+   {
+    "de": "Die Post ist zu.",
+    "en": "The post office is closed. (normal st)"
+   }
+  ],
+  "q": {
+   "ask": "Which word has NO 'sh' sound?",
+   "opts": [
+    "Stuhl",
+    "spät",
+    "Fest"
+   ],
+   "a": 2,
+   "why": "In Fest (party) the st is at the end, so it is a normal st."
+  },
+  "lesson": "a1-sounds"
+ },
+ {
+  "id": "t-012",
+  "lv": "A1",
+  "cat": "pronunciation",
+  "t": "W is the English v",
+  "say": "The German **w sounds like the English v**. So Wasser starts like 'van', not like 'water'. Put your top teeth on your lower lip and let it buzz.",
+  "ex": [
+   {
+    "de": "Was ist das?",
+    "en": "What is that?"
+   },
+   {
+    "de": "Wir wohnen in Wien.",
+    "en": "We live in Vienna."
+   },
+   {
+    "de": "Das Wetter ist gut.",
+    "en": "The weather is good."
+   }
+  ],
+  "q": {
+   "ask": "'Wein' (wine) starts like which English word?",
+   "opts": [
+    "van",
+    "water",
+    "fine"
+   ],
+   "a": 0,
+   "why": "German w is the English v sound, so Wein starts like 'van'."
+  },
+  "lesson": "a1-sounds"
+ },
+ {
+  "id": "t-013",
+  "lv": "A1",
+  "cat": "pronunciation",
+  "t": "Two ch sounds: look at the letter before",
+  "say": "After **a, o, u and au**, ch is a rough sound at the back of your mouth: acht, Buch. After all other letters it is soft, like the h in English 'huge': ich, nicht. One exception: chs sounds like 'ks', as in sechs (six).",
+  "ex": [
+   {
+    "de": "Das Buch kostet acht Euro.",
+    "en": "The book costs eight euros. (rough)"
+   },
+   {
+    "de": "Ich weiß es nicht.",
+    "en": "I don't know. (soft)"
+   },
+   {
+    "de": "ein Buch, zwei Bücher",
+    "en": "one book, two books (rough, then soft)"
+   }
+  ],
+  "q": {
+   "ask": "Which word has the soft ch?",
+   "opts": [
+    "Nacht",
+    "Milch",
+    "Koch"
+   ],
+   "a": 1,
+   "why": "In Milch (milk) the letter before ch is l, not a, o or u, so it is soft."
+  },
+  "lesson": "a1-sounds"
+ },
+ {
+  "id": "t-014",
+  "lv": "A1",
+  "cat": "pronunciation",
+  "t": "The r at the end almost disappears",
+  "say": "At the end of a word, **-er sounds like a short, weak 'a'**. Do not roll it. Lehrer sounds like 'Lehra', and hier sounds like 'hi-a'. You will sound more German at once.",
+  "ex": [
+   {
+    "de": "Mein Bruder ist Lehrer.",
+    "en": "My brother is a teacher."
+   },
+   {
+    "de": "Das Zimmer ist teuer.",
+    "en": "The room is expensive."
+   },
+   {
+    "de": "Der Computer ist hier.",
+    "en": "The computer is here."
+   }
+  ],
+  "q": {
+   "ask": "How does the end of 'Wasser' sound?",
+   "opts": [
+    "a strong, rolled r",
+    "like English 'air'",
+    "a weak 'a' sound"
+   ],
+   "a": 2,
+   "why": "-er at the end of a word is a short, weak 'a': 'Wassa'."
+  },
+  "lesson": "a1-sounds"
+ },
+ {
+  "id": "t-015",
+  "lv": "A1",
+  "cat": "word-order",
+  "t": "The verb always sits on chair number 2",
+  "say": "In a normal sentence the **verb is in position 2**. You can start with a time or a place, but then the subject moves behind the verb. Position 2 means the second block, not always the second word.",
+  "ex": [
+   {
+    "de": "Ich arbeite heute.",
+    "en": "I am working today."
+   },
+   {
+    "de": "Heute arbeite ich.",
+    "en": "Today I am working."
+   },
+   {
+    "de": "Am Montag arbeite ich zu Hause.",
+    "en": "On Monday I work from home."
+   }
+  ],
+  "q": {
+   "ask": "Which sentence is correct?",
+   "opts": [
+    "Morgen kommt er.",
+    "Morgen er kommt.",
+    "Er morgen kommt."
+   ],
+   "a": 0,
+   "why": "Morgen is block 1, so the verb kommt must come next."
+  },
+  "lesson": "a1-word-order"
+ },
+ {
+  "id": "t-016",
+  "lv": "A1",
+  "cat": "vocabulary",
+  "t": "21 is 'one-and-twenty'",
+  "say": "From 21 to 99 you say the **small number first**: 21 is einundzwanzig. When you write a number down, wait for the second half. Note: it is **ein**und..., not einsund...",
+  "ex": [
+   {
+    "de": "einundzwanzig",
+    "en": "twenty-one"
+   },
+   {
+    "de": "Ich bin vierunddreißig Jahre alt.",
+    "en": "I am thirty-four years old."
+   },
+   {
+    "de": "Das kostet fünfundsechzig Euro.",
+    "en": "That costs sixty-five euros."
+   }
+  ],
+  "q": {
+   "ask": "You hear 'dreiundvierzig'. Which number is it?",
+   "opts": [
+    "34",
+    "43",
+    "340"
+   ],
+   "a": 1,
+   "why": "drei (3) comes first, then vierzig (40): 43."
+  },
+  "lesson": "a1-numbers"
+ },
+ {
+  "id": "t-017",
+  "lv": "A1",
+  "cat": "vocabulary",
+  "t": "halb drei is 2:30, not 3:30",
+  "say": "**halb** means half of the way to the next hour. So halb drei is **2:30**: half of the third hour is done. If you are not sure, say zwei Uhr dreißig. Everybody understands that.",
+  "ex": [
+   {
+    "de": "Wir treffen uns um halb acht.",
+    "en": "We are meeting at 7:30."
+   },
+   {
+    "de": "Es ist halb eins.",
+    "en": "It is 12:30."
+   },
+   {
+    "de": "Der Zug fährt um zwei Uhr dreißig.",
+    "en": "The train leaves at 2:30."
+   }
+  ],
+  "q": {
+   "ask": "The meeting is 'um halb zehn'. When do you go?",
+   "opts": [
+    "10:30",
+    "9:30",
+    "10:00"
+   ],
+   "a": 1,
+   "why": "halb zehn is half an hour before ten, so 9:30."
+  },
+  "lesson": "a1-time"
+ },
+ {
+  "id": "t-018",
+  "lv": "A1",
+  "cat": "cases",
+  "t": "Accusative: only der changes",
+  "say": "The accusative is the form for the thing you see, buy or have. Good news: **only der changes**. der becomes **den**, ein becomes **einen**. die, das and the plural stay the same.",
+  "ex": [
+   {
+    "de": "Ich kaufe den Tisch.",
+    "en": "I am buying the table. (der Tisch)"
+   },
+   {
+    "de": "Ich kaufe die Lampe.",
+    "en": "I am buying the lamp. (no change)"
+   },
+   {
+    "de": "Ich habe einen Bruder.",
+    "en": "I have a brother."
+   }
+  ],
+  "q": {
+   "ask": "der Schlüssel (key): Ich suche ___ Schlüssel.",
+   "opts": [
+    "der",
+    "dem",
+    "den"
+   ],
+   "a": 2,
+   "why": "The key is the thing you look for, so der becomes den."
+  },
+  "lesson": "a1-accusative"
+ },
+ {
+  "id": "t-019",
+  "lv": "A1",
+  "cat": "cases",
+  "t": "es gibt: one phrase for 'there is' and 'there are'",
+  "say": "**es gibt** means 'there is' and also 'there are'. It never changes to a plural form. After it you use the accusative, so der words become **einen** or **keinen**.",
+  "ex": [
+   {
+    "de": "Hier gibt es einen Supermarkt.",
+    "en": "There is a supermarket here."
+   },
+   {
+    "de": "Es gibt viele Fragen.",
+    "en": "There are many questions."
+   },
+   {
+    "de": "Gibt es hier eine Toilette?",
+    "en": "Is there a toilet here?"
+   }
+  ],
+  "q": {
+   "ask": "der Parkplatz (car park): Gibt es hier ___ Parkplatz?",
+   "opts": [
+    "einen",
+    "ein",
+    "einem"
+   ],
+   "a": 0,
+   "why": "After es gibt comes the accusative: der Parkplatz becomes einen Parkplatz."
+  },
+  "lesson": "a1-accusative"
+ },
+ {
+  "id": "t-020",
+  "lv": "A1",
+  "cat": "speaking",
+  "t": "I like doing it? Just add gern.",
+  "say": "To say that you like an activity, use the normal verb and add **gern**. You do not need a word for 'like'. For things and people you can use mögen: Ich mag Kaffee.",
+  "ex": [
+   {
+    "de": "Ich koche gern.",
+    "en": "I like cooking."
+   },
+   {
+    "de": "Spielst du gern Fußball?",
+    "en": "Do you like playing football?"
+   },
+   {
+    "de": "Ich fahre nicht gern Auto.",
+    "en": "I don't like driving."
+   }
+  ],
+  "q": {
+   "ask": "How do you say 'I like reading'?",
+   "opts": [
+    "Ich mag gern.",
+    "Ich bin gern lesen.",
+    "Ich lese gern."
+   ],
+   "a": 2,
+   "why": "Use the activity as the verb and add gern: Ich lese gern."
+  },
+  "lesson": "a1-present"
+ },
+ {
+  "id": "t-021",
+  "lv": "A1",
+  "cat": "speaking",
+  "t": "One capital S changes 'they' into 'you'",
+  "say": "**Sie** with a capital letter is the polite 'you'. **sie** with a small letter is 'she' or 'they'. The polite Sie uses the same verb form as 'they'. At the start of a sentence both have a capital, so look at the verb. With strangers and at offices, start with Sie.",
+  "ex": [
+   {
+    "de": "Wo wohnen Sie?",
+    "en": "Where do you live? (polite)"
+   },
+   {
+    "de": "Können Sie mir helfen?",
+    "en": "Can you help me? (polite)"
+   },
+   {
+    "de": "Anna ist neu. Wo wohnt sie?",
+    "en": "Anna is new. Where does she live?"
+   }
+  ],
+  "q": {
+   "ask": "You ask a stranger for his name. What is best?",
+   "opts": [
+    "Wie heißt du?",
+    "Wie heißen Sie?",
+    "Wie heißt sie?"
+   ],
+   "a": 1,
+   "why": "With a stranger you use the polite Sie with the form heißen."
+  },
+  "lesson": "a1-pronouns-sein-haben"
+ },
+ {
+  "id": "t-022",
+  "lv": "A1",
+  "cat": "vocabulary",
+  "t": "Can you put 'ein' there? Then say kein.",
+  "say": "Use **kein** before a noun that has ein or no article at all. Use **nicht** for the rest: verbs, adjectives, or nouns with der, die, das. So 'not a car' is kein Auto, never nicht ein Auto.",
+  "ex": [
+   {
+    "de": "Ich habe kein Auto.",
+    "en": "I don't have a car."
+   },
+   {
+    "de": "Ich trinke keinen Kaffee.",
+    "en": "I don't drink coffee."
+   },
+   {
+    "de": "Das Auto ist nicht neu.",
+    "en": "The car is not new."
+   }
+  ],
+  "q": {
+   "ask": "Ich habe ___ Zeit. (I have no time.)",
+   "opts": [
+    "keine",
+    "nicht",
+    "nein"
+   ],
+   "a": 0,
+   "why": "Zeit is a noun without an article, so you use kein. With die Zeit it is keine."
+  },
+  "lesson": "a1-negation"
+ },
+ {
+  "id": "t-023",
+  "lv": "A1",
+  "cat": "verbs",
+  "t": "The verb that breaks in two",
+  "say": "Verbs like **aufstehen** (to get up) split in a normal sentence. The small part goes to the **very end**: Ich stehe um sechs auf. So always listen to the end of a German sentence, the meaning may change there.",
+  "ex": [
+   {
+    "de": "Ich rufe dich morgen an.",
+    "en": "I'll call you tomorrow. (anrufen)"
+   },
+   {
+    "de": "Der Zug kommt um acht an.",
+    "en": "The train arrives at eight. (ankommen)"
+   },
+   {
+    "de": "Machst du bitte das Fenster zu?",
+    "en": "Will you close the window, please? (zumachen)"
+   }
+  ],
+  "q": {
+   "ask": "einkaufen (to shop): Ich kaufe heute ___.",
+   "opts": [
+    "kaufen",
+    "auf",
+    "ein"
+   ],
+   "a": 2,
+   "why": "The small part ein goes to the end of the sentence."
+  },
+  "lesson": "a1-separable"
+ },
+ {
+  "id": "t-024",
+  "lv": "A1",
+  "cat": "word-order",
+  "t": "After kann or muss: the second verb goes last",
+  "say": "With können, müssen, wollen, dürfen and sollen you need two verbs. The first one is in position 2. The second one goes to the **end** and does not change: Ich **muss** heute lange **arbeiten**.",
+  "ex": [
+   {
+    "de": "Ich kann gut schwimmen.",
+    "en": "I can swim well."
+   },
+   {
+    "de": "Wir müssen jetzt gehen.",
+    "en": "We have to go now."
+   },
+   {
+    "de": "Darf ich hier rauchen?",
+    "en": "May I smoke here?"
+   }
+  ],
+  "q": {
+   "ask": "Which sentence is correct?",
+   "opts": [
+    "Ich will lernen Deutsch.",
+    "Ich will Deutsch lernen.",
+    "Ich will Deutsch lerne."
+   ],
+   "a": 1,
+   "why": "The second verb stands at the end and keeps its basic form: lernen."
+  },
+  "lesson": "a1-modals"
+ },
+ {
+  "id": "t-025",
+  "lv": "A1",
+  "cat": "plural",
+  "t": "More than one? Then it is always die.",
+  "say": "In the plural, der, die and das all become **die**. So for the plural you never have to think about gender. This is true for the basic form and for the accusative.",
+  "ex": [
+   {
+    "de": "der Tisch, die Tische",
+    "en": "the table, the tables"
+   },
+   {
+    "de": "das Kind, die Kinder",
+    "en": "the child, the children"
+   },
+   {
+    "de": "Die Bücher sind neu.",
+    "en": "The books are new."
+   }
+  ],
+  "q": {
+   "ask": "das Auto (car): ___ Autos sind teuer.",
+   "opts": [
+    "Das",
+    "Die",
+    "Der"
+   ],
+   "a": 1,
+   "why": "Autos is plural, and the plural article is die."
+  },
+  "lesson": "a1-plural"
+ },
+ {
+  "id": "t-026",
+  "lv": "A1",
+  "cat": "plural",
+  "t": "-ung, -heit, -keit, -schaft: plural is -en",
+  "say": "The endings that always give you die also give you a safe plural: just add **-en**. die Wohnung, die Wohnung**en**. One rule, thousands of words.",
+  "ex": [
+   {
+    "de": "die Zeitung, die Zeitungen",
+    "en": "the newspaper, the newspapers"
+   },
+   {
+    "de": "die Krankheit, die Krankheiten",
+    "en": "the illness, the illnesses"
+   },
+   {
+    "de": "Ich habe zwei Rechnungen.",
+    "en": "I have two invoices."
+   }
+  ],
+  "q": {
+   "ask": "die Übung (exercise): Wir machen drei ___.",
+   "opts": [
+    "Übunge",
+    "Übungs",
+    "Übungen"
+   ],
+   "a": 2,
+   "why": "Nouns in -ung always make the plural with -en."
+  },
+  "lesson": "cs-plural"
+ },
+ {
+  "id": "t-027",
+  "lv": "A1",
+  "cat": "gender",
+  "t": "Ends in -e? Bet on die, and add -n",
+  "say": "Most nouns that end in **-e** are **die**, and their plural just adds **-n**: die Lampe, die Lampen. Exceptions: many male people and animals (der Junge, der Löwe), and der Käse, der Name, das Ende.",
+  "ex": [
+   {
+    "de": "die Straße, die Straßen",
+    "en": "the street, the streets"
+   },
+   {
+    "de": "Die Tasche ist schwer.",
+    "en": "The bag is heavy."
+   },
+   {
+    "de": "Der Käse ist gut.",
+    "en": "The cheese is good. (an exception)"
+   }
+  ],
+  "q": {
+   "ask": "You do not know the word Schraube (screw). What is your best guess?",
+   "opts": [
+    "die Schraube",
+    "der Schraube",
+    "das Schraube"
+   ],
+   "a": 0,
+   "why": "Most nouns in -e are die. The plural is die Schrauben."
+  },
+  "lesson": "cs-gender"
+ },
+ {
+  "id": "t-028",
+  "lv": "A1",
+  "cat": "plural",
+  "t": "Words from English and words in -o: just add -s",
+  "say": "Many words from other languages and words that end in a full vowel like **a, o, i** take **-s** in the plural: Hotels, Autos, Handys. No apostrophe. A few are different, for example die Firma, die Firmen.",
+  "ex": [
+   {
+    "de": "das Auto, die Autos",
+    "en": "the car, the cars"
+   },
+   {
+    "de": "Wir suchen zwei Hotels.",
+    "en": "We are looking for two hotels."
+   },
+   {
+    "de": "Die Fotos sind schön.",
+    "en": "The photos are beautiful."
+   }
+  ],
+  "q": {
+   "ask": "das Büro (office): Wir haben zwei ___.",
+   "opts": [
+    "Büroen",
+    "Büros",
+    "Büro's"
+   ],
+   "a": 1,
+   "why": "Büro ends in -o, so it just takes -s, without an apostrophe."
+  },
+  "lesson": "a1-plural"
+ },
+ {
+  "id": "t-029",
+  "lv": "A1",
+  "cat": "prepositions",
+  "t": "um the clock, am the day, im the month",
+  "say": "Three little words for time: **um** + clock time, **am** + day or part of the day, **im** + month or season. One exception: at night is **in der** Nacht.",
+  "ex": [
+   {
+    "de": "Der Kurs beginnt um neun Uhr.",
+    "en": "The course starts at nine o'clock."
+   },
+   {
+    "de": "Am Freitag habe ich frei.",
+    "en": "I'm off on Friday."
+   },
+   {
+    "de": "Im Sommer ist es warm.",
+    "en": "It is warm in summer."
+   }
+  ],
+  "q": {
+   "ask": "Ich habe ___ Mai Geburtstag.",
+   "opts": [
+    "am",
+    "um",
+    "im"
+   ],
+   "a": 2,
+   "why": "Mai is a month, and months take im."
+  },
+  "lesson": "a1-time"
+ },
+ {
+  "id": "t-030",
+  "lv": "A1",
+  "cat": "prepositions",
+  "t": "Going home or at home? nach and zu",
+  "say": "**nach Hause** means you are on the way home. **zu Hause** means you are already there. Think: nach has movement, zu stays.",
+  "ex": [
+   {
+    "de": "Ich gehe jetzt nach Hause.",
+    "en": "I'm going home now."
+   },
+   {
+    "de": "Ich bin zu Hause.",
+    "en": "I am at home."
+   },
+   {
+    "de": "Wann kommst du nach Hause?",
+    "en": "When are you coming home?"
+   }
+  ],
+  "q": {
+   "ask": "Heute arbeite ich ___ Hause.",
+   "opts": [
+    "zu",
+    "nach",
+    "in"
+   ],
+   "a": 0,
+   "why": "You are at home and not moving there, so it is zu Hause."
+  },
+  "lesson": "cs-prepositions"
+ },
+ {
+  "id": "t-031",
+  "lv": "A1",
+  "cat": "false-friends",
+  "t": "bekommen does not mean 'become'",
+  "say": "**bekommen** means 'to get' or 'to receive'. The English 'to become' is **werden**. So never order with 'Ich werde ein Steak', that means 'I turn into a steak'!",
+  "ex": [
+   {
+    "de": "Ich bekomme heute ein Paket.",
+    "en": "I'm getting a parcel today."
+   },
+   {
+    "de": "Bekommen Sie schon etwas?",
+    "en": "Are you being served already?"
+   },
+   {
+    "de": "Er wird Ingenieur.",
+    "en": "He is becoming an engineer."
+   }
+  ],
+  "q": {
+   "ask": "What does 'Ich bekomme eine E-Mail' mean?",
+   "opts": [
+    "I become an email.",
+    "I am getting an email.",
+    "I am writing an email."
+   ],
+   "a": 1,
+   "why": "bekommen means to get or receive."
+  },
+  "lesson": ""
+ },
+ {
+  "id": "t-032",
+  "lv": "A1",
+  "cat": "false-friends",
+  "t": "Your Chef does not cook",
+  "say": "**der Chef** (or die Chefin) is your **boss**. The person who cooks in a restaurant is **der Koch** or die Köchin.",
+  "ex": [
+   {
+    "de": "Mein Chef ist heute nicht da.",
+    "en": "My boss is not here today."
+   },
+   {
+    "de": "Der Koch macht eine Suppe.",
+    "en": "The cook is making soup."
+   },
+   {
+    "de": "Ich frage meine Chefin.",
+    "en": "I'll ask my boss. (a woman)"
+   }
+  ],
+  "q": {
+   "ask": "Who is 'der Chef' in a German company?",
+   "opts": [
+    "the cook",
+    "the customer",
+    "the boss"
+   ],
+   "a": 2,
+   "why": "der Chef is the boss. The cook is der Koch."
+  },
+  "lesson": ""
+ },
+ {
+  "id": "t-033",
+  "lv": "A1",
+  "cat": "false-friends",
+  "t": "A Handy is a thing, not a quality",
+  "say": "**das Handy** is the normal German word for a mobile phone. It looks English, but it is not used like that in English. If something is 'handy', say **praktisch**.",
+  "ex": [
+   {
+    "de": "Wo ist mein Handy?",
+    "en": "Where is my mobile phone?"
+   },
+   {
+    "de": "Die Tasche ist sehr praktisch.",
+    "en": "The bag is very handy."
+   }
+  ],
+  "q": {
+   "ask": "'This tool is handy.' What is right?",
+   "opts": [
+    "Das Werkzeug ist praktisch.",
+    "Das Werkzeug ist Handy.",
+    "Das Werkzeug ist ein Handy."
+   ],
+   "a": 0,
+   "why": "handy as a quality is praktisch. das Handy is only the phone."
+  },
+  "lesson": ""
+ },
+ {
+  "id": "t-034",
+  "lv": "A1",
+  "cat": "speaking",
+  "t": "Say doch when the answer is 'yes, I do!'",
+  "say": "If a question has nicht or kein in it and you want to say the opposite, do not say ja. Say **doch**. It means 'yes, that is the case!' If the other person is right, say nein.",
+  "ex": [
+   {
+    "de": "Hast du keine Zeit? Doch!",
+    "en": "Don't you have time? Yes, I do!"
+   },
+   {
+    "de": "Kommst du nicht mit? Doch, klar!",
+    "en": "Aren't you coming along? Yes, of course!"
+   },
+   {
+    "de": "Hast du kein Auto? Nein, leider nicht.",
+    "en": "Don't you have a car? No, I'm afraid not."
+   }
+  ],
+  "q": {
+   "ask": "'Trinkst du keinen Kaffee?' You do drink coffee. What do you say?",
+   "opts": [
+    "Ja!",
+    "Doch!",
+    "Nein!"
+   ],
+   "a": 1,
+   "why": "The question is negative and you say the opposite, so it is doch."
+  },
+  "lesson": "a1-negation"
+ },
+ {
+  "id": "t-035",
+  "lv": "A1",
+  "cat": "work",
+  "t": "Someone says 'Mahlzeit!' at noon. Do not panic.",
+  "say": "**die Mahlzeit** is a meal, but around lunchtime many colleagues say **Mahlzeit!** just as a greeting. Simply say Mahlzeit! back. Before you eat, you can say Guten Appetit!",
+  "ex": [
+   {
+    "de": "Mahlzeit! Kommst du mit in die Kantine?",
+    "en": "Hi there! Are you coming to the canteen?"
+   },
+   {
+    "de": "Guten Appetit! Danke, gleichfalls.",
+    "en": "Enjoy your meal! Thanks, you too."
+   }
+  ],
+  "q": {
+   "ask": "At 12 o'clock a colleague says 'Mahlzeit!' What do you answer?",
+   "opts": [
+    "Mahlzeit!",
+    "Nein, danke.",
+    "Guten Morgen!"
+   ],
+   "a": 0,
+   "why": "It is a lunchtime greeting, so you just say it back."
+  },
+  "lesson": ""
+ },
+ {
+  "id": "t-036",
+  "lv": "A2",
+  "cat": "cases",
+  "t": "aus, bei, mit, nach, seit, von, zu: always dative",
+  "say": "After **aus, bei, mit, nach, seit, von, zu** you always use the dative. It does not matter if you move or not. Sing the list a few times, then you never have to think again.",
+  "ex": [
+   {
+    "de": "Ich fahre mit dem Bus.",
+    "en": "I go by bus. (der Bus)"
+   },
+   {
+    "de": "Sie kommt aus der Schweiz.",
+    "en": "She comes from Switzerland. (die Schweiz)"
+   },
+   {
+    "de": "Er wohnt bei seinen Eltern.",
+    "en": "He lives with his parents. (plural)"
+   }
+  ],
+  "q": {
+   "ask": "das Auto: Wir fahren mit ___ Auto.",
+   "opts": [
+    "das",
+    "den",
+    "dem"
+   ],
+   "a": 2,
+   "why": "mit always takes the dative, and das becomes dem."
+  },
+  "lesson": "a2-dative"
+ },
+ {
+  "id": "t-037",
+  "lv": "A2",
+  "cat": "cases",
+  "t": "Dative sounds: m, r, n",
+  "say": "Learn three sounds for the dative: der and das become de**m**, die becomes de**r**, the plural becomes de**n**. The same letters come back in einem, einer, meinem, meiner, meinen.",
+  "ex": [
+   {
+    "de": "Ich helfe dem Kollegen.",
+    "en": "I'm helping the (male) colleague."
+   },
+   {
+    "de": "Ich danke der Kollegin.",
+    "en": "I thank the (female) colleague."
+   },
+   {
+    "de": "Sie spielt mit den Kindern.",
+    "en": "She is playing with the children."
+   }
+  ],
+  "q": {
+   "ask": "die Nachbarin: Ich spreche mit ___ Nachbarin.",
+   "opts": [
+    "der",
+    "die",
+    "dem"
+   ],
+   "a": 0,
+   "why": "mit needs the dative, and die becomes der."
+  },
+  "lesson": "cs-cases-articles"
+ },
+ {
+  "id": "t-038",
+  "lv": "A2",
+  "cat": "cases",
+  "t": "Dative plural: everything gets an n",
+  "say": "In the dative plural the article is den, and the **noun also gets an -n**: die Kinder, mit den Kinder**n**. No extra n if the plural already ends in -n or in -s: mit den Frauen, mit den Autos.",
+  "ex": [
+   {
+    "de": "Ich fahre mit meinen Freunden.",
+    "en": "I'm travelling with my friends."
+   },
+   {
+    "de": "seit drei Jahren",
+    "en": "for three years"
+   },
+   {
+    "de": "Wir helfen den Kindern.",
+    "en": "We are helping the children."
+   }
+  ],
+  "q": {
+   "ask": "zwei Tage: Ich komme in zwei ___ zurück.",
+   "opts": [
+    "Tage",
+    "Tagen",
+    "Tags"
+   ],
+   "a": 1,
+   "why": "in + a time span takes the dative, so the plural Tage gets an -n: in zwei Tagen."
+  },
+  "lesson": "a2-dative"
+ },
+ {
+  "id": "t-039",
+  "lv": "A2",
+  "cat": "prepositions",
+  "t": "Wo or wohin? The question picks the case.",
+  "say": "in, an, auf, unter, über, vor, hinter, neben, zwischen can take two cases. **Wohin?** (where to) takes the **accusative**. **Wo?** (where) takes the **dative**. Ask the question first, then choose.",
+  "ex": [
+   {
+    "de": "Ich gehe in die Küche.",
+    "en": "I'm going into the kitchen. (wohin?)"
+   },
+   {
+    "de": "Ich bin in der Küche.",
+    "en": "I'm in the kitchen. (wo?)"
+   },
+   {
+    "de": "Das Buch liegt auf dem Tisch.",
+    "en": "The book is on the table. (wo?)"
+   }
+  ],
+  "q": {
+   "ask": "der Park: Wir gehen heute in ___ Park.",
+   "opts": [
+    "dem",
+    "der",
+    "den"
+   ],
+   "a": 2,
+   "why": "Wohin gehen wir? That is the accusative, so der Park becomes den Park."
+  },
+  "lesson": "a2-two-way"
+ },
+ {
+  "id": "t-040",
+  "lv": "A2",
+  "cat": "prepositions",
+  "t": "zum, zur, im, am, beim: two words in one",
+  "say": "Germans press short words together: zu dem = **zum**, zu der = **zur**, in dem = **im**, an dem = **am**, bei dem = **beim**, von dem = **vom**, in das = **ins**. In normal speech the short form is the natural one.",
+  "ex": [
+   {
+    "de": "Ich gehe zum Arzt.",
+    "en": "I'm going to the doctor."
+   },
+   {
+    "de": "Sie fährt zur Arbeit.",
+    "en": "She is going to work."
+   },
+   {
+    "de": "Gehen wir heute ins Kino?",
+    "en": "Shall we go to the cinema today?"
+   }
+  ],
+  "q": {
+   "ask": "die Post: Ich muss noch ___ Post.",
+   "opts": [
+    "zur",
+    "zum",
+    "ins"
+   ],
+   "a": 0,
+   "why": "zu + der (dative of die Post) = zur."
+  },
+  "lesson": "cs-prepositions"
+ },
+ {
+  "id": "t-041",
+  "lv": "A2",
+  "cat": "word-order",
+  "t": "weil kicks the verb to the end",
+  "say": "After **weil** (because) the conjugated verb goes to the **very end**. Put a comma before weil. With two verbs, kann, muss or habe is the last word: weil ich arbeiten **muss**.",
+  "ex": [
+   {
+    "de": "Ich bleibe zu Hause, weil ich krank bin.",
+    "en": "I'm staying at home because I'm ill."
+   },
+   {
+    "de": "Sie lernt Deutsch, weil sie hier arbeitet.",
+    "en": "She is learning German because she works here."
+   },
+   {
+    "de": "Ich komme später, weil ich noch arbeiten muss.",
+    "en": "I'm coming later because I still have to work."
+   }
+  ],
+  "q": {
+   "ask": "Ich gehe ins Bett, weil ...",
+   "opts": [
+    "ich müde bin.",
+    "ich bin müde.",
+    "bin ich müde."
+   ],
+   "a": 0,
+   "why": "After weil the verb goes to the end: weil ich müde bin."
+  },
+  "lesson": "a2-subordinate"
+ },
+ {
+  "id": "t-042",
+  "lv": "A2",
+  "cat": "word-order",
+  "t": "dass works like weil: verb last",
+  "say": "After **dass** (that) the verb goes to the end, just like after weil. Too hard while speaking? Leave dass out after ich glaube or ich denke and use the normal order: Ich glaube, er **kommt** heute.",
+  "ex": [
+   {
+    "de": "Ich glaube, dass er heute kommt.",
+    "en": "I think that he is coming today."
+   },
+   {
+    "de": "Ich glaube, er kommt heute.",
+    "en": "I think he is coming today."
+   },
+   {
+    "de": "Es ist gut, dass du da bist.",
+    "en": "It's good that you are here."
+   }
+  ],
+  "q": {
+   "ask": "Which sentence is correct?",
+   "opts": [
+    "Ich hoffe, dass du hast Zeit.",
+    "Ich hoffe, dass hast du Zeit.",
+    "Ich hoffe, dass du Zeit hast."
+   ],
+   "a": 2,
+   "why": "dass sends the verb to the end: dass du Zeit hast."
+  },
+  "lesson": "a2-subordinate"
+ },
+ {
+  "id": "t-043",
+  "lv": "A2",
+  "cat": "word-order",
+  "t": "weil feels hard? Use denn.",
+  "say": "**denn** also means 'because', but the word order stays **normal**: the verb is in position 2 after denn. So it is the easy way out. One limit: the denn part always comes second, never first. You read denn more often than you hear it.",
+  "ex": [
+   {
+    "de": "Ich bleibe zu Hause, denn ich bin krank.",
+    "en": "I'm staying at home because I'm ill."
+   },
+   {
+    "de": "Ich bleibe zu Hause, weil ich krank bin.",
+    "en": "I'm staying at home because I'm ill. (verb last)"
+   }
+  ],
+  "q": {
+   "ask": "Wir nehmen ein Taxi, ___ es ist schon spät.",
+   "opts": [
+    "weil",
+    "denn",
+    "dass"
+   ],
+   "a": 1,
+   "why": "The verb ist is in the normal place, so only denn fits. With weil it would be: weil es schon spät ist."
+  },
+  "lesson": "a2-conjunctions"
+ },
+ {
+  "id": "t-044",
+  "lv": "A2",
+  "cat": "verbs",
+  "t": "Perfekt with sein: from A to B, or a change",
+  "say": "Most verbs take haben in the Perfekt. Take **sein** when you go from A to B (gehen, fahren, fliegen) or when your state changes (aufwachen, sterben). Three extra ones to learn: sein, bleiben and passieren.",
+  "ex": [
+   {
+    "de": "Ich bin nach Berlin gefahren.",
+    "en": "I went to Berlin."
+   },
+   {
+    "de": "Ich bin um sechs aufgewacht.",
+    "en": "I woke up at six."
+   },
+   {
+    "de": "Wir sind zu Hause geblieben.",
+    "en": "We stayed at home."
+   }
+  ],
+  "q": {
+   "ask": "Er ___ gestern nach Wien geflogen.",
+   "opts": [
+    "hat",
+    "ist",
+    "wird"
+   ],
+   "a": 1,
+   "why": "fliegen is a movement from A to B, so it takes sein."
+  },
+  "lesson": "a2-perfekt"
+ },
+ {
+  "id": "t-045",
+  "lv": "A2",
+  "cat": "verbs",
+  "t": "be-, ver-, er-, ent-: glued on for ever",
+  "say": "Verbs with **be-, ver-, er-, ent-, ge-, zer-** never split. And they get **no extra ge-** in the Perfekt: verkaufen, ich habe verkauft. The stress is on the part after the prefix.",
+  "ex": [
+   {
+    "de": "Ich habe die Rechnung bezahlt.",
+    "en": "I paid the bill."
+   },
+   {
+    "de": "Hast du das verstanden?",
+    "en": "Did you understand that?"
+   },
+   {
+    "de": "Sie hat mir alles erklärt.",
+    "en": "She explained everything to me."
+   }
+  ],
+  "q": {
+   "ask": "besuchen (to visit): Ich habe meine Eltern ___.",
+   "opts": [
+    "gebesucht",
+    "begesucht",
+    "besucht"
+   ],
+   "a": 2,
+   "why": "Verbs with be- get no ge-: ich habe besucht."
+  },
+  "lesson": "a2-perfekt"
+ },
+ {
+  "id": "t-046",
+  "lv": "A2",
+  "cat": "verbs",
+  "t": "Verbs in -ieren: no ge-, just a t",
+  "say": "Verbs that end in **-ieren** are easy in the Perfekt: **no ge-**, and always a **-t** at the end. telefonieren, ich habe telefoniert. Many look like English words. Not in this group: a few old verbs such as verlieren (verloren) and frieren (gefroren).",
+  "ex": [
+   {
+    "de": "Ich habe lange telefoniert.",
+    "en": "I was on the phone for a long time."
+   },
+   {
+    "de": "Er hat die Maschine repariert.",
+    "en": "He repaired the machine."
+   },
+   {
+    "de": "Was ist passiert?",
+    "en": "What happened?"
+   }
+  ],
+  "q": {
+   "ask": "studieren (to study at university): Sie hat in Aachen ___.",
+   "opts": [
+    "studiert",
+    "gestudiert",
+    "studieren"
+   ],
+   "a": 0,
+   "why": "studieren is a normal -ieren verb: no ge-, just a -t at the end."
+  },
+  "lesson": "a2-perfekt"
+ },
+ {
+  "id": "t-047",
+  "lv": "A2",
+  "cat": "verbs",
+  "t": "Verbs that split hide the ge- in the middle",
+  "say": "With verbs that split, like anrufen, the **ge- goes between** the two parts: an**ge**rufen, ein**ge**kauft, auf**ge**standen. You write it as one word.",
+  "ex": [
+   {
+    "de": "Ich habe dich gestern angerufen.",
+    "en": "I called you yesterday."
+   },
+   {
+    "de": "Wir haben schon eingekauft.",
+    "en": "We have already done the shopping."
+   },
+   {
+    "de": "Er ist spät aufgestanden.",
+    "en": "He got up late."
+   }
+  ],
+  "q": {
+   "ask": "aufmachen (to open): Hast du das Fenster ___?",
+   "opts": [
+    "geaufmacht",
+    "aufgemacht",
+    "aufmacht"
+   ],
+   "a": 1,
+   "why": "The ge- sits between auf and macht: aufgemacht."
+  },
+  "lesson": "a2-perfekt"
+ },
+ {
+  "id": "t-048",
+  "lv": "A2",
+  "cat": "word-order",
+  "t": "A German sentence is a sandwich",
+  "say": "In the Perfekt, **haben or sein is in position 2** and the second verb form is at the **end**. Everything else goes between them, like the filling. Say the first part, fill the middle, and close with the last verb.",
+  "ex": [
+   {
+    "de": "Ich habe gestern lange im Büro gearbeitet.",
+    "en": "I worked at the office for a long time yesterday."
+   },
+   {
+    "de": "Gestern hat es den ganzen Tag geregnet.",
+    "en": "Yesterday it rained all day."
+   },
+   {
+    "de": "Hast du schon etwas gegessen?",
+    "en": "Have you eaten anything yet?"
+   }
+  ],
+  "q": {
+   "ask": "Which sentence is correct?",
+   "opts": [
+    "Ich habe gekauft gestern ein Fahrrad.",
+    "Ich habe gestern ein Fahrrad gekauft.",
+    "Ich gestern habe ein Fahrrad gekauft."
+   ],
+   "a": 1,
+   "why": "habe is in position 2, gekauft closes the sentence at the end."
+  },
+  "lesson": "a2-perfekt"
+ },
+ {
+  "id": "t-049",
+  "lv": "A2",
+  "cat": "speaking",
+  "t": "gern, lieber, am liebsten: your likes on a scale",
+  "say": "**gern** = I like it, **lieber** = I prefer it, **am liebsten** = I like it most of all. Put it behind the verb, or put am liebsten first. To compare two things, add als: lieber Tee **als** Kaffee.",
+  "ex": [
+   {
+    "de": "Ich trinke lieber Tee als Kaffee.",
+    "en": "I prefer tea to coffee."
+   },
+   {
+    "de": "Am liebsten esse ich Pizza.",
+    "en": "I like pizza best."
+   },
+   {
+    "de": "Möchtest du lieber morgen kommen?",
+    "en": "Would you rather come tomorrow?"
+   }
+  ],
+  "q": {
+   "ask": "You prefer the train to the car. What do you say?",
+   "opts": [
+    "Ich fahre lieber Zug als Auto.",
+    "Ich fahre gern Zug als Auto.",
+    "Ich fahre am liebsten Zug als Auto."
+   ],
+   "a": 0,
+   "why": "For 'prefer A to B' you need lieber ... als."
+  },
+  "lesson": "a2-comparison"
+ },
+ {
+  "id": "t-050",
+  "lv": "A2",
+  "cat": "vocabulary",
+  "t": "Two kinds of 'to know': kennen and wissen",
+  "say": "**kennen** goes with people, places and things you have met or seen. **wissen** goes with facts, often with a small sentence after it: Ich weiß, wo er wohnt. Trick: only a noun follows? Then it is usually kennen.",
+  "ex": [
+   {
+    "de": "Ich kenne Frau Weber.",
+    "en": "I know Ms Weber."
+   },
+   {
+    "de": "Kennst du Hamburg?",
+    "en": "Do you know Hamburg?"
+   },
+   {
+    "de": "Ich weiß, dass er krank ist.",
+    "en": "I know that he is ill."
+   }
+  ],
+  "q": {
+   "ask": "___ du, wann der Zug kommt?",
+   "opts": [
+    "Kennst",
+    "Kannst",
+    "Weißt"
+   ],
+   "a": 2,
+   "why": "It is about a fact, and a small sentence follows, so you need wissen: weißt du."
+  },
+  "lesson": ""
+ },
+ {
+  "id": "t-051",
+  "lv": "A2",
+  "cat": "vocabulary",
+  "t": "You 'can' a language in German",
+  "say": "For skills you have learned, use **können** without a second verb: Ich **kann** Deutsch. In English you say 'I know German' or 'I speak German'. Do not use kennen or wissen for this.",
+  "ex": [
+   {
+    "de": "Ich kann ein bisschen Deutsch.",
+    "en": "I know a little German."
+   },
+   {
+    "de": "Können Sie Englisch?",
+    "en": "Do you speak English?"
+   },
+   {
+    "de": "Er kann das sehr gut.",
+    "en": "He can do that very well."
+   }
+  ],
+  "q": {
+   "ask": "'She knows Spanish.' What is right?",
+   "opts": [
+    "Sie weiß Spanisch.",
+    "Sie kann Spanisch.",
+    "Sie kennt Spanisch."
+   ],
+   "a": 1,
+   "why": "A language is a skill, so you use können: Sie kann Spanisch."
+  },
+  "lesson": "a1-modals"
+ },
+ {
+  "id": "t-052",
+  "lv": "A2",
+  "cat": "vocabulary",
+  "t": "schon is early, erst is late or less",
+  "say": "**schon** means 'already': earlier or more than you expect. **erst** means 'only' or 'not until': later or less than you expect. For things that stay few, use nur: Ich habe **nur** zwei Euro.",
+  "ex": [
+   {
+    "de": "Es ist schon zehn Uhr!",
+    "en": "It's ten o'clock already!"
+   },
+   {
+    "de": "Es ist erst zehn Uhr.",
+    "en": "It's only ten o'clock."
+   },
+   {
+    "de": "Der Bus kommt erst um neun.",
+    "en": "The bus doesn't come until nine."
+   }
+  ],
+  "q": {
+   "ask": "You started last week: 'Ich bin ___ eine Woche hier.' (only a week so far)",
+   "opts": [
+    "schon",
+    "noch",
+    "erst"
+   ],
+   "a": 2,
+   "why": "It is less time than people may think, and it will grow, so it is erst."
+  },
+  "lesson": ""
+ },
+ {
+  "id": "t-053",
+  "lv": "A2",
+  "cat": "vocabulary",
+  "t": "'not yet' and 'no more' are easy to mix up",
+  "say": "**noch nicht** = not yet, it can still happen. **nicht mehr** = no longer, it is over. With nouns: **noch kein** and **kein ... mehr**. It is an answer you need every day.",
+  "ex": [
+   {
+    "de": "Ich bin noch nicht fertig.",
+    "en": "I'm not finished yet."
+   },
+   {
+    "de": "Er arbeitet nicht mehr hier.",
+    "en": "He doesn't work here any more."
+   },
+   {
+    "de": "Wir haben keine Milch mehr.",
+    "en": "We have no milk left."
+   }
+  ],
+  "q": {
+   "ask": "You stopped smoking last year. What do you say?",
+   "opts": [
+    "Ich rauche nicht mehr.",
+    "Ich rauche noch nicht.",
+    "Ich rauche noch."
+   ],
+   "a": 0,
+   "why": "It was true before and now it is over: nicht mehr."
+  },
+  "lesson": "cs-negation"
+ },
+ {
+  "id": "t-054",
+  "lv": "A2",
+  "cat": "speaking",
+  "t": "mal makes an order friendly",
+  "say": "The small word **mal** takes the pressure out of a request. Komm! sounds like an order, Komm **mal** her! sounds relaxed. It has no exact meaning in English, a bit like 'just' or 'for a second'.",
+  "ex": [
+   {
+    "de": "Schau mal!",
+    "en": "Have a look!"
+   },
+   {
+    "de": "Kannst du mir mal helfen?",
+    "en": "Can you give me a hand for a second?"
+   },
+   {
+    "de": "Warte mal kurz!",
+    "en": "Hang on a second!"
+   }
+  ],
+  "q": {
+   "ask": "Which one sounds friendliest to a colleague?",
+   "opts": [
+    "Komm her!",
+    "Kannst du mal kommen?",
+    "Du musst kommen!"
+   ],
+   "a": 1,
+   "why": "A question with mal is relaxed. The other two sound like orders."
+  },
+  "lesson": "c1-modal-particles"
+ },
+ {
+  "id": "t-055",
+  "lv": "A2",
+  "cat": "speaking",
+  "t": "doch mal: a friendly push",
+  "say": "In a request, **doch** means 'come on, why not?'. Together with mal it makes a warm invitation or tip: Komm **doch mal** vorbei! Say it lightly. With an angry voice doch sounds impatient: Hör doch auf! (Stop it!)",
+  "ex": [
+   {
+    "de": "Komm doch mal vorbei!",
+    "en": "Why don't you drop by some time?"
+   },
+   {
+    "de": "Setzen Sie sich doch!",
+    "en": "Please, do sit down!"
+   },
+   {
+    "de": "Frag doch den Chef.",
+    "en": "Why don't you ask the boss?"
+   }
+  ],
+  "q": {
+   "ask": "What does 'Probier doch mal!' feel like?",
+   "opts": [
+    "an angry order",
+    "a formal warning",
+    "a friendly 'go on, try it!'"
+   ],
+   "a": 2,
+   "why": "doch mal makes the request warm and light."
+  },
+  "lesson": "c1-modal-particles"
+ },
+ {
+  "id": "t-056",
+  "lv": "A2",
+  "cat": "speaking",
+  "t": "könnte and hätte gern: instant politeness",
+  "say": "Change kann to **könnte** and ich will to **ich hätte gern**, and you sound polite at once. Two dots on the vowel do all the work. Use Ich will only with friends and family.",
+  "ex": [
+   {
+    "de": "Könnten Sie mir bitte helfen?",
+    "en": "Could you help me, please?"
+   },
+   {
+    "de": "Ich hätte gern einen Kaffee.",
+    "en": "I'd like a coffee."
+   },
+   {
+    "de": "Könnte ich kurz stören?",
+    "en": "Could I interrupt you for a moment?"
+   }
+  ],
+  "q": {
+   "ask": "You order at the bakery. What sounds best?",
+   "opts": [
+    "Ich hätte gern zwei Brötchen.",
+    "Ich will zwei Brötchen.",
+    "Ich habe zwei Brötchen."
+   ],
+   "a": 0,
+   "why": "Ich hätte gern is the polite 'I would like'."
+  },
+  "lesson": "a2-konjunktiv-polite"
+ },
+ {
+  "id": "t-057",
+  "lv": "A2",
+  "cat": "false-friends",
+  "t": "Never give anyone a Gift in German",
+  "say": "**das Gift** means **poison**! A present is **das Geschenk**. If you see Gift on a bottle or a door, do not touch it.",
+  "ex": [
+   {
+    "de": "Vorsicht, das ist Gift!",
+    "en": "Careful, that is poison!"
+   },
+   {
+    "de": "Ich habe ein Geschenk für dich.",
+    "en": "I have a present for you."
+   },
+   {
+    "de": "Diese Pflanze ist giftig.",
+    "en": "This plant is poisonous."
+   }
+  ],
+  "q": {
+   "ask": "It is your colleague's birthday. What do you bring?",
+   "opts": [
+    "ein Gift",
+    "ein Geschenk",
+    "eine Gift"
+   ],
+   "a": 1,
+   "why": "das Geschenk is the present. das Gift is poison."
+  },
+  "lesson": ""
+ },
+ {
+  "id": "t-058",
+  "lv": "A2",
+  "cat": "false-friends",
+  "t": "also is not 'also'",
+  "say": "German **also** means 'so' or 'well'. The English 'also' is **auch**. Many Germans start speaking with Also, ... to win a second of thinking time. You can do that too!",
+  "ex": [
+   {
+    "de": "Also, wir fangen jetzt an.",
+    "en": "So, we are starting now."
+   },
+   {
+    "de": "Ich komme auch mit.",
+    "en": "I'm coming along too."
+   },
+   {
+    "de": "Du kommst also nicht?",
+    "en": "So you're not coming?"
+   }
+  ],
+  "q": {
+   "ask": "'I am also an engineer.'",
+   "opts": [
+    "Ich bin also Ingenieur.",
+    "Ich bin so Ingenieur.",
+    "Ich bin auch Ingenieur."
+   ],
+   "a": 2,
+   "why": "The English 'also' is auch. German also means 'so'."
+  },
+  "lesson": ""
+ },
+ {
+  "id": "t-059",
+  "lv": "A2",
+  "cat": "false-friends",
+  "t": "aktuell means 'right now', not 'actually'",
+  "say": "**aktuell** means 'current' or 'up to date'. For the English 'actually' use **eigentlich** or tatsächlich. In the office you will hear aktuell all the time.",
+  "ex": [
+   {
+    "de": "Ist das die aktuelle Zeichnung?",
+    "en": "Is this the current drawing?"
+   },
+   {
+    "de": "Aktuell haben wir viel zu tun.",
+    "en": "At the moment we have a lot to do."
+   },
+   {
+    "de": "Eigentlich wollte ich zu Hause bleiben.",
+    "en": "Actually, I wanted to stay at home."
+   }
+  ],
+  "q": {
+   "ask": "What is 'der aktuelle Plan'?",
+   "opts": [
+    "the current plan",
+    "the actual plan, not the fake one",
+    "the old plan"
+   ],
+   "a": 0,
+   "why": "aktuell means current, the one that is valid now."
+  },
+  "lesson": ""
+ },
+ {
+  "id": "t-060",
+  "lv": "A2",
+  "cat": "false-friends",
+  "t": "eventuell is only a maybe",
+  "say": "**eventuell** means 'possibly' or 'maybe'. It does not mean that something happens in the end. For 'eventually' say **schließlich** or irgendwann. This one can really cause trouble in a project!",
+  "ex": [
+   {
+    "de": "Ich komme eventuell später.",
+    "en": "I might come later."
+   },
+   {
+    "de": "Wir brauchen eventuell mehr Zeit.",
+    "en": "We may need more time."
+   },
+   {
+    "de": "Irgendwann finden wir den Fehler.",
+    "en": "We will find the fault eventually."
+   }
+  ],
+  "q": {
+   "ask": "A supplier says: 'Wir liefern eventuell am Freitag.' Is Friday certain?",
+   "opts": [
+    "Yes, it is fixed.",
+    "No, it is only possible.",
+    "Yes, but only in the end."
+   ],
+   "a": 1,
+   "why": "eventuell means possibly. Better ask again before you plan with Friday."
+  },
+  "lesson": ""
+ },
+ {
+  "id": "t-061",
+  "lv": "A2",
+  "cat": "gender",
+  "t": "-ment and -um are das",
+  "say": "Words that end in **-ment** or **-um** are nearly always **das**: das Dokument, das Zentrum. Well-known exceptions: **der Moment**, der Zement and der Irrtum (mistake). Short words like der Baum do not count, there -um is not an ending.",
+  "ex": [
+   {
+    "de": "Das Dokument ist fertig.",
+    "en": "The document is ready."
+   },
+   {
+    "de": "Das Museum ist montags zu.",
+    "en": "The museum is closed on Mondays."
+   },
+   {
+    "de": "Einen Moment, bitte!",
+    "en": "One moment, please! (der Moment)"
+   }
+  ],
+  "q": {
+   "ask": "Which article? ___ Instrument",
+   "opts": [
+    "der",
+    "die",
+    "das"
+   ],
+   "a": 2,
+   "why": "Instrument ends in -ment, so it is das."
+  },
+  "lesson": "cs-gender"
+ },
+ {
+  "id": "t-062",
+  "lv": "A2",
+  "cat": "gender",
+  "t": "Starts with Ge-? Try das first.",
+  "say": "Many nouns that start with **Ge-** are **das**: das Gerät, das Gespräch, das Gebäude. It is a good guess, not a law. Learn the common exceptions: die Geschichte, die Gefahr, der Geschmack.",
+  "ex": [
+   {
+    "de": "Das Gerät ist neu.",
+    "en": "The device is new."
+   },
+   {
+    "de": "Das Gespräch war gut.",
+    "en": "The conversation was good."
+   },
+   {
+    "de": "Das ist eine lange Geschichte.",
+    "en": "That's a long story. (an exception)"
+   }
+  ],
+  "q": {
+   "ask": "Which of these is NOT das?",
+   "opts": [
+    "Gefahr",
+    "Gemüse",
+    "Gebäude"
+   ],
+   "a": 0,
+   "why": "die Gefahr (danger) is one of the exceptions. das Gemüse and das Gebäude follow the rule."
+  },
+  "lesson": "cs-gender"
+ },
+ {
+  "id": "t-063",
+  "lv": "A2",
+  "cat": "spelling",
+  "t": "ß or ss? Listen to the vowel.",
+  "say": "After a **short** vowel write **ss**: das Wasser, müssen. After a **long** vowel or ei, au, eu, äu write **ß**: die Straße, heißen. In Switzerland people always write ss.",
+  "ex": [
+   {
+    "de": "Der Fluss ist tief.",
+    "en": "The river is deep. (short u)"
+   },
+   {
+    "de": "Mein Fuß tut weh.",
+    "en": "My foot hurts. (long u)"
+   },
+   {
+    "de": "Ich weiß, dass es spät ist.",
+    "en": "I know that it is late. (ei, then short a)"
+   }
+  ],
+  "q": {
+   "ask": "Which word is spelled correctly in Germany?",
+   "opts": [
+    "grüssen",
+    "draussen",
+    "vergessen"
+   ],
+   "a": 2,
+   "why": "vergessen has a short e, so ss. The others need ß: grüßen, draußen."
+  },
+  "lesson": "cs-spelling-sound"
+ },
+ {
+  "id": "t-064",
+  "lv": "A2",
+  "cat": "verbs",
+  "t": "Say why you do it: um ... zu",
+  "say": "For a purpose ('in order to') use **um ... zu** + basic verb at the end. It only works when the same person does both things. With verbs that split, zu goes inside: um ein**zu**kaufen.",
+  "ex": [
+   {
+    "de": "Ich lerne Deutsch, um hier zu arbeiten.",
+    "en": "I'm learning German in order to work here."
+   },
+   {
+    "de": "Er fährt in die Stadt, um einzukaufen.",
+    "en": "He is going into town to do some shopping."
+   }
+  ],
+  "q": {
+   "ask": "Ich rufe an, um einen Termin ___.",
+   "opts": [
+    "machen",
+    "zu machen",
+    "zu mache"
+   ],
+   "a": 1,
+   "why": "um needs zu + the basic form at the end: um einen Termin zu machen."
+  },
+  "lesson": "b1-zu-infinitive"
+ },
+ {
+  "id": "t-065",
+  "lv": "A2",
+  "cat": "verbs",
+  "t": "Still doing it? seit + present tense",
+  "say": "If something started in the past and is **still going on**, German uses the **present**: Ich wohne **seit** zwei Jahren hier. English needs 'have lived', German does not. After seit comes the dative.",
+  "ex": [
+   {
+    "de": "Ich arbeite seit einem Jahr hier.",
+    "en": "I have been working here for a year."
+   },
+   {
+    "de": "Seit wann lernst du Deutsch?",
+    "en": "How long have you been learning German?"
+   },
+   {
+    "de": "Er ist seit Montag krank.",
+    "en": "He has been ill since Monday."
+   }
+  ],
+  "q": {
+   "ask": "You moved to Germany three years ago and still live here.",
+   "opts": [
+    "Ich wohne seit drei Jahren hier.",
+    "Ich habe für drei Jahre hier gewohnt.",
+    "Ich wohne für drei Jahre hier."
+   ],
+   "a": 0,
+   "why": "It is still true, so you use the present with seit and the dative."
+  },
+  "lesson": "a2-dative"
+ },
+ {
+  "id": "t-066",
+  "lv": "A2",
+  "cat": "cases",
+  "t": "Five words that always take the accusative",
+  "say": "After **durch, für, gegen, ohne, um** you always use the accusative. Remember the first letters: **D-O-G-F-U**. So der becomes den, and ich becomes mich: für mich, ohne dich.",
+  "ex": [
+   {
+    "de": "Das Geschenk ist für den Chef.",
+    "en": "The present is for the boss."
+   },
+   {
+    "de": "Ohne dich gehe ich nicht.",
+    "en": "I'm not going without you."
+   },
+   {
+    "de": "Wir laufen durch den Wald.",
+    "en": "We are walking through the forest."
+   }
+  ],
+  "q": {
+   "ask": "der Kollege: Der Kaffee ist für ___ Kollegen.",
+   "opts": [
+    "dem",
+    "der",
+    "den"
+   ],
+   "a": 2,
+   "why": "für always takes the accusative: der becomes den."
+  },
+  "lesson": "cs-prepositions"
+ },
+ {
+  "id": "t-067",
+  "lv": "A2",
+  "cat": "prepositions",
+  "t": "nach Italien, but in die Schweiz",
+  "say": "Most countries have no article: you travel **nach** Italien. Countries **with an article** need **in** + accusative: in die Schweiz, in die Türkei, in die USA. Cities always take nach.",
+  "ex": [
+   {
+    "de": "Wir fliegen nach Spanien.",
+    "en": "We are flying to Spain."
+   },
+   {
+    "de": "Er fährt in die Schweiz.",
+    "en": "He is going to Switzerland."
+   },
+   {
+    "de": "Sie fliegt in die USA.",
+    "en": "She is flying to the USA."
+   }
+  ],
+  "q": {
+   "ask": "Im Sommer fahren wir ___ Türkei.",
+   "opts": [
+    "nach",
+    "in die",
+    "zu"
+   ],
+   "a": 1,
+   "why": "The country is called die Türkei, with an article, so it is in die Türkei."
+  },
+  "lesson": "cs-prepositions"
+ },
+ {
+  "id": "t-068",
+  "lv": "A2",
+  "cat": "vocabulary",
+  "t": "One verb, ten words: learn the family",
+  "say": "German builds many words from one root. From **fahren** come der Fahrer, die Fahrt, das Fahrrad, die Abfahrt, abfahren. When you learn a verb, write two or three family members next to it. You learn faster and forget less.",
+  "ex": [
+   {
+    "de": "Die Abfahrt ist um neun.",
+    "en": "The departure is at nine."
+   },
+   {
+    "de": "Gute Fahrt!",
+    "en": "Have a good trip!"
+   },
+   {
+    "de": "Der Fahrer wartet schon.",
+    "en": "The driver is already waiting."
+   }
+  ],
+  "q": {
+   "ask": "arbeiten = to work. Who is 'der Mitarbeiter'?",
+   "opts": [
+    "the employee",
+    "the workplace",
+    "the working day"
+   ],
+   "a": 0,
+   "why": "mit (with) + Arbeiter (worker): someone you work with, an employee."
+  },
+  "lesson": "b2-word-formation"
+ },
+ {
+  "id": "t-069",
+  "lv": "A2",
+  "cat": "work",
+  "t": "das Teil or der Teil? Both exist!",
+  "say": "**das Teil** is a single piece, like a part of a machine. **der Teil** is a section of something bigger. In a workshop you nearly always mean das Teil, and also das Bauteil and das Ersatzteil.",
+  "ex": [
+   {
+    "de": "Das Teil ist aus Stahl.",
+    "en": "The part is made of steel."
+   },
+   {
+    "de": "Wir brauchen ein Ersatzteil.",
+    "en": "We need a spare part."
+   },
+   {
+    "de": "Der erste Teil des Films war langweilig.",
+    "en": "The first part of the film was boring."
+   }
+  ],
+  "q": {
+   "ask": "You hold a metal piece in your hand. What do you say?",
+   "opts": [
+    "Wo kommt der Teil hin?",
+    "Wo kommt die Teil hin?",
+    "Wo kommt das Teil hin?"
+   ],
+   "a": 2,
+   "why": "A single piece that you can hold is das Teil."
+  },
+  "lesson": ""
+ },
+ {
+  "id": "t-070",
+  "lv": "A2",
+  "cat": "vocabulary",
+  "t": "Scary long word? Read it from the back.",
+  "say": "A long word is a kind of **its last part**. The parts before it say which kind. Schraubenschlüssel: a Schlüssel (key) for Schrauben (screws), so a spanner. Cut the word into pieces, start at the end, then guess.",
+  "ex": [
+   {
+    "de": "der Handschuh",
+    "en": "the glove (a 'hand shoe')"
+   },
+   {
+    "de": "der Staubsauger",
+    "en": "the vacuum cleaner (a 'dust sucker')"
+   },
+   {
+    "de": "die Krankenversicherung",
+    "en": "the health insurance (insurance for ill people)"
+   }
+  ],
+  "q": {
+   "ask": "What is 'die Arbeitszeit'?",
+   "opts": [
+    "a temporary job",
+    "the working hours",
+    "a workplace"
+   ],
+   "a": 1,
+   "why": "The last part is Zeit (time): the time when you work."
+  },
+  "lesson": "b2-word-formation"
+ },
+ {
+  "id": "t-071",
+  "lv": "B1",
+  "cat": "vocabulary",
+  "t": "When in the past: als for once, wenn for often",
+  "say": "For **one** event or period in the past use **als**: Als ich klein war ... For the present, the future or something that happened **again and again**, use **wenn**. The verb goes to the end after both.",
+  "ex": [
+   {
+    "de": "Als ich zehn war, hatten wir einen Hund.",
+    "en": "When I was ten, we had a dog."
+   },
+   {
+    "de": "Wenn ich Zeit habe, rufe ich dich an.",
+    "en": "When I have time, I'll call you."
+   },
+   {
+    "de": "Immer wenn es regnete, nahm er den Bus.",
+    "en": "Whenever it rained, he took the bus."
+   }
+  ],
+  "q": {
+   "ask": "___ ich gestern nach Hause kam, war niemand da.",
+   "opts": [
+    "Wenn",
+    "Als",
+    "Wann"
+   ],
+   "a": 1,
+   "why": "It is one moment in the past, so als. wann is for questions about time."
+  },
+  "lesson": "b1-temporal-clauses"
+ },
+ {
+  "id": "t-072",
+  "lv": "B1",
+  "cat": "word-order",
+  "t": "Verb, comma, verb: the two kiss",
+  "say": "If you start with the weil, wenn or als part, that whole part is position 1. So the main verb comes **right after the comma**. You get two verbs side by side: Wenn ich Zeit **habe, komme** ich.",
+  "ex": [
+   {
+    "de": "Wenn es regnet, bleiben wir zu Hause.",
+    "en": "If it rains, we'll stay at home."
+   },
+   {
+    "de": "Weil er krank ist, arbeitet er heute nicht.",
+    "en": "Because he is ill, he is not working today."
+   },
+   {
+    "de": "Als ich ankam, war der Zug schon weg.",
+    "en": "When I arrived, the train had already left."
+   }
+  ],
+  "q": {
+   "ask": "Wenn du Hilfe brauchst, ...",
+   "opts": [
+    "ruf mich an.",
+    "mich ruf an.",
+    "mich anruf."
+   ],
+   "a": 0,
+   "why": "After the comma the verb comes first: ruf mich an."
+  },
+  "lesson": "a2-subordinate"
+ },
+ {
+  "id": "t-073",
+  "lv": "B1",
+  "cat": "word-order",
+  "t": "Time before place, the other way round from English",
+  "say": "In the middle of a sentence, German likes **when, why, how, where**: first the time, the place near the end. English often does the opposite. Short version for speaking: **time before place**.",
+  "ex": [
+   {
+    "de": "Ich fahre morgen nach Köln.",
+    "en": "I'm going to Cologne tomorrow."
+   },
+   {
+    "de": "Wir fahren am Montag mit dem Zug nach Wien.",
+    "en": "We are going to Vienna by train on Monday."
+   },
+   {
+    "de": "Er war gestern wegen der Besprechung in Ulm.",
+    "en": "He was in Ulm yesterday because of the meeting."
+   }
+  ],
+  "q": {
+   "ask": "Which sentence sounds most natural?",
+   "opts": [
+    "Ich gehe ins Büro um acht Uhr.",
+    "Ich gehe ins um acht Uhr Büro.",
+    "Ich gehe um acht Uhr ins Büro."
+   ],
+   "a": 2,
+   "why": "Time (um acht Uhr) comes before place (ins Büro)."
+  },
+  "lesson": "cs-word-order"
+ },
+ {
+  "id": "t-074",
+  "lv": "B1",
+  "cat": "speaking",
+  "t": "Softer questions: Wissen Sie, ob ...?",
+  "say": "Direct questions can sound hard. Put **Wissen Sie, ...** in front. A yes/no question then gets **ob** (whether), a question with wo, wann or wie keeps that word. The verb moves to the end.",
+  "ex": [
+   {
+    "de": "Wissen Sie, wo der Bahnhof ist?",
+    "en": "Do you know where the station is?"
+   },
+   {
+    "de": "Weißt du, ob Herr Klein heute da ist?",
+    "en": "Do you know whether Mr Klein is in today?"
+   },
+   {
+    "de": "Können Sie mir sagen, wann die Besprechung beginnt?",
+    "en": "Can you tell me when the meeting starts?"
+   }
+  ],
+  "q": {
+   "ask": "Wissen Sie, ___ der Laden noch offen ist?",
+   "opts": [
+    "ob",
+    "wenn",
+    "dass"
+   ],
+   "a": 0,
+   "why": "It is a yes/no question, so it needs ob. English 'if' is only wenn when it is a condition."
+  },
+  "lesson": "b1-indirect-lassen"
+ },
+ {
+  "id": "t-075",
+  "lv": "B1",
+  "cat": "cases",
+  "t": "der Kollege, den Kollegen: men who take an -n",
+  "say": "Some **der** nouns add **-n or -en** in every form except the basic one. Most are male people or animals in -e, like der Kunde, or foreign words like der Student. Also: der Herr, den **Herrn**.",
+  "ex": [
+   {
+    "de": "Ich frage meinen Kollegen.",
+    "en": "I'll ask my colleague."
+   },
+   {
+    "de": "Wir helfen dem Kunden.",
+    "en": "We are helping the customer."
+   },
+   {
+    "de": "Kennen Sie Herrn Schulz?",
+    "en": "Do you know Mr Schulz?"
+   }
+  ],
+  "q": {
+   "ask": "Ich schreibe ___ eine E-Mail.",
+   "opts": [
+    "dem Lieferant",
+    "dem Lieferanten",
+    "den Lieferant"
+   ],
+   "a": 1,
+   "why": "der Lieferant (supplier) gets -en in the dative: dem Lieferanten."
+  },
+  "lesson": "b1-n-declension"
+ },
+ {
+  "id": "t-076",
+  "lv": "B1",
+  "cat": "word-order",
+  "t": "obwohl or trotzdem? Watch the verb.",
+  "say": "**obwohl** (although) sends the verb to the end. **trotzdem** (still, anyway) fills position 1 and the verb comes directly after it. The idea is the same, but they stand in different halves of the thought.",
+  "ex": [
+   {
+    "de": "Obwohl es regnet, gehe ich spazieren.",
+    "en": "Although it's raining, I'm going for a walk."
+   },
+   {
+    "de": "Es regnet. Trotzdem gehe ich spazieren.",
+    "en": "It's raining. I'm going for a walk anyway."
+   }
+  ],
+  "q": {
+   "ask": "Ich bin müde. ___ arbeite ich weiter.",
+   "opts": [
+    "Obwohl",
+    "Weil",
+    "Trotzdem"
+   ],
+   "a": 2,
+   "why": "The verb comes directly after the word, so it is trotzdem."
+  },
+  "lesson": "b1-connectors"
+ },
+ {
+  "id": "t-077",
+  "lv": "B1",
+  "cat": "word-order",
+  "t": "deshalb: turn your weil sentence around",
+  "say": "weil gives the **reason**, **deshalb** (that is why) gives the **result**. After deshalb the verb comes next and then the subject. Deswegen, darum and daher work in the same way.",
+  "ex": [
+   {
+    "de": "Die Maschine ist kaputt. Deshalb warten wir.",
+    "en": "The machine is broken. That's why we are waiting."
+   },
+   {
+    "de": "Ich war krank, deshalb konnte ich nicht kommen.",
+    "en": "I was ill, so I couldn't come."
+   }
+  ],
+  "q": {
+   "ask": "Which sentence is correct?",
+   "opts": [
+    "Es ist spät, deshalb ich gehe.",
+    "Es ist spät, deshalb gehe ich.",
+    "Es ist spät, deshalb ich gehen."
+   ],
+   "a": 1,
+   "why": "deshalb is position 1, so the verb gehe comes next."
+  },
+  "lesson": "b1-connectors"
+ },
+ {
+  "id": "t-078",
+  "lv": "B1",
+  "cat": "prepositions",
+  "t": "damit, darauf, darüber: da + preposition",
+  "say": "For things, do not say mit es or auf es. Say **da** + preposition: damit, dafür, davon. If the preposition starts with a vowel, add an **r**: da**r**auf. For people use the normal form: mit ihm.",
+  "ex": [
+   {
+    "de": "Das Messer ist gut. Ich schneide alles damit.",
+    "en": "The knife is good. I cut everything with it."
+   },
+   {
+    "de": "Ich freue mich darauf.",
+    "en": "I'm looking forward to it."
+   },
+   {
+    "de": "Anna ist nett. Ich arbeite gern mit ihr.",
+    "en": "Anna is nice. I like working with her."
+   }
+  ],
+  "q": {
+   "ask": "Der Urlaub ist bald. Ich freue mich schon ___.",
+   "opts": [
+    "auf es",
+    "daauf",
+    "darauf"
+   ],
+   "a": 2,
+   "why": "For things you use da + r + auf: darauf."
+  },
+  "lesson": "b1-da-wo-compounds"
+ },
+ {
+  "id": "t-079",
+  "lv": "B1",
+  "cat": "cases",
+  "t": "Relative clauses: the gender looks back, the case looks in",
+  "say": "In 'the man **who** ...' the German word is der, die or das. Take the **gender from the noun** before it and the **case from its job** in the new clause. The verb goes to the end.",
+  "ex": [
+   {
+    "de": "Der Mann, der dort steht, ist mein Chef.",
+    "en": "The man who is standing there is my boss."
+   },
+   {
+    "de": "Der Film, den wir gesehen haben, war toll.",
+    "en": "The film we saw was great."
+   },
+   {
+    "de": "Die Kollegin, mit der ich arbeite, ist neu.",
+    "en": "The colleague I work with is new."
+   }
+  ],
+  "q": {
+   "ask": "Der Kaffee, ___ ich trinke, ist kalt.",
+   "opts": [
+    "den",
+    "der",
+    "dem"
+   ],
+   "a": 0,
+   "why": "der Kaffee is masculine, and here it is the thing I drink: accusative, so den."
+  },
+  "lesson": "b1-relative"
+ },
+ {
+  "id": "t-080",
+  "lv": "B1",
+  "cat": "work",
+  "t": "Nobody named? Use werden: the passive",
+  "say": "In reports and instructions it often does not matter who does the work. Then use **werden + Partizip** (the gemacht form): Das Teil **wird geprüft**. The thing is the subject, so it keeps its basic form.",
+  "ex": [
+   {
+    "de": "Das Teil wird geprüft.",
+    "en": "The part is being checked."
+   },
+   {
+    "de": "Die Zeichnung wurde geändert.",
+    "en": "The drawing was changed."
+   },
+   {
+    "de": "Hier werden Motoren gebaut.",
+    "en": "Engines are built here."
+   }
+  ],
+  "q": {
+   "ask": "Die Maschine ___ morgen repariert.",
+   "opts": [
+    "hat",
+    "wird",
+    "werdet"
+   ],
+   "a": 1,
+   "why": "The machine does not repair anything itself: passive with wird + repariert."
+  },
+  "lesson": "b1-passive"
+ },
+ {
+  "id": "t-081",
+  "lv": "B1",
+  "cat": "gender",
+  "t": "-ion, -tät, -ik: foreign words you can trust",
+  "say": "Nouns in **-ion** and **-tät** are die: die Station, die Qualität. Words in **-ik** are nearly always die too: die Technik. The exceptions are few, for example der Pazifik and das Stadion.",
+  "ex": [
+   {
+    "de": "Die Qualität ist gut.",
+    "en": "The quality is good."
+   },
+   {
+    "de": "Die Konstruktion ist fertig.",
+    "en": "The design is finished."
+   },
+   {
+    "de": "Die Technik ist einfach.",
+    "en": "The technology is simple."
+   }
+  ],
+  "q": {
+   "ask": "Which group is completely die?",
+   "opts": [
+    "Produktion, Moment, Fabrik",
+    "Funktion, Kapazität, Gerät",
+    "Produktion, Kapazität, Fabrik"
+   ],
+   "a": 2,
+   "why": "-ion, -tät and -ik are die. der Moment and das Gerät do not belong here."
+  },
+  "lesson": "cs-gender"
+ },
+ {
+  "id": "t-082",
+  "lv": "B1",
+  "cat": "speaking",
+  "t": "halt and eben: 'that's just how it is'",
+  "say": "**halt** and **eben** show that you accept a fact you cannot change. They go in the middle of the sentence, without stress. Both are for speaking. Careful: eben can also mean 'just now', and Halt! alone means 'Stop!'.",
+  "ex": [
+   {
+    "de": "Das ist halt so.",
+    "en": "That's just the way it is."
+   },
+   {
+    "de": "Dann müssen wir eben warten.",
+    "en": "Then we'll just have to wait."
+   },
+   {
+    "de": "Er war eben noch hier.",
+    "en": "He was here just a moment ago. (time)"
+   }
+  ],
+  "q": {
+   "ask": "'Der Zug ist weg. Dann nehmen wir halt den Bus.' How does the speaker feel?",
+   "opts": [
+    "He accepts it.",
+    "He is very angry.",
+    "He wants to stop the bus."
+   ],
+   "a": 0,
+   "why": "halt means: we cannot change it, so we take the bus."
+  },
+  "lesson": "c1-modal-particles"
+ },
+ {
+  "id": "t-083",
+  "lv": "B1",
+  "cat": "false-friends",
+  "t": "sensibel is sensitive, not sensible",
+  "say": "**sensibel** means 'sensitive': a person with strong feelings, or data that must be protected. For the English 'sensible' say **vernünftig**. The same trap in the other direction: sympathisch means 'likeable'.",
+  "ex": [
+   {
+    "de": "Sie ist ein sensibler Mensch.",
+    "en": "She is a sensitive person."
+   },
+   {
+    "de": "Das sind sensible Daten.",
+    "en": "This is sensitive data."
+   },
+   {
+    "de": "Das ist eine vernünftige Lösung.",
+    "en": "That's a sensible solution."
+   }
+  ],
+  "q": {
+   "ask": "Your colleague is practical and makes good decisions. He is ...",
+   "opts": [
+    "sensibel",
+    "vernünftig",
+    "empfindlich"
+   ],
+   "a": 1,
+   "why": "sensible in English is vernünftig. sensibel and empfindlich both mean sensitive."
+  },
+  "lesson": ""
+ },
+ {
+  "id": "t-084",
+  "lv": "B1",
+  "cat": "speaking",
+  "t": "Give advice softly: An deiner Stelle würde ich ...",
+  "say": "Du musst ... sounds strong. For friendly advice use **An deiner Stelle würde ich ...** (if I were you, I would ...) or **Du könntest ...**. The main verb goes to the end. With Sie it is: An Ihrer Stelle ...",
+  "ex": [
+   {
+    "de": "An deiner Stelle würde ich den Chef fragen.",
+    "en": "If I were you, I would ask the boss."
+   },
+   {
+    "de": "Du könntest morgen noch einmal anrufen.",
+    "en": "You could call again tomorrow."
+   },
+   {
+    "de": "Du solltest mehr schlafen.",
+    "en": "You should sleep more."
+   }
+  ],
+  "q": {
+   "ask": "An deiner Stelle ___ ich zum Arzt gehen.",
+   "opts": [
+    "werde",
+    "wurde",
+    "würde"
+   ],
+   "a": 2,
+   "why": "For 'I would' you need würde with ü. wurde without dots is a past form."
+  },
+  "lesson": "b1-konjunktiv2"
+ },
+ {
+  "id": "t-085",
+  "lv": "B1",
+  "cat": "false-friends",
+  "t": "Du musst nicht is not 'you must not'",
+  "say": "**nicht müssen** means 'you do not have to'. If something is forbidden, say **nicht dürfen**. You can also say **nicht brauchen ... zu** for 'no need to'. On a safety sign this really matters!",
+  "ex": [
+   {
+    "de": "Du musst nicht warten.",
+    "en": "You don't have to wait."
+   },
+   {
+    "de": "Hier dürfen Sie nicht rauchen.",
+    "en": "You must not smoke here."
+   },
+   {
+    "de": "Sie brauchen nicht anzurufen.",
+    "en": "You don't need to call."
+   }
+  ],
+  "q": {
+   "ask": "'You must not touch that!' (danger)",
+   "opts": [
+    "Das darfst du nicht anfassen!",
+    "Das musst du nicht anfassen!",
+    "Das brauchst du nicht anzufassen!"
+   ],
+   "a": 0,
+   "why": "It is forbidden, so you need nicht dürfen. The other two mean: no need to touch it."
+  },
+  "lesson": "cs-modals"
+ },
+ {
+  "id": "t-086",
+  "lv": "B1",
+  "cat": "prepositions",
+  "t": "vor or seit? Is it finished or still running?",
+  "say": "**vor** + dative means 'ago': one point in the past, **vor** zwei Jahren. **seit** + dative means it is still running: **seit** zwei Jahren. Note that vor comes before the time, 'ago' comes after it.",
+  "ex": [
+   {
+    "de": "Vor zwei Jahren bin ich nach Ulm gezogen.",
+    "en": "I moved to Ulm two years ago."
+   },
+   {
+    "de": "Seit zwei Jahren wohne ich in Ulm.",
+    "en": "I have been living in Ulm for two years."
+   },
+   {
+    "de": "Der Bus ist vor fünf Minuten abgefahren.",
+    "en": "The bus left five minutes ago."
+   }
+  ],
+  "q": {
+   "ask": "Ich habe ___ einer Stunde gegessen.",
+   "opts": [
+    "seit",
+    "für",
+    "vor"
+   ],
+   "a": 2,
+   "why": "The meal is finished, one hour ago: vor einer Stunde."
+  },
+  "lesson": "b1-temporal-clauses"
+ },
+ {
+  "id": "t-087",
+  "lv": "B1",
+  "cat": "verbs",
+  "t": "stellen puts it there, stehen finds it there",
+  "say": "**stellen** and **legen** are actions: you put something somewhere (wohin? accusative). **stehen** and **liegen** show the result: it is there (wo? dative). Upright things stand, flat things lie.",
+  "ex": [
+   {
+    "de": "Ich stelle die Flasche auf den Tisch.",
+    "en": "I'm putting the bottle on the table."
+   },
+   {
+    "de": "Die Flasche steht auf dem Tisch.",
+    "en": "The bottle is on the table."
+   },
+   {
+    "de": "Leg die Zeichnung bitte auf den Tisch.",
+    "en": "Please put the drawing on the table."
+   }
+  ],
+  "q": {
+   "ask": "Der Schlüssel ___ auf dem Tisch.",
+   "opts": [
+    "legt",
+    "liegt",
+    "stellt"
+   ],
+   "a": 1,
+   "why": "auf dem Tisch is dative: nobody is moving the key, it is just there. So liegt."
+  },
+  "lesson": "a2-two-way"
+ },
+ {
+  "id": "t-088",
+  "lv": "B1",
+  "cat": "gender",
+  "t": "Turn any verb into a noun: capital letter + das",
+  "say": "Write a verb with a capital letter and you have a noun: messen, **das Messen** (measuring). It is always **das**. With **beim** it means 'while doing': beim Messen. You will find it in many work instructions.",
+  "ex": [
+   {
+    "de": "Das Schweißen ist hier verboten.",
+    "en": "Welding is forbidden here."
+   },
+   {
+    "de": "Beim Bohren bitte eine Schutzbrille tragen.",
+    "en": "Please wear safety glasses when drilling."
+   },
+   {
+    "de": "Ich habe mich beim Kochen geschnitten.",
+    "en": "I cut myself while cooking."
+   }
+  ],
+  "q": {
+   "ask": "Which sentence is written correctly?",
+   "opts": [
+    "Beim Arbeiten höre ich Musik.",
+    "Beim arbeiten höre ich Musik.",
+    "Beim Arbeit höre ich Musik."
+   ],
+   "a": 0,
+   "why": "After beim the verb is a noun, so it gets a capital letter: beim Arbeiten."
+  },
+  "lesson": "b2-nominalisation"
+ },
+ {
+  "id": "t-089",
+  "lv": "B1",
+  "cat": "work",
+  "t": "2.5 mm? Say 'zwei Komma fünf'",
+  "say": "German uses a **comma** for decimals: 2,5 mm is zwei **Komma** fünf Millimeter. After the comma you say each digit: 0,05 is null Komma null fünf. The point is used for thousands: 1.500 means one thousand five hundred.",
+  "ex": [
+   {
+    "de": "Die Toleranz beträgt plus/minus 0,1 Millimeter.",
+    "en": "The tolerance is plus or minus 0.1 millimetres."
+   },
+   {
+    "de": "Das Maß liegt außerhalb der Toleranz.",
+    "en": "The dimension is out of tolerance."
+   },
+   {
+    "de": "Die Bohrung ist 0,2 Millimeter zu groß.",
+    "en": "The hole is 0.2 millimetres too big."
+   }
+  ],
+  "q": {
+   "ask": "A German parts list says '1.200 Stück'. How many pieces?",
+   "opts": [
+    "one point two",
+    "one thousand two hundred",
+    "twelve"
+   ],
+   "a": 1,
+   "why": "In German the point separates thousands, so it is one thousand two hundred."
+  },
+  "lesson": "a1-numbers"
+ },
+ {
+  "id": "t-090",
+  "lv": "B1",
+  "cat": "work",
+  "t": "Move a meeting: verschieben or absagen?",
+  "say": "In German offices you hear **die Besprechung** or das Meeting. **verschieben** = move it to another time, **absagen** = cancel it, **zusagen** = say yes to it. Say the new day with auf: **auf Montag** verschieben.",
+  "ex": [
+   {
+    "de": "Können wir den Termin auf Montag verschieben?",
+    "en": "Can we move the appointment to Monday?"
+   },
+   {
+    "de": "Ich muss das Meeting leider absagen.",
+    "en": "I'm afraid I have to cancel the meeting."
+   },
+   {
+    "de": "Die Besprechung dauert eine Stunde.",
+    "en": "The meeting takes one hour."
+   }
+  ],
+  "q": {
+   "ask": "You are ill and the meeting will not take place at all. You want to ...",
+   "opts": [
+    "das Meeting verschieben",
+    "für das Meeting zusagen",
+    "das Meeting absagen"
+   ],
+   "a": 2,
+   "why": "absagen means to cancel. verschieben would mean a new date."
+  },
+  "lesson": ""
+ },
+ {
+  "id": "t-091",
+  "lv": "B1",
+  "cat": "prepositions",
+  "t": "bis Freitag means 'by Friday' too",
+  "say": "**bis** covers two English words. For an action that goes on, it means 'until'. For a **deadline**, it means 'by': bis Freitag fertig. If you want to be exact, say **spätestens am Freitag** (on Friday at the latest).",
+  "ex": [
+   {
+    "de": "Ich brauche die Zeichnung bis Freitag.",
+    "en": "I need the drawing by Friday."
+   },
+   {
+    "de": "Wir haben bis 18 Uhr geöffnet.",
+    "en": "We are open until 6 p.m."
+   },
+   {
+    "de": "Können Sie mir bis morgen antworten?",
+    "en": "Can you reply to me by tomorrow?"
+   }
+  ],
+  "q": {
+   "ask": "'Bitte schicken Sie das Angebot bis Mittwoch.' What is Wednesday?",
+   "opts": [
+    "the start day",
+    "the last possible day",
+    "the day after the deadline"
+   ],
+   "a": 1,
+   "why": "bis Mittwoch is the deadline: Wednesday at the latest."
+  },
+  "lesson": "cs-prepositions"
+ },
+ {
+  "id": "t-092",
+  "lv": "B1",
+  "cat": "vocabulary",
+  "t": "-bar means 'you can do it', -los means 'without'",
+  "say": "Add **-bar** to a verb and it means 'can be done': messen, mess**bar** (can be measured). Add **-los** to a noun and it means 'without': die Arbeit, arbeits**los** (without a job). Put un- in front of a -bar word for the opposite.",
+  "ex": [
+   {
+    "de": "Der Unterschied ist kaum messbar.",
+    "en": "The difference can hardly be measured."
+   },
+   {
+    "de": "Die Verpackung ist wiederverwendbar.",
+    "en": "The packaging is reusable."
+   },
+   {
+    "de": "Der Eintritt ist kostenlos.",
+    "en": "Admission is free."
+   }
+  ],
+  "q": {
+   "ask": "lösen = to undo or solve. What is 'eine unlösbare Aufgabe'?",
+   "opts": [
+    "an easy task",
+    "a task without a deadline",
+    "a task that cannot be solved"
+   ],
+   "a": 2,
+   "why": "-bar means 'can be done', and un- turns it around: it cannot be solved."
+  },
+  "lesson": "b2-word-formation"
+ },
+ {
+  "id": "t-093",
+  "lv": "B2",
+  "cat": "verbs",
+  "t": "sich lassen: an elegant 'can be done'",
+  "say": "**sich lassen** + basic verb means 'can be done'. Das Problem **lässt sich lösen** is the same as: Das Problem kann gelöst werden. You avoid the heavy passive, and it sounds very natural, also in technical texts.",
+  "ex": [
+   {
+    "de": "Der Deckel lässt sich leicht öffnen.",
+    "en": "The cover can be opened easily."
+   },
+   {
+    "de": "Die beiden Teile lassen sich nicht trennen.",
+    "en": "The two parts cannot be separated."
+   },
+   {
+    "de": "Das lässt sich machen.",
+    "en": "That can be arranged."
+   }
+  ],
+  "q": {
+   "ask": "Die Schrauben ___ sich nicht lösen.",
+   "opts": [
+    "lassen",
+    "lässt",
+    "lasst"
+   ],
+   "a": 0,
+   "why": "Die Schrauben is plural, so: lassen sich nicht lösen (cannot be undone)."
+  },
+  "lesson": "b2-passive-advanced"
+ },
+ {
+  "id": "t-094",
+  "lv": "B2",
+  "cat": "word-order",
+  "t": "The more, the better: je ... desto",
+  "say": "**je** + comparative, verb at the **end**. Then **desto** + comparative, and the verb comes **right after it**. Je schneller, desto besser also works without any verbs. umso is just as good as desto.",
+  "ex": [
+   {
+    "de": "Je mehr ich lese, desto besser verstehe ich.",
+    "en": "The more I read, the better I understand."
+   },
+   {
+    "de": "Je kleiner die Toleranz ist, desto teurer wird das Teil.",
+    "en": "The smaller the tolerance, the more expensive the part gets."
+   },
+   {
+    "de": "Je früher, desto besser.",
+    "en": "The sooner, the better."
+   }
+  ],
+  "q": {
+   "ask": "Je länger wir warten, ...",
+   "opts": [
+    "desto es wird teurer.",
+    "desto wird es teurer.",
+    "desto teurer wird es."
+   ],
+   "a": 2,
+   "why": "desto and the comparative stay together, then comes the verb: desto teurer wird es."
+  },
+  "lesson": "b1-two-part-conjunctions"
+ },
+ {
+  "id": "t-095",
+  "lv": "B2",
+  "cat": "verbs",
+  "t": "Verbs as adjectives: -end is active, ge- is done",
+  "say": "Verb + **-d** means it is happening: die **laufende** Maschine (running now). The **Partizip II** means it is done: das **geprüfte** Teil (already checked). Both take normal adjective endings. One word replaces a whole relative clause.",
+  "ex": [
+   {
+    "de": "Fassen Sie nie in eine laufende Maschine.",
+    "en": "Never reach into a running machine."
+   },
+   {
+    "de": "Die geprüften Teile liegen links.",
+    "en": "The checked parts are on the left."
+   },
+   {
+    "de": "Die steigenden Preise sind ein Problem.",
+    "en": "The rising prices are a problem."
+   }
+  ],
+  "q": {
+   "ask": "The drawing has already been changed. It is ...",
+   "opts": [
+    "die ändernde Zeichnung",
+    "die geänderte Zeichnung",
+    "die zu ändernde Zeichnung"
+   ],
+   "a": 1,
+   "why": "It is done, so you need the Partizip II: geändert + adjective ending."
+  },
+  "lesson": "b2-participles"
+ },
+ {
+  "id": "t-096",
+  "lv": "B2",
+  "cat": "vocabulary",
+  "t": "You 'meet' a decision in German",
+  "say": "Some nouns have a fixed verb partner that you cannot translate word for word. Learn them as a pair: eine Entscheidung **treffen**, eine Frage **stellen**, einen Vorschlag **machen**, in Betrieb **nehmen**. Formal German is full of them.",
+  "ex": [
+   {
+    "de": "Wir müssen heute eine Entscheidung treffen.",
+    "en": "We have to make a decision today."
+   },
+   {
+    "de": "Darf ich eine Frage stellen?",
+    "en": "May I ask a question?"
+   },
+   {
+    "de": "Die Anlage wurde im Mai in Betrieb genommen.",
+    "en": "The plant was put into operation in May."
+   }
+  ],
+  "q": {
+   "ask": "Wir haben noch keine Entscheidung ___.",
+   "opts": [
+    "gestellt",
+    "genommen",
+    "getroffen"
+   ],
+   "a": 2,
+   "why": "The fixed partner of Entscheidung is treffen: eine Entscheidung treffen."
+  },
+  "lesson": "b2-nomen-verb"
+ },
+ {
+  "id": "t-097",
+  "lv": "B2",
+  "cat": "pronunciation",
+  "t": "umfahren: knock it down or drive round it?",
+  "say": "With **um-, über-, unter-, durch-** the stress changes the meaning. Stress on the **prefix**: it splits (ich fahre das Schild **um**, I knock it over). Stress on the **verb**: it stays together (ich um**fahre** das Schild, I drive round it).",
+  "ex": [
+   {
+    "de": "Er hat das Schild umgefahren.",
+    "en": "He knocked down the sign with his car."
+   },
+   {
+    "de": "Wir haben den Stau umfahren.",
+    "en": "We drove around the traffic jam."
+   },
+   {
+    "de": "Sie übersetzt den Text ins Englische.",
+    "en": "She is translating the text into English."
+   }
+  ],
+  "q": {
+   "ask": "übersetzen = to translate, stress on 'setzen'. What is the Perfekt?",
+   "opts": [
+    "Ich habe den Text übersetzt.",
+    "Ich habe den Text übergesetzt.",
+    "Ich habe den Text geübersetzt."
+   ],
+   "a": 0,
+   "why": "The stress is on the verb, so it never splits and gets no ge-."
+  },
+  "lesson": "b2-word-formation"
+ },
+ {
+  "id": "t-098",
+  "lv": "B2",
+  "cat": "verbs",
+  "t": "Er soll reich sein: what people say",
+  "say": "**sollen** can mean 'people say' or 'apparently'. You pass something on, but you do not promise that it is true. **wollen** can show doubt: Er **will** nichts gesehen haben, he claims that he saw nothing.",
+  "ex": [
+   {
+    "de": "Das neue Restaurant soll sehr gut sein.",
+    "en": "The new restaurant is said to be very good."
+   },
+   {
+    "de": "Morgen soll es regnen.",
+    "en": "It's supposed to rain tomorrow."
+   },
+   {
+    "de": "Er will nichts davon gewusst haben.",
+    "en": "He claims he knew nothing about it."
+   }
+  ],
+  "q": {
+   "ask": "'Die Firma soll verkauft werden.' You read it in the news. What does it mean?",
+   "opts": [
+    "The company has already been sold.",
+    "The company is reportedly going to be sold.",
+    "The company claims that it sells well."
+   ],
+   "a": 1,
+   "why": "Here sollen passes on information from others. It is not your own knowledge."
+  },
+  "lesson": "b2-subjective-modals"
+ },
+ {
+  "id": "t-099",
+  "lv": "B2",
+  "cat": "word-order",
+  "t": "'By doing' is indem",
+  "say": "To explain **how** you reach something, use **indem** with the verb at the end. English says 'by checking', German makes a small clause with its own subject: **indem wir prüfen**. Do not use bei or mit plus a verb here.",
+  "ex": [
+   {
+    "de": "Man lernt eine Sprache, indem man viel spricht.",
+    "en": "You learn a language by speaking a lot."
+   },
+   {
+    "de": "Wir sparen Gewicht, indem wir Aluminium verwenden.",
+    "en": "We save weight by using aluminium."
+   }
+  ],
+  "q": {
+   "ask": "How can you save time? Sie können Zeit sparen, ___ Sie den Antrag online stellen.",
+   "opts": [
+    "indem",
+    "damit",
+    "obwohl"
+   ],
+   "a": 0,
+   "why": "It answers the question 'how?', so it is indem. damit would give a purpose."
+  },
+  "lesson": "b2-connectors"
+ },
+ {
+  "id": "t-100",
+  "lv": "B2",
+  "cat": "vocabulary",
+  "t": "sich ver-...: when something goes wrong",
+  "say": "With **sich**, the prefix **ver-** often means you made a mistake while doing it: sich ver**rechnen** (calculate wrongly), sich ver**laufen** (get lost on foot). Very useful when you have to admit an error in a friendly way.",
+  "ex": [
+   {
+    "de": "Entschuldigung, ich habe mich verrechnet.",
+    "en": "Sorry, I got my sums wrong."
+   },
+   {
+    "de": "Wir haben uns im Wald verlaufen.",
+    "en": "We got lost in the forest."
+   },
+   {
+    "de": "Ich habe mich beim Datum vertippt.",
+    "en": "I mistyped the date."
+   }
+  ],
+  "q": {
+   "ask": "You measured a part and got the wrong number. What do you say?",
+   "opts": [
+    "Ich habe mich gemessen.",
+    "Ich habe mich vermessen.",
+    "Ich habe mich angemessen."
+   ],
+   "a": 1,
+   "why": "sich vermessen means to measure wrongly. ver- marks the mistake."
+  },
+  "lesson": "b2-word-formation"
+ }
+]

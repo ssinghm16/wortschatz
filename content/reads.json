@@ -1,0 +1,2446 @@
+[
+ {
+  "id": "r-001",
+  "lv": "A1",
+  "title": "Der erste Arbeitstag",
+  "en": "The first day at work",
+  "s": [
+   {
+    "de": "Heute ist mein erster Tag in der Firma.",
+    "en": "Today is my first day at the company."
+   },
+   {
+    "de": "Ich bin ein bisschen nervös.",
+    "en": "I am a bit nervous."
+   },
+   {
+    "de": "Im Büro sage ich: „Guten Morgen, ich bin neu hier.“",
+    "en": "In the office I say: \"Good morning, I am new here.\""
+   },
+   {
+    "de": "Ein Mann lacht und fragt: „Wie heißt du?“",
+    "en": "A man laughs and asks: \"What is your name?\""
+   },
+   {
+    "de": "„Ich heiße Arun, und du?“",
+    "en": "\"My name is Arun, and you?\""
+   },
+   {
+    "de": "„Ich bin Jonas, und heute ist auch mein erster Tag“, sagt er.",
+    "en": "\"I am Jonas, and today is my first day too,\" he says."
+   },
+   {
+    "de": "Jetzt sind wir zwei.",
+    "en": "Now there are two of us."
+   },
+   {
+    "de": "Wir suchen zusammen die Kaffeemaschine.",
+    "en": "We look for the coffee machine together."
+   }
+  ],
+  "rede": [
+   {
+    "de": "ich bin neu hier",
+    "en": "I am new here"
+   },
+   {
+    "de": "Wie heißt du?",
+    "en": "What is your name? (informal)"
+   },
+   {
+    "de": "Ich heiße Arun, und du?",
+    "en": "My name is Arun, and you?"
+   }
+  ],
+  "q": {
+   "ask": "What is special about Jonas?",
+   "opts": [
+    "He is the boss.",
+    "He makes the coffee.",
+    "He is also new."
+   ],
+   "a": 2,
+   "why": "Jonas says: heute ist auch mein erster Tag. It is his first day too."
+  }
+ },
+ {
+  "id": "r-002",
+  "lv": "A1",
+  "title": "Die Kaffeemaschine",
+  "en": "The coffee machine",
+  "s": [
+   {
+    "de": "Lena ist müde und möchte einen Kaffee.",
+    "en": "Lena is tired and would like a coffee."
+   },
+   {
+    "de": "Sie drückt den Knopf, aber nichts passiert.",
+    "en": "She presses the button, but nothing happens."
+   },
+   {
+    "de": "„Entschuldigung, die Maschine funktioniert nicht“, sagt sie.",
+    "en": "\"Excuse me, the machine is not working,\" she says."
+   },
+   {
+    "de": "Ihr Chef kommt und schaut.",
+    "en": "Her boss comes and has a look."
+   },
+   {
+    "de": "Er ist Ingenieur und kennt viele Maschinen.",
+    "en": "He is an engineer and knows many machines."
+   },
+   {
+    "de": "Er holt Werkzeug und arbeitet zehn Minuten.",
+    "en": "He gets some tools and works for ten minutes."
+   },
+   {
+    "de": "Dann kommt die Praktikantin.",
+    "en": "Then the intern comes."
+   },
+   {
+    "de": "„Kann ich kurz helfen?“, fragt sie.",
+    "en": "\"Can I help for a moment?\" she asks."
+   },
+   {
+    "de": "Sie steckt den Stecker in die Steckdose.",
+    "en": "She puts the plug into the socket."
+   },
+   {
+    "de": "Alle trinken Kaffee, nur der Chef ist still.",
+    "en": "Everybody drinks coffee, only the boss is quiet."
+   }
+  ],
+  "rede": [
+   {
+    "de": "die Maschine funktioniert nicht",
+    "en": "the machine is not working"
+   },
+   {
+    "de": "Kann ich kurz helfen?",
+    "en": "Can I help for a moment?"
+   }
+  ],
+  "q": {
+   "ask": "What is the problem with the machine?",
+   "opts": [
+    "There is no water.",
+    "It is not plugged in.",
+    "It is too old."
+   ],
+   "a": 1,
+   "why": "The intern puts der Stecker (plug) into die Steckdose (socket), and then everybody has coffee."
+  }
+ },
+ {
+  "id": "r-003",
+  "lv": "A1",
+  "title": "Nur ein Brötchen, bitte",
+  "en": "Just one roll, please",
+  "s": [
+   {
+    "de": "Tomas geht zum Bäcker.",
+    "en": "Tomas goes to the baker's."
+   },
+   {
+    "de": "„Guten Morgen, was möchten Sie?“, fragt die Verkäuferin.",
+    "en": "\"Good morning, what would you like?\" asks the shop assistant."
+   },
+   {
+    "de": "„Ich hätte gern ein Brötchen, bitte.“",
+    "en": "\"I'd like one roll, please.\""
+   },
+   {
+    "de": "„Sonst noch etwas?“",
+    "en": "\"Anything else?\""
+   },
+   {
+    "de": "Tomas sieht den Apfelkuchen.",
+    "en": "Tomas sees the apple cake."
+   },
+   {
+    "de": "„Ja, ein Stück Apfelkuchen, zwei Brezeln und einen Kaffee.“",
+    "en": "\"Yes, a piece of apple cake, two pretzels and a coffee.\""
+   },
+   {
+    "de": "„Ist das alles?“",
+    "en": "\"Is that all?\""
+   },
+   {
+    "de": "„Ja, danke, das ist alles.“",
+    "en": "\"Yes, thanks, that's all.\""
+   },
+   {
+    "de": "„Und das Brötchen?“, fragt die Frau.",
+    "en": "\"And the roll?\" asks the woman."
+   },
+   {
+    "de": "„Ach ja, das Brötchen möchte ich natürlich auch!“",
+    "en": "\"Oh yes, of course I'd like the roll too!\""
+   }
+  ],
+  "rede": [
+   {
+    "de": "Ich hätte gern ein Brötchen, bitte.",
+    "en": "I'd like one roll, please."
+   },
+   {
+    "de": "Sonst noch etwas?",
+    "en": "Anything else?"
+   },
+   {
+    "de": "das ist alles",
+    "en": "that's all"
+   }
+  ],
+  "q": {
+   "ask": "What does Tomas buy in the end?",
+   "opts": [
+    "A roll and several other things",
+    "Only one roll",
+    "Only cake and coffee"
+   ],
+   "a": 0,
+   "why": "He sees the cake and orders more and more, and he still wants the roll."
+  }
+ },
+ {
+  "id": "r-004",
+  "lv": "A1",
+  "title": "Ein Paket für Frau Weber",
+  "en": "A parcel for Mrs Weber",
+  "s": [
+   {
+    "de": "Es klingelt an der Tür.",
+    "en": "The doorbell rings."
+   },
+   {
+    "de": "Ein Mann hat ein Paket für meine Nachbarin.",
+    "en": "A man has a parcel for my neighbour."
+   },
+   {
+    "de": "„Frau Weber ist nicht da, können Sie das Paket nehmen?“, fragt er.",
+    "en": "\"Mrs Weber is not in, can you take the parcel?\" he asks."
+   },
+   {
+    "de": "„Ja, kein Problem“, sage ich.",
+    "en": "\"Yes, no problem,\" I say."
+   },
+   {
+    "de": "Am Abend klingele ich bei Frau Weber.",
+    "en": "In the evening I ring Mrs Weber's doorbell."
+   },
+   {
+    "de": "„Guten Abend, ich habe ein Paket für Sie.“",
+    "en": "\"Good evening, I have a parcel for you.\""
+   },
+   {
+    "de": "Sie öffnet das Paket und lacht.",
+    "en": "She opens the parcel and laughs."
+   },
+   {
+    "de": "Es ist Schokolade, und ich bekomme die Hälfte!",
+    "en": "It is chocolate, and I get half of it!"
+   }
+  ],
+  "rede": [
+   {
+    "de": "Ja, kein Problem",
+    "en": "Yes, no problem"
+   },
+   {
+    "de": "ich habe ein Paket für Sie",
+    "en": "I have a parcel for you (polite)"
+   }
+  ],
+  "q": {
+   "ask": "Why does the narrator take the parcel?",
+   "opts": [
+    "It is the narrator's own parcel.",
+    "The narrator wants the chocolate.",
+    "The neighbour is not at home."
+   ],
+   "a": 2,
+   "why": "The man says: Frau Weber ist nicht da. The chocolate is a nice surprise later."
+  }
+ },
+ {
+  "id": "r-005",
+  "lv": "A1",
+  "title": "Nachricht: Ich bin im Zug",
+  "en": "Message: I am on the train",
+  "s": [
+   {
+    "de": "Hallo Mia, ich komme heute später.",
+    "en": "Hi Mia, I'm coming later today."
+   },
+   {
+    "de": "Der Zug steht, und ich weiß nicht, warum.",
+    "en": "The train is standing still, and I don't know why."
+   },
+   {
+    "de": "Ich bin um acht Uhr da, nicht um sieben.",
+    "en": "I'll be there at eight o'clock, not at seven."
+   },
+   {
+    "de": "Es tut mir leid!",
+    "en": "I'm sorry!"
+   },
+   {
+    "de": "Kannst du bitte schon die Pizza bestellen?",
+    "en": "Can you please go ahead and order the pizza?"
+   },
+   {
+    "de": "Ich möchte eine Pizza mit Pilzen.",
+    "en": "I'd like a pizza with mushrooms."
+   },
+   {
+    "de": "Antwort von Mia: Alles klar, kein Stress!",
+    "en": "Reply from Mia: All right, no stress!"
+   },
+   {
+    "de": "Aber ich bin auch in einem Zug, und er steht auch.",
+    "en": "But I am on a train too, and it is also standing still."
+   },
+   {
+    "de": "Vielleicht bist du in Wagen fünf?",
+    "en": "Maybe you are in carriage five?"
+   }
+  ],
+  "rede": [
+   {
+    "de": "ich komme heute später",
+    "en": "I'm coming later today"
+   },
+   {
+    "de": "Es tut mir leid!",
+    "en": "I'm sorry!"
+   },
+   {
+    "de": "Alles klar, kein Stress!",
+    "en": "All right, no stress!"
+   }
+  ],
+  "q": {
+   "ask": "Where is Mia?",
+   "opts": [
+    "At home",
+    "On a train too",
+    "In the pizzeria"
+   ],
+   "a": 1,
+   "why": "Mia writes: ich bin auch in einem Zug. Perhaps it is even the same train."
+  }
+ },
+ {
+  "id": "r-006",
+  "lv": "A1",
+  "title": "Ein Termin beim Arzt",
+  "en": "A doctor's appointment",
+  "s": [
+   {
+    "de": "„Praxis Doktor Klein, guten Tag.“",
+    "en": "\"Doctor Klein's practice, hello.\""
+   },
+   {
+    "de": "„Guten Tag, ich brauche einen Termin.“",
+    "en": "\"Hello, I need an appointment.\""
+   },
+   {
+    "de": "„Was haben Sie denn?“",
+    "en": "\"What's wrong?\""
+   },
+   {
+    "de": "„Ich habe Rückenschmerzen.“",
+    "en": "\"I have back pain.\""
+   },
+   {
+    "de": "„Können Sie morgen um neun Uhr kommen?“",
+    "en": "\"Can you come tomorrow at nine o'clock?\""
+   },
+   {
+    "de": "„Morgen um neun kann ich leider nicht.“",
+    "en": "\"Unfortunately I can't tomorrow at nine.\""
+   },
+   {
+    "de": "„Müssen Sie arbeiten?“",
+    "en": "\"Do you have to work?\""
+   },
+   {
+    "de": "„Nein, ein Freund zieht um, und ich trage seinen Kühlschrank.“",
+    "en": "\"No, a friend is moving house, and I'm carrying his fridge.\""
+   },
+   {
+    "de": "„Dann kommen Sie bitte heute, und der Kühlschrank bleibt stehen!“",
+    "en": "\"Then please come today, and the fridge stays where it is!\""
+   }
+  ],
+  "rede": [
+   {
+    "de": "ich brauche einen Termin",
+    "en": "I need an appointment"
+   },
+   {
+    "de": "Ich habe Rückenschmerzen.",
+    "en": "I have back pain."
+   },
+   {
+    "de": "kann ich leider nicht",
+    "en": "unfortunately I can't"
+   }
+  ],
+  "q": {
+   "ask": "Why can't the caller come tomorrow at nine?",
+   "opts": [
+    "He wants to help a friend.",
+    "He has to work.",
+    "He has no car."
+   ],
+   "a": 0,
+   "why": "Ein Freund zieht um means: a friend is moving to a new home. With back pain, carrying a fridge is a bad plan."
+  }
+ },
+ {
+  "id": "r-007",
+  "lv": "A1",
+  "title": "Vier Tonnen",
+  "en": "Four bins",
+  "s": [
+   {
+    "de": "Im Hof stehen vier Tonnen: blau, gelb, braun und schwarz.",
+    "en": "There are four bins in the yard: blue, yellow, brown and black."
+   },
+   {
+    "de": "Ravi hat einen Teebeutel und steht davor.",
+    "en": "Ravi has a tea bag and is standing in front of them."
+   },
+   {
+    "de": "„Entschuldigung, wohin kommt das?“, fragt er.",
+    "en": "\"Excuse me, where does this go?\" he asks."
+   },
+   {
+    "de": "„Der Tee ist Biomüll, das kommt in die braune Tonne“, sagt Herr Vogel.",
+    "en": "\"The tea is organic waste, that goes in the brown bin,\" says Mr Vogel."
+   },
+   {
+    "de": "„Und das Papier?“",
+    "en": "\"And the paper?\""
+   },
+   {
+    "de": "„In die blaue.“",
+    "en": "\"In the blue one.\""
+   },
+   {
+    "de": "„Und die Plastiktüte?“",
+    "en": "\"And the plastic bag?\""
+   },
+   {
+    "de": "„In die gelbe.“",
+    "en": "\"In the yellow one.\""
+   },
+   {
+    "de": "Ravi denkt: Morgen trinke ich Wasser.",
+    "en": "Ravi thinks: Tomorrow I'll drink water."
+   }
+  ],
+  "rede": [
+   {
+    "de": "wohin kommt das?",
+    "en": "where does this go?"
+   },
+   {
+    "de": "das kommt in die braune Tonne",
+    "en": "that goes in the brown bin"
+   }
+  ],
+  "q": {
+   "ask": "Which bin is for the paper?",
+   "opts": [
+    "The brown bin",
+    "The yellow bin",
+    "The blue bin"
+   ],
+   "a": 2,
+   "why": "Herr Vogel says: in die blaue. In most German towns, paper goes in the blue bin."
+  }
+ },
+ {
+  "id": "r-008",
+  "lv": "A1",
+  "title": "Die Flaschen",
+  "en": "The bottles",
+  "s": [
+   {
+    "de": "Im Supermarkt steht ein Automat für Flaschen.",
+    "en": "There is a machine for bottles in the supermarket."
+   },
+   {
+    "de": "Sofia hat zwanzig Flaschen und bekommt fünf Euro Pfand.",
+    "en": "Sofia has twenty bottles and gets a deposit of five euros."
+   },
+   {
+    "de": "Sie ist froh und kauft Käse, Tomaten und Wein.",
+    "en": "She is happy and buys cheese, tomatoes and wine."
+   },
+   {
+    "de": "An der Kasse sagt der Mann: „Das macht zwölf Euro.“",
+    "en": "At the checkout the man says: \"That's twelve euros.\""
+   },
+   {
+    "de": "„Minus fünf Euro Pfand“, sagt Sofia.",
+    "en": "\"Minus five euros deposit,\" says Sofia."
+   },
+   {
+    "de": "„Haben Sie den Bon?“",
+    "en": "\"Do you have the receipt?\""
+   },
+   {
+    "de": "Sofia sucht und sucht.",
+    "en": "Sofia searches and searches."
+   },
+   {
+    "de": "Der Bon ist noch im Automaten!",
+    "en": "The receipt is still in the machine!"
+   }
+  ],
+  "rede": [
+   {
+    "de": "Das macht zwölf Euro.",
+    "en": "That's twelve euros. (price at the checkout)"
+   },
+   {
+    "de": "Haben Sie den Bon?",
+    "en": "Do you have the receipt?"
+   }
+  ],
+  "q": {
+   "ask": "Where is the receipt?",
+   "opts": [
+    "In Sofia's bag",
+    "In the bottle machine",
+    "At the checkout"
+   ],
+   "a": 1,
+   "why": "The last sentence says it: noch im Automaten, still in the machine."
+  }
+ },
+ {
+  "id": "r-009",
+  "lv": "A1",
+  "title": "Das Fahrrad ist kaputt",
+  "en": "The bike is broken",
+  "s": [
+   {
+    "de": "Pawel fährt jeden Tag mit dem Fahrrad zur Arbeit.",
+    "en": "Pawel rides his bike to work every day."
+   },
+   {
+    "de": "Heute ist der Reifen platt.",
+    "en": "Today the tyre is flat."
+   },
+   {
+    "de": "Er geht zu Frau Yilmaz in die Werkstatt.",
+    "en": "He goes to Mrs Yilmaz at the repair shop."
+   },
+   {
+    "de": "„Mein Fahrrad ist kaputt, können Sie das reparieren?“",
+    "en": "\"My bike is broken, can you repair it?\""
+   },
+   {
+    "de": "„Ja, das dauert nur zehn Minuten.“",
+    "en": "\"Yes, it only takes ten minutes.\""
+   },
+   {
+    "de": "„Super, was kostet das?“",
+    "en": "\"Great, what does it cost?\""
+   },
+   {
+    "de": "„Nichts, aber ich habe eine Frage.“",
+    "en": "\"Nothing, but I have a question.\""
+   },
+   {
+    "de": "„Sie sind Ingenieur, richtig?“",
+    "en": "\"You are an engineer, right?\""
+   },
+   {
+    "de": "„Mein Drucker ist auch kaputt.“",
+    "en": "\"My printer is broken too.\""
+   }
+  ],
+  "rede": [
+   {
+    "de": "können Sie das reparieren?",
+    "en": "can you repair it?"
+   },
+   {
+    "de": "was kostet das?",
+    "en": "what does it cost?"
+   },
+   {
+    "de": "ich habe eine Frage",
+    "en": "I have a question"
+   }
+  ],
+  "q": {
+   "ask": "What does Mrs Yilmaz want from Pawel?",
+   "opts": [
+    "Ten euros",
+    "A new tyre",
+    "Help with her printer"
+   ],
+   "a": 2,
+   "why": "The repair costs nothing, but her printer is broken too."
+  }
+ },
+ {
+  "id": "r-010",
+  "lv": "A1",
+  "title": "Der falsche Raum",
+  "en": "The wrong room",
+  "s": [
+   {
+    "de": "Kim hat um zehn Uhr eine Besprechung.",
+    "en": "Kim has a meeting at ten o'clock."
+   },
+   {
+    "de": "Sie öffnet die Tür von Raum drei und setzt sich.",
+    "en": "She opens the door of room three and sits down."
+   },
+   {
+    "de": "Alle sprechen sehr schnell.",
+    "en": "Everybody is speaking very fast."
+   },
+   {
+    "de": "„Können Sie bitte langsamer sprechen?“, fragt Kim.",
+    "en": "\"Can you please speak more slowly?\" asks Kim."
+   },
+   {
+    "de": "Ein Mann antwortet, aber sie versteht kein Wort.",
+    "en": "A man answers, but she doesn't understand a word."
+   },
+   {
+    "de": "„Ist mein Deutsch so schlecht?“, denkt sie.",
+    "en": "\"Is my German so bad?\" she thinks."
+   },
+   {
+    "de": "Dann liest sie das Schild: „Raum drei, Spanischkurs“.",
+    "en": "Then she reads the sign: \"Room three, Spanish course\"."
+   },
+   {
+    "de": "Ihre Besprechung ist in Raum zwei.",
+    "en": "Her meeting is in room two."
+   }
+  ],
+  "rede": [
+   {
+    "de": "Können Sie bitte langsamer sprechen?",
+    "en": "Can you please speak more slowly?"
+   },
+   {
+    "de": "sie versteht kein Wort",
+    "en": "she doesn't understand a word"
+   }
+  ],
+  "q": {
+   "ask": "Why does Kim not understand anything?",
+   "opts": [
+    "The people are speaking Spanish.",
+    "Her German is very bad.",
+    "The room is too loud."
+   ],
+   "a": 0,
+   "why": "The sign says Spanischkurs. Her German is fine, she is just in the wrong room."
+  }
+ },
+ {
+  "id": "r-011",
+  "lv": "A1",
+  "title": "Dreizehn oder dreißig?",
+  "en": "Thirteen or thirty?",
+  "s": [
+   {
+    "de": "Nadia ruft beim Bäcker an.",
+    "en": "Nadia phones the baker's."
+   },
+   {
+    "de": "Sie braucht Brezeln für das Team.",
+    "en": "She needs pretzels for the team."
+   },
+   {
+    "de": "„Ich möchte bitte dreizehn Brezeln bestellen.“",
+    "en": "\"I'd like to order thirteen pretzels, please.\""
+   },
+   {
+    "de": "„Dreißig Brezeln, sehr gern“, sagt der Bäcker.",
+    "en": "\"Thirty pretzels, with pleasure,\" says the baker."
+   },
+   {
+    "de": "Die Verbindung ist schlecht, und Nadia sagt nur: „Ja, genau.“",
+    "en": "The connection is bad, and Nadia just says: \"Yes, exactly.\""
+   },
+   {
+    "de": "Am Morgen steht sie vor dreißig Brezeln.",
+    "en": "In the morning she is standing in front of thirty pretzels."
+   },
+   {
+    "de": "Das ganze Büro ist glücklich.",
+    "en": "The whole office is happy."
+   },
+   {
+    "de": "Ab heute sagt Nadia immer: „Noch einmal, bitte!“",
+    "en": "From today on Nadia always says: \"Once more, please!\""
+   }
+  ],
+  "rede": [
+   {
+    "de": "Ich möchte bitte dreizehn Brezeln bestellen.",
+    "en": "I'd like to order thirteen pretzels, please."
+   },
+   {
+    "de": "Ja, genau.",
+    "en": "Yes, exactly."
+   },
+   {
+    "de": "Noch einmal, bitte!",
+    "en": "Once more, please!"
+   }
+  ],
+  "q": {
+   "ask": "How many pretzels does Nadia really want?",
+   "opts": [
+    "Thirty",
+    "Thirteen",
+    "Three"
+   ],
+   "a": 1,
+   "why": "She says dreizehn (13), the baker hears dreißig (30). The two numbers sound alike."
+  }
+ },
+ {
+  "id": "r-012",
+  "lv": "A1",
+  "title": "Einladung zum Essen",
+  "en": "An invitation to dinner",
+  "s": [
+   {
+    "de": "Hallo zusammen, am Samstag habe ich Geburtstag.",
+    "en": "Hi everyone, it's my birthday on Saturday."
+   },
+   {
+    "de": "Ich möchte euch gern einladen.",
+    "en": "I'd like to invite you."
+   },
+   {
+    "de": "Wir essen um sieben Uhr bei mir.",
+    "en": "We're eating at seven o'clock at my place."
+   },
+   {
+    "de": "Ich koche ein Curry, aber nicht zu scharf!",
+    "en": "I'm cooking a curry, but not too hot!"
+   },
+   {
+    "de": "Könnt ihr bitte Getränke mitbringen?",
+    "en": "Can you please bring drinks?"
+   },
+   {
+    "de": "Ihr braucht kein Geschenk, aber ich habe nur zwei Stühle.",
+    "en": "You don't need a present, but I only have two chairs."
+   },
+   {
+    "de": "Bitte bringt auch einen Stuhl mit!",
+    "en": "Please bring a chair too!"
+   },
+   {
+    "de": "Wer kommt?",
+    "en": "Who is coming?"
+   },
+   {
+    "de": "Viele Grüße, Deepak",
+    "en": "Best wishes, Deepak"
+   }
+  ],
+  "rede": [
+   {
+    "de": "Ich möchte euch gern einladen.",
+    "en": "I'd like to invite you."
+   },
+   {
+    "de": "Könnt ihr bitte Getränke mitbringen?",
+    "en": "Can you please bring drinks?"
+   },
+   {
+    "de": "Viele Grüße",
+    "en": "Best wishes"
+   }
+  ],
+  "q": {
+   "ask": "What should the guests bring?",
+   "opts": [
+    "A present and curry",
+    "Only a present",
+    "Drinks and a chair"
+   ],
+   "a": 2,
+   "why": "Deepak asks for Getränke and einen Stuhl. He says: ihr braucht kein Geschenk."
+  }
+ },
+ {
+  "id": "r-013",
+  "lv": "A2",
+  "title": "Die falsche Schraube",
+  "en": "The wrong screw",
+  "s": [
+   {
+    "de": "Am Montag hat Samir eine Zeichnung an die Werkstatt geschickt.",
+    "en": "On Monday Samir sent a drawing to the workshop."
+   },
+   {
+    "de": "Eine Stunde später hat Herr Brandt angerufen.",
+    "en": "An hour later Mr Brandt called."
+   },
+   {
+    "de": "„Auf der Zeichnung stimmt etwas nicht“, hat er gesagt.",
+    "en": "\"Something is not right on the drawing,\" he said."
+   },
+   {
+    "de": "Das Loch war für eine M8-Schraube, aber in der Liste stand M6.",
+    "en": "The hole was for an M8 screw, but the list said M6."
+   },
+   {
+    "de": "„Sie haben recht, das ist mein Fehler“, hat Samir geantwortet.",
+    "en": "\"You are right, that is my mistake,\" Samir answered."
+   },
+   {
+    "de": "„Ich ändere das sofort und schicke Ihnen die neue Zeichnung.“",
+    "en": "\"I'll change it right away and send you the new drawing.\""
+   },
+   {
+    "de": "Am Nachmittag ist Samir in die Werkstatt gegangen, weil er sich bedanken wollte.",
+    "en": "In the afternoon Samir went to the workshop because he wanted to say thank you."
+   },
+   {
+    "de": "Herr Brandt hat gelacht und ihm eine kleine M6-Schraube geschenkt.",
+    "en": "Mr Brandt laughed and gave him a small M6 screw as a present."
+   },
+   {
+    "de": "Sie liegt jetzt neben seinem Computer.",
+    "en": "It is now lying next to his computer."
+   }
+  ],
+  "rede": [
+   {
+    "de": "stimmt etwas nicht",
+    "en": "something is not right"
+   },
+   {
+    "de": "Sie haben recht, das ist mein Fehler",
+    "en": "You are right, that is my mistake"
+   },
+   {
+    "de": "Ich ändere das sofort",
+    "en": "I'll change it right away"
+   }
+  ],
+  "q": {
+   "ask": "What was wrong?",
+   "opts": [
+    "The workshop made the hole too big.",
+    "The drawing and the list did not match.",
+    "The drawing arrived too late."
+   ],
+   "a": 1,
+   "why": "The hole was for M8, but in der Liste stand M6. So the two did not fit together."
+  }
+ },
+ {
+  "id": "r-014",
+  "lv": "A2",
+  "title": "Dreißig Minuten später",
+  "en": "Thirty minutes later",
+  "s": [
+   {
+    "de": "Elena wollte um acht Uhr nach Stuttgart fahren.",
+    "en": "Elena wanted to go to Stuttgart at eight o'clock."
+   },
+   {
+    "de": "Auf der Anzeige stand: „Heute circa 30 Minuten später.“",
+    "en": "The display said: \"Today about 30 minutes later.\""
+   },
+   {
+    "de": "Sie hat ihre Kollegen angerufen: „Mein Zug hat Verspätung, fangt bitte ohne mich an.“",
+    "en": "She called her colleagues: \"My train is delayed, please start without me.\""
+   },
+   {
+    "de": "Dann hat sie in Ruhe einen Kaffee gekauft und mit einem alten Mann gesprochen.",
+    "en": "Then she calmly bought a coffee and talked to an old man."
+   },
+   {
+    "de": "Er hat ihr viele Geschichten über seine Arbeit bei der Bahn erzählt.",
+    "en": "He told her many stories about his work for the railway."
+   },
+   {
+    "de": "Das Gespräch war so interessant, dass sie die Durchsage nicht gehört hat.",
+    "en": "The conversation was so interesting that she didn't hear the announcement."
+   },
+   {
+    "de": "Der Zug ist schon nach zwanzig Minuten gekommen und ohne sie losgefahren.",
+    "en": "The train came after only twenty minutes and left without her."
+   },
+   {
+    "de": "Der alte Mann wollte auch mitfahren.",
+    "en": "The old man had wanted to take it too."
+   }
+  ],
+  "rede": [
+   {
+    "de": "Mein Zug hat Verspätung",
+    "en": "My train is delayed"
+   },
+   {
+    "de": "fangt bitte ohne mich an",
+    "en": "please start without me (to several people)"
+   },
+   {
+    "de": "in Ruhe",
+    "en": "calmly, without hurrying"
+   }
+  ],
+  "q": {
+   "ask": "Why did Elena miss the train?",
+   "opts": [
+    "She was talking and did not hear the announcement.",
+    "She went to the wrong platform.",
+    "The train never came."
+   ],
+   "a": 0,
+   "why": "The talk was so interesting that she did not hear die Durchsage (the announcement)."
+  }
+ },
+ {
+  "id": "r-015",
+  "lv": "A2",
+  "title": "Die Wohnungsbesichtigung",
+  "en": "The flat viewing",
+  "s": [
+   {
+    "de": "Am Freitag habe ich eine Wohnung besichtigt.",
+    "en": "On Friday I viewed a flat."
+   },
+   {
+    "de": "Vor dem Haus haben schon dreißig Leute gewartet.",
+    "en": "Thirty people were already waiting in front of the building."
+   },
+   {
+    "de": "Die Küche war klein, aber der Balkon hat mir sehr gut gefallen.",
+    "en": "The kitchen was small, but I liked the balcony very much."
+   },
+   {
+    "de": "„Wie hoch sind die Nebenkosten?“, habe ich die Vermieterin gefragt.",
+    "en": "\"How high are the additional costs?\" I asked the landlady."
+   },
+   {
+    "de": "Alle anderen haben von ihrem Beruf und ihrem Gehalt erzählt.",
+    "en": "All the others talked about their job and their salary."
+   },
+   {
+    "de": "Ich habe gesehen, dass der Wasserhahn tropft.",
+    "en": "I saw that the tap was dripping."
+   },
+   {
+    "de": "„Soll ich mir das mal ansehen?“, habe ich gefragt.",
+    "en": "\"Shall I have a look at that?\" I asked."
+   },
+   {
+    "de": "Nach fünf Minuten hat nichts mehr getropft.",
+    "en": "After five minutes nothing was dripping any more."
+   },
+   {
+    "de": "Am Abend hat die Vermieterin angerufen: „Wann möchten Sie einziehen?“",
+    "en": "In the evening the landlady called: \"When would you like to move in?\""
+   }
+  ],
+  "rede": [
+   {
+    "de": "Wie hoch sind die Nebenkosten?",
+    "en": "How high are the additional costs?"
+   },
+   {
+    "de": "Soll ich mir das mal ansehen?",
+    "en": "Shall I have a look at that?"
+   },
+   {
+    "de": "Wann möchten Sie einziehen?",
+    "en": "When would you like to move in?"
+   }
+  ],
+  "q": {
+   "ask": "Why did the landlady probably choose the narrator?",
+   "opts": [
+    "The narrator has the highest salary.",
+    "The narrator was there first.",
+    "The narrator repaired the tap."
+   ],
+   "a": 2,
+   "why": "The others talked about money. The narrator helped, and der Wasserhahn (the tap) stopped dripping."
+  }
+ },
+ {
+  "id": "r-016",
+  "lv": "A2",
+  "title": "E-Mail: Ich bin krank",
+  "en": "Email: I am ill",
+  "s": [
+   {
+    "de": "Guten Morgen Frau Seidel,",
+    "en": "Good morning Mrs Seidel,"
+   },
+   {
+    "de": "leider kann ich heute nicht zur Arbeit kommen, weil ich Fieber habe.",
+    "en": "unfortunately I can't come to work today because I have a fever."
+   },
+   {
+    "de": "Ich gehe heute Vormittag zum Arzt und melde mich danach bei Ihnen.",
+    "en": "I'm going to the doctor this morning and will get in touch with you afterwards."
+   },
+   {
+    "de": "Die Besprechung mit dem Kunden ist um elf Uhr.",
+    "en": "The meeting with the customer is at eleven o'clock."
+   },
+   {
+    "de": "Herr Costa hat alle Unterlagen und kann mich vertreten.",
+    "en": "Mr Costa has all the documents and can stand in for me."
+   },
+   {
+    "de": "In meiner Schublade liegt Schokolade für die Gäste.",
+    "en": "There is chocolate for the guests in my drawer."
+   },
+   {
+    "de": "Wenn die Schublade schon leer ist, fragen Sie bitte auch Herrn Costa.",
+    "en": "If the drawer is already empty, please ask Mr Costa about that too."
+   },
+   {
+    "de": "Er weiß dann sicher, warum.",
+    "en": "I'm sure he will know why."
+   },
+   {
+    "de": "Mit freundlichen Grüßen",
+    "en": "Kind regards"
+   },
+   {
+    "de": "Daniel Okafor",
+    "en": "Daniel Okafor"
+   }
+  ],
+  "rede": [
+   {
+    "de": "leider kann ich heute nicht zur Arbeit kommen",
+    "en": "unfortunately I can't come to work today"
+   },
+   {
+    "de": "melde mich danach bei Ihnen",
+    "en": "will get in touch with you afterwards"
+   },
+   {
+    "de": "kann mich vertreten",
+    "en": "can stand in for me"
+   }
+  ],
+  "q": {
+   "ask": "What does Daniel suspect?",
+   "opts": [
+    "Mr Costa is ill too.",
+    "Mr Costa eats the chocolate.",
+    "Mr Costa forgot the meeting."
+   ],
+   "a": 1,
+   "why": "He says: if the drawer is empty, ask Herrn Costa, he will know why."
+  }
+ },
+ {
+  "id": "r-017",
+  "lv": "A2",
+  "title": "Kuchen zum Geburtstag",
+  "en": "Birthday cake",
+  "s": [
+   {
+    "de": "Letzte Woche hatte Yuki Geburtstag.",
+    "en": "Last week it was Yuki's birthday."
+   },
+   {
+    "de": "Sie hat gedacht, dass die Kollegen einen Kuchen mitbringen.",
+    "en": "She thought that her colleagues would bring a cake."
+   },
+   {
+    "de": "Um zehn Uhr haben alle „Alles Gute zum Geburtstag!“ gerufen.",
+    "en": "At ten o'clock everybody called out: \"Happy birthday!\""
+   },
+   {
+    "de": "Dann haben sie Yuki freundlich angesehen und gewartet.",
+    "en": "Then they gave Yuki a friendly look and waited."
+   },
+   {
+    "de": "„Und, wo ist der Kuchen?“, hat Martin gefragt.",
+    "en": "\"So, where is the cake?\" asked Martin."
+   },
+   {
+    "de": "Yuki hat nicht gewusst, dass man in Deutschland den Kuchen oft selbst mitbringt.",
+    "en": "Yuki didn't know that in Germany you often bring the cake yourself."
+   },
+   {
+    "de": "„Das habe ich nicht gewusst, aber ich habe eine Idee“, hat sie gesagt.",
+    "en": "\"I didn't know that, but I have an idea,\" she said."
+   },
+   {
+    "de": "Am nächsten Tag hat sie Sushi für alle mitgebracht.",
+    "en": "The next day she brought sushi for everyone."
+   },
+   {
+    "de": "Jetzt fragen die Kollegen jeden Monat, wann sie wieder Geburtstag hat.",
+    "en": "Now her colleagues ask every month when it is her birthday again."
+   }
+  ],
+  "rede": [
+   {
+    "de": "Alles Gute zum Geburtstag!",
+    "en": "Happy birthday!"
+   },
+   {
+    "de": "Das habe ich nicht gewusst",
+    "en": "I didn't know that"
+   },
+   {
+    "de": "ich habe eine Idee",
+    "en": "I have an idea"
+   }
+  ],
+  "q": {
+   "ask": "What did Yuki not know?",
+   "opts": [
+    "The birthday person often brings the cake.",
+    "Martin does not like cake.",
+    "Her colleagues knew about her birthday."
+   ],
+   "a": 0,
+   "why": "In many German offices you bring the cake selbst (yourself) on your birthday."
+  }
+ },
+ {
+  "id": "r-018",
+  "lv": "A2",
+  "title": "Ein Wochenende in den Bergen",
+  "en": "A weekend in the mountains",
+  "s": [
+   {
+    "de": "Am Wochenende sind Ivan und Clara in die Alpen gefahren.",
+    "en": "At the weekend Ivan and Clara went to the Alps."
+   },
+   {
+    "de": "Ivan hat alles genau geplant, weil er gern Listen schreibt.",
+    "en": "Ivan planned everything in detail because he likes writing lists."
+   },
+   {
+    "de": "Er hat eine Karte, drei Jacken, eine Lampe und fünf Liter Wasser eingepackt.",
+    "en": "He packed a map, three jackets, a lamp and five litres of water."
+   },
+   {
+    "de": "Nach einer Stunde hat er gefragt: „Können wir eine Pause machen?“",
+    "en": "After an hour he asked: \"Can we take a break?\""
+   },
+   {
+    "de": "Clara hatte nur eine kleine Tasche und war gar nicht müde.",
+    "en": "Clara had only a small bag and wasn't tired at all."
+   },
+   {
+    "de": "Oben haben sie eine Hütte gefunden.",
+    "en": "At the top they found a mountain hut."
+   },
+   {
+    "de": "Dort gab es warme Suppe, kaltes Wasser und sogar eine Karte.",
+    "en": "There was hot soup, cold water and even a map there."
+   },
+   {
+    "de": "„Es hat sich gelohnt“, hat Clara gesagt.",
+    "en": "\"It was worth it,\" said Clara."
+   },
+   {
+    "de": "Ivan hat seine Liste genommen und fast alles durchgestrichen.",
+    "en": "Ivan took his list and crossed out almost everything."
+   }
+  ],
+  "rede": [
+   {
+    "de": "Können wir eine Pause machen?",
+    "en": "Can we take a break?"
+   },
+   {
+    "de": "Es hat sich gelohnt",
+    "en": "It was worth it"
+   }
+  ],
+  "q": {
+   "ask": "What did Ivan learn?",
+   "opts": [
+    "He needs a better map.",
+    "Clara cannot walk fast.",
+    "He packed far too much."
+   ],
+   "a": 2,
+   "why": "The hut had almost everything, so he crossed out fast alles on his list."
+  }
+ },
+ {
+  "id": "r-019",
+  "lv": "A2",
+  "title": "Zettel im Treppenhaus",
+  "en": "A note in the stairwell",
+  "s": [
+   {
+    "de": "Liebe Nachbarinnen und Nachbarn,",
+    "en": "Dear neighbours,"
+   },
+   {
+    "de": "am Samstag feiern wir unseren Einzug, deshalb kann es etwas lauter werden.",
+    "en": "on Saturday we are celebrating moving in, so it may get a bit louder."
+   },
+   {
+    "de": "Um zehn Uhr machen wir die Musik leiser, versprochen!",
+    "en": "At ten o'clock we'll turn the music down, promise!"
+   },
+   {
+    "de": "Wenn es Sie stört, klingeln Sie bitte einfach bei uns.",
+    "en": "If it bothers you, please just ring our doorbell."
+   },
+   {
+    "de": "Noch besser: Kommen Sie doch vorbei und essen Sie mit uns!",
+    "en": "Even better: do come over and eat with us!"
+   },
+   {
+    "de": "Viele Grüße, Familie Haddad, dritter Stock",
+    "en": "Best wishes, the Haddad family, third floor"
+   },
+   {
+    "de": "Am Sonntag hat jemand etwas unter den Text geschrieben.",
+    "en": "On Sunday somebody wrote something under the text."
+   },
+   {
+    "de": "„Die Musik war sehr laut, aber das Essen war noch besser.“",
+    "en": "\"The music was very loud, but the food was even better.\""
+   },
+   {
+    "de": "„Wann ist die nächste Party, und darf ich meine Schwester mitbringen?“",
+    "en": "\"When is the next party, and may I bring my sister?\""
+   },
+   {
+    "de": "„Herr Lang, erster Stock“",
+    "en": "\"Mr Lang, first floor\""
+   }
+  ],
+  "rede": [
+   {
+    "de": "kann es etwas lauter werden",
+    "en": "it may get a bit louder"
+   },
+   {
+    "de": "klingeln Sie bitte einfach bei uns",
+    "en": "please just ring our doorbell"
+   },
+   {
+    "de": "Kommen Sie doch vorbei",
+    "en": "Do come over"
+   }
+  ],
+  "q": {
+   "ask": "What did Mr Lang think of the party?",
+   "opts": [
+    "He was angry and did not go.",
+    "He liked it, above all the food.",
+    "He did not hear it."
+   ],
+   "a": 1,
+   "why": "He writes: das Essen war noch besser, and he already asks about the next party."
+  }
+ },
+ {
+  "id": "r-020",
+  "lv": "A2",
+  "title": "Halb acht",
+  "en": "Half past seven",
+  "s": [
+   {
+    "de": "Marta und ihr Kollege Felix wollten zusammen ins Kino gehen.",
+    "en": "Marta and her colleague Felix wanted to go to the cinema together."
+   },
+   {
+    "de": "Felix hat geschrieben: „Treffen wir uns um halb acht vor dem Kino?“",
+    "en": "Felix wrote: \"Shall we meet at half past seven in front of the cinema?\""
+   },
+   {
+    "de": "„Ja, das passt mir gut“, hat Marta geantwortet.",
+    "en": "\"Yes, that suits me well,\" Marta answered."
+   },
+   {
+    "de": "Sie hat aber gedacht, dass halb acht 8:30 Uhr ist.",
+    "en": "But she thought that \"halb acht\" was 8:30."
+   },
+   {
+    "de": "Felix hat eine Stunde im Regen gewartet.",
+    "en": "Felix waited in the rain for an hour."
+   },
+   {
+    "de": "Dann ist Marta fröhlich um die Ecke gekommen.",
+    "en": "Then Marta came happily around the corner."
+   },
+   {
+    "de": "„Es tut mir leid, ich habe dich falsch verstanden“, hat sie gesagt.",
+    "en": "\"I'm sorry, I misunderstood you,\" she said."
+   },
+   {
+    "de": "Der Film war schon halb vorbei, deshalb haben sie Pizza gegessen.",
+    "en": "The film was already half over, so they ate pizza."
+   },
+   {
+    "de": "Heute sind sie verheiratet, und Marta schreibt immer „19:30 Uhr“.",
+    "en": "Today they are married, and Marta always writes \"19:30\"."
+   }
+  ],
+  "rede": [
+   {
+    "de": "Ja, das passt mir gut",
+    "en": "Yes, that suits me well"
+   },
+   {
+    "de": "ich habe dich falsch verstanden",
+    "en": "I misunderstood you"
+   },
+   {
+    "de": "Treffen wir uns um halb acht",
+    "en": "Shall we meet at half past seven"
+   }
+  ],
+  "q": {
+   "ask": "What time is \"halb acht\"?",
+   "opts": [
+    "8:30",
+    "8:00",
+    "7:30"
+   ],
+   "a": 2,
+   "why": "Halb acht means halfway to eight: 7:30. Marta came one hour too late."
+  }
+ },
+ {
+  "id": "r-021",
+  "lv": "A2",
+  "title": "Beim Friseur",
+  "en": "At the hairdresser's",
+  "s": [
+   {
+    "de": "Omar war zum ersten Mal in Deutschland beim Friseur.",
+    "en": "Omar was at a hairdresser's in Germany for the first time."
+   },
+   {
+    "de": "„Wie möchten Sie die Haare haben?“, hat die Friseurin gefragt.",
+    "en": "\"How would you like your hair?\" asked the hairdresser."
+   },
+   {
+    "de": "„An den Seiten kurz, oben nur ein bisschen kürzer, bitte.“",
+    "en": "\"Short at the sides, just a little shorter on top, please.\""
+   },
+   {
+    "de": "Dann hat sie viel erzählt, und Omar hat immer „Ja“ gesagt, weil er nicht alles verstanden hat.",
+    "en": "Then she talked a lot, and Omar always said \"yes\" because he didn't understand everything."
+   },
+   {
+    "de": "„Auch ein bisschen Farbe?“, hat sie gefragt.",
+    "en": "\"A bit of colour as well?\" she asked."
+   },
+   {
+    "de": "„Ja“, hat Omar gesagt.",
+    "en": "\"Yes,\" said Omar."
+   },
+   {
+    "de": "Nach einer Stunde hat er in den Spiegel geschaut: Er war blond!",
+    "en": "After an hour he looked in the mirror: he was blond!"
+   },
+   {
+    "de": "Seine Freunde haben gesagt, dass es ihm super steht.",
+    "en": "His friends said that it looked great on him."
+   },
+   {
+    "de": "Trotzdem sagt er jetzt öfter: „Das habe ich nicht ganz verstanden.“",
+    "en": "Even so, he now says more often: \"I didn't quite understand that.\""
+   }
+  ],
+  "rede": [
+   {
+    "de": "oben nur ein bisschen kürzer, bitte",
+    "en": "just a little shorter on top, please"
+   },
+   {
+    "de": "Das habe ich nicht ganz verstanden.",
+    "en": "I didn't quite understand that."
+   }
+  ],
+  "q": {
+   "ask": "Why is Omar blond now?",
+   "opts": [
+    "He said yes to a question he did not understand.",
+    "He always wanted blond hair.",
+    "His friends chose the colour."
+   ],
+   "a": 0,
+   "why": "She asked about Farbe (colour), and he just said ja again."
+  }
+ },
+ {
+  "id": "r-022",
+  "lv": "A2",
+  "title": "Die Tür ist zu",
+  "en": "The door is shut",
+  "s": [
+   {
+    "de": "Gestern Abend wollte ich nur schnell den Müll rausbringen.",
+    "en": "Yesterday evening I just wanted to take the rubbish out quickly."
+   },
+   {
+    "de": "Da ist hinter mir die Tür zugefallen.",
+    "en": "Then the door fell shut behind me."
+   },
+   {
+    "de": "Der Schlüssel war in der Wohnung, und ich hatte nur Socken an.",
+    "en": "The key was in the flat, and I only had socks on my feet."
+   },
+   {
+    "de": "Ich habe bei meinem Nachbarn geklingelt und gesagt: „Ich habe mich ausgesperrt.“",
+    "en": "I rang my neighbour's bell and said: \"I've locked myself out.\""
+   },
+   {
+    "de": "„Darf ich bitte kurz telefonieren?“",
+    "en": "\"May I make a quick phone call, please?\""
+   },
+   {
+    "de": "Ein Schlüsseldienst kostet am Abend viel Geld.",
+    "en": "A locksmith costs a lot of money in the evening."
+   },
+   {
+    "de": "Aber mein Nachbar hat mich angesehen und gelacht.",
+    "en": "But my neighbour looked at me and laughed."
+   },
+   {
+    "de": "„Du hast mir doch im Sommer einen Schlüssel gegeben!“",
+    "en": "\"But you gave me a key in the summer!\""
+   },
+   {
+    "de": "Zum Glück hat er ein besseres Gedächtnis als ich.",
+    "en": "Luckily he has a better memory than I do."
+   }
+  ],
+  "rede": [
+   {
+    "de": "Ich habe mich ausgesperrt.",
+    "en": "I've locked myself out."
+   },
+   {
+    "de": "Darf ich bitte kurz telefonieren?",
+    "en": "May I make a quick phone call, please?"
+   },
+   {
+    "de": "Zum Glück",
+    "en": "Luckily"
+   }
+  ],
+  "q": {
+   "ask": "How does the narrator get back in?",
+   "opts": [
+    "With the help of a locksmith",
+    "The neighbour already has a key.",
+    "Through the window"
+   ],
+   "a": 1,
+   "why": "The neighbour remembers: du hast mir einen Schlüssel gegeben."
+  }
+ },
+ {
+  "id": "r-023",
+  "lv": "A2",
+  "title": "Wir hören dich nicht",
+  "en": "We can't hear you",
+  "s": [
+   {
+    "de": "Am Dienstag hatte unser Team eine Online-Besprechung.",
+    "en": "On Tuesday our team had an online meeting."
+   },
+   {
+    "de": "Unser Chef hat zehn Minuten lang das neue Projekt erklärt.",
+    "en": "Our boss explained the new project for ten minutes."
+   },
+   {
+    "de": "Er hat Bilder gezeigt, viel geredet und manchmal gelacht.",
+    "en": "He showed pictures, talked a lot and sometimes laughed."
+   },
+   {
+    "de": "Wir haben ihm geschrieben: „Wir können dich nicht hören!“",
+    "en": "We wrote to him: \"We can't hear you!\""
+   },
+   {
+    "de": "Leider hat er den Chat nicht gelesen.",
+    "en": "Unfortunately he didn't read the chat."
+   },
+   {
+    "de": "Am Ende war sein Mikrofon endlich an.",
+    "en": "At the end his microphone was finally on."
+   },
+   {
+    "de": "„Gibt es noch Fragen?“, hat er gefragt.",
+    "en": "\"Are there any more questions?\" he asked."
+   },
+   {
+    "de": "„Ja“, hat Ines gesagt, „kannst du das bitte noch einmal erklären?“",
+    "en": "\"Yes,\" said Ines, \"can you please explain that again?\""
+   },
+   {
+    "de": "„Welchen Teil?“",
+    "en": "\"Which part?\""
+   },
+   {
+    "de": "„Alles nach ‚Guten Morgen‘.“",
+    "en": "\"Everything after 'Good morning'.\""
+   }
+  ],
+  "rede": [
+   {
+    "de": "Wir können dich nicht hören!",
+    "en": "We can't hear you!"
+   },
+   {
+    "de": "Gibt es noch Fragen?",
+    "en": "Are there any more questions?"
+   },
+   {
+    "de": "kannst du das bitte noch einmal erklären?",
+    "en": "can you please explain that again?"
+   }
+  ],
+  "q": {
+   "ask": "What was the problem?",
+   "opts": [
+    "The pictures were too small.",
+    "Nobody was in the meeting.",
+    "The boss's microphone was off."
+   ],
+   "a": 2,
+   "why": "Only at the end was the microphone an (on). Nobody had heard his talk."
+  }
+ },
+ {
+  "id": "r-024",
+  "lv": "A2",
+  "title": "Drei Schrauben zu viel",
+  "en": "Three screws too many",
+  "s": [
+   {
+    "de": "Letzten Samstag habe ich ein Regal gekauft.",
+    "en": "Last Saturday I bought a shelf."
+   },
+   {
+    "de": "Ich bin Ingenieurin, deshalb habe ich die Anleitung nicht gelesen.",
+    "en": "I'm an engineer, so I didn't read the instructions."
+   },
+   {
+    "de": "Mein Freund hat gefragt: „Brauchst du Hilfe?“",
+    "en": "My boyfriend asked: \"Do you need help?\""
+   },
+   {
+    "de": "„Nein danke, ich schaffe das allein“, habe ich geantwortet.",
+    "en": "\"No thanks, I can manage on my own,\" I answered."
+   },
+   {
+    "de": "Nach zwei Stunden war das Regal fertig, aber drei Schrauben lagen noch auf dem Boden.",
+    "en": "After two hours the shelf was finished, but three screws were still lying on the floor."
+   },
+   {
+    "de": "„Das sind sicher Ersatzteile“, habe ich gesagt.",
+    "en": "\"Those are surely spare parts,\" I said."
+   },
+   {
+    "de": "Mein Freund hat ein Buch ins Regal gestellt.",
+    "en": "My boyfriend put a book on the shelf."
+   },
+   {
+    "de": "Es hat laut gekracht, und dann lag alles auf dem Boden.",
+    "en": "There was a loud crash, and then everything was lying on the floor."
+   },
+   {
+    "de": "Der Titel von dem Buch war: „Einfach selbst bauen“.",
+    "en": "The title of the book was: \"Simply build it yourself\"."
+   }
+  ],
+  "rede": [
+   {
+    "de": "Brauchst du Hilfe?",
+    "en": "Do you need help?"
+   },
+   {
+    "de": "ich schaffe das allein",
+    "en": "I can manage on my own"
+   }
+  ],
+  "q": {
+   "ask": "Why did the shelf break?",
+   "opts": [
+    "She had left out three screws.",
+    "The book was too old.",
+    "Her boyfriend built it badly."
+   ],
+   "a": 0,
+   "why": "The three screws were not Ersatzteile (spare parts). The shelf really needed them."
+  }
+ },
+ {
+  "id": "r-025",
+  "lv": "A2",
+  "title": "Sonntag ist Ruhetag",
+  "en": "Sunday is a day of rest",
+  "s": [
+   {
+    "de": "Am Sonntag wollte Carlos ein Bild aufhängen.",
+    "en": "On Sunday Carlos wanted to hang up a picture."
+   },
+   {
+    "de": "Er hat seine Bohrmaschine geholt und ein Loch in die Wand gebohrt.",
+    "en": "He got his drill and drilled a hole in the wall."
+   },
+   {
+    "de": "Nach einer Minute hat es geklingelt.",
+    "en": "After a minute the doorbell rang."
+   },
+   {
+    "de": "Vor der Tür stand seine Nachbarin, Frau Neumann.",
+    "en": "His neighbour, Mrs Neumann, was standing at the door."
+   },
+   {
+    "de": "„Wissen Sie, dass man am Sonntag nicht bohren darf?“, hat sie gefragt.",
+    "en": "\"Do you know that you are not allowed to drill on Sundays?\" she asked."
+   },
+   {
+    "de": "„Oh, das tut mir leid, ich mache morgen weiter“, hat Carlos gesagt.",
+    "en": "\"Oh, I'm sorry, I'll carry on tomorrow,\" said Carlos."
+   },
+   {
+    "de": "Frau Neumann hat kurz gewartet und dann leise gefragt:",
+    "en": "Mrs Neumann waited for a moment and then asked quietly:"
+   },
+   {
+    "de": "„Wenn Sie morgen bohren, können Sie dann auch zu mir kommen?“",
+    "en": "\"When you drill tomorrow, can you come to my place too?\""
+   },
+   {
+    "de": "„Ich habe nämlich drei Bilder.“",
+    "en": "\"You see, I have three pictures.\""
+   }
+  ],
+  "rede": [
+   {
+    "de": "das tut mir leid",
+    "en": "I'm sorry"
+   },
+   {
+    "de": "ich mache morgen weiter",
+    "en": "I'll carry on tomorrow"
+   },
+   {
+    "de": "können Sie dann auch zu mir kommen?",
+    "en": "can you come to my place too?"
+   }
+  ],
+  "q": {
+   "ask": "What does Mrs Neumann want in the end?",
+   "opts": [
+    "Money for the noise",
+    "Help with her own pictures",
+    "A quiet Monday"
+   ],
+   "a": 1,
+   "why": "She has drei Bilder, and Carlos has a drill. On Monday it is allowed."
+  }
+ },
+ {
+  "id": "r-026",
+  "lv": "A2",
+  "title": "Die Fahrkarte, bitte",
+  "en": "Your ticket, please",
+  "s": [
+   {
+    "de": "Anh ist neu in Köln und fährt mit der Straßenbahn.",
+    "en": "Anh is new in Cologne and is taking the tram."
+   },
+   {
+    "de": "Sie hat eine Fahrkarte gekauft, aber nicht gestempelt.",
+    "en": "She bought a ticket, but she didn't stamp it."
+   },
+   {
+    "de": "„Die Fahrkarten, bitte!“, hat plötzlich ein Mann gerufen.",
+    "en": "\"Tickets, please!\" a man suddenly called out."
+   },
+   {
+    "de": "Anh hat ihm ihre Karte gegeben, und er hat sie lange angesehen.",
+    "en": "Anh gave him her ticket, and he looked at it for a long time."
+   },
+   {
+    "de": "„Ich bin neu hier und kenne die Regeln noch nicht“, hat sie erklärt.",
+    "en": "\"I'm new here and don't know the rules yet,\" she explained."
+   },
+   {
+    "de": "„Sie müssen die Karte vor der Fahrt stempeln.“",
+    "en": "\"You have to stamp the ticket before the journey.\""
+   },
+   {
+    "de": "„Muss ich jetzt eine Strafe bezahlen?“",
+    "en": "\"Do I have to pay a fine now?\""
+   },
+   {
+    "de": "Der Mann hat gelächelt: „Heute nicht, aber jetzt kennen Sie die Regeln.“",
+    "en": "The man smiled: \"Not today, but now you know the rules.\""
+   },
+   {
+    "de": "Seitdem stempelt Anh jede Karte, manchmal sogar zweimal.",
+    "en": "Since then Anh has stamped every ticket, sometimes even twice."
+   }
+  ],
+  "rede": [
+   {
+    "de": "Ich bin neu hier und kenne die Regeln noch nicht",
+    "en": "I'm new here and don't know the rules yet"
+   },
+   {
+    "de": "Muss ich jetzt eine Strafe bezahlen?",
+    "en": "Do I have to pay a fine now?"
+   }
+  ],
+  "q": {
+   "ask": "What happens to Anh?",
+   "opts": [
+    "She has to leave the tram.",
+    "She pays a fine.",
+    "She does not have to pay this time."
+   ],
+   "a": 2,
+   "why": "The man says: heute nicht. But now she knows die Regeln (the rules)."
+  }
+ },
+ {
+  "id": "r-027",
+  "lv": "B1",
+  "title": "Eine Null zu viel",
+  "en": "One zero too many",
+  "s": [
+   {
+    "de": "An einem Freitagnachmittag wollte Priya noch schnell 50 Kugellager bestellen.",
+    "en": "One Friday afternoon Priya wanted to quickly order 50 ball bearings."
+   },
+   {
+    "de": "Sie war müde, klickte auf „Senden“ und ging ins Wochenende.",
+    "en": "She was tired, clicked on \"Send\" and left for the weekend."
+   },
+   {
+    "de": "Am Mittwoch rief der Kollege an, der im Lager die Pakete annahm.",
+    "en": "On Wednesday the colleague who received the parcels in the warehouse called."
+   },
+   {
+    "de": "„Hier stehen 500 Stück, ist das wirklich richtig?“, fragte er vorsichtig.",
+    "en": "\"There are 500 pieces here, is that really right?\" he asked carefully."
+   },
+   {
+    "de": "Priya wurde rot, denn sie hatte eine Null zu viel eingegeben.",
+    "en": "Priya went red, because she had typed one zero too many."
+   },
+   {
+    "de": "Sie ging sofort zu ihrer Chefin und sagte: „Mir ist leider ein Fehler passiert.“",
+    "en": "She went straight to her boss and said: \"I'm afraid I've made a mistake.\""
+   },
+   {
+    "de": "„Ich würde vorschlagen, dass wir den Lieferanten anrufen und den Rest zurückschicken.“",
+    "en": "\"I would suggest that we call the supplier and send the rest back.\""
+   },
+   {
+    "de": "Der Lieferant war freundlich, nahm aber nur 400 Stück zurück.",
+    "en": "The supplier was friendly, but only took 400 pieces back."
+   },
+   {
+    "de": "Zwei Monate später gab es überall Lieferprobleme, und niemand konnte neue Kugellager bekommen.",
+    "en": "Two months later there were supply problems everywhere, and nobody could get new ball bearings."
+   },
+   {
+    "de": "Nur Priyas Firma hatte noch 50 Stück, die sie eigentlich nie gewollt hatte.",
+    "en": "Only Priya's company still had 50 pieces, which it had never really wanted."
+   },
+   {
+    "de": "„Das war wirklich klug geplant“, sagte der Geschäftsführer zu ihr.",
+    "en": "\"That was really cleverly planned,\" the managing director said to her."
+   }
+  ],
+  "rede": [
+   {
+    "de": "Mir ist leider ein Fehler passiert.",
+    "en": "I'm afraid I've made a mistake."
+   },
+   {
+    "de": "Ich würde vorschlagen, dass wir",
+    "en": "I would suggest that we"
+   },
+   {
+    "de": "ist das wirklich richtig?",
+    "en": "is that really right?"
+   }
+  ],
+  "q": {
+   "ask": "Warum war der Fehler am Ende ein Glück?",
+   "opts": [
+    "Der Lieferant bezahlte alles.",
+    "Die Firma hatte noch Teile, als es keine mehr gab.",
+    "Priya bekam eine neue Stelle."
+   ],
+   "a": 1,
+   "why": "Nobody could get Kugellager (ball bearings), but the company still had 50 extra ones. Das Lager alone can mean bearing or warehouse."
+  }
+ },
+ {
+  "id": "r-028",
+  "lv": "B1",
+  "title": "Die Heizung bleibt kalt",
+  "en": "The heating stays cold",
+  "s": [
+   {
+    "de": "Sehr geehrter Herr Krüger,",
+    "en": "Dear Mr Krüger,"
+   },
+   {
+    "de": "seit Montag funktioniert die Heizung in meinem Schlafzimmer nicht mehr.",
+    "en": "since Monday the heating in my bedroom has not been working."
+   },
+   {
+    "de": "Ich habe das Ventil geprüft und den Heizkörper entlüftet, aber leider hat das nichts geändert.",
+    "en": "I have checked the valve and bled the radiator, but unfortunately that did not change anything."
+   },
+   {
+    "de": "Nachts sind es nur noch vierzehn Grad, sodass ich mit Mütze schlafen muss.",
+    "en": "At night it is only fourteen degrees, so I have to sleep with a hat on."
+   },
+   {
+    "de": "Könnten Sie bitte so bald wie möglich einen Handwerker schicken?",
+    "en": "Could you please send someone to repair it as soon as possible?"
+   },
+   {
+    "de": "Ich wäre Ihnen sehr dankbar, wenn Sie mir einen Termin nennen könnten.",
+    "en": "I would be very grateful if you could give me a date and time."
+   },
+   {
+    "de": "Nach 16 Uhr bin ich immer zu Hause.",
+    "en": "I am always at home after 4 p.m."
+   },
+   {
+    "de": "Mit freundlichen Grüßen, Katarzyna Nowak",
+    "en": "Kind regards, Katarzyna Nowak"
+   },
+   {
+    "de": "Eine Stunde später kam eine Antwort, mit der sie nicht gerechnet hatte.",
+    "en": "An hour later a reply came that she had not expected."
+   },
+   {
+    "de": "„Liebe Frau Nowak, der Handwerker kommt morgen um halb fünf.“",
+    "en": "\"Dear Mrs Nowak, the repairman is coming tomorrow at half past four.\""
+   },
+   {
+    "de": "„Ich verstehe Sie gut, denn ich wohne unter Ihnen und trage gerade zwei Pullover.“",
+    "en": "\"I understand you well, because I live below you and I am wearing two jumpers right now.\""
+   }
+  ],
+  "rede": [
+   {
+    "de": "so bald wie möglich",
+    "en": "as soon as possible"
+   },
+   {
+    "de": "Ich wäre Ihnen sehr dankbar, wenn",
+    "en": "I would be very grateful if"
+   },
+   {
+    "de": "funktioniert die Heizung in meinem Schlafzimmer nicht mehr",
+    "en": "the heating in my bedroom no longer works"
+   }
+  ],
+  "q": {
+   "ask": "Warum versteht Herr Krüger das Problem so gut?",
+   "opts": [
+    "Ihm ist selbst auch kalt.",
+    "Er ist Handwerker von Beruf.",
+    "Er hat früher in ihrer Wohnung gewohnt."
+   ],
+   "a": 0,
+   "why": "He lives one floor below and is wearing zwei Pullover, so he is cold too."
+  }
+ },
+ {
+  "id": "r-029",
+  "lv": "B1",
+  "title": "Das Vorstellungsgespräch",
+  "en": "The job interview",
+  "s": [
+   {
+    "de": "Mateo hatte sich drei Tage lang auf das Gespräch vorbereitet.",
+    "en": "Mateo had prepared for the interview for three days."
+   },
+   {
+    "de": "Trotzdem war er so nervös, dass er eine Stunde zu früh ankam.",
+    "en": "Even so, he was so nervous that he arrived an hour too early."
+   },
+   {
+    "de": "Vor der Treppe stand eine Frau, die einen schweren Karton trug.",
+    "en": "In front of the stairs stood a woman who was carrying a heavy box."
+   },
+   {
+    "de": "„Soll ich Ihnen den abnehmen?“, fragte er und trug ihn in den fünften Stock.",
+    "en": "\"Shall I take that for you?\" he asked and carried it up to the fifth floor."
+   },
+   {
+    "de": "Unterwegs erzählte er ihr, dass er gleich ein Gespräch hatte und kaum geschlafen hatte.",
+    "en": "On the way he told her that he had an interview soon and had hardly slept."
+   },
+   {
+    "de": "„Machen Sie sich keine Sorgen, hier beißt niemand“, sagte sie.",
+    "en": "\"Don't worry, nobody bites here,\" she said."
+   },
+   {
+    "de": "Eine Stunde später öffnete sich die Tür des Besprechungsraums.",
+    "en": "An hour later the door of the meeting room opened."
+   },
+   {
+    "de": "Am Tisch saß dieselbe Frau, und sie war die Leiterin der Abteilung.",
+    "en": "The same woman was sitting at the table, and she was the head of the department."
+   },
+   {
+    "de": "„Was sind Ihre Stärken?“, fragte sie ihn.",
+    "en": "\"What are your strengths?\" she asked him."
+   },
+   {
+    "de": "Bevor er antworten konnte, lachte sie: „Dass Sie stark sind, weiß ich ja schon.“",
+    "en": "Before he could answer, she laughed: \"Well, I already know that you are strong.\""
+   }
+  ],
+  "rede": [
+   {
+    "de": "Soll ich Ihnen den abnehmen?",
+    "en": "Shall I take that for you?"
+   },
+   {
+    "de": "Machen Sie sich keine Sorgen",
+    "en": "Don't worry (polite)"
+   },
+   {
+    "de": "Was sind Ihre Stärken?",
+    "en": "What are your strengths?"
+   }
+  ],
+  "q": {
+   "ask": "Wer war die Frau mit dem Karton?",
+   "opts": [
+    "Eine andere Bewerberin",
+    "Eine Mitarbeiterin der Post",
+    "Die Leiterin der Abteilung"
+   ],
+   "a": 2,
+   "why": "She was sitting at the table later: sie war die Leiterin der Abteilung."
+  }
+ },
+ {
+  "id": "r-030",
+  "lv": "B1",
+  "title": "Der Mann, der immer Ja sagte",
+  "en": "The man who always said yes",
+  "s": [
+   {
+    "de": "In unserer Abteilung gab es einen Kollegen, der nie Nein sagen konnte.",
+    "en": "In our department there was a colleague who could never say no."
+   },
+   {
+    "de": "Wenn jemand Hilfe brauchte, ging er zu Thomas.",
+    "en": "When somebody needed help, they went to Thomas."
+   },
+   {
+    "de": "Er prüfte fremde Zeichnungen, kochte Kaffee und blieb oft bis acht Uhr im Büro.",
+    "en": "He checked other people's drawings, made coffee and often stayed in the office until eight o'clock."
+   },
+   {
+    "de": "Eines Tages gab ihm seine Tochter einen kleinen Zettel mit.",
+    "en": "One day his daughter gave him a small note to take with him."
+   },
+   {
+    "de": "Darauf stand ein Satz, den er jeden Tag einmal sagen sollte.",
+    "en": "On it was a sentence that he was supposed to say once every day."
+   },
+   {
+    "de": "Um neun Uhr kam ich mit einer Bitte in sein Büro.",
+    "en": "At nine o'clock I came into his office with a request."
+   },
+   {
+    "de": "„Das würde ich gern machen, aber heute schaffe ich es leider nicht“, las er vor.",
+    "en": "\"I would like to do that, but unfortunately I can't manage it today,\" he read out."
+   },
+   {
+    "de": "Es war einen Moment lang still.",
+    "en": "It was quiet for a moment."
+   },
+   {
+    "de": "„Kein Problem, dann frage ich jemand anderen“, sagte ich.",
+    "en": "\"No problem, then I'll ask somebody else,\" I said."
+   },
+   {
+    "de": "Thomas war überrascht, dass es so einfach war.",
+    "en": "Thomas was surprised that it was so easy."
+   },
+   {
+    "de": "Um vier Uhr ging er nach Hause und spielte mit seiner Tochter Fußball.",
+    "en": "At four o'clock he went home and played football with his daughter."
+   }
+  ],
+  "rede": [
+   {
+    "de": "Das würde ich gern machen, aber heute schaffe ich es leider nicht",
+    "en": "I would like to do that, but unfortunately I can't manage it today"
+   },
+   {
+    "de": "dann frage ich jemand anderen",
+    "en": "then I'll ask somebody else"
+   }
+  ],
+  "q": {
+   "ask": "Was stand auf dem Zettel?",
+   "opts": [
+    "Eine Liste mit Aufgaben",
+    "Ein höflicher Satz zum Neinsagen",
+    "Die Adresse von einem Fußballverein"
+   ],
+   "a": 1,
+   "why": "His daughter gave him a polite way to say no, and he simply read it out."
+  }
+ },
+ {
+  "id": "r-031",
+  "lv": "B1",
+  "title": "Das Fahrrad auf dem Flohmarkt",
+  "en": "The bike at the flea market",
+  "s": [
+   {
+    "de": "Im Frühjahr wurde Leylas blaues Fahrrad gestohlen.",
+    "en": "In spring Leyla's blue bike was stolen."
+   },
+   {
+    "de": "Sie meldete den Diebstahl bei der Polizei, aber niemand machte ihr große Hoffnung.",
+    "en": "She reported the theft to the police, but nobody gave her much hope."
+   },
+   {
+    "de": "Im August ging sie über den Flohmarkt, um ein billiges Rad zu suchen.",
+    "en": "In August she walked round the flea market to look for a cheap bike."
+   },
+   {
+    "de": "Plötzlich blieb sie vor einem roten Fahrrad stehen, dessen Klingel sie sofort erkannte.",
+    "en": "Suddenly she stopped in front of a red bike whose bell she recognised at once."
+   },
+   {
+    "de": "Unter der roten Farbe sah man noch ein bisschen Blau.",
+    "en": "Under the red paint you could still see a bit of blue."
+   },
+   {
+    "de": "„Was wollen Sie denn dafür haben?“, fragte sie ruhig.",
+    "en": "\"How much do you want for it?\" she asked calmly."
+   },
+   {
+    "de": "„Achtzig Euro, es ist fast neu“, antwortete der Verkäufer.",
+    "en": "\"Eighty euros, it's almost new,\" answered the seller."
+   },
+   {
+    "de": "„Darf ich eine Probefahrt machen?“",
+    "en": "\"May I take it for a test ride?\""
+   },
+   {
+    "de": "Der Mann nickte, und Leyla fuhr direkt zur Polizei.",
+    "en": "The man nodded, and Leyla rode straight to the police."
+   },
+   {
+    "de": "Als sie mit einer Polizistin zurückkam, war der Verkäufer verschwunden.",
+    "en": "When she came back with a police officer, the seller had disappeared."
+   },
+   {
+    "de": "Das Rad durfte sie behalten, und die rote Farbe gefällt ihr inzwischen sogar besser.",
+    "en": "She was allowed to keep the bike, and by now she even likes the red paint better."
+   }
+  ],
+  "rede": [
+   {
+    "de": "Was wollen Sie denn dafür haben?",
+    "en": "How much do you want for it?"
+   },
+   {
+    "de": "Darf ich eine Probefahrt machen?",
+    "en": "May I take it for a test ride?"
+   }
+  ],
+  "q": {
+   "ask": "Woran erkannte Leyla ihr Fahrrad zuerst?",
+   "opts": [
+    "An der Klingel",
+    "An der roten Farbe",
+    "Am Preis"
+   ],
+   "a": 0,
+   "why": "The text says: dessen Klingel sie sofort erkannte. The red paint was new."
+  }
+ },
+ {
+  "id": "r-032",
+  "lv": "B1",
+  "title": "Wollen wir uns duzen?",
+  "en": "Shall we say du?",
+  "s": [
+   {
+    "de": "Seit zwei Jahren arbeitete Farid mit Frau Doktor Hartmann zusammen.",
+    "en": "Farid had been working with Dr Hartmann for two years."
+   },
+   {
+    "de": "Sie war sehr förmlich, und alle sagten „Sie“ zu ihr.",
+    "en": "She was very formal, and everybody said \"Sie\" to her."
+   },
+   {
+    "de": "Beim Sommerfest stand sie plötzlich neben ihm am Grill.",
+    "en": "At the summer party she was suddenly standing next to him at the barbecue."
+   },
+   {
+    "de": "„Wir kennen uns jetzt so lange, wollen wir uns nicht duzen?“, fragte sie.",
+    "en": "\"We have known each other for so long now, shouldn't we say 'du' to each other?\" she asked."
+   },
+   {
+    "de": "„Sehr gern, ich bin Farid“, antwortete er überrascht.",
+    "en": "\"I'd like that, I'm Farid,\" he answered, surprised."
+   },
+   {
+    "de": "„Ich weiß, und ich heiße Susanne.“",
+    "en": "\"I know, and I'm Susanne.\""
+   },
+   {
+    "de": "Am Montag war Farid unsicher, ob das Angebot auch im Büro galt.",
+    "en": "On Monday Farid was not sure whether the offer was also valid in the office."
+   },
+   {
+    "de": "Deshalb suchte er den ganzen Vormittag nach Sätzen, in denen weder „du“ noch „Sie“ vorkam.",
+    "en": "So all morning he looked for sentences that contained neither \"du\" nor \"Sie\"."
+   },
+   {
+    "de": "„Ist hier vielleicht noch Kaffee gewünscht?“, fragte er schließlich.",
+    "en": "\"Is coffee perhaps still desired here?\" he finally asked."
+   },
+   {
+    "de": "Susanne lachte laut: „Farid, du kannst ruhig ganz normal mit mir reden!“",
+    "en": "Susanne laughed out loud: \"Farid, it's fine, you can talk to me quite normally!\""
+   }
+  ],
+  "rede": [
+   {
+    "de": "wollen wir uns nicht duzen?",
+    "en": "shouldn't we say \"du\" to each other?"
+   },
+   {
+    "de": "Wir kennen uns jetzt so lange",
+    "en": "We have known each other for so long now"
+   }
+  ],
+  "q": {
+   "ask": "Warum sprach Farid am Montag so komisch?",
+   "opts": [
+    "Er war böse auf Susanne.",
+    "Er hatte das Wort für Kaffee vergessen.",
+    "Er wusste nicht, ob er „du“ sagen durfte."
+   ],
+   "a": 2,
+   "why": "He was unsicher (unsure) if the du was only for the party, so he avoided both words."
+  }
+ },
+ {
+  "id": "r-033",
+  "lv": "B1",
+  "title": "Die Reklamation",
+  "en": "The complaint",
+  "s": [
+   {
+    "de": "Hanna hatte im Internet eine Lampe bestellt, die im Dunkeln automatisch angehen sollte.",
+    "en": "Hanna had ordered a lamp online that was supposed to switch on automatically in the dark."
+   },
+   {
+    "de": "Leider blieb sie jede Nacht aus.",
+    "en": "Unfortunately it stayed off every night."
+   },
+   {
+    "de": "Nach zwei Wochen rief Hanna beim Kundenservice an.",
+    "en": "After two weeks Hanna called customer service."
+   },
+   {
+    "de": "„Ich möchte eine Lampe reklamieren, die nicht richtig funktioniert“, erklärte sie.",
+    "en": "\"I'd like to make a complaint about a lamp that doesn't work properly,\" she explained."
+   },
+   {
+    "de": "Der junge Mann am Telefon hörte zu und stellte viele Fragen.",
+    "en": "The young man on the phone listened and asked many questions."
+   },
+   {
+    "de": "„Könnten Sie mir bitte sagen, wo die Lampe steht?“",
+    "en": "\"Could you please tell me where the lamp is?\""
+   },
+   {
+    "de": "„Sie steht am Fenster, direkt gegenüber der Straßenlaterne.“",
+    "en": "\"It's by the window, directly opposite the street light.\""
+   },
+   {
+    "de": "„Dann glaubt die Lampe vielleicht, dass es immer Tag ist“, sagte er freundlich.",
+    "en": "\"Then perhaps the lamp thinks that it is always daytime,\" he said kindly."
+   },
+   {
+    "de": "Hanna stellte sie in eine dunkle Ecke, und sofort ging das Licht an.",
+    "en": "Hanna put it in a dark corner, and the light came on at once."
+   },
+   {
+    "de": "„Wenn ich früher angerufen hätte, hätte ich mich nicht so lange geärgert“, gab sie zu.",
+    "en": "\"If I had called earlier, I wouldn't have been annoyed for so long,\" she admitted."
+   }
+  ],
+  "rede": [
+   {
+    "de": "Ich möchte eine Lampe reklamieren",
+    "en": "I'd like to make a complaint about a lamp"
+   },
+   {
+    "de": "Könnten Sie mir bitte sagen, wo",
+    "en": "Could you please tell me where"
+   },
+   {
+    "de": "nicht richtig funktioniert",
+    "en": "doesn't work properly"
+   }
+  ],
+  "q": {
+   "ask": "Was war der Grund für das Problem?",
+   "opts": [
+    "Die Lampe war kaputt.",
+    "In der Nacht kam Licht von der Straße.",
+    "Hanna hatte keinen Strom am Fenster."
+   ],
+   "a": 1,
+   "why": "The street light, die Straßenlaterne, made it bright at night, so the lamp stayed off."
+  }
+ },
+ {
+  "id": "r-034",
+  "lv": "B1",
+  "title": "Das Boot und der Chef",
+  "en": "The boat and the boss",
+  "s": [
+   {
+    "de": "Für den Betriebsausflug hatte sich unser Team eine Kanutour gewünscht.",
+    "en": "Our team had asked for a canoe trip for the company outing."
+   },
+   {
+    "de": "Herr Albrecht, unser Chef, hielt nicht viel von der Idee.",
+    "en": "Mr Albrecht, our boss, didn't think much of the idea."
+   },
+   {
+    "de": "„Meiner Meinung nach ist das zu gefährlich“, sagte er in der Besprechung.",
+    "en": "\"In my opinion that's too dangerous,\" he said in the meeting."
+   },
+   {
+    "de": "Wir erklärten ihm, dass der Fluss nur einen Meter tief war.",
+    "en": "We explained to him that the river was only one metre deep."
+   },
+   {
+    "de": "Am Ende war er einverstanden, aber nicht begeistert.",
+    "en": "In the end he agreed, but he was not thrilled."
+   },
+   {
+    "de": "Am Fluss war er der Einzige, der zwei Schwimmwesten übereinander anzog.",
+    "en": "At the river he was the only one who put on two life jackets, one over the other."
+   },
+   {
+    "de": "Während wir ständig gegen die Äste fuhren, glitt sein Boot ruhig durch das Wasser.",
+    "en": "While we kept running into the branches, his boat glided calmly through the water."
+   },
+   {
+    "de": "„Wieso können Sie das so gut?“, riefen wir ihm nach.",
+    "en": "\"How come you are so good at that?\" we called after him."
+   },
+   {
+    "de": "Da drehte er sich um und grinste.",
+    "en": "Then he turned round and grinned."
+   },
+   {
+    "de": "„Früher bin ich Kanurennen gefahren, aber schwimmen habe ich nie gelernt!“",
+    "en": "\"I used to race canoes, but I never learned to swim!\""
+   }
+  ],
+  "rede": [
+   {
+    "de": "Meiner Meinung nach ist das zu gefährlich",
+    "en": "In my opinion that's too dangerous"
+   },
+   {
+    "de": "Wieso können Sie das so gut?",
+    "en": "How come you are so good at that?"
+   }
+  ],
+  "q": {
+   "ask": "Warum trug der Chef zwei Schwimmwesten?",
+   "opts": [
+    "Er konnte nicht schwimmen.",
+    "Ihm war kalt.",
+    "Er wollte einen Witz machen."
+   ],
+   "a": 0,
+   "why": "He was very good in a boat, but he says: schwimmen habe ich nie gelernt."
+  }
+ },
+ {
+  "id": "r-035",
+  "lv": "B2",
+  "title": "Das Protokoll",
+  "en": "The minutes",
+  "s": [
+   {
+    "de": "Niemand in unserer Abteilung schrieb gern das Protokoll, weshalb jede Sitzung mit langem Schweigen begann.",
+    "en": "Nobody in our department liked writing the minutes, which is why every meeting began with a long silence."
+   },
+   {
+    "de": "Eines Morgens meldete sich ausgerechnet Olga, die erst seit zwei Wochen bei uns war.",
+    "en": "One morning it was Olga of all people who volunteered, although she had only been with us for two weeks."
+   },
+   {
+    "de": "„Ich übernehme das gern, würde aber nachfragen, falls mir etwas unklar ist“, sagte sie.",
+    "en": "\"I'm happy to take that on, but I would ask if something is unclear to me,\" she said."
+   },
+   {
+    "de": "Schon nach fünf Minuten hob sie die Hand.",
+    "en": "After only five minutes she raised her hand."
+   },
+   {
+    "de": "„Wenn ich Sie richtig verstehe, soll das Gehäuse leichter werden, aber wer kümmert sich bis wann darum?“",
+    "en": "\"If I understand you correctly, the housing is supposed to become lighter, but who will take care of it, and by when?\""
+   },
+   {
+    "de": "Wir sahen einander an, denn diese Frage hatte seit Monaten niemand gestellt.",
+    "en": "We looked at each other, because nobody had asked this question for months."
+   },
+   {
+    "de": "So ging es weiter, bis hinter jeder Aufgabe ein Name und ein Datum standen.",
+    "en": "It went on like this until there was a name and a date next to every task."
+   },
+   {
+    "de": "Die Sitzung dauerte zwar länger als sonst, dafür wurde danach tatsächlich gearbeitet.",
+    "en": "The meeting did take longer than usual, but afterwards work actually got done."
+   },
+   {
+    "de": "Inzwischen leitet Olga das Projekt, und das Protokoll schreibt der Chef.",
+    "en": "By now Olga is leading the project, and the boss writes the minutes."
+   }
+  ],
+  "rede": [
+   {
+    "de": "Wenn ich Sie richtig verstehe",
+    "en": "If I understand you correctly"
+   },
+   {
+    "de": "Ich übernehme das gern",
+    "en": "I'm happy to take that on"
+   },
+   {
+    "de": "wer kümmert sich bis wann darum?",
+    "en": "who will take care of it, and by when?"
+   }
+  ],
+  "q": {
+   "ask": "Was änderte sich durch Olgas Fragen?",
+   "opts": [
+    "Die Sitzungen wurden viel kürzer.",
+    "Niemand wollte mehr mit ihr arbeiten.",
+    "Jede Aufgabe bekam eine zuständige Person und einen Termin."
+   ],
+   "a": 2,
+   "why": "Her simple questions led to ein Name und ein Datum for each task. The meeting was in fact longer."
+  }
+ },
+ {
+  "id": "r-036",
+  "lv": "B2",
+  "title": "Die Abwesenheitsnotiz",
+  "en": "The out-of-office reply",
+  "s": [
+   {
+    "de": "Vor seinem Urlaub verfasste Herr Petrov eine besonders ehrliche Abwesenheitsnotiz.",
+    "en": "Before his holiday Mr Petrov wrote an especially honest out-of-office reply."
+   },
+   {
+    "de": "„Vielen Dank für Ihre Nachricht, ich bin bis zum 14. August nicht erreichbar.“",
+    "en": "\"Thank you for your message, I cannot be reached until 14 August.\""
+   },
+   {
+    "de": "„In dringenden Fällen wenden Sie sich bitte an meine Kollegin Frau Busch.“",
+    "en": "\"In urgent cases please contact my colleague Mrs Busch.\""
+   },
+   {
+    "de": "„Sollte Ihr Anliegen nicht dringend sein, warten Sie bitte drei Tage, denn erfahrungsgemäß erledigt es sich dann von selbst.“",
+    "en": "\"If your request is not urgent, please wait three days, because experience shows that it then sorts itself out.\""
+   },
+   {
+    "de": "Den letzten Satz hatte er eigentlich nur als Scherz gemeint und vor der Abreise löschen wollen.",
+    "en": "He had actually only meant the last sentence as a joke and had wanted to delete it before leaving."
+   },
+   {
+    "de": "Als er erholt zurückkehrte, rechnete er deshalb mit wütenden Anrufen.",
+    "en": "So when he came back rested, he expected angry phone calls."
+   },
+   {
+    "de": "Stattdessen fand er in seinem Postfach lediglich elf Nachrichten, während es sonst Hunderte waren.",
+    "en": "Instead he found only eleven messages in his inbox, whereas usually there were hundreds."
+   },
+   {
+    "de": "Eine davon stammte von seinem wichtigsten Kunden.",
+    "en": "One of them was from his most important customer."
+   },
+   {
+    "de": "„Sie hatten recht, nach drei Tagen hatte sich alles erledigt.“",
+    "en": "\"You were right, after three days everything had sorted itself out.\""
+   },
+   {
+    "de": "„Dürfte ich Ihren Text übernehmen?“",
+    "en": "\"Might I use your text?\""
+   }
+  ],
+  "rede": [
+   {
+    "de": "ich bin bis zum 14. August nicht erreichbar",
+    "en": "I cannot be reached until 14 August"
+   },
+   {
+    "de": "In dringenden Fällen wenden Sie sich bitte an",
+    "en": "In urgent cases please contact"
+   },
+   {
+    "de": "Vielen Dank für Ihre Nachricht",
+    "en": "Thank you for your message"
+   }
+  ],
+  "q": {
+   "ask": "Wie reagierte der wichtigste Kunde auf die Notiz?",
+   "opts": [
+    "Er beschwerte sich bei Frau Busch.",
+    "Er fand sie gut und wollte sie selbst verwenden.",
+    "Er suchte sich eine andere Firma."
+   ],
+   "a": 1,
+   "why": "He asks: dürfte ich Ihren Text übernehmen? He wants to use the same text himself."
+  }
+ }
+]
