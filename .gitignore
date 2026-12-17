@@ -9,6 +9,7 @@ __pycache__/
 
 # downloaded sources for rebuilding dict.json (see README)
 *.jsonl.gz
+*.tsv.bz2
 de_50k.txt
 dictdata/
 

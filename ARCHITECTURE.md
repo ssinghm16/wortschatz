@@ -100,7 +100,7 @@ The app keeps one **secret Gist** in your GitHub account, using your own token:
 ## Offline (service worker)
 
 - On the first visit `sw.js` stores the app page, manifest, icons and the three data files
-  (about 4 MB) and the app shows "Ready to use offline" once that has finished.
+  (about 7 MB) and the app shows "Ready to use offline" once that has finished.
 - The page itself: network first with a 3-second limit, then the stored copy, so an update is
   picked up on the next start while online. Data files carry their version in the address
   (`dict.json?v=…`) and are served from the device.

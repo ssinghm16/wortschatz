@@ -7,7 +7,8 @@ paid service is needed.
 **Use it:** https://ssinghm16.github.io/wortschatz/
 
 - Look up words: article, plural, forms, separable verbs, example sentences. A built-in
-  dictionary of about 22,600 words works offline; you can also type in your own words.
+  dictionary of about 22,600 words works offline, about 13,900 of them with example sentences
+  (*More sentences with this word*); you can also type in your own words.
 - **Learn today:** a five-minute session made from your words, a trick ("-ung is always die"), what to
   say when something happens, a mistake to fix, a one-minute read and a sentence to write.
 - **Flashcards** to look at: word, sentence, meaning; by hand or changing by themselves. On a PC
@@ -82,6 +83,14 @@ https://github.com/hermitdave/FrequencyWords (content/2018/de/). Then:
 ```sh
 python -I tools/build_dict.py kaikki.org-dictionary-German.jsonl.gz de_50k.txt dict.json 22000 6000
 python tools/dict_check.py dict.json Haus,fahren,aufräumen
+```
+
+Then add the example sentences. Download three files from
+https://downloads.tatoeba.org/exports/per_language/ (about 41 MB: `deu/deu_sentences.tsv.bz2`,
+`eng/eng_sentences.tsv.bz2`, `deu/deu-eng_links.tsv.bz2`) into one folder and run:
+
+```sh
+python -I tools/add_sentences.py dict.json <folder>
 ```
 
 Raise `DATA_V` in `index.html` afterwards.

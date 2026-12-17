@@ -923,6 +923,7 @@ details.ltwrap summary{cursor:pointer;min-height:48px;display:flex;align-items:c
 .qa svg{flex:none;width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .qa b{display:block;line-height:1.2}.qa small{color:var(--mut);font-size:14px}
 .qa:first-child{background:var(--yel);border-color:var(--yel);color:#15171b}.qa:first-child small{color:#3d3500}
+.msents{margin:14px 0}.msents summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:10px;font-weight:600;list-style:none}.msents summary::-webkit-details-marker{display:none}.msents summary::after{content:"";width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}.msents[open] summary::after{transform:translateY(2px) rotate(225deg)}.exsrc{font-size:13px;color:var(--mut);margin-left:6px}.exown{font-size:14px;margin:6px 0}
 .setup{margin-bottom:16px}.suh{display:flex;justify-content:space-between;align-items:center;gap:10px}.setup ol{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:14px}
 .setup li{display:flex;gap:12px}.setup li>i{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center}.setup li.ok>i{background:var(--ok);border-color:var(--ok);color:var(--bg)}.setup li>i svg{width:16px;height:16px}
 .setup li .mut{display:block;margin:2px 0 8px}.setup li.ok b{color:var(--mut);font-weight:600}
@@ -1117,7 +1118,7 @@ const endOfToday = () => addDays(startOfDay(), 1) - 1;
 const whenText = t => { const d = Math.round((startOfDay(t) - startOfDay()) / DAY); return d <= 0 ? 'later today' : d === 1 ? 'tomorrow' : d < 7 ? 'on ' + new Date(t).toLocaleDateString('en-GB', { weekday: 'long' }) : 'on ' + new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }); };
 const fold = s => String(s || '').toLowerCase().replace(/ä|ae/g, 'a').replace(/ö|oe/g, 'o').replace(/ü|ue/g, 'u').replace(/ß/g, 'ss').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, ' ').trim();
 // bump when grammar.json, extras.json or dict.json change, so devices fetch the new copy instead of a cached one
-const DATA_V = '20';
+const DATA_V = '21';
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const an = L => (/^A/.test(L) ? 'an ' : 'a ') + L;
 const ALL_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -1798,7 +1799,7 @@ ${isEx ? '' : formsSectionHTML(w)}
 <div class="row exfoot">${ex && !isEx ? `<button class="lnk" data-act="mkex" data-new="1">Another ${L} sentence</button>` : '<span></span>'}<button class="tog" data-act="toggleexp" aria-pressed="${!!S.prof.explain}"><i aria-hidden="true"></i>Explain the grammar</button></div></div>
 ${w.note ? `<p class="tip"><b>Tip</b>${esc(w.note)}</p>` : ''}
 ${opts}${rel}
-${isEx ? '' : resLinksHTML(w)}
+${isEx ? '' : moreSentsHTML(w) + resLinksHTML(w)}
 ${isEx ? '' : `<details class="ask"><summary>Ask Claude about this word</summary><form class="askf" data-form="askw"><input class="field" name="q" placeholder="e.g. How is it different from …?" aria-label="Your question"><button class="pri">Ask</button></form><div class="ans" aria-live="polite"></div></details>`}
 ${isEx ? '' : cardListsHTML(w)}
 <div class="editw" hidden></div>
@@ -4150,7 +4151,7 @@ ${voices.length ? `<label class="vsel"><span>German voice on this device</span><
 <p>${voices.length ? `This device has ${voices.length} German voice${voices.length > 1 ? 's' : ''}; the app picks the most natural one (Natural, Enhanced or Premium voices sound best).` : (SA_ON ? 'This device has no German voice yet.' : 'This device has no German voice, so Claude reads aloud.')} For a better German voice: on iPhone and iPad, Settings → Accessibility → Spoken Content → Voices → German, then download Anna (Enhanced) or a Premium voice. On Windows, Settings → Time & language → Speech → Add voices → Deutsch. Then reopen this page.</p></div>
 ${SA_ON ? ghHTML() : `<div><h3>Sync</h3><p style="color:var(--ink)">${esc(sync)}</p><div class="row" style="margin-top:10px"><button class="btn" data-act="syncnow">Sync now</button></div></div>`}
 ${diagHTML()}
-${SA_ON ? saSetHTML() : `<div><h3>Your data</h3><div class="row"><button class="btn" data-act="exp" data-f="csv">Download for Anki or Excel (.csv)</button><button class="btn" data-act="exp" data-f="json">Download a backup (.json)</button><button class="btn" data-act="copyall">Copy the list</button><button class="btn" data-act="restore">Restore a backup</button><button class="btn" data-act="exp" data-f="widget">Widget snapshot (.json)</button></div><p>${S.words.size} words saved in your Claude account.</p><p><b>Using the app outside Claude?</b> It keeps its own words. Press <b>Copy all my words</b>, open <a href="https://ssinghm16.github.io/wortschatz/" target="_blank" rel="noopener noreferrer">ssinghm16.github.io/wortschatz</a> and press <b>Paste my words</b> there. Do it again whenever you have added words here.</p><div class="row"><button class="pri" data-act="copybk">Copy all my words</button><button class="btn" data-act="pastebk">Paste my words</button></div><p>Widget snapshot: the home-screen widget runs in the free Scriptable app on iPhone and iPad (it is not part of this app). Save the file to iCloud Drive → Scriptable.</p><p>When Claude cannot answer (for example when your usage limit is reached), lookups use a built-in dictionary from Wiktionary (CC BY-SA 4.0, via kaikki.org), and everything else can be asked in ChatGPT with one copy and paste.</p></div>
+${SA_ON ? saSetHTML() : `<div><h3>Your data</h3><div class="row"><button class="btn" data-act="exp" data-f="csv">Download for Anki or Excel (.csv)</button><button class="btn" data-act="exp" data-f="json">Download a backup (.json)</button><button class="btn" data-act="copyall">Copy the list</button><button class="btn" data-act="restore">Restore a backup</button><button class="btn" data-act="exp" data-f="widget">Widget snapshot (.json)</button></div><p>${S.words.size} words saved in your Claude account.</p><p><b>Using the app outside Claude?</b> It keeps its own words. Press <b>Copy all my words</b>, open <a href="https://ssinghm16.github.io/wortschatz/" target="_blank" rel="noopener noreferrer">ssinghm16.github.io/wortschatz</a> and press <b>Paste my words</b> there. Do it again whenever you have added words here.</p><div class="row"><button class="pri" data-act="copybk">Copy all my words</button><button class="btn" data-act="pastebk">Paste my words</button></div><p>Widget snapshot: the home-screen widget runs in the free Scriptable app on iPhone and iPad (it is not part of this app). Save the file to iCloud Drive → Scriptable.</p><p>When Claude cannot answer (for example when your usage limit is reached), lookups use a built-in dictionary from Wiktionary (CC BY-SA 4.0, via kaikki.org) with example sentences from tatoeba.org (CC BY 2.0 FR), and everything else can be asked in ChatGPT with one copy and paste.</p></div>
 <div><h3>On your iPhone and iPad</h3><p style="color:var(--ink)">Open this page's claude.ai link in the Claude app or in Safari while signed in to the same Claude account. In Safari, tap Share, then Add to Home Screen, to get an icon that opens it straight away. The page needs an internet connection to open; once it is open, reviews keep working if the connection drops and your changes sync when it returns.</p></div>
 `}
 </div>`;
@@ -5297,7 +5298,7 @@ async function aiModels(p) {
 }
 // what the page says: "Claude" becomes the AI you connected (ChatGPT, Gemini or Claude), only in the stand-alone app.
 // Learning content (examples, your sentences, answers, stories) is left alone; the original text is kept so a later change of AI updates it.
-const RN_SKIP = '[data-keep],textarea,input,script,style,.exde,.exen,.ckres,.ltt,.ltl,.ans,.sts,.tip,.mean,.also,.trt,.trw,.tdex,.tdexs,.tdread,.tdrev,.tdq,.tdt,.drow';
+const RN_SKIP = '[data-keep],textarea,input,script,style,.exde,.exen,.ckres,.ltt,.ltl,.ans,.sts,.tip,.mean,.also,.trt,.trw,.tdex,.tdexs,.tdread,.tdrev,.tdq,.tdt,.drow,.msents';
 const RN_T = new Map(), RN_A = new Map();
 function renameAI(root) {
   if (!SA_ON || !root) return;
@@ -5764,7 +5765,7 @@ const saSetHTML = () => {
 <li>Go to the Home Screen, hold a free spot → Edit → <b>Add Widget</b> → Scriptable → choose the medium size → Add. Hold the new widget → <b>Edit Widget</b> → Script: <b>Wortschatz</b>.</li></ol>
 <p class="mut">${GH.token && GH.gist ? 'Sync is on, so the widget always has your newest words. For this, “Connect the widget” puts your GitHub token on the clipboard for a moment; the script removes it after reading it.' : 'Sync is off, so the widget gets a copy of your words. Press Connect the widget again when you want newer words in it, or turn on sync above first: then it stays up to date by itself.'} <button class="lnk" data-act="exp" data-f="widget">Save the copy as a file instead</button></p></div>
 ${isStandalone() ? '' : `<div><h3>Install it on your phone, tablet and laptop</h3><p style="color:var(--ink)">iPhone and iPad: open this page in Safari, tap Share, then Add to Home Screen. Android: open it in Chrome, tap the ⋮ menu, then Install app (or Add to Home screen). Windows and Mac: in Chrome or Edge, use the install icon in the address bar (or the menu → Install).</p><p style="color:var(--ink)">Then open the installed app once while you are online, and wait for “Ready to use offline”. After that it works offline: your words, reviews, grammar and the built-in dictionary need no internet.</p><p class="mut">On iPhone and iPad the Home Screen app has its own storage: words added in a Safari tab stay in Safari. Install it first and use it from the icon (or turn on sync, or Download a backup in Safari and Restore it in the app).</p></div>`}
-<div><h3>About and licences</h3><p>The built-in dictionary comes from Wiktionary contributors, through kaikki.org, under the <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> licence. The order of words (most common first) comes from the hermitdave/FrequencyWords lists (OpenSubtitles 2018), also CC BY-SA 4.0. Fonts: Barlow and Barlow Condensed, SIL Open Font License 1.1, loaded from Google Fonts. Source code: <a href="https://github.com/ssinghm16/wortschatz" target="_blank" rel="noopener noreferrer">github.com/ssinghm16/wortschatz</a>.</p></div>`;
+<div><h3>About and licences</h3><p>The built-in dictionary comes from Wiktionary contributors, through kaikki.org, under the <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> licence. The order of words (most common first) comes from the hermitdave/FrequencyWords lists (OpenSubtitles 2018), also CC BY-SA 4.0. Example sentences marked Tatoeba, and their translations, are by the contributors of <a href="https://tatoeba.org" target="_blank" rel="noopener noreferrer">tatoeba.org</a>, under <a href="https://creativecommons.org/licenses/by/2.0/fr/" target="_blank" rel="noopener noreferrer">CC BY 2.0 FR</a>; the link next to a sentence leads to its page there. Fonts: Barlow and Barlow Condensed, SIL Open Font License 1.1, loaded from Google Fonts. Source code: <a href="https://github.com/ssinghm16/wortschatz" target="_blank" rel="noopener noreferrer">github.com/ssinghm16/wortschatz</a>.</p></div>`;
 };
 // ask the browser to protect this app's storage; it may say no, and even yes is not a promise (Settings → Your data shows the answer)
 const persistP = SA_ON && navigator.storage && navigator.storage.persist ? navigator.storage.persist().catch(() => null) : Promise.resolve(null);
@@ -5993,6 +5994,45 @@ function ltHTML(text, ms) {
   return `<div class="ltbox"><h3>Quick check</h3><p class="ltt">${out}</p><ul class="ltl">${ms.slice(0, 12).map(m => `<li><b>${esc(text.slice(m.off, m.off + m.len))}</b>${m.fix.length ? ` → <b class="okt">${esc(m.fix.join(' / '))}</b>` : ''}<span>${esc(m.msg)}</span></li>`).join('')}</ul>${note}</div>`;
 }
 
+// ---------- more sentences for a word, from the built-in dictionary (Wiktionary and Tatoeba): offline, no AI
+// the dictionary entry of a saved word: same spelling, same kind of word, for nouns the same article
+function dictEntry(w) {
+  if (!DICT || !w || !w.word) return null;
+  const b = w.word.replace(/^sich\s+/, ''), L = DICT.ixl.get(w.word.toLowerCase()) || DICT.ixl.get(b.toLowerCase()) || [];
+  const same = j => { const e = DICT.words[j], pos = DPOS[e[1]]; return (pos === w.pos || (w.pos !== 'noun' && pos !== 'noun')) && (w.pos !== 'noun' || !w.article || !e[2] || e[2] === 'pl' || e[2] === w.article); };
+  const j = L.find(i => (DICT.words[i][0] === w.word || DICT.words[i][0] === b) && same(i)) ?? L.find(same);
+  return j == null ? null : DICT.words[j];
+}
+// [{de, en, n}]: n is the sentence's number at tatoeba.org (0: from Wiktionary)
+function dictSents(w) {
+  const e = dictEntry(w); if (!e) return [];
+  return [...(e[8] && e[9] ? [[e[8], e[9], e[10] || 0]] : []), ...(Array.isArray(e[11]) ? e[11] : [])].map(x => ({ de: x[0], en: x[1], n: x[2] }));
+}
+// the licence of Tatoeba sentences asks for their source; a saved copy has no number, so it is looked up again
+const exSrc = x => x && x.n ? ` <a class="exsrc" href="https://tatoeba.org/en/sentences/show/${Number(x.n)}" target="_blank" rel="noopener noreferrer">Tatoeba</a>` : '';
+function moreSentsHTML(w) {
+  if (!DICT) { if (!S.dictAsk) { S.dictAsk = true; loadDict().then(d => { if (d) rerenderCards(); }); } return ''; }
+  const own = new Set(Object.values(w.examples || {}).map(x => x && plain(x.de))), all = dictSents(w), L = all.filter(x => !own.has(plain(x.de)));
+  const ownSrc = all.find(x => x.n && own.has(plain(x.de)));
+  if (!L.length) return ownSrc ? `<p class="mut exown">Sentence from${exSrc(ownSrc)}</p>` : '';
+  return `<details class="msents"><summary>More sentences with this word</summary><ul class="tdexs">${L.map(x => `<li><span lang="de">${exMark(x.de, w)}</span> ${spk(x.de)}<small>${esc(x.en)}${exSrc(x)}</small></li>`).join('')}</ul></details>`;
+}
+// does a dictionary sentence use the meaning the learner saved? ("der" saved as "whom" is not the article "der")
+const enKeys = t => new Set((String(t || '').toLowerCase().replace(/\([^)]*\)/g, ' ').match(/[a-z]+/g) || []).filter(x => x.length > 1 && !/^(to|an?|the|of|or|and|in|on|at|for|with|sth|sb|something|someone|somebody|oneself|be)$/.test(x)).map(x => x.replace(/(ing|ed|es|s|e)$/, m => x.length - m.length >= 3 ? '' : m)));
+function sameMeaning(w, x) {
+  const mine = enKeys(w.english), said = enKeys(x.en), meet = (a, b) => [...a].some(k => b.has(k));
+  if (!mine.size || meet(said, mine)) return true;
+  // other words for it: the sentence and the saved meaning must belong to the same numbered meaning of the dictionary
+  const senses = String((dictEntry(w) || [])[5] || '').split(';').map(enKeys), of = senses.filter(g => meet(g, said));
+  return of.length ? of.some(g => meet(g, mine)) : !!senses[0] && meet(senses[0], mine); // none found: "went" for "to go"
+}
+// flashcards and Learn today: the word's own sentence, and on other days one of the others
+function wExDay(w) {
+  const own = wEx(w), L = [...(own ? [own] : []), ...dictSents(w).filter(x => (!own || plain(x.de) !== plain(own.de)) && sameMeaning(w, x))];
+  const x = L.length ? L[(DAYNO() + Math.floor(hashN(w.id) * 97)) % L.length] : null;
+  return x && !x.n ? dictSents(w).find(y => plain(y.de) === plain(x.de)) || x : x;
+}
+
 // ---------- learn today, flashcards, translate, first steps (all of it works offline; content: extras.json tips, sits, fixes, reads)
 const DAYNO = () => Math.floor(startOfDay() / DAY);
 const wEx = w => { const e = w && w.examples; return (e && (e[S.prof.level] || Object.values(e).find(x => x && x.de))) || null; };
@@ -6075,10 +6115,10 @@ const tapText = (t, i) => plain(t).split(/(\p{L}+(?:-\p{L}+)*)/u).map((x, k) => 
 const TDK = {
   word: st => {
     const w = S.words.get(st.id); if (!w) return null;
-    const ex = wEx(w), open = T.ans['w' + T.i] != null;
+    const ex = wExDay(w), open = T.ans['w' + T.i] != null;
     return { tag: isNew(w) ? 'A word from your list, new' : 'A word from your list', html: `<div class="tdcard"><div class="big" lang="de">${artHTML(w)}${esc(w.word)}</div>${spk(withArt(w), 'Pronounce')}
 ${ex ? `<p class="tdex" lang="de">${exMark(ex.de, w)} ${spk(ex.de, 'Read the sentence aloud')}</p>` : ''}
-${open ? `<div class="tdrev"><p class="mean">${esc(w.english)}</p>${ex && ex.en ? `<p class="mut">${esc(ex.en)}</p>` : ''}${w.pos === 'noun' && w.plural ? `<p class="mut">Plural: <span lang="de">die ${esc(w.plural)}</span></p>` : ''}${w.verb && w.verb.perfect ? `<p class="mut"><span lang="de">${esc(w.verb.present || '')} · ${esc(w.verb.past || '')} · ${esc(w.verb.perfect)}</span></p>` : ''}</div>` : '<p class="mut">What does it mean? Say it, then look.</p>'}</div>`,
+${open ? `<div class="tdrev"><p class="mean">${esc(w.english)}</p>${ex && ex.en ? `<p class="mut">${esc(ex.en)}${exSrc(ex)}</p>` : ''}${w.pos === 'noun' && w.plural ? `<p class="mut">Plural: <span lang="de">die ${esc(w.plural)}</span></p>` : ''}${w.verb && w.verb.perfect ? `<p class="mut"><span lang="de">${esc(w.verb.present || '')} · ${esc(w.verb.past || '')} · ${esc(w.verb.perfect)}</span></p>` : ''}</div>` : '<p class="mut">What does it mean? Say it, then look.</p>'}</div>`,
       foot: T.ans['g' + T.i] != null ? '' : open ? '<button class="btn" data-act="tdword" data-g="0">Not yet</button><button class="pri" data-act="tdword" data-g="2">I knew it</button>' : '<button class="pri" data-act="tdshow">Show the meaning</button>' };
   },
   tip: st => {
@@ -6107,7 +6147,7 @@ ${open ? `<div class="tdrev"><p class="mean">${esc(w.english)}</p>${ex && ex.en 
     const w = S.words.get(st.id); if (!w) return null; const ex = wEx(w);
     return { tag: 'Use it yourself', html: `<h2 class="tdt">Write one sentence with <span lang="de">${artHTML(w)}${esc(w.word)}</span></h2><p class="mut">${esc(w.english)}. One short sentence is enough.</p>
 <textarea class="field" id="tdw" rows="3" autocorrect="off" autocapitalize="sentences" spellcheck="false" aria-label="Your sentence">${esc(T.ans.text || '')}</textarea>
-<div class="row"><button class="btn" data-act="tdcheck">Check my sentence</button>${ex && T.ans.model == null ? '<button class="lnk" data-act="tdmodel">Show an example</button>' : ''}</div>${ex && T.ans.model != null ? `<p class="tdex" lang="de">${exMark(ex.de, w)} ${spk(ex.de)}</p><p class="mut">${esc(ex.en || '')}</p>` : ''}` };
+<div class="row"><button class="btn" data-act="tdcheck">Check my sentence</button>${ex && T.ans.model == null ? '<button class="lnk" data-act="tdmodel">Show an example</button>' : ''}</div>${ex && T.ans.model != null ? `<p class="tdex" lang="de">${exMark(ex.de, w)} ${spk(ex.de)}</p><p class="mut">${esc(ex.en || '')}${exSrc(ex)}</p>` : ''}` };
   },
 };
 // after redrawing, the keyboard stays on the same button, or goes to the main one if that button is gone
@@ -6172,15 +6212,16 @@ function flFill() {
 function flCardHTML(small) {
   const w = S.words.get(FL.q[FL.i]);
   if (!w) return `<div class="rcard"><p class="h3">${S.words.size ? 'No words here' : 'No words yet'}</p><p class="mut">${S.words.size ? 'Choose another group above.' : 'Look up a word or bring your words over, and they appear here.'}</p></div>`;
-  const ex = wEx(w), show = !FL.o.hide || FL.open;
+  const ex = wExDay(w), show = !FL.o.hide || FL.open;
   return `<div class="rcard flc"><div class="big" lang="de">${artHTML(w)}${esc(w.word)}</div>${show ? `<p class="mean">${esc(w.english)}</p>` : '<button class="btn" data-act="flopen">Show the meaning</button>'}
-${ex ? `<p class="tdex" lang="de">${exMark(ex.de, w)}</p>${show && ex.en ? `<p class="mut">${esc(ex.en)}</p>` : ''}` : ''}<div class="row flbtn">${spk(withArt(w) + (ex ? '. ' + plain(ex.de) : ''), 'Hear the word and the sentence')}${small ? '' : `<button class="lnk" data-act="open" data-id="${esc(w.id)}">Whole card</button>`}</div></div>
+${ex ? `<p class="tdex" lang="de">${exMark(ex.de, w)}</p>${show && ex.en ? `<p class="mut">${esc(ex.en)}${exSrc(ex)}</p>` : ''}` : ''}<div class="row flbtn">${spk(withArt(w) + (ex ? '. ' + plain(ex.de) : ''), 'Hear the word and the sentence')}${small ? '' : `<button class="lnk" data-act="open" data-id="${esc(w.id)}">Whole card</button>`}</div></div>
 <div class="flnav"><button class="btn" data-act="flgo" data-d="-1" aria-label="Previous word">${ICON.back}</button><button class="btn" data-act="flno">Not yet</button><button class="pri" data-act="flyes">I know it</button><button class="btn" data-act="flgo" data-d="1" aria-label="Next word"><span style="display:inline-block;transform:scaleX(-1)">${ICON.back}</span></button></div>`;
 }
 function renderFlash() {
   const el = $('#fl'); if (!el) return;
   if (!S.loaded && !S.gotRemote && !S.words.size) { el.innerHTML = loadingHTML(); setTimeout(() => { if (S.view === 'flash') renderFlash(); }, 400); return; }
   if (!FL.q.length || FL.day !== dayKey() || FL.n !== S.words.size) flFill();
+  if (!DICT) loadDict().then(d => { if (d && S.view === 'flash') flPaint(); });
   const o = FL.o, b = (k, v, l) => `<button data-act="flset" data-k="${k}" data-v="${v}" aria-pressed="${String(o[k]) === String(v)}">${l}</button>`;
   el.innerHTML = `<div class="flopt"><div class="seg" role="group" aria-label="Which words">${b('from', 'now', 'Due and new')}${b('from', 'new', 'New only')}${b('from', 'mix', 'All, mixed')}</div>
 <div class="seg" role="group" aria-label="Change the card">${b('sec', 0, 'By hand')}${b('sec', 10, '10 s')}${b('sec', 30, '30 s')}${b('sec', 300, '5 min')}</div>
