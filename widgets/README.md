@@ -32,7 +32,7 @@ streak, next words). You can add several widgets with different parameters.
 ## Install (about 3 minutes)
 
 1. Install **Scriptable** from the App Store (free).
-2. In the app: *Settings → A word on your iPhone or iPad Home Screen → Copy the widget script* (or copy the whole content of `Wortschatz-Widget.js`). In Scriptable tap **+**, paste, tap the title and name it `Wortschatz`.
+2. In the app: *Settings → A word on your iPhone or iPad Home Screen → Copy the widget script* (or copy the whole content of `Wortschatz-Widget.js`). In Scriptable tap **+** (at the bottom; in older versions at the top right), paste, tap the title and name it `Wortschatz`.
    - If your app is not at `https://ssinghm16.github.io/wortschatz/`, change `APP_URL` near the top.
 3. Tap ▶ (run). Choose where the numbers come from:
    - **Use GitHub sync**: works if you turned on *Settings → Sync between your devices* in the app.

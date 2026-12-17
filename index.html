@@ -953,7 +953,7 @@ details.ltwrap summary{cursor:pointer;min-height:48px;display:flex;align-items:c
     <a href="#add" data-v="add"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg><span>Add more</span></a>
     <a href="#grammar" data-v="grammar"><svg viewBox="0 0 24 24"><path d="M3 5h6a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H3z"/><path d="M21 5h-6a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h7z"/></svg><span>Learn</span></a>
   </nav>
-  <button class="sync" id="syncBtn" data-act="settings" data-s="wait" aria-label="Sync status and settings"><i></i><span id="syncTxt">Starting…</span></button>
+  <button class="sync" id="syncBtn" data-act="syncset" data-s="wait" aria-label="Sync status and settings"><i></i><span id="syncTxt">Starting…</span></button>
   <button class="iconbtn" data-act="settings" aria-label="Settings"><svg viewBox="0 0 24 24"><path d="M4 6h9M17 6h3M4 12h3M11 12h9M4 18h11M19 18h1"/><circle cx="15" cy="6" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="17" cy="18" r="2"/></svg></button>
 </header>
 
@@ -4378,6 +4378,7 @@ const ACT = {
   open: b => { const w = S.words.get(b.dataset.id); if (w) { S.shown.set(w.id, w); openSheet(cardHTML(w, { saved: true })); if (needsFill(w)) fillFromDict([w]).then(n => { if (n) rerenderCards(); }); } },
   close: () => closeSheet(),
   settings: () => openSheet(settingsHTML()),
+  syncset: () => { openSheet(settingsHTML()); const t = document.getElementById('set-sync'); if (t) t.scrollIntoView({ block: 'start' }); },
   setlvl: b => { S.prof.level = b.dataset.v; saveProf(); renderLive(); openSheet(settingsHTML()); gLevel = null; rerenderCards(); },
   setfast: b => { S.prof.fast = b.dataset.v === '1'; S.prof.fastChosen = true; saveProf(); openSheet(settingsHTML()); },
   setdir: b => { S.prof.dir = b.dataset.v; saveProf(); openSheet(settingsHTML()); },
@@ -5358,7 +5359,7 @@ const ghTomb = k => { const i = k.indexOf('/'); return [k.slice(0, i), k.slice(i
 const GH_WAIT = [30, 60, 120, 240, 480, 900].map(s => s * 1000);
 // these problems wait until the person acts (a new token, a missing file, a newer app version...); every other one
 // (no connection, GitHub busy or down, a reply cut off) passes by itself, so the app tries again later
-const GH_HARD = ['gh_token', 'gh_scope', 'gh_missing', 'gh_newer', 'no_token', 'gh_code', 'gh_notours'];
+const GH_HARD = ['gh_token', 'gh_scope', 'gh_missing', 'gh_newer', 'gh_broken', 'no_token', 'gh_code', 'gh_notours'];
 const ghSoft = e => !!e && !GH_HARD.includes(e.code);
 let GHS = null;
 async function gh(method, path, body) {
@@ -5461,16 +5462,30 @@ function ghShim() {
     let meta = null; try { meta = JSON.parse((files[GH_META] && files[GH_META].content) || 'null'); } catch (e) {}
     if (meta && meta.v > 2) throw { code: 'gh_newer', message: GH_ERR.gh_newer };
     for (const c of XCOLS) out.cols[c] = {};
+    // R is the last good state of the sync file (after a download or an upload of this device)
+    const lastGood = name => {
+      const w = /^mw-words-(\d+)\.json$/.exec(name), c = name.slice(3, -5);
+      if (!w && name !== GH_DEL && name !== 'mw-profile.json' && !XCOLS.includes(c)) return {};
+      if (!R) throw { code: 'gh_broken' };
+      return clone(w ? Object.fromEntries(Object.entries(R.cols.words).filter(([id]) => ghBucket(id) === Number(w[1]))) : name === GH_DEL ? R.del || {} : name === 'mw-profile.json' ? R.prof || null : R.cols[c] || {});
+    };
+    // the app always writes all word files together: if only some are there, the others were removed by hand
+    const bucket = i => `mw-words-${String(i).padStart(2, '0')}.json`, all = Array.from({ length: GH_BUCKETS }, (_, i) => bucket(i)), gone16 = all.filter(n => !files[n]);
+    if (gone16.length && gone16.length < GH_BUCKETS) for (const n of gone16) Object.assign(out.cols.words, lastGood(n));
     for (const [name, f] of Object.entries(files)) {
       if (!/^mw-.*\.json$/.test(name)) continue;
       let t = f.content;
       if (f.truncated || t == null) { try { const r = await fetch(f.raw_url, { cache: 'no-store' }); if (!r.ok) throw 0; t = await r.text(); } catch (e) { throw { code: 'network' }; } }
       out.raw[name] = t;
-      let d; try { d = JSON.parse(t); } catch (e) { continue; }
-      if (/^mw-words-\d+\.json$/.test(name)) Object.assign(out.cols.words, d || {});
+      // a damaged part must never look like "these words were deleted": use the last good copy (the next upload then repairs
+      // the file), or, without one, stop before anything on this device changes
+      let d, bad = false; try { d = JSON.parse(t); } catch (e) { bad = true; }
+      if (name !== 'mw-profile.json' && !bad && (!d || typeof d !== 'object' || Array.isArray(d))) bad = true;
+      if (bad) d = lastGood(name);
+      if (/^mw-words-\d+\.json$/.test(name)) Object.assign(out.cols.words, d);
       else if (name === 'mw-profile.json') out.prof = d;
       else if (name === GH_DEL) { if (d && typeof d === 'object') for (const [k, v] of Object.entries(d)) if (typeof v === 'number') out.del[k] = v; }
-      else { const c = name.slice(3, -5); if (XCOLS.includes(c)) out.cols[c] = d || {}; }
+      else { const c = name.slice(3, -5); if (XCOLS.includes(c)) out.cols[c] = d; }
     }
     // a copy that was deleted later (for example put back by an older version of the app) is not shown
     for (const [k, t] of Object.entries(out.del)) { const [c, id] = ghTomb(k), d = out.cols[c] && out.cols[c][id]; if (d && (d.updated || 0) <= t) delete out.cols[c][id]; }
@@ -5578,6 +5593,7 @@ function ghShim() {
 }
 // connect this device: find (or make) the sync file, bring in what is only on this device, then sync as usual
 async function ghConnect(token, gistId) {
+  const noScope = e => { throw e && e.code === 'gh_missing' ? { code: 'gh_scope' } : e; }; // GitHub answers "not found" when the token may not use Gists
   GH.token = token.trim();
   const me = await gh('GET', '/user');
   GH.login = me && me.login || '';
@@ -5596,12 +5612,12 @@ async function ghConnect(token, gistId) {
   if (!GH.gist) {
     let found = null;
     for (let page = 1; page <= 3 && !found; page++) {
-      const list = await gh('GET', `/gists?per_page=100&page=${page}`);
+      const list = await gh('GET', `/gists?per_page=100&page=${page}`).catch(noScope);
       found = (list || []).find(g => g.description === GH_DESC && g.public === false && g.files && g.files[GH_META]);
       if (!list || list.length < 100) break;
     }
     if (found) GH.gist = found.id;
-    else { const g = await gh('POST', '/gists', { description: GH_DESC, public: false, files: { [GH_META]: { content: JSON.stringify({ app: 'Mein Wortschatz', v: 2, buckets: GH_BUCKETS }) } } }); GH.gist = g.id; }
+    else { const g = await gh('POST', '/gists', { description: GH_DESC, public: false, files: { [GH_META]: { content: JSON.stringify({ app: 'Mein Wortschatz', v: 2, buckets: GH_BUCKETS }) } } }).catch(noScope); GH.gist = g.id; }
   }
   ghSave();
   await ghStart(true);
@@ -5665,6 +5681,7 @@ function ghStop() { if (GHS) GHS.stop(true); GHS = null; idb.set('ghq', []); S.d
 // the sync file must be a secret Gist made by this app (a public one would publish the words), in the account of this token
 const ghOurs = g => !!g && g.public === false && !!g.files && !!g.files[GH_META] && g.description === GH_DESC && !(g.owner && g.owner.login && GH.login && g.owner.login !== GH.login);
 const GH_ERR = { gh_token: 'GitHub did not accept that token. It may have expired. Make a new one (with the “gist” permission) and paste it again.', gh_missing: 'The sync file was not found. It may have been deleted. Stop syncing on this device, then connect again to make a new one.', gh_scope: 'The token does not have the “gist” permission (for a fine-grained token: “Gists”, read and write). Make a new one with the link above.', gh_limit: 'GitHub asked the app to slow down. It tries again in a few minutes.', network: 'Could not reach GitHub. Check your internet connection.', no_token: 'Paste your token first.',
+  gh_broken: 'A part of the sync file on GitHub is damaged, so the app did not use it. Your words on this device are safe and nothing was changed. Download a backup first. Then press “Stop syncing on this device”, delete the file “Mein Wortschatz sync” on gist.github.com, and connect again: the app makes a new file from the words on this device.',
   gh_newer: 'This device has an older version of the app. Close it completely and open it again to update.',
   gh_code: 'That sync code does not look right. On the other device, open Settings, press “Show the code for another device” and copy it again.',
   gh_notours: 'That code does not open a secret sync file of this app in your GitHub account, so it was not used. Copy the code again from the other device.' };
@@ -5751,8 +5768,8 @@ const saSetHTML = () => {
 <p>A widget shows your words with their sentences, has buttons for Look up, Check, Translate and Learn, and can remind you of a few words a day. It runs in the free app Scriptable.</p>
 <p>Do this once on the iPhone and once on the iPad:</p>
 <ol class="ghsteps"><li>Install <a href="https://apps.apple.com/app/scriptable/id1405459188" target="_blank" rel="noopener noreferrer">Scriptable</a> from the App Store.</li>
-<li><button class="btn" data-act="copywg">Copy the widget script</button><br>Then <a href="scriptable:///add">open Scriptable</a>, tap + (top right), paste, tap the name at the top and call it <b>Wortschatz</b>. On your second device the script is often there already, through iCloud.</li>
-<li><button class="btn" data-act="wgconn">Connect the widget</button><br>Then in Scriptable tap Wortschatz (or press ▶) → <b>Paste from the app</b> → Allow Paste.</li>
+<li><button class="btn" data-act="copywg">Copy the widget script</button><br>Then <a href="scriptable:///add">open Scriptable</a>, tap + (at the bottom; in older versions at the top right), paste, tap the name at the top and call it <b>Wortschatz</b>. On your second device the script is often there already, through iCloud.</li>
+<li><button class="btn" data-act="wgconn">Connect the widget</button><br>Then in Scriptable press ▶ on Wortschatz → <b>Paste from the app</b> → Allow Paste.</li>
 <li>Go to the Home Screen, hold a free spot → Edit → <b>Add Widget</b> → Scriptable → choose the medium size → Add. Hold the new widget → <b>Edit Widget</b> → Script: <b>Wortschatz</b>.</li></ol>
 <p class="mut">${GH.token && GH.gist ? 'Sync is on, so the widget always has your newest words. For this, “Connect the widget” puts your GitHub token on the clipboard for a moment; the script removes it after reading it.' : 'Sync is off, so the widget gets a copy of your words. Press Connect the widget again when you want newer words in it, or turn on sync above first: then it stays up to date by itself.'} <button class="lnk" data-act="exp" data-f="widget">Save the copy as a file instead</button></p></div>
 ${isStandalone() ? '' : `<div><h3>Install it on your phone, tablet and laptop</h3><p style="color:var(--ink)">iPhone and iPad: open this page in Safari, tap Share, then Add to Home Screen. Android: open it in Chrome, tap the ⋮ menu, then Install app (or Add to Home screen). Windows and Mac: in Chrome or Edge, use the install icon in the address bar (or the menu → Install).</p><p style="color:var(--ink)">Then open the installed app once while you are online, and wait for “Ready to use offline”. After that it works offline: your words, reviews, grammar and the built-in dictionary need no internet.</p><p class="mut">On iPhone and iPad the Home Screen app has its own storage: words added in a Safari tab stay in Safari. Install it first and use it from the icon (or turn on sync, or Download a backup in Safari and Restore it in the app).</p></div>`}

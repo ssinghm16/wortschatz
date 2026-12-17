@@ -24,3 +24,6 @@ wortschatz-widget.json
 .idea/
 .DS_Store
 Thumbs.db
+
+# the word widget for the Claude app holds your own words: never commit it
+wort-widget/

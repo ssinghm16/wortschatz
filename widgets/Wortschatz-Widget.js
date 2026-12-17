@@ -45,7 +45,8 @@ const DAY = 86400000;
 // ---------- colours (match the app; light / dark follow the phone)
 const C = {
   bg: Color.dynamic(new Color('#ffffff'), new Color('#15171b')),
-  pan: Color.dynamic(new Color('#f3f4f7'), new Color('#1f242d')),
+  // see-through on purpose: on a clear or tinted Home Screen iOS draws box and words in one color, and a solid box would hide its words
+  pan: Color.dynamic(new Color('#15171b', 0.07), new Color('#eef0f3', 0.13)),
   ink: Color.dynamic(new Color('#15171b'), new Color('#eef0f3')),
   mut: Color.dynamic(new Color('#596070'), new Color('#a3abb8')),
   der: Color.dynamic(new Color('#1b5bd0'), new Color('#86aeff')),
