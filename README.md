@@ -11,6 +11,8 @@ paid service is needed.
   (*More sentences with this word*); you can also type in your own words.
 - **Learn today:** a five-minute session made from your words, a trick ("-ung is always die"), what to
   say when something happens, a mistake to fix, a one-minute read and a sentence to write.
+- **Spoken German:** 137 things people really say (*Nee. Passt schon. Ich bin gleich da.*), each with the
+  neutral version, an example and who you can say it to. **How to learn:** 24 short tips.
 - **Flashcards** to look at: word, sentence, meaning; by hand or changing by themselves. On a PC
   (Chrome, Edge) a small card can stay on top of your other programs.
 - **Translate** both ways: with your AI, with the browser's own offline translator where it has one,
@@ -18,7 +20,8 @@ paid service is needed.
 - 100 tricks, 72 "when this happens, say that" situations, 90 common mistakes and 36 short reads,
   all offline.
 - Review with spaced repetition (FSRS), drills, comparison and verb-form practice.
-- Grammar: 67 lessons A1 to C1, grammar cards, cheat sheets, word-order practice, 742 phrases.
+- Grammar: 67 lessons A1 to C1, grammar cards, cheat sheets, word-order practice, 742 phrases
+  (the 118 most useful ones first).
 - Check your sentences: free LanguageTool check, plus a full explanation if you connect an AI.
 - Your data stays on your device (IndexedDB). Backup and restore as a JSON file. Optional sync
   between your devices through one secret Gist in your own free GitHub account.

@@ -924,6 +924,7 @@ details.ltwrap summary{cursor:pointer;min-height:48px;display:flex;align-items:c
 .qa b{display:block;line-height:1.2}.qa small{color:var(--mut);font-size:14px}
 .qa:first-child{background:var(--yel);border-color:var(--yel);color:#15171b}.qa:first-child small{color:#3d3500}
 .msents{margin:14px 0}.msents summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:10px;font-weight:600;list-style:none}.msents summary::-webkit-details-marker{display:none}.msents summary::after{content:"";width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}.msents[open] summary::after{transform:translateY(2px) rotate(225deg)}.exsrc{font-size:13px;color:var(--mut);margin-left:6px}.exown{font-size:14px;margin:6px 0}
+.pill.tk-f{border-color:var(--yel);}.pill.tk-c{border-color:var(--bad);color:var(--bad)}
 .conn{margin-bottom:16px;text-align:left}.fdet .fsec{margin-top:4px}
 .setup{margin-bottom:16px}.suh{display:flex;justify-content:space-between;align-items:center;gap:10px}.setup ol{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:14px}
 .setup li{display:flex;gap:12px}.setup li>i{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center}.setup li.ok>i{background:var(--ok);border-color:var(--ok);color:var(--bg)}.setup li>i svg{width:16px;height:16px}
@@ -1120,7 +1121,7 @@ const endOfToday = () => addDays(startOfDay(), 1) - 1;
 const whenText = t => { const d = Math.round((startOfDay(t) - startOfDay()) / DAY); return d <= 0 ? 'later today' : d === 1 ? 'tomorrow' : d < 7 ? 'on ' + new Date(t).toLocaleDateString('en-GB', { weekday: 'long' }) : 'on ' + new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }); };
 const fold = s => String(s || '').toLowerCase().replace(/ä|ae/g, 'a').replace(/ö|oe/g, 'o').replace(/ü|ue/g, 'u').replace(/ß/g, 'ss').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, ' ').trim();
 // bump when grammar.json, extras.json or dict.json change, so devices fetch the new copy instead of a cached one
-const DATA_V = '21';
+const DATA_V = '22';
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const an = L => (/^A/.test(L) ? 'an ' : 'a ') + L;
 const ALL_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -2202,7 +2203,7 @@ async function loadExtras() {
   termRx = null;
   return X;
 }
-const GSUBS = [['lessons', 'grammar-lessons', 'Lessons'], ['cheats', 'grammar-cheats', 'Cheat sheets'], ['sentences', 'grammar-sentences', 'Sentence building'], ['cards', 'grammar-cards', 'Grammar cards'], ['phrases', 'grammar-phrases', 'Redemittel'], ['daily', 'grammar-daily', 'Tricks and reads'], ['terms', 'grammar-terms', 'Grammar terms']];
+const GSUBS = [['spoken', 'grammar-spoken', 'Spoken German'], ['lessons', 'grammar-lessons', 'Lessons'], ['cheats', 'grammar-cheats', 'Cheat sheets'], ['sentences', 'grammar-sentences', 'Sentence building'], ['cards', 'grammar-cards', 'Grammar cards'], ['phrases', 'grammar-phrases', 'Redemittel'], ['daily', 'grammar-daily', 'Tricks and reads'], ['terms', 'grammar-terms', 'Grammar terms']];
 const gsubNav = cur => `<nav class="gsub" aria-label="Learn sections"><a class="ghub" href="#grammar">${ICON.back}Learn</a>${GSUBS.map(([k, h, l]) => `<a href="#${h}" aria-current="${k === cur ? 'page' : 'false'}">${l}</a>`).join('')}</nav>`;
 const gLoading = (t) => `<h1 class="ttl">${esc(t)}</h1><p class="mut" style="margin-top:12px">Loading…</p>`;
 const gFailed = (t) => `<h1 class="ttl">${esc(t)}</h1>${gsubNav(gSub)}<p class="status err" style="margin-top:12px">This part could not load. Check your connection and open it again.</p>`;
@@ -2225,6 +2226,7 @@ async function renderGrammar() {
   if (gSub === 'terms') { renderTerms(); return 'new'; }
   if (gSub === 'phrases') { renderPhrases(); return 'new'; }
   if (gSub === 'daily') { el.innerHTML = dailyHTML(); return 'new'; }
+  if (gSub === 'spoken') { el.innerHTML = spokenHTML(); return 'new'; }
   gLevel = gLv();
   el.innerHTML = `<div class="ghome">
 <div class="ghead"><h1 class="ttl">Grammar lessons</h1><form class="gsearch" data-form="gsearch" role="search"><input class="field" id="gq" type="search" value="${esc(gQuery)}" placeholder="Search lessons: dative, weil, Perfekt…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search" aria-label="Search the grammar lessons"></form></div>
@@ -2750,7 +2752,7 @@ bdMO.observe(document.body, { childList: true, subtree: true });
 bdLoad();
 
 // ---------- Redemittel (useful phrases)
-const RD = { lv: 'all', q: '', open: null, extra: null };
+const RD = { lv: 'all', q: '', open: null, extra: null, core: ls.get('wb.rdcore', 1) };
 const rdAll = () => X && Array.isArray(X.rede) ? X.rede : [];
 const rdLvOk = p => RD.lv === 'all' || p.level === RD.lv;
 const rdId = p => slug('', String(p.de || '').replace(/\.{2,}|…/g, ' '));
@@ -3082,6 +3084,7 @@ function renderHub() {
   const ph = X && Array.isArray(X.rede) ? X.rede.reduce((n, c) => n + (c.phrases || []).length, 0) : 0;
   const tiles = [
     ['today', 'Learn today', 'Five minutes, a bit of everything', 'Your words, a trick, what to say when, a mistake to fix and a short read.'],
+    ['grammar-spoken', 'Spoken German', X && X.talk ? `${talkAll().length} everyday phrases` : 'How people really talk', 'What people say in the street, with friends and at work, and who you can say it to.'],
     ['grammar-daily', 'Tricks and reads', X && X.tips ? `${X.tips.length} tricks, ${X.sits.length} situations, ${X.fixes.length} mistakes, ${X.reads.length} reads` : 'Short things worth knowing', 'Cheat codes such as “-ung is always die”, what to say when, and one-minute reads.'],
     ['grammar-lessons', 'Lessons', `${nL} lessons${lvls.length ? `, ${lvls[0]} to ${lvls[lvls.length - 1]}` : ''}, ${done} done`, 'Full explanations with tables, examples and a short quiz.'],
     ['grammar-cheats', 'Cheat sheets', cs ? `${cs} one-page summaries` : 'Coming soon', 'Each topic on one page, colour-coded, with the tricks that make it easier.'],
@@ -3674,7 +3677,7 @@ ${ready ? '' : '<p class="panel">The phrase bank is loading. Meanwhile, Claude c
 <details class="rdown"><summary>Add a phrase of your own</summary>
 <form class="stack" data-form="rdown"><input class="field" name="de" placeholder="German phrase or sentence" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="German phrase"><input class="field" name="en" placeholder="What it means (optional)" aria-label="English meaning"><div class="row"><select class="sel" name="t" id="rdTopicSel" aria-label="Topic"></select><button class="pri">Check and save</button></div></form><div id="rdownOut" aria-live="polite"></div></details>
 <p class="status" id="rdstat" aria-live="polite"></p></div>
-<div class="row rdtools"><div class="seg" role="group" aria-label="Level">${[['all', 'All'], ['A1', 'A1'], ['A2', 'A2'], ['B1', 'B1'], ['B2', 'B2'], ['C1', 'C1']].map(([v, l]) => `<button data-act="rdlv" data-v="${v}" aria-pressed="${RD.lv === v}">${l}</button>`).join('')}</div></div>
+<div class="row rdtools"><div class="seg" role="group" aria-label="Which phrases"><button data-act="rdcore" data-v="1" aria-pressed="${!!RD.core}">Most useful</button><button data-act="rdcore" data-v="0" aria-pressed="${!RD.core}">All, also formal</button></div><div class="seg" role="group" aria-label="Level">${[['all', 'All'], ['A1', 'A1'], ['A2', 'A2'], ['B1', 'B1'], ['B2', 'B2'], ['C1', 'C1']].map(([v, l]) => `<button data-act="rdlv" data-v="${v}" aria-pressed="${RD.lv === v}">${l}</button>`).join('')}</div></div>
 <div id="rdlist"></div></div>`;
   rdFillTopics(); renderPhraseList();
 }
@@ -3684,7 +3687,7 @@ function renderPhraseList() {
   const cats = myTopics().concat(RD.extra ? [RD.extra] : [], rdAll());
   let html = '';
   for (const c of cats) {
-    const items = (c.phrases || []).map((p, i) => ({ p, i })).filter(({ p }) => rdLvOk(p) && (!q || fold([p.de, p.en, p.note, p.ex && p.ex.de].join(' ')).includes(q) || fold([c.title, c.de].join(' ')).includes(q)));
+    const items = (c.phrases || []).map((p, i) => ({ p, i })).filter(({ p }) => rdLvOk(p) && (!RD.core || q || c.own || c === RD.extra || p.core) && (!q || fold([p.de, p.en, p.note, p.ex && p.ex.de].join(' ')).includes(q) || fold([c.title, c.de].join(' ')).includes(q)));
     if (!items.length && !(c.own && !q)) continue;
     const open = q || RD.open === c.id;
     html += `<details class="rcat${c.own ? ' own' : ''}" data-id="${esc(c.id)}" ${open ? 'open' : ''}><summary><span class="rct"><b>${esc(c.de || c.title)}</b><span>${esc(c.title)}</span></span>${c.own ? '<span class="pill mine">Mine</span>' : ''}<span class="pill">${items.length}</span></summary>
@@ -4355,7 +4358,7 @@ function parseHash(h) {
   if (h === 'stories') return { v: 'review', sub: 'story' };
   if (/^g-[a-z0-9-]+$/.test(h)) return { v: 'grammar', sub: 'lessons', id: h.slice(2) };
   if (/^cs-[a-z0-9-]+$/.test(h)) return { v: 'grammar', sub: 'cheat', id: h };
-  const subs = { grammar: 'hub', 'grammar-lessons': 'lessons', 'grammar-cheats': 'cheats', 'grammar-sentences': 'sentences', 'grammar-cards': 'cards', 'grammar-terms': 'terms', 'grammar-phrases': 'phrases', 'grammar-daily': 'daily' };
+  const subs = { 'grammar-spoken': 'spoken', grammar: 'hub', 'grammar-lessons': 'lessons', 'grammar-cheats': 'cheats', 'grammar-sentences': 'sentences', 'grammar-cards': 'cards', 'grammar-terms': 'terms', 'grammar-phrases': 'phrases', 'grammar-daily': 'daily' };
   if (Object.prototype.hasOwnProperty.call(subs, h)) return { v: 'grammar', sub: subs[h] };
   return { v: VIEWS.includes(h) ? h : 'lookup', sub: 'hub' };
 }
@@ -4579,6 +4582,9 @@ const ACT = {
   setexp: b => { S.prof.explain = b.dataset.v === '1'; saveProf(); openSheet(settingsHTML()); },
   rvlv: b => { S.rvLv = b.dataset.v; D.pool = []; D.cur = null; FQ.q = []; FQ.cur = null; FQ.answered = false; renderReview(); },
   rdlv: b => { RD.lv = b.dataset.v; renderPhrases(); },
+  rdcore: b => { RD.core = Number(b.dataset.v); ls.set('wb.rdcore', RD.core); renderPhrases(); },
+  tkwho: b => { TK.who = b.dataset.v; renderGrammar(); },
+  tkadd: b => { const x = talkAll().find(i => i.id === b.dataset.id); if (x && rdStore({ de: x.de, en: x.en, level: x.lv, note: [x.std ? 'Neutral: ' + x.std : '', WHO_TXT[x.who], x.tip].filter(Boolean).join(' '), ex: x.ex })) { b.disabled = true; b.innerHTML = ICON.check + 'In your words'; toast('Added to your review.'); } },
   rdadd: b => { const p = rdFind(b.dataset.k); if (p && rdStore(p)) { b.disabled = true; b.innerHTML = ICON.check + 'In your words'; toast('Added to your review.'); } },
   rdaddall: b => { const c = b.dataset.c === 'mine' ? RD.extra : rdAll().find(x => x.id === b.dataset.c); if (!c) return; let n = 0; for (const p of c.phrases || []) if (rdLvOk(p) && rdStore(p)) n++; const d = b.closest('.rcat'); if (d) $$('[data-act="rdadd"]', d).forEach(x => { x.disabled = true; x.innerHTML = ICON.check + 'In your words'; }); toast(n ? `Added ${n} phrase${n > 1 ? 's' : ''} to your review.` : 'They are all in your words already.'); },
   term: async b => { await loadExtras(); const t = termById(b.dataset.id); if (t) openSheet(termHTML(t)); },
@@ -6187,10 +6193,10 @@ function gradeOne(id, g) {
 function pickDaily(kind, n, skip = []) {
   const seen = S.prof.seenT || {}, L = LEVELS.indexOf(S.prof.level);
   const far = x => { const d = LEVELS.indexOf(x.lv) - L; return d === 0 ? 0 : d === 1 ? 1 : d < 0 ? 1 - d : 3 + d; };
-  return ((X && X[kind]) || []).map((x, i) => ({ x, i })).filter(o => !skip.includes(o.x.id)).sort((a, b) => (seen[a.x.id] || 0) - (seen[b.x.id] || 0) || far(a.x) - far(b.x) || a.i - b.i).slice(0, n).map(o => o.x);
+  return (kind === 'talk' ? talkAll() : (X && X[kind]) || []).map((x, i) => ({ x, i })).filter(o => !skip.includes(o.x.id)).sort((a, b) => (seen[a.x.id] || 0) - (seen[b.x.id] || 0) || far(a.x) - far(b.x) || a.i - b.i).slice(0, n).map(o => o.x);
 }
 function seenDaily(id) { if (!id || /^own-/.test(id)) return; S.prof.seenT = Object.assign({}, S.prof.seenT, { [id]: DAYNO() }); saveProf(); }
-const dailyItem = (kind, id) => ((X && X[kind]) || []).find(x => x.id === id);
+const dailyItem = (kind, id) => (kind === 'talk' ? talkAll() : (X && X[kind]) || []).find(x => x.id === id);
 // mistakes from the learner's own checked sentences
 function ownMistakes() {
   const out = [];
@@ -6203,11 +6209,11 @@ const T = { d: '', steps: [], i: 0, ans: {}, right: 0, of: 0 };
 const tdSave = () => ls.set('wb.td', { d: T.d, steps: T.steps, i: T.i, ans: T.ans, right: T.right, of: T.of });
 const tdDone = () => ((S.prof.lt || {}).last === dayKey());
 function tdBuild() {
-  const ws = wordsNow().slice(0, 6), own = ownMistakes(), tips = pickDaily('tips', 2), sits = pickDaily('sits', 2), read = pickDaily('reads', 1)[0];
+  const ws = wordsNow().slice(0, 6), own = ownMistakes(), tips = pickDaily('tips', 2), sits = pickDaily('sits', 2), read = pickDaily('reads', 1)[0], talk = pickDaily('talk', 2), learn = pickDaily('learn', 1)[0];
   const usedOwn = ls.get('wb.ownfix', []), mine = own.find(o => !usedOwn.includes(o.id)), fixes = pickDaily('fixes', mine ? 1 : 2);
   const w = i => ws[i] && { k: 'word', id: ws[i].id }, c = (k, x) => x && { k, id: x.id };
   T.d = dayKey(); T.i = 0; T.ans = {}; T.right = T.of = 0;
-  T.steps = [w(0), w(1), c('tip', tips[0]), w(2), c('sit', sits[0]), c('fix', mine || fixes[0]), w(3), c('read', read), w(4), c('tip', tips[1]), c('fix', mine ? fixes[0] : fixes[1]), c('sit', sits[1]), w(5), ws[0] && { k: 'write', id: (ws[2] || ws[0]).id }].filter(Boolean);
+  T.steps = [w(0), c('talk', talk[0]), w(1), c('tip', tips[0]), w(2), c('sit', sits[0]), c('fix', mine || fixes[0]), w(3), c('read', read), w(4), c('tip', tips[1]), c('fix', mine ? fixes[0] : fixes[1]), c('talk', talk[1]), w(5), c('learn', learn), ws[0] && { k: 'write', id: (ws[2] || ws[0]).id }].filter(Boolean);
   tdSave();
 }
 async function renderToday(one) {
@@ -6217,7 +6223,7 @@ async function renderToday(one) {
   if (S.view !== 'today') return;
   if (!X || !X.tips) { el.innerHTML = '<div class="panel"><p class="h3">This part could not load</p><p class="mut">Open the app once while you are online. After that it works offline.</p></div>'; return; }
   loadDict();
-  if (one) { const kind = { t: 'tip', s: 'sit', f: 'fix', r: 'read' }[one[0]]; Object.assign(T, { d: 'one', steps: [{ k: kind, id: one }], i: 0, ans: {}, right: 0, of: 0 }); }
+  if (one) { const kind = { t: 'tip', s: 'sit', f: 'fix', r: 'read', k: 'talk', l: 'learn' }[one[0]]; Object.assign(T, { d: 'one', steps: [{ k: kind, id: one }], i: 0, ans: {}, right: 0, of: 0 }); }
   else {
     const sv = T.d === dayKey() ? null : ls.get('wb.td', null);
     if (sv && sv.d === dayKey() && Array.isArray(sv.steps)) Object.assign(T, sv);
@@ -6245,6 +6251,14 @@ ${open ? `<div class="tdrev"><p class="mean">${esc(w.english)}</p>${ex && ex.en 
   tip: st => {
     const x = dailyItem('tips', st.id); if (!x) return null;
     return { tag: 'Did you know?', html: `<h2 class="tdt">${fmt(x.t)}</h2><p class="tdsay">${fmt(x.say)}</p><ul class="tdexs">${x.ex.map(e => `<li><span lang="de">${esc(e.de)}</span> ${spk(e.de)}<small>${esc(e.en)}</small></li>`).join('')}</ul>${quizPart(x.q, 'q' + T.i)}${x.lesson ? `<p>${lessonLink(x.lesson)}</p>` : ''}` };
+  },
+  talk: st => {
+    const x = dailyItem('talk', st.id); if (!x) return null;
+    return { tag: 'How people really say it', html: `<h2 class="tdt" lang="de">${esc(x.de)} ${spk(x.de.replace(/\.{2,}/g, ' '))}</h2><p class="tdsay">${esc(x.en)} ${talkTag(x)}</p>${x.std ? `<p class="mut">Neutral: <span lang="de">${esc(x.std)}</span></p>` : ''}<ul class="tdexs"><li><span lang="de">${esc(x.ex.de)}</span> ${spk(x.ex.de)}<small>${esc(x.ex.en)}</small></li></ul><p class="tdsay">${esc(x.tip)}</p><p><button class="btn sm" data-act="tkadd" data-id="${esc(x.id)}" ${S.words.has(rdId(x)) ? 'disabled' : ''}>${S.words.has(rdId(x)) ? 'In your words' : 'Add to my review'}</button></p>` };
+  },
+  learn: st => {
+    const x = dailyItem('learn', st.id); if (!x) return null;
+    return { tag: 'How to learn', html: `<h2 class="tdt">${esc(x.t)}</h2><p class="tdsay">${esc(x.say)}</p><p class="tdsay"><b>Today:</b> ${esc(x.do)}</p>` };
   },
   sit: st => {
     const x = dailyItem('sits', st.id); if (!x) return null;
@@ -6295,7 +6309,7 @@ function tdDraw(keep) {
 function tdFinish() {
   const el = $('#td'), k = dayKey(), first = !tdDone();
   if (T.d === 'one') { // opened from the list: on to the next one of the same kind
-    const st = T.steps[0], L = (st && X[{ tip: 'tips', sit: 'sits', fix: 'fixes', read: 'reads' }[st.k]]) || [], j = st ? L.findIndex(x => x.id === st.id) : -1;
+    const st = T.steps[0], L = (st && (st.k === 'talk' ? talkAll() : X[{ tip: 'tips', sit: 'sits', fix: 'fixes', read: 'reads', learn: 'learn' }[st.k]])) || [], j = st ? L.findIndex(x => x.id === st.id) : -1;
     location.hash = j >= 0 ? 'today/' + L[(j + 1) % L.length].id : 'grammar-daily'; return;
   }
   if (first) { S.prof.lt = { last: k, n: ((S.prof.lt || {}).n || 0) + 1 }; saveProf(); }
@@ -6304,7 +6318,7 @@ function tdFinish() {
 <div class="row"><button class="pri" data-act="tdmore">One more round</button>${due ? `<a class="btn" href="#review/start">Review ${due} word${due > 1 ? 's' : ''}</a>` : ''}<a class="btn" href="#flash">Flashcards</a></div></div>`;
   const t = $('.tdtag', el); if (t) t.focus({ preventScroll: true });
 }
-function tdStepDone() { const st = T.steps[T.i]; if (st && ['tip', 'sit', 'fix', 'read'].includes(st.k)) { if (/^own-/.test(st.id)) ls.set('wb.ownfix', [...ls.get('wb.ownfix', []), st.id].slice(-60)); else seenDaily(st.id); } }
+function tdStepDone() { const st = T.steps[T.i]; if (st && ['tip', 'sit', 'fix', 'read', 'talk', 'learn'].includes(st.k)) { if (/^own-/.test(st.id)) ls.set('wb.ownfix', [...ls.get('wb.ownfix', []), st.id].slice(-60)); else seenDaily(st.id); } }
 function tdGo(d) { S.tdMoved = true; S.tdDir = d; if (d > 0) tdStepDone(); T.i = Math.max(0, T.i + d); if (T.d !== 'one') tdSave(); tdPaint(); }
 // meaning of any word in a read, from the built-in dictionary
 async function tapWord(btn) {
@@ -6453,11 +6467,31 @@ function setupHTML() {
     li(c, 'Sync your devices', 'One free GitHub token, pasted on each device, keeps your words the same everywhere.', '<button class="btn" data-act="suset" data-s="sync">Show me how</button>')}</ol><p class="mut">On iPhone or iPad: <button class="lnk" data-act="suset" data-s="widget">put a word with its sentence on your Home Screen</button>.</p></div>`;
 }
 
+// ---------- spoken everyday German (content/everyday.txt) and how to learn (content/learn.txt)
+const TK = { who: 'all' }, WHO_TXT = { a: 'OK with anyone.', f: 'With friends and close colleagues.', c: 'Careful: it can sound rude.' }, WHO_TAG = { a: 'with anyone', f: 'with friends', c: 'careful' };
+const talkAll = () => ((X && X.talk) || []).flatMap(c => c.items);
+const talkTag = x => `<span class="pill tk-${x.who}">${WHO_TAG[x.who]}</span>`;
+function talkHTML(x, lead) {
+  const saved = S.words.has(rdId(x));
+  return `<div class="rph"><div class="rph-h"><p class="rde"><span lang="de">${esc(x.de)}</span> ${spk(x.de.replace(/\.{2,}/g, ' '))}</p><span class="rmeta">${talkTag(x)}</span></div>
+<p class="ren">${esc(x.en)}</p>${x.std ? `<p class="mut">Neutral: <span lang="de">${esc(x.std)}</span></p>` : ''}
+<div class="rex"><p class="exde"><span lang="de">${esc(x.ex.de)}</span> ${spk(x.ex.de)}</p><p class="exen">${esc(x.ex.en)}</p></div><p class="rnote">${esc(x.tip)}</p>
+${lead ? '' : `<div class="row"><button class="btn sm" data-act="tkadd" data-id="${esc(x.id)}" ${saved ? 'disabled' : ''}>${saved ? `${ICON.check}In your words` : 'Add to my review'}</button></div>`}</div>`;
+}
+function spokenHTML() {
+  if (!X || !X.talk) return gLoading('Spoken German');
+  const ok = x => TK.who === 'all' || (TK.who === 'a' ? x.who === 'a' : x.who !== 'a');
+  return `<h1 class="ttl">Spoken German</h1>${gsubNav('spoken')}<p class="gcan">What people really say, simple and short. Each phrase shows the neutral German too, and who you can say it to.</p>
+<div class="row rdtools"><div class="seg" role="group" aria-label="Who do you talk to?">${[['all', 'All'], ['a', 'With anyone'], ['f', 'Only with friends']].map(([v, l]) => `<button data-act="tkwho" data-v="${v}" aria-pressed="${TK.who === v}">${l}</button>`).join('')}</div></div>
+<div id="rdlist">${X.talk.map((c, i) => { const it = c.items.filter(ok); return it.length ? `<details class="rcat"${i === 0 ? ' open' : ''}><summary><span class="rct"><b>${esc(c.title)}</b></span><span class="pill">${it.length}</span></summary>${it.map(x => talkHTML(x)).join('')}</details>` : ''; }).join('')}</div>`;
+}
+
 // ---------- browse all tricks, situations, mistakes and reads (Learn → Tricks and reads)
 let dTab = 'tips';
 function dailyHTML() {
-  const L = [['tips', 'Tricks'], ['sits', 'When … say …'], ['fixes', 'Common mistakes'], ['reads', 'Short reads']], seen = S.prof.seenT || {}, list = (X && X[dTab]) || [];
+  const L = [['learn', 'How to learn'], ['tips', 'Tricks'], ['sits', 'When … say …'], ['fixes', 'Common mistakes'], ['reads', 'Short reads']], seen = S.prof.seenT || {}, list = (X && X[dTab]) || [];
   const row = x => dTab === 'reads' ? `<a class="drow" href="#today/${x.id}"><b lang="de">${esc(x.title)}</b><small>${esc(x.en)}</small></a>`
+    : dTab === 'learn' ? `<details class="drow"><summary>${esc(x.t)}</summary><p>${esc(x.say)}</p><p><b>Today:</b> ${esc(x.do)}</p></details>`
     : dTab === 'tips' ? `<details class="drow"><summary>${fmt(x.t)}</summary><p>${fmt(x.say)}</p><ul class="tdexs">${x.ex.map(e => `<li><span lang="de">${esc(e.de)}</span> ${spk(e.de)}<small>${esc(e.en)}</small></li>`).join('')}</ul><p><a class="lnk" href="#today/${x.id}">Try the question</a> ${lessonLink(x.lesson)}</p></details>`
     : dTab === 'sits' ? `<details class="drow"><summary>${esc(x.when)}</summary><ul class="tdexs">${x.say.map(e => `<li><span lang="de">${esc(e.de)}</span> ${spk(e.de)}${e.f ? ` <span class="pill">${esc(e.f)}</span>` : ''}<small>${esc(e.en)}</small></li>`).join('')}</ul>${x.tip ? `<p>${fmt(x.tip)}</p>` : ''}</details>`
     : `<details class="drow"><summary><s lang="de">${esc(x.wrong)}</s></summary><p lang="de"><b>${esc(x.right)}</b> ${spk(x.right)}</p><p class="mut">${esc(x.en)}</p><p>${fmt(x.why)}</p><p>${lessonLink(x.lesson)}</p></details>`;

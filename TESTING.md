@@ -61,6 +61,15 @@ account or data was used. "Real build" means the `docs/` folder served by
 | New Gemini keys (starting with `AQ.`) | Google's server accepts calls from the app's address with this kind of key (tested with made-up keys: refused as "not valid", not blocked). **With a real key: not yet tested.** |
 | Learning content (298 items) | Structure checked by script; German checked by a second AI pass, 31 items corrected. **Not checked by a human teacher.** |
 
+## Spoken German, useful phrases, how to learn (17 December 2026)
+
+| Check | Result |
+|---|---|
+| 137 spoken phrases | German checked by two separate AI reviewers, all corrections applied. 94 of the first 124 occur at least 3 times in 789,000 real sentences (Tatoeba); the others are known idioms. **Not checked by a human teacher.** |
+| New pages at 375 px, stand-alone and inside Claude | **Passed**: filter, "Add to my review", most useful / all, one-item links, no sideways scrolling, no errors. |
+| Learn today with the 3 new steps | **Passed**, the session ends normally. |
+| Cards for the widget in the Claude app | **Passed**: unpacked text equals the source (439 cards), every link opens a known page, 7,194 pages drawn without a fault, works offline after the first load. **On a real iPhone: not yet tested.** |
+
 ## Code review rounds
 
 Two rounds of independent review, each followed by a separate check that tried to disprove

@@ -195,6 +195,11 @@ def main():
     io.open(os.path.join(out, 'daily.json'), 'w', encoding='utf-8', newline='\n').write(json.dumps(daily, ensure_ascii=False, separators=(',', ':')))
     # the widget script, so the app can copy it to the clipboard on the phone
     shutil.copyfile(os.path.join(ROOT, 'widgets', 'Wortschatz-Widget.js'), os.path.join(out, 'widget.js'))
+    # the cards of the word widget in the Claude app (it loads them from here)
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import widget_cards
+    for k, text in widget_cards.cards(json.load(io.open(os.path.join(ROOT, 'extras.json'), encoding='utf-8'))).items():
+        io.open(os.path.join(out, 'cards-%s.txt' % k), 'w', encoding='utf-8', newline='\n').write(text + '\n')
     shortcut_icon = [{'src': 'icons/icon-192.png', 'sizes': '192x192', 'type': 'image/png'}]
     manifest = {
         'name': NAME, 'short_name': SHORT, 'start_url': './', 'scope': './',
@@ -219,7 +224,7 @@ def main():
     io.open(os.path.join(out, '404.html'), 'w', encoding='utf-8', newline='\n').write(NOT_FOUND)
     core = ['./', 'manifest.webmanifest'] + ['icons/' + n for n in ICONS] + [f'{f}?v={dv}' for f in DATA]
     h = hashlib.sha256()
-    for name in ['index.html', 'manifest.webmanifest', '404.html', 'daily.json', 'widget.js'] + DATA + ['icons/' + n for n in ICONS]:
+    for name in ['index.html', 'manifest.webmanifest', '404.html', 'daily.json', 'widget.js'] + ['cards-%s.txt' % k for k in 'tpig'] + DATA + ['icons/' + n for n in ICONS]:
         h.update(name.encode()); h.update(open(os.path.join(out, name), 'rb').read())
     ver = h.hexdigest()[:12]
     io.open(os.path.join(out, 'sw.js'), 'w', encoding='utf-8', newline='\n').write(SW.replace('__V__', ver).replace('__CORE__', json.dumps(core)))

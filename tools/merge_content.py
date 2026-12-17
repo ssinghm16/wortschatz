@@ -91,12 +91,33 @@ for kind in (tips, sits, fixes, reads):
     for x in kind:
         if x.get('lesson') and x['lesson'] not in known: problems.append('%s: unknown lesson %s' % (x['id'], x['lesson']))
 
+# spoken everyday German (content/everyday.txt) and how to learn (content/learn.txt): one item a line, the format stands at the top of each file
+talk, learn = [], []
+for l in open(os.path.join(SRC, 'content/everyday.txt'), encoding='utf-8').read().split('\n'):
+    if l.startswith('## '): a, b = l[3:].split(' | '); talk.append({'id': 'talk-' + a, 'title': b, 'items': []}); continue
+    if not l.strip() or l.startswith('#'): continue
+    f = l.split('|')
+    if len(f) != 8 or f[0] not in ('A1', 'A2', 'B1') or f[1] not in 'afc' or not all(f): problems.append('everyday.txt: ' + l[:60]); continue
+    c = talk[-1]; c['items'].append({'id': 'k-' + re.sub(r'[^a-z0-9]+', '-', f[2].lower().translate(str.maketrans({'ä': 'ae', 'ö': 'oe', 'ü': 'ue', 'ß': 'ss'}))).strip('-'), 'lv': f[0], 'who': f[1], 'de': f[2], 'en': f[3], 'std': '' if f[4] == '-' else f[4], 'ex': {'de': f[5], 'en': f[6]}, 'tip': f[7]})
+ids = [i['id'] for c in talk for i in c['items']]
+if len(ids) != len(set(ids)): problems.append('double id in everyday.txt: ' + str([i for i in ids if ids.count(i) > 1][:4]))
+for n, l in enumerate(l for l in open(os.path.join(SRC, 'content/learn.txt'), encoding='utf-8').read().split('\n') if l.strip() and not l.startswith('#')):
+    f = l.split('|')
+    if len(f) != 3: problems.append('learn.txt: ' + l[:60]); continue
+    learn.append({'id': 'l-%02d' % (n + 1), 'lv': 'A1', 't': f[0], 'say': f[1], 'do': f[2]})
+# the Redemittel people need most: shown first
+core = J('content/core.json')
+for c in rede:
+    for p in c['phrases']:
+        p.pop('core', None)
+        if p['de'] in core.get(c['id'], []): p['core'] = 1
+
 def dump_arr(items):
     return '[\n' + ',\n'.join(json.dumps(x, ensure_ascii=False, separators=(',', ':')) for x in items) + '\n]'
 
 if '--write' in sys.argv:
     open(os.path.join(SRC, 'grammar.json'), 'w', encoding='utf-8').write(dump_arr(lessons) + '\n')
-    keys = [('frames', frames), ('practice', practice), ('cards', cards), ('terms', terms), ('rede', rede), ('cheats', cheats), ('tips', tips), ('sits', sits), ('fixes', fixes), ('reads', reads)]
+    keys = [('frames', frames), ('practice', practice), ('cards', cards), ('terms', terms), ('rede', rede), ('cheats', cheats), ('tips', tips), ('sits', sits), ('fixes', fixes), ('reads', reads), ('talk', talk), ('learn', learn)]
     out = '{\n' + ',\n'.join('"%s": %s' % (k, dump_arr(v)) for k, v in keys) + '\n}\n'
     open(os.path.join(SRC, 'extras.json'), 'w', encoding='utf-8').write(out)
     json.load(open(os.path.join(SRC, 'extras.json'), encoding='utf-8'))
@@ -111,6 +132,7 @@ print('lessons', len(lessons), lv)
 from collections import Counter
 print('practice', Counter(p.get('level') for p in practice), 'cards', Counter(c.get('level') for c in cards))
 print('cards', len(cards), 'cheats', len(cheats), 'rede', len(rede), 'categories,', sum(len(c['phrases']) for c in rede), 'phrases', rl)
+print('spoken: %d phrases, how to learn: %d, most useful Redemittel: %d' % (len(ids), len(learn), sum(1 for c in rede for p in c['phrases'] if p.get('core'))))
 print('daily: %d tips, %d situations, %d mistakes, %d reads' % (len(tips), len(sits), len(fixes), len(reads)))
 print('sizes: grammar %d KB, extras %d KB' % (os.path.getsize(os.path.join(SRC, 'grammar.json')) // 1024, os.path.getsize(os.path.join(SRC, 'extras.json')) // 1024))
 print('PROBLEMS (%d):' % len(problems))

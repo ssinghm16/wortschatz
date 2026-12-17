@@ -1,0 +1,148 @@
+# Spoken everyday German. One phrase a line:
+# level | who (a = with anyone, f = friends and close colleagues, c = careful, can sound rude) | spoken German | English | neutral German | example | example in English | tip
+## hello | Hello and bye
+A1|a|Tschüss!|Bye!|Auf Wiedersehen!|Tschüss, bis morgen!|Bye, see you tomorrow!|The normal goodbye, also with Sie. Auf Wiedersehen is more formal.
+A1|a|Schönen Tag noch!|Have a nice day!|Ich wünsche Ihnen noch einen schönen Tag.|Hier ist Ihr Bon. Schönen Tag noch!|Here's your receipt. Have a nice day!|You hear it in every shop. Answer: Danke, gleichfalls!
+A2|a|Geht so.|So-so. / Not great.|Es ist nicht so gut.|Wie war die Prüfung? – Geht so.|How was the exam? – So-so.|Also an honest answer to: Wie geht's?
+A1|f|Na?|Hey, how's it going?|Hallo, wie geht's?|Na? Alles gut bei dir?|Hey! Everything good with you?|One word is a greeting and a question. Answer: Gut, und selbst?
+A1|f|Alles klar?|All good?|Ist alles in Ordnung?|Na, alles klar bei euch?|Hey, all good with you?|Answer: Ja, alles klar. It can also mean: Did you understand?
+A2|f|Was geht?|What's up?|Wie geht's?|Hey, was geht? Lange nicht gesehen!|Hey, what's up? Long time no see!|Mostly young people and close friends.
+A2|f|Muss ja.|Getting by.|Es geht.|Wie geht's? – Muss ja, und selbst?|How are you? – Getting by, and you?|A dry but friendly answer to: Wie geht's? You hear it more from older people.
+A1|a|Und selbst?|And you?|Und wie geht es Ihnen?|Mir geht's gut, und selbst?|I'm fine, and you?|With du and with Sie. More in the north and west. Everywhere: Und dir? Und Ihnen?
+A2|a|Lange nicht gesehen!|Long time no see!|Wir haben uns lange nicht gesehen.|Mensch, Tom! Lange nicht gesehen!|Wow, Tom! Long time no see!|Mensch! shows surprise here, like Wow!
+A1|f|Mach's gut!|Take care!|Auf Wiedersehen!|Ich muss los. Mach's gut!|I have to go. Take care!|To more than one person: Macht's gut!
+A1|a|Bis dann!|See you then!|Auf Wiedersehen!|Wir sehen uns am Freitag. Bis dann!|We'll see each other on Friday. See you then!|Also: Bis gleich! Bis später! Bis morgen!
+A2|f|Man sieht sich!|See you around!|Wir sehen uns bestimmt wieder.|Ich geh jetzt. Man sieht sich!|I'm off now. See you around!|You have no fixed plan to meet again.
+A1|a|Ich muss los.|I have to go.|Ich muss jetzt gehen.|Schon so spät? Ich muss los.|So late already? I have to go.|The verb gehen is not needed.
+A1|a|Moin!|Hello! (in the north)|Guten Tag!|Moin! Was darf's sein?|Hello! What can I get you?|Used all day long in the north, not only in the morning.
+A2|a|Schönen Feierabend!|Enjoy your evening after work!|Ich wünsche Ihnen einen schönen Abend.|Bis morgen! – Schönen Feierabend!|See you tomorrow! – Enjoy your evening!|Said to someone who finishes work.
+A1|a|Schönes Wochenende!|Have a nice weekend!|Ich wünsche Ihnen ein schönes Wochenende.|Bis Montag! Schönes Wochenende! – Danke, gleichfalls!|See you on Monday! Have a nice weekend! – Thanks, you too!|Answer: Danke, gleichfalls!
+A2|a|Gleichfalls!|You too! / Same to you!|Das wünsche ich Ihnen auch.|Schönen Abend noch! – Danke, gleichfalls!|Have a nice evening! – Thanks, you too!|Also: Ebenso!
+## react | Quick reactions
+A1|a|Doch!|Yes, I am! / Yes, it is!|-|Kommst du nicht mit? – Doch, klar!|Aren't you coming? – Yes, of course I am!|You say yes to a question or sentence with nicht or kein.
+A1|f|Nee.|No. / Nope.|Nein.|Hast du Hunger? – Nee, noch nicht.|Are you hungry? – No, not yet.|The relaxed spoken word for nein. To your boss, say: Nein.
+A1|a|Gerne!|You're welcome!|Gern geschehen.|Danke für den Tipp! – Gerne!|Thanks for the tip! – You're welcome!|A very common answer to Danke. It can also mean: Yes, please!
+A1|a|Wie bitte?|Sorry? / Pardon?|Können Sie das bitte wiederholen?|Wie bitte? Ich hab das nicht verstanden.|Sorry? I didn't understand that.|Say it when you didn't hear. Was? alone can sound rude.
+A2|a|Na ja.|Well ...|Ich bin nicht ganz zufrieden.|War der Film gut? – Na ja, es geht.|Was the film good? – Well, it was OK.|You have a doubt, or you are not very happy with something.
+A1|f|Was ist los?|What's wrong? / What's going on?|Was ist passiert?|Was ist los? Du bist so still heute.|What's wrong? You're so quiet today.|You ask it when something is not normal.
+A1|a|Gute Besserung!|Get well soon!|Ich wünsche Ihnen gute Besserung.|Ich bin krank. – Oh, gute Besserung!|I'm ill. – Oh, get well soon!|Say it to anyone who is ill.
+A1|a|Ach so!|Oh, I see!|Jetzt verstehe ich das.|Ach so, das wusste ich nicht.|Oh, I see, I didn't know that.|You say it when you finally understand something.
+A1|a|Genau.|Exactly. / Right.|Das ist richtig.|Also morgen um acht? – Genau.|So tomorrow at eight? – Exactly.|Germans say it all day long, also just to show: I am listening.
+A1|a|Stimmt.|That's right. / True.|Das ist richtig.|Es ist kalt heute. – Stimmt.|It's cold today. – True.|Short for: Das stimmt.
+A1|a|Na klar!|Sure! / Of course!|Ja, natürlich.|Kannst du mir helfen? – Na klar!|Can you help me? – Sure!|Friendlier than just Ja.
+A2|f|Echt jetzt?|Seriously?|Ist das wirklich wahr?|Du ziehst um? Echt jetzt?|You're moving? Seriously?|Also just: Echt?
+A2|f|Krass!|Wow! / That's crazy!|Das ist unglaublich!|200 Euro für ein Ticket? Krass!|200 euros for a ticket? That's crazy!|For a good or a bad surprise.
+A2|f|Quatsch!|Nonsense! / No way!|Das stimmt nicht.|Bist du sauer? – Quatsch, alles gut!|Are you angry? – No way, it's all good!|Friendly with friends, rude to a stranger.
+B1|f|Ach was!|Not at all! / Oh, come on!|Nein, überhaupt nicht.|Störe ich? – Ach was, komm rein!|Am I disturbing you? – Not at all, come in!|It pushes a worry away.
+A1|a|Schade!|What a pity!|Das ist sehr schade.|Du kannst nicht kommen? Schade!|You can't come? What a pity!|Stronger: Wie schade! or Echt schade!
+A2|a|Kein Wunder!|No wonder!|Das überrascht mich nicht.|Du bist müde? Kein Wunder!|You're tired? No wonder!|The same idea as in English.
+B1|a|Das gibt's doch nicht!|I don't believe it!|Das kann ich nicht glauben.|Der Bus ist weg. Das gibt's doch nicht!|The bus is gone. I don't believe it!|For surprise or anger. doch makes it stronger.
+A2|f|Keine Ahnung.|No idea.|Das weiß ich nicht.|Wo ist Anna? – Keine Ahnung.|Where is Anna? – No idea.|To your boss, say: Das weiß ich leider nicht.
+A2|c|Na und?|So what?|Das ist nicht wichtig.|Ich bin kein Profi. Na und?|I'm not a professional. So what?|It can sound cheeky, so watch who you say it to.
+A2|c|Mir egal.|I don't care.|Das ist für mich nicht wichtig.|Pizza oder Pasta? – Mir egal, such du aus.|Pizza or pasta? – I don't mind, you choose.|Alone it can sound cold. Friendlier: Ich mag beides.
+A1|a|Klingt gut!|Sounds good!|Das ist eine gute Idee.|Kino um acht? – Klingt gut!|Cinema at eight? – Sounds good!|Short for: Das klingt gut.
+A2|a|Passt!|That works! / Fine!|Das ist in Ordnung.|Um drei bei dir? – Passt!|At three at your place? – That works!|One word for: OK, agreed.
+B1|f|Von mir aus.|Fine by me.|Ich bin einverstanden.|Wollen wir laufen? – Von mir aus.|Shall we walk? – Fine by me.|Not very excited. Happier: Ja, gern!
+A2|a|Mal sehen.|We'll see.|Das entscheide ich später.|Kommst du mit? – Mal sehen.|Are you coming along? – We'll see.|Often a soft no.
+A2|a|Kommt drauf an.|It depends.|Es kommt darauf an.|Magst du Fisch? – Kommt drauf an.|Do you like fish? – It depends.|The word es falls away in speech.
+A2|a|Alles gut!|No worries!|Es ist nichts passiert.|Oh, Entschuldigung! – Alles gut!|Oh, sorry! – No worries!|A friendly answer when someone says sorry.
+A2|a|Passt schon.|It's fine.|Das ist kein Problem.|Tut mir leid! – Passt schon.|I'm sorry! – It's fine.|In a café it can also mean: Keep the change.
+A2|f|Kein Ding!|No problem!|Gern geschehen.|Danke für deine Hilfe! – Kein Ding!|Thanks for your help! – No problem!|With anyone: Kein Problem!
+A2|a|Nicht schlecht!|Not bad!|Das ist sehr gut.|Alles selbst gekocht? Nicht schlecht!|You cooked it all yourself? Not bad!|From a German this is real praise.
+A2|a|Gute Frage!|Good question!|Das weiß ich auch nicht.|Wann kommt der Bus? – Gute Frage!|When is the bus coming? – Good question!|Often it means: I don't know either.
+## little | Little words that sound native
+B1|f|halt|just, simply|einfach|Das ist halt so.|That's just how it is.|You accept something you cannot change.
+B1|a|eben|just, then|einfach|Dann nehmen wir eben den nächsten Zug.|Then we'll just take the next train.|Like halt. You hear it more in the north.
+A2|a|irgendwie|somehow, kind of|auf eine Art|Das ist irgendwie komisch.|That's kind of strange.|Use it when you cannot say exactly why.
+B1|a|eigentlich|actually, by the way|-|Was machst du eigentlich beruflich?|What do you do for work, by the way?|In a question it sounds friendly and curious.
+A1|a|..., oder?|..., right?|..., nicht wahr?|Du kommst doch mit, oder?|You're coming along, right?|Turns any sentence into a question.
+A2|f|..., ne?|..., right? / ..., huh?|..., nicht wahr?|Schön hier, ne?|Nice here, huh?|Mostly in the north and west. In the south: gell?
+B1|c|Tja.|Oh well.|Da kann man nichts machen.|Tja, so ist das Leben.|Oh well, that's life.|You accept bad luck with a shrug. When another person has a problem, it sounds cold.
+A2|f|Sag mal, ...|Say, ... / Tell me, ...|Ich habe eine Frage: ...|Sag mal, hast du kurz Zeit?|Say, have you got a minute?|A friendly way to start a question.
+A1|f|Guck mal!|Look!|Sehen Sie mal!|Guck mal, es schneit!|Look, it's snowing!|It sounds like Kuck mal. In the south: Schau mal!
+A2|f|Weißt du was?|You know what?|Ich habe eine Idee.|Weißt du was? Wir bestellen Pizza!|You know what? Let's order pizza!|Use it before a new idea.
+A2|f|total|really, totally|sehr|Der Film war total gut.|The film was really good.|Other words for sehr: echt, richtig, voll.
+A2|f|voll|so, really|sehr|Das ist voll lecker!|That's so tasty!|Young people say it a lot.
+## short | How people really say it
+A1|a|ich hab|I have|ich habe|Ich hab heute keine Zeit.|I don't have time today.|The last -e falls away: ich hab, ich geh, ich mach.
+A1|a|Geht's?|Are you OK?|Geht es?|Geht's, oder brauchst du Hilfe?|Are you OK, or do you need help?|es becomes 's: Wie geht's? Gibt's noch Kaffee?
+A2|f|nen, ne|a, an|einen, eine|Willst du nen Kaffee?|Do you want a coffee?|Only for speaking and chats with friends. Never in an email.
+A2|f|nix|nothing|nichts|Ich versteh nix.|I don't understand anything.|Not in writing, except in chats.
+B1|f|Haste ...?|Have you got ...?|Hast du ...?|Haste mal nen Stift?|Have you got a pen?|du melts into the verb: haste, kannste, willste. You must know it to understand people.
+A2|a|grad|right now|gerade|Ich bin grad am Telefon.|I'm on the phone right now.|The short spoken form of gerade.
+A2|a|Ich bin am Kochen.|I'm cooking right now.|Ich koche gerade.|Ich ruf zurück, ich bin am Kochen.|I'll call back, I'm cooking.|sein + am + verb works like English -ing.
+A1|a|Komm rein!|Come in!|Kommen Sie herein!|Hallo! Komm rein!|Hello! Come in!|With Sie: Kommen Sie rein! People say rein and raus. After a knock on the door also: Herein!
+A2|a|was|something|etwas|Willst du was trinken?|Do you want something to drink?|In speech was is often short for etwas.
+B1|a|wegen dem Regen|because of the rain|wegen des Regens|Wir bleiben wegen dem Regen hier.|We're staying here because of the rain.|Very common in speech. In writing use des.
+A2|f|Die kommt gleich.|She's coming in a minute.|Sie kommt gleich.|Wo ist Lisa? – Die kommt gleich.|Where is Lisa? – She's coming in a minute.|People say der and die for he and she. Don't do it in front of that person.
+## feel | Feelings
+A2|f|Ich hab keinen Bock.|I can't be bothered.|Ich habe keine Lust.|Ich hab keinen Bock auf Putzen.|I can't be bothered to clean.|Only with friends. Softer: Ich hab keine Lust. But don't say that to your boss either.
+A2|a|Ich hab Lust auf ...|I feel like ...|Ich möchte gern ...|Ich hab Lust auf ein Eis.|I feel like an ice cream.|auf takes the accusative: auf einen Kaffee.
+A2|f|Ich bin total kaputt.|I'm exhausted.|Ich bin sehr müde.|Nach der Arbeit bin ich total kaputt.|After work I'm exhausted.|kaputt means broken, also for people.
+B1|a|Ich bin fix und fertig.|I'm worn out.|Ich bin sehr erschöpft.|Nach dem Umzug war ich fix und fertig.|After the move I was worn out.|Stronger than müde.
+A2|f|Das nervt!|That's annoying!|Das stört mich.|Der Lärm nervt total!|The noise is really annoying!|A person can do it too: Du nervst! That is rude.
+A2|a|Ich freu mich drauf!|I'm looking forward to it!|Ich freue mich darauf.|Bis Samstag! Ich freu mich drauf!|See you on Saturday! I'm looking forward to it!|darauf becomes drauf in speech.
+B1|a|Das ist mir peinlich.|I'm embarrassed about that.|Das ist mir unangenehm.|Ich hab den Termin vergessen. Das ist mir peinlich.|I forgot the appointment. I'm so embarrassed.|The person is in the dative: mir.
+B1|f|Ich hab die Nase voll.|I'm fed up.|Ich habe genug davon.|Ich hab die Nase voll vom Regen.|I'm fed up with the rain.|Word for word: my nose is full.
+A2|a|Ich drück dir die Daumen!|Fingers crossed for you!|Ich wünsche dir viel Glück.|Morgen ist die Prüfung? Ich drück dir die Daumen!|The exam is tomorrow? Fingers crossed for you!|With Sie: Ich drück Ihnen die Daumen! Germans press their thumbs for luck.
+B1|f|Das ist der Hammer!|That's awesome!|Das ist großartig.|Die Aussicht ist der Hammer!|The view is awesome!|Not about tools at all.
+A1|a|Mir ist langweilig.|I'm bored.|Ich langweile mich.|Mir ist langweilig. Was machen wir?|I'm bored. What shall we do?|Don't say: Ich bin langweilig. It means: I am a boring person.
+B1|f|Mach dir keinen Kopf!|Don't worry about it!|Mach dir keine Sorgen.|Das kann passieren. Mach dir keinen Kopf!|That can happen. Don't worry about it!|Word for word: don't make yourself a head.
+B1|c|Das ist mir wurst.|I couldn't care less.|Das ist mir egal.|Welche Farbe? – Das ist mir wurst.|Which colour? – I couldn't care less.|wurst comes from sausage. Many say: wurscht. It can sound cold.
+A2|f|Mist!|Damn!|So ein Pech!|Mist, ich hab den Schlüssel vergessen!|Damn, I forgot the key!|A mild word. You can say it in front of children.
+A2|a|Oh Mann!|Oh man!|Das ist ärgerlich.|Oh Mann, schon wieder Regen!|Oh man, rain again!|For small bad news.
+## plans | Plans with friends
+A1|f|Warte mal!|Wait a second!|Warten Sie bitte einen Moment.|Warte mal, ich komm mit!|Wait a second, I'm coming with you!|With Sie, say: Moment, bitte!
+A1|a|Los geht's!|Let's go! / Here we go!|Wir fangen jetzt an.|Sind alle da? Los geht's!|Is everyone here? Let's go!|You say it at the start of something.
+A2|f|Bock auf ...?|Fancy ...?|Hast du Lust auf ...?|Bock auf Kino heute Abend?|Fancy the cinema tonight?|Answer: Klar! or Nee, heute nicht.
+A2|a|Bist du dabei?|Are you in?|Machst du mit?|Wir grillen am Samstag. Bist du dabei?|We're having a barbecue on Saturday. Are you in?|With Sie: Sind Sie dabei? Answer: Klar, bin dabei!
+A2|a|Ich melde mich.|I'll be in touch.|Ich rufe an oder schreibe.|Ich weiß es noch nicht. Ich melde mich.|I don't know yet. I'll be in touch.|You call or write later.
+A2|a|Sag Bescheid!|Let me know!|Informieren Sie mich bitte.|Sag Bescheid, wenn du da bist!|Let me know when you're there!|With Sie: Sagen Sie mir bitte Bescheid.
+A1|a|Ich bin gleich da.|I'll be right there.|Ich komme in wenigen Minuten.|Fünf Minuten, ich bin gleich da!|Five minutes, I'll be right there!|gleich means soon. sofort means now.
+A2|a|Ich bin spät dran.|I'm running late.|Ich verspäte mich ein bisschen.|Sorry, ich bin spät dran!|Sorry, I'm running late!|The opposite: Ich bin früh dran.
+A2|a|Ich komm vorbei.|I'll drop by.|Ich besuche dich kurz.|Ich komm nach der Arbeit kurz vorbei.|I'll drop by after work.|vorbeikommen splits: komm ... vorbei.
+B1|a|Das wird schon!|It'll work out!|Es wird bestimmt gut.|Keine Angst, das wird schon!|Don't worry, it'll work out!|You give someone hope.
+B1|a|Wir kriegen das hin.|We'll manage it.|Wir schaffen das.|Keine Panik, wir kriegen das hin.|Don't panic, we'll manage it.|kriegen is the spoken word for bekommen.
+A2|a|Machen wir!|Let's do it!|Ja, das machen wir.|Treffen wir uns um sechs? – Machen wir!|Shall we meet at six? – Let's do it!|A quick and happy yes.
+A2|a|so gegen acht|around eight|ungefähr um acht Uhr|Ich komm so gegen acht.|I'll come around eight.|gegen acht can be ten to eight or ten past eight.
+## out | Out and about
+A1|a|Mit Karte, bitte.|By card, please.|Ich möchte mit Karte zahlen.|Bar oder mit Karte? – Mit Karte, bitte.|Cash or card? – By card, please.|In a small shop, ask first: Kann ich mit Karte zahlen?
+A1|a|Was darf's sein?|What can I get you?|Was möchten Sie?|Guten Morgen! Was darf's sein?|Good morning! What can I get you?|You hear it in the bakery. Answer: Ich hätte gern zwei Brötchen.
+A1|a|Sonst noch was?|Anything else?|Möchten Sie noch etwas?|Sonst noch was? – Nein, das war's.|Anything else? – No, that's all.|A question in shops and at the market.
+A1|a|Das war's.|That's all.|Das ist alles.|Das war's, danke.|That's all, thanks.|The answer to: Sonst noch was?
+A1|a|Zum Mitnehmen, bitte.|To take away, please.|-|Einen Kaffee zum Mitnehmen, bitte.|A coffee to take away, please.|They ask: Zum Hieressen oder zum Mitnehmen?
+A2|a|Stimmt so.|Keep the change.|Der Rest ist für Sie.|Das macht 18,50. – Zwanzig, stimmt so.|That's 18.50. – Twenty, keep the change.|Say it while you pay. Most people don't leave the tip on the table.
+A1|a|Zusammen oder getrennt?|Together or separately?|Zahlen Sie zusammen?|Zusammen oder getrennt? – Getrennt, bitte.|Together or separately? – Separately, please.|The waiter asks it when you want to pay.
+A2|a|Darf ich mal durch?|Can I get past, please?|Lassen Sie mich bitte vorbei.|Entschuldigung, darf ich mal durch?|Excuse me, can I get past, please?|Useful on a full bus or train.
+A2|a|gleich um die Ecke|just round the corner|ganz in der Nähe|Die Post ist gleich um die Ecke.|The post office is just round the corner.|It means near, not really behind a corner.
+A2|a|Das ist ja teuer!|Wow, that's expensive!|Das ist sehr teuer.|Fünf Euro für Wasser? Das ist ja teuer!|Five euros for water? Wow, that's expensive!|The little word ja shows surprise.
+B1|a|ein Schnäppchen|a bargain|sehr günstig|Nur zehn Euro? Ein echtes Schnäppchen!|Only ten euros? A real bargain!|Something good for little money.
+A1|a|Prost!|Cheers!|Zum Wohl!|Alles Gute zum Geburtstag! Auf dich! Prost!|Happy birthday! Here's to you! Cheers!|Look people in the eye when you say it.
+## work | Chatting at work
+A2|a|Mahlzeit!|Hello! (at lunchtime)|Guten Tag!|Mahlzeit! Kommst du mit essen?|Hello! Are you coming to lunch?|Colleagues say it around noon. Just answer: Mahlzeit!
+A2|a|Kurze Frage: ...|Quick question: ...|Darf ich Sie kurz etwas fragen?|Kurze Frage: Bist du morgen da?|Quick question: are you here tomorrow?|Good in a chat and at the desk.
+A2|a|Hast du mal kurz Zeit?|Have you got a minute?|Haben Sie einen Moment Zeit?|Hast du mal kurz Zeit? Ich brauch Hilfe.|Have you got a minute? I need help.|With Sie: Haben Sie mal kurz Zeit? The word mal makes it soft and friendly.
+B1|a|Ich kümmer mich drum.|I'll take care of it.|Ich erledige das.|Keine Sorge, ich kümmer mich drum.|Don't worry, I'll take care of it.|In writing: Ich kümmere mich darum.
+A2|a|Das geht nicht.|That's not possible. / It doesn't work.|Das funktioniert nicht.|Das Internet geht nicht.|The internet isn't working.|For plans and for things. To a request it is a hard no. Softer: Das geht leider nicht.
+A2|f|Läuft!|Going well!|Es funktioniert gut.|Wie ist der neue Job? – Läuft!|How's the new job? – Going well!|Short and relaxed.
+B1|a|Ich hab viel um die Ohren.|I've got a lot on.|Ich habe viel zu tun.|Sorry, ich hab grad viel um die Ohren.|Sorry, I've got a lot on right now.|Word for word: a lot around the ears.
+B1|a|Ich steh auf dem Schlauch.|I just don't get it.|Ich verstehe das gerade nicht.|Hilf mir mal, ich steh auf dem Schlauch.|Help me out, I just don't get it.|Word for word: I'm standing on the hose.
+A2|a|Das ist nicht mein Ding.|That's not my thing.|Das mag ich nicht so.|Früh aufstehen ist nicht mein Ding.|Getting up early is not my thing.|A soft way to say you don't like it. About a task from your boss, it sounds unwilling.
+A2|a|Feierabend machen|to finish work|mit der Arbeit aufhören|Um fünf mach ich Feierabend.|I finish work at five.|There is no single English word for Feierabend.
+## words | Words you hear every day
+A2|a|kriegen|to get|bekommen|Krieg ich noch einen Kaffee?|Can I get another coffee?|In speech every day. In writing: bekommen.
+A1|a|gucken|to look, to watch|sehen|Wir gucken heute einen Film.|We're watching a film today.|It sounds like kucken.
+A2|f|quatschen|to chat|sich unterhalten|Wir haben zwei Stunden gequatscht.|We chatted for two hours.|A nice long talk about nothing special.
+A2|f|abhauen|to leave|weggehen|Ich hau jetzt ab.|I'm off now.|Hau ab! to a person is rude: Go away!
+A2|f|chillen|to relax, to hang out|sich entspannen|Heute chill ich nur.|Today I'm just relaxing.|From English, mostly younger people.
+A2|a|die Klamotten|clothes|die Kleidung|Ich brauch neue Klamotten.|I need new clothes.|Always plural.
+A2|f|das Zeug|stuff|die Sachen|Nimm dein Zeug mit!|Take your stuff with you!|For things without a name.
+A2|f|der Typ|guy|der Mann|Wer ist der Typ da?|Who's that guy over there?|Not for someone you want to be polite about.
+B1|f|die Kohle|money, cash|das Geld|Ich hab grad keine Kohle.|I have no money right now.|Word for word: coal.
+A2|f|der Kumpel|mate, buddy|der Freund|Ich geh mit einem Kumpel ins Kino.|I'm going to the cinema with a mate.|mein Freund can mean: my boyfriend. Kumpel is only a friend.
+A1|a|lecker|tasty, yummy|Es schmeckt sehr gut.|Die Suppe ist echt lecker!|The soup is really tasty!|For food and drinks.
+A2|f|Ich hab verpennt.|I overslept.|Ich habe verschlafen.|Sorry, ich hab verpennt!|Sorry, I overslept!|To your boss, say: Ich habe verschlafen.
+B1|a|ewig|for ages|sehr lange|Ich warte schon ewig!|I've been waiting for ages!|ewig really means for ever.
+A2|a|ab und zu|now and then|manchmal|Ich koche ab und zu.|I cook now and then.|The same as manchmal.
+B1|a|auf einmal|suddenly|plötzlich|Auf einmal war das Licht weg.|Suddenly the light was gone.|It can also mean: all at the same time.
+B1|a|jede Menge|loads of|sehr viel|Wir haben noch jede Menge Zeit.|We still have loads of time.|No article after it.

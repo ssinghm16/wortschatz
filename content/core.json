@@ -1,0 +1,166 @@
+{
+ "greetings": [
+  "Wie geht es Ihnen?",
+  "Wie geht's (dir)?",
+  "Gut, danke. Und Ihnen? / Und dir?",
+  "Einen schönen Tag noch!",
+  "Danke, gleichfalls! / Danke, Ihnen auch!"
+ ],
+ "introducing": [
+  "Woher kommen Sie? / Woher kommst du?",
+  "Ich wohne seit ... in ...",
+  "Ich spreche ... und ein bisschen Deutsch.",
+  "In meiner Freizeit ... ich gern ...",
+  "Freut mich! / Freut mich, Sie kennenzulernen.",
+  "Was machen Sie beruflich? / Was machst du beruflich?"
+ ],
+ "not-understanding": [
+  "Wie bitte?",
+  "Was bedeutet ...?",
+  "Wie sagt man ... auf Deutsch?",
+  "Wie spricht man das aus?",
+  "Moment, ich muss kurz überlegen.",
+  "Was meinen Sie damit? / Was meinst du damit?"
+ ],
+ "thanks-sorry": [
+  "Danke für ...!",
+  "Das ist sehr nett von Ihnen. / Das ist sehr nett von dir.",
+  "Tut mir leid!",
+  "Das macht nichts. / Schon gut.",
+  "Entschuldigung, dass ich zu spät komme."
+ ],
+ "asking-help": [
+  "Darf ich kurz ...?",
+  "Ich brauche Hilfe bei ...",
+  "Weißt du, wie ...?",
+  "Kannst du mir ... leihen?",
+  "Tut mir leid, das geht leider nicht."
+ ],
+ "invitations": [
+  "Kommst du mit?",
+  "Wollen wir zusammen ...?",
+  "Hast du Lust auf ...? / Hast du Lust, ... zu ...?",
+  "Schade, da habe ich schon etwas vor.",
+  "Vielleicht ein anderes Mal?",
+  "Ich muss dir leider absagen."
+ ],
+ "appointments": [
+  "Ja, das passt mir gut. Bis dann!",
+  "Treffen wir uns um ... vor ...?",
+  "Können wir den Termin verschieben?",
+  "Ich muss den Termin leider absagen."
+ ],
+ "restaurant": [
+  "Einen Tisch für ... Personen, bitte.",
+  "Ist hier noch frei?",
+  "Ich hätte gern ...",
+  "Kann ich mit Karte zahlen?",
+  "Die Rechnung, bitte.",
+  "Ist da ... drin?"
+ ],
+ "shopping": [
+  "Was kostet ...?",
+  "Ich schaue nur, danke.",
+  "Kann ich ... anprobieren?",
+  "Gibt es das auch in ...?",
+  "Das ist mir zu ...",
+  "... passt mir nicht."
+ ],
+ "directions": [
+  "Wie komme ich zum / zur ...?",
+  "Gibt es hier in der Nähe ...?",
+  "Ist das weit?",
+  "Welcher Bus fährt zum / zur ...?",
+  "Weißt du, wo ... ist?"
+ ],
+ "doctor": [
+  "Ich möchte einen Termin machen.",
+  "Ich habe ...schmerzen.",
+  "Mir ist schlecht.",
+  "Ich bin erkältet.",
+  "Gute Besserung!",
+  "Mir tut ... weh.",
+  "Ich bin seit ... krank."
+ ],
+ "phone": [
+  "Hallo, hier ist ...",
+  "Kann ich bitte mit ... sprechen?",
+  "Ich rufe an, weil ...",
+  "Ich rufe später noch mal an.",
+  "Kannst du mich zurückrufen?"
+ ],
+ "travel-living": [
+  "Wann fährt der nächste Zug nach ...?",
+  "Wo bekomme ich ...?",
+  "Mein Zug hat Verspätung.",
+  "Wie hoch ist die Miete?",
+  "Welche Unterlagen brauche ich?"
+ ],
+ "feelings": [
+  "Ich ... gern.",
+  "... gefällt mir.",
+  "Ich habe (keine) Lust auf ...",
+  "Ich freue mich auf ...",
+  "Ich habe Angst vor ..."
+ ],
+ "opinion": [
+  "Ich finde ...",
+  "Ich glaube, ...",
+  "Was meinst du dazu?"
+ ],
+ "agree-disagree": [
+  "Ja, schon, aber ...",
+  "Da hast du recht.",
+  "Das sehe ich auch so.",
+  "Auf jeden Fall!",
+  "Auf keinen Fall!"
+ ],
+ "suggestions": [
+  "Lass uns ...!",
+  "Wie wäre es mit ...?",
+  "Wir könnten ...",
+  "Sollen wir lieber ...?"
+ ],
+ "advice": [
+  "Du solltest ...",
+  "Was soll ich machen?",
+  "Warum ... du nicht einfach ...?",
+  "An deiner Stelle würde ich ..."
+ ],
+ "past": [
+  "Letztes Wochenende ...",
+  "Vor ... Jahren ...",
+  "Früher ...",
+  "Plötzlich ..."
+ ],
+ "fillers": [
+  "Na ja, ...",
+  "Wie soll ich sagen ...",
+  "Ich meine, ...",
+  "Das ist ja interessant!",
+  "Wie meinst du das?",
+  "Übrigens ...",
+  "Wo war ich stehen geblieben?"
+ ],
+ "informal-message": [
+  "Danke für deine Nachricht!",
+  "Stell dir vor, ...!",
+  "Kannst du mir einen Gefallen tun?",
+  "Ich freue mich schon auf ...!",
+  "Melde dich, wenn ...!",
+  "Liebe Grüße / Viele Grüße"
+ ],
+ "complaint": [
+  "Entschuldigung, ich habe ein Problem mit ...",
+  "... funktioniert nicht.",
+  "... ist kaputt.",
+  "Ich möchte ... umtauschen."
+ ],
+ "wishes-plans": [
+  "Ich möchte ...",
+  "Ich würde gern ...",
+  "Ich wünsche dir / Ihnen ...!",
+  "Ich hoffe, dass ...",
+  "Hoffentlich ..."
+ ]
+}

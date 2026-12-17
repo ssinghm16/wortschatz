@@ -117,12 +117,17 @@ The app keeps one **secret Gist** in your GitHub account, using your own token:
 - Content: `content/tips.json`, `sits.json`, `fixes.json`, `reads.json`, merged into `extras.json` (original
   texts, written with AI help and checked by a second AI pass, not by a human teacher). What you have
   seen is kept in the profile (`seenT`) and syncs; the running session is in localStorage (`wb.td`).
+- Spoken German is in `content/everyday.txt` (one phrase a line: level, who, spoken, English, neutral, example,
+  English, tip), the tips on how to learn in `content/learn.txt`, and the list of the most useful Redemittel in
+  `content/core.json`. They become `talk`, `learn` and the mark `core` in `extras.json`.
 - A session picks items closest to your level that you have not seen, words that are due, then new ones.
   Answers count as reviews for due and new words; other words keep their date.
 - The floating card uses the browser's Document Picture-in-Picture (Chrome and Edge on a computer).
 - Translate tries your AI, then the browser's built-in translator (Chrome and Edge on a computer; it
   downloads a language package once), and always lists the words from the built-in dictionary.
-- `docs/daily.json` is a small copy of the tricks and situations for the iPhone widget.
+- `docs/daily.json` is a small copy of the tricks and situations for the iPhone widget (Scriptable).
+- `docs/cards-t.txt`, `-p`, `-i`, `-g` are the spoken phrases, useful Redemittel, tips and grammar questions for the
+  widget in the Claude app, packed by `tools/widget_cards.py` (a Cyrillic letter stands for a frequent piece of text).
 
 ## AI without a key: the chatbot buttons
 
