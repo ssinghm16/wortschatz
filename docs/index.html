@@ -924,6 +924,7 @@ details.ltwrap summary{cursor:pointer;min-height:48px;display:flex;align-items:c
 .qa b{display:block;line-height:1.2}.qa small{color:var(--mut);font-size:14px}
 .qa:first-child{background:var(--yel);border-color:var(--yel);color:#15171b}.qa:first-child small{color:#3d3500}
 .msents{margin:14px 0}.msents summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:10px;font-weight:600;list-style:none}.msents summary::-webkit-details-marker{display:none}.msents summary::after{content:"";width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}.msents[open] summary::after{transform:translateY(2px) rotate(225deg)}.exsrc{font-size:13px;color:var(--mut);margin-left:6px}.exown{font-size:14px;margin:6px 0}
+.conn{margin-bottom:16px;text-align:left}.fdet .fsec{margin-top:4px}
 .setup{margin-bottom:16px}.suh{display:flex;justify-content:space-between;align-items:center;gap:10px}.setup ol{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:14px}
 .setup li{display:flex;gap:12px}.setup li>i{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center}.setup li.ok>i{background:var(--ok);border-color:var(--ok);color:var(--bg)}.setup li>i svg{width:16px;height:16px}
 .setup li .mut{display:block;margin:2px 0 8px}.setup li.ok b{color:var(--mut);font-weight:600}
@@ -977,6 +978,7 @@ details.ltwrap summary{cursor:pointer;min-height:48px;display:flex;align-items:c
         <button class="pri" type="submit">Look up</button>
       </form>
       <div class="umls" id="umls"><button type="button">ä</button><button type="button">ö</button><button type="button">ü</button><button type="button">ß</button><button type="button" class="up">Ä</button><button type="button" class="up">Ö</button><button type="button" class="up">Ü</button><span>Spelling mistakes and missing umlauts are fine.</span></div>
+      <div id="connhint"></div>
       <div id="home"></div>
       <div id="card"></div>
     </div>
@@ -2839,6 +2841,78 @@ function normForms(r, pos) {
   return null;
 }
 const rulesHTML = rules => rules && rules.length ? `<ul class="wfr">${rules.map(r => `<li><b>${fmt(r.title)}</b> ${fmt(r.text)}${r.forms.length ? ` <span class="bdw">${r.forms.map(f => `<mark>${esc(f)}</mark>`).join(' ')}</span>` : ''}</li>`).join('')}</ul>` : '';
+/* conj: a copy of tools/conj.js */
+const CJ = { sein: ['bin', 'bist', 'ist', 'sind', 'seid', 'sind'], haben: ['habe', 'hast', 'hat', 'haben', 'habt', 'haben'], werden: ['werde', 'wirst', 'wird', 'werden', 'werdet', 'werden'], wissen: ['weiß', 'weißt', 'weiß', 'wissen', 'wisst', 'wissen'], tun: ['tue', 'tust', 'tut', 'tun', 'tut', 'tun'],
+  können: ['kann', 'kannst', 'kann', 'können', 'könnt', 'können'], müssen: ['muss', 'musst', 'muss', 'müssen', 'müsst', 'müssen'], dürfen: ['darf', 'darfst', 'darf', 'dürfen', 'dürft', 'dürfen'], mögen: ['mag', 'magst', 'mag', 'mögen', 'mögt', 'mögen'], wollen: ['will', 'willst', 'will', 'wollen', 'wollt', 'wollen'], sollen: ['soll', 'sollst', 'soll', 'sollen', 'sollt', 'sollen'] };
+const CJ2 = { sein: 'wäre', haben: 'hätte', werden: 'würde', wissen: 'wüsste', können: 'könnte', müssen: 'müsste', dürfen: 'dürfte', mögen: 'möchte', wollen: 'wollte', sollen: 'sollte' }; // own "would" forms that people really use; all others take würde
+const CJ_MODAL = ['können', 'müssen', 'dürfen', 'mögen', 'wollen', 'sollen'];
+const CJ_ES = /^(donnern|regnen|schneien|hageln|blitzen|nieseln|dämmern|gewittern)$/, CJ_3 = /^(stattfinden|passieren|geschehen|gelingen|misslingen|dauern|vorkommen|entstehen|bestehen aus)$/;
+const CJ_WHO = ['ich', 'du', 'er/sie/es', 'wir', 'ihr', 'sie/Sie'];
+function conj(word, present, past, perfect, dative) {
+  const tidy = x => String(x || '').replace(/\([^)]*\)/g, ' ').split(/[;,]| \/ /)[0].replace(/\s+/g, ' ').trim();
+  const refl = /^sich\s/.test(word), inf = String(word).replace(/^sich\s+/, '').trim(), noSich = x => tidy(x).replace(/\bsich\b/g, '').replace(/\s+/g, ' ').trim();
+  const [er, ...pt] = noSich(present).split(' '), [prt] = noSich(past).split(' '), perf = noSich(perfect).split(' '), part = pt.join(' '), glued = pt.join('');
+  if (!er || !prt || perf.length < 2 || / /.test(inf) || !/n$/.test(inf) || (part && !inf.startsWith(glued))) return null;
+  const aux = /^(ist|sein)/.test(perf[0]) ? 'sein' : 'haben', pp = perf.slice(1).join(' '), base = inf.slice(glued.length);
+  const stem = /(el|er)n$/.test(base) ? base.slice(0, -1) : base.replace(/e?n$/, ''), own = Object.keys(CJ).find(k => base.endsWith(k) && er.endsWith(CJ[k][2]) && (base === k || er === base.slice(0, -k.length) + CJ[k][2]));
+  let pres, same = false;
+  if (own) { const pre = base.slice(0, -own.length); pres = CJ[own].map(f => pre + f); }
+  else {
+    same = er === stem + 'et'; const t = /t$/.test(stem), root = er.replace(/t$/, ''); // same: the e of arbeitet, findet, zeichnet
+    const du = same ? stem + 'est' : /[sßzx]t$/.test(er) ? er : (t && !/et$/.test(er) ? er : root) + 'st';
+    const ich = /eln$/.test(base) ? stem.slice(0, -2) + 'le' : stem + 'e';
+    pres = [ich, du, er, base, stem + (same || /[td]$/.test(stem) ? 'et' : 't'), base];
+  }
+  const pa = /e$/.test(prt) ? [prt, prt + 'st', prt, prt + 'n', prt + 't', prt + 'n'] : [prt, prt + (/([td]|[sßzx])$/.test(prt) ? 'est' : 'st'), prt, prt + 'en', prt + (/[td]$/.test(prt) ? 'et' : 't'), prt + 'en'];
+  const self = dative ? ['mir', 'dir', 'sich', 'uns', 'euch', 'sich'] : ['mich', 'dich', 'sich', 'uns', 'euch', 'sich'];
+  const put = (v, i, end) => [v, refl ? self[i] : '', end].filter(Boolean).join(' '), main = (a, end) => a.map((v, i) => put(v, i, end));
+  const k2 = CJ2[base] && !part ? CJ2[base] : '', wurde = ['würde', 'würdest', 'würde', 'würden', 'würdet', 'würden'];
+  const kon = k2 ? [k2, k2 + 'st', k2, k2 + 'n', k2 + 't', k2 + 'n'].map((v, i) => put(v, i, '')) : main(wurde, inf);
+  // the command: nimm, gib, lies (e becomes i), but fahr, lauf (a stays)
+  let imp = null;
+  if (!CJ_MODAL.includes(own || '') && !CJ_ES.test(inf) && !CJ_3.test(inf)) {
+    const e2i = !own && /e[^aeiouäöü]*$/.test(stem) && !/(el|er)$/.test(stem) && /i/.test(pres[1]) && !/i[^aeiouäöü]*$/.test(stem), cut = /[sßzx]$/.test(stem) ? pres[1].replace(/t$/, '') : /[sßzx]t$/.test(stem) ? pres[1] : pres[1].replace(/st$/, '');
+    const du = own === 'sein' ? 'sei' : own === 'haben' ? base.slice(0, -2) : own === 'werden' ? base.slice(0, -1) : own === 'wissen' ? base.slice(0, -1) : own === 'tun' ? base.slice(0, -1) : e2i ? cut : /eln$/.test(base) ? pres[0] : /ern$/.test(base) ? stem + 'e' : same || /([td]|ig|ier)$/.test(stem) ? stem + 'e' : stem;
+    imp = [put(du, 1, part), put(pres[4], 4, part), [own === 'sein' ? 'seien' : base, 'Sie', refl ? self[5] : '', part].filter(Boolean).join(' ')];
+  }
+  return { aux, part, pp, only: CJ_ES.test(inf) ? [2] : CJ_3.test(inf) ? [2, 5] : null, pres: main(pres, part), past: main(pa, part), perf: main(CJ[aux], pp), plus: main(aux === 'sein' ? ['war', 'warst', 'war', 'waren', 'wart', 'waren'] : ['hatte', 'hattest', 'hatte', 'hatten', 'hattet', 'hatten'], pp), fut: main(CJ.werden, inf), kon, imp };
+}
+/* conj end */
+// all forms of a saved word without any AI: verbs from their three main forms, nouns from article, plural and genitive, adjectives by rule
+const LF = new WeakMap();
+function localForms(w) {
+  if (!w || typeof w !== 'object') return null;
+  if (LF.has(w)) return LF.get(w);
+  let f = null; try { f = makeForms(w); } catch (e) {}
+  if (f || DICT) LF.set(w, f); // before the dictionary is loaded a missing genitive can still come
+  return f;
+}
+function makeForms(w) {
+  const e = dictEntry(w);
+  if (w.pos === 'verb') {
+    const d = e && e[6] ? e[6].split('|') : [], v = w.verb || {}, inf = w.word.replace(/^sich\s+/, '');
+    // not in the dictionary: verbs in -eln, -ern and -ieren are always regular
+    let m = [v.present || d[0], v.past || d[1], v.perfect || d[2]];
+    if (!m.every(Boolean) && /^[a-zäöüß]{3,}(eln|ern|ieren)$/.test(inf) && !/^(ab|an|auf|aus|bei|ein|mit|nach|vor|weg|zu|zurück|los|her|hin|um|durch|über|unter)/.test(inf)) { const b = inf.endsWith('ieren') ? inf.slice(0, -2) : inf.slice(0, -1); m = [b + 't', b + 'te', 'hat ' + (inf.endsWith('ieren') || /^(be|ge|er|ver|zer|ent|emp|miss)/.test(inf) ? '' : 'ge') + b + 't']; }
+    const c = conj(w.word, m[0], m[1], m[2], DAT_REFL.has(inf)); if (!c) return null;
+    const t = (name, en, list) => ({ name, en, rows: CJ_WHO.map((p, i) => [p, list[i]]).filter((_, i) => !c.only || c.only.includes(i)).map(r => c.only && c.only.length === 1 ? ['es', r[1]] : r) });
+    return { kind: 'verb', group: '', aux: c.aux, separable: c.part, principal: [w.word, c.past[2], c.perf[2]], rules: [], local: true, tenses: [t('Präsens', 'present', c.pres), t('Präteritum', 'simple past, mostly written', c.past), t('Perfekt', 'spoken past', c.perf), t('Plusquamperfekt', 'had done', c.plus), t('Futur I', 'future', c.fut), t('Konjunktiv II', 'would, polite', c.kon), ...(c.imp ? [{ name: 'Imperativ', en: 'command', rows: [['du', c.imp[0]], ['ihr', c.imp[1]], ['Sie', c.imp[2]]] }] : [])] };
+  }
+  if (w.pos === 'noun' && ARTS.includes(w.article) && !isPlOnly(w)) {
+    const g = plain(w.genitive || '').replace(/^(des|der)\s+/, '').split(/[,/]/)[0].trim() || (e && e[4]) || '', f = w.article === 'die', weak = w.article === 'der' && /n(s)?$/.test(g) && !/n$/.test(w.word), obj = weak ? g.replace(/s$/, '') : w.word;
+    const A = { der: ['der', 'den', 'dem', 'des'], die: ['die', 'die', 'der', 'der'], das: ['das', 'das', 'dem', 'des'] }[w.article], pl = plain(w.plural || '').split(/[,/]/)[0].trim(), P = pl && !/^[-–]$/.test(pl) ? pl : '';
+    const gen = f ? w.word : g; if (!gen) return null;
+    const sg = [w.word, obj, w.word === 'Herz' ? 'Herzen' : obj, gen], plu = P ? ['die ' + P, 'die ' + P, 'den ' + P + (/[ns]$/.test(P) ? '' : 'n'), 'der ' + P] : ['–', '–', '–', '–'];
+    return { kind: 'noun', group: weak ? 'n-Deklination' : '', rules: [], local: true, rows: ['Nominativ', 'Akkusativ', 'Dativ', 'Genitiv'].map((n, i) => [n, A[i] + ' ' + sg[i], plu[i]]) };
+  }
+  if (w.pos === 'adjective') {
+    const d = e && e[7] ? e[7].split('|') : [], comp = plain((w.adj && w.adj.comp) || d[0] || '').replace(/\s*\(.*$/, ''), sup = plain((w.adj && w.adj.sup) || d[1] || '').replace(/\s*\(.*$/, ''); if (!comp && !sup) return null;
+    const a = w.word === 'hoch' ? 'hoh' : /([^aeiouäöül]el|(au|eu)er)$/.test(w.word) ? w.word.replace(/e([lr])$/, '$1') : w.word.replace(/e$/, '');
+    return { kind: 'adjective', rules: [], local: true, rows: [['Positiv', w.word], ['Komparativ', comp], ['Superlativ', sup]].filter(r => r[1]), endings: [['masculine', `der ${a}e Mann, ein ${a}er Mann`], ['feminine', `die ${a}e Frau, eine ${a}e Frau`], ['neuter', `das ${a}e Kind, ein ${a}es Kind`], ['plural', `die ${a}en Leute, ${a}e Leute`], ['accusative', `den ${a}en Mann, einen ${a}en Mann`], ['dative', `mit dem ${a}en Mann, mit der ${a}en Frau`]] };
+  }
+  return null;
+}
+const formsOf = w => (w && w.forms && w.forms.kind ? w.forms : localForms(w));
 function formsHTML(f, w) {
   if (!f) return '';
   if (f.kind === 'verb') {
@@ -2848,7 +2922,7 @@ function formsHTML(f, w) {
 ${f.principal.length ? `<p class="wfp" lang="de" title="Principal parts (Stammformen)">${f.principal.map(p => `<b>${fmtChg(p)}</b>`).join(' <span class="mut">–</span> ')}</p>` : ''}
 <div class="wfseg scrollx" role="group" aria-label="Tense">${f.tenses.map((x, i) => `<button class="chip" data-act="wft" data-i="${i}" aria-pressed="${i === sel}">${esc(x.name)}</button>`).join('')}</div>
 <table class="wft"><caption class="sr">${esc(t.name)}</caption>${t.rows.map(r => `<tr><th scope="row" lang="de">${esc(r[0])}</th><td lang="de">${fmtChg(r[1])}</td><td class="wfsay"><button class="ib" data-act="say" data-t="${esc(plain(r[0].split('/')[0] + ' ' + r[1]).replace(/\*\*/g, ''))}" aria-label="Read aloud">${ICON.spk}</button></td></tr>`).join('')}</table>
-${t.en ? `<p class="mut wfen">${esc(t.name)}: ${esc(t.en)}. The highlighted letters are the ones that change.</p>` : ''}
+${t.en ? `<p class="mut wfen">${esc(t.name)}: ${esc(t.en)}.${f.local ? '' : ' The highlighted letters are the ones that change.'}</p>` : ''}
 ${f.rules.length ? `<p class="wfrh"><b>Why the spelling changes</b></p>${rulesHTML(f.rules)}` : ''}</div>`;
   }
   if (f.kind === 'noun') return `<div class="wf"><div class="wfh"><h3 class="h3">Forms</h3>${f.group ? `<span class="mut">${esc(f.group)}</span>` : ''}</div>
@@ -2863,6 +2937,8 @@ const FORMS_POS = ['verb', 'noun', 'adjective'];
 function formsSectionHTML(w) {
   if (!FORMS_POS.includes(w.pos) || isPlOnly(w)) return '';
   if (w.forms && w.forms.kind) return `<div class="fsec" data-wid="${esc(w.id)}">${formsHTML(w.forms, w)}</div>`;
+  const loc = localForms(w);
+  if (loc) return `<details class="msents fdet"${w.pos === 'verb' ? ' open' : ''}><summary>All forms</summary><div class="fsec" data-wid="${esc(w.id)}">${formsHTML(loc, w)}</div><p class="mut">Made on this device from the main forms. <button class="lnk" data-act="loadforms" data-wid="${esc(w.id)}">Explain the spelling rules</button></p></details>`;
   const what = w.pos === 'verb' ? 'Präsens, Präteritum, Perfekt, Futur, Konjunktiv II, Imperativ' : w.pos === 'noun' ? 'all four cases, singular and plural' : 'comparison and endings';
   return `<div class="fsec" data-wid="${esc(w.id)}"><button class="btn fsbtn" data-act="loadforms"><b>All forms</b><span>${what}, with the spelling rules</span></button></div>`;
 }
@@ -2889,8 +2965,9 @@ function fqPool() {
   const lv = rvLv(), out = [];
   for (const w of S.words.values()) {
     if (!inLv(w, lv)) continue;
-    if (w.pos === 'verb' && w.forms && w.forms.kind === 'verb') {
-      for (const t of w.forms.tenses) if (FQ_TENSES.test(t.name)) for (const r of t.rows) if (r[1]) out.push({ w, kind: 'verb', tense: t.name, en: t.en, person: r[0], answer: r[1] });
+    const vf = w.pos === 'verb' && formsOf(w);
+    if (vf && vf.kind === 'verb') {
+      for (const t of vf.tenses) if (FQ_TENSES.test(t.name)) for (const r of t.rows) if (r[1]) out.push({ w, kind: 'verb', tense: t.name, en: t.en, person: r[0], answer: r[1] });
     } else if (w.pos === 'noun' && w.plural && !isPlOnly(w) && ARTS.includes(w.article)) out.push({ w, kind: 'plural', answer: 'die ' + w.plural });
     else if (w.pos === 'adjective' && w.forms && w.forms.kind === 'adjective') { for (const r of w.forms.rows.slice(1)) if (r[1]) out.push({ w, kind: 'adj', person: r[0], answer: r[1] }); }
     else if (hasComp(w)) { if (w.adj.comp) out.push({ w, kind: 'adj', person: 'Komparativ', answer: w.adj.comp }); if (w.adj.sup) out.push({ w, kind: 'adj', person: 'Superlativ', answer: w.adj.sup }); }
@@ -2912,10 +2989,10 @@ function fqCheck(q, typed) {
   if (fold(gotBare) === fold(wantBare)) return 'almost';
   return 'wrong';
 }
-function verbsMissingForms() { const lv = rvLv(); return [...S.words.values()].filter(w => w.pos === 'verb' && inLv(w, lv) && !(w.forms && w.forms.kind === 'verb')); }
+function verbsMissingForms() { const lv = rvLv(); return [...S.words.values()].filter(w => w.pos === 'verb' && inLv(w, lv) && !formsOf(w)); }
 function renderForms() {
   const el = $('#rv'), lv = rvLv();
-  const missing = verbsMissingForms(), haveVerbs = [...S.words.values()].filter(w => w.pos === 'verb' && inLv(w, lv) && w.forms).length;
+  const missing = verbsMissingForms(), haveVerbs = [...S.words.values()].filter(w => w.pos === 'verb' && inLv(w, lv) && formsOf(w)).length;
   const loader = missing.length ? `<div class="panel fqload"><p><b>${haveVerbs} of ${haveVerbs + missing.length}</b> of your ${lv === 'all' ? '' : lv + ' '}verbs have their forms ready for practice.</p><div class="row"><button class="btn" data-act="fqload" ${FQ.loading ? 'disabled' : ''}>${FQ.loading ? esc(FQ.note || 'Loading…') : `Load the forms of ${Math.min(6, missing.length)} more verb${Math.min(6, missing.length) > 1 ? 's' : ''}`}</button></div><p class="mut">Claude writes out every tense once; after that it is saved with the word.</p></div>` : '';
   if (!FQ.cur) { if (!FQ.q.length) FQ.q = fqPool(); FQ.cur = FQ.q.shift() || null; FQ.answered = false; }
   const q = FQ.cur;
@@ -2934,7 +3011,7 @@ function fqAnswer(typed, reveal) {
   const q = FQ.cur; if (!q || FQ.answered) return;
   const res = reveal ? 'wrong' : fqCheck(q, typed);
   FQ.answered = true; FQ.typed = reveal ? '' : typed; FQ.total++; if (res !== 'wrong') FQ.right++;
-  const w = q.w, f = w.forms;
+  const w = q.w, f = formsOf(w);
   let table = '', rules = [];
   if (q.kind === 'verb' && f) {
     const t = f.tenses.find(x => x.name === q.tense);
@@ -3113,7 +3190,7 @@ function formIndex() {
     if (w.pos === 'noun') { if (w.plural) add(w.plural, w, 'the plural'); if (w.genitive) add(w.genitive, w, 'the genitive'); }
     if (w.verb) { if (w.verb.present) add(first(w.verb.present), w, 'the present tense (er/sie/es)'); if (w.verb.past) add(first(w.verb.past), w, 'the Präteritum (simple past)'); if (w.verb.perfect) add(last(w.verb.perfect), w, 'the Partizip II (used in the Perfekt)'); }
     if (w.adj) { if (w.adj.comp) add(w.adj.comp, w, 'the comparative'); if (w.adj.sup) add(clean(w.adj.sup).replace(/^am\s+/i, ''), w, 'the superlative'); }
-    const f = w.forms;
+    const f = formsOf(w);
     if (f && f.kind === 'verb') for (const t of f.tenses || []) {
       if (/futur/i.test(t.name)) continue;
       for (const r of t.rows || []) {
@@ -4267,6 +4344,9 @@ function parseHash(h) {
   // #word/<id> opens a saved word without a new lookup (the widget's link); #review/start starts the due review
   const wd = /^word\/([a-z0-9-]{1,120})$/.exec(h);
   if (wd) return { v: 'words', sub: 'hub', wid: wd[1] };
+  // #w/<word>: the saved card of that word, or a lookup when it is not saved here (the widget in the Claude app)
+  const wn = /^w\/(.+)$/.exec(h);
+  if (wn) { let q = ''; try { q = decodeURIComponent(wn[1]); } catch (e) {} return { v: 'lookup', sub: 'hub', q: q.replace(/[\u0000-\u001f]/g, ' ').trim().slice(0, 80), open: true }; }
   const rv = /^review\/(start|cards|drill|forms)$/.exec(h);
   if (rv) return { v: 'review', sub: rv[1] };
   if (/^settings(\/[a-z0-9-]{1,30})?$/.test(h)) return { v: VIEWS.includes(S.view) ? S.view : 'lookup', sub: 'hub', settings: h.slice(9) || 'top' };
@@ -4313,7 +4393,14 @@ async function route() {
     // show the plain lookup address, then look the word up once the saved words are loaded
     h = 'lookup'; history.replaceState(null, '', '#lookup');
     const q = r.q;
-    if (q) setTimeout(async () => { try { await S.localP; } catch (e) {} if ($('#q')) { $('#q').value = q; lookup(q); } }, 0);
+    if (q) setTimeout(async () => {
+      await wordsLoaded();
+      if (r.open) {
+        const same = [...S.words.values()].find(w => w.word === q) || [...S.words.values()].find(w => w.word.toLowerCase() === q.toLowerCase());
+        if (same) { ACT.open({ dataset: { id: same.id } }); return; }
+      }
+      if ($('#q')) { $('#q').value = q; lookup(q); }
+    }, 0);
   }
   const v = r.v, key = h || 'lookup';
   if (S.view) scrollAt[S.hkey] = scrollY;
@@ -4431,6 +4518,15 @@ const ACT = {
     // already syncing (a new token after a problem): keep the old one; otherwise forget the token, and a pasted code that did not work
     catch (e) { if (GHS) GH.token = old; else { GH.token = ''; if (g) GH.gist = ''; } ghSave(); st.textContent = ghErr(e); st.className = 'status err'; }
   },
+  connhintx: () => { ls.set('wb.connhint', 1); renderLive(); renderHome(); },
+  ghcopy: () => { navigator.clipboard.writeText(JSON.stringify({ app: 'Mein Wortschatz', kind: 'widget-connection', v: 1, token: GH.token, gist: GH.gist })).then(() => toast('Copied. Now press “Paste the connection” in the other place.'), () => toast('Copying is not allowed here.')); },
+  ghpaste: async () => {
+    let j = null; try { j = JSON.parse(await navigator.clipboard.readText()); } catch (e) {}
+    if (!j || j.app !== 'Mein Wortschatz' || j.kind !== 'widget-connection' || !j.token) { toast('The connection is not on the clipboard yet. In the app: Settings → Sync between your devices → Copy the connection.'); return; }
+    toast('Connecting to GitHub…');
+    try { await ghConnect(String(j.token), String(j.gist || '')); navigator.clipboard.writeText('').catch(() => {}); toast(GHS && GHS.remote() ? 'Connected. Your words are here too.' : 'Connected. Your words will come when GitHub can be reached.'); renderHome(); renderLive(); if (!$('#sheet').hidden) openSheet(settingsHTML()); }
+    catch (e) { if (!GHS) { GH.token = ''; GH.gist = ''; ghSave(); } toast(ghErr(e)); }
+  },
   ghoff: () => { ghStop(); toast('Sync stopped on this device. Your words stay here.'); openSheet(settingsHTML()); },
   ghcode: () => { const st = $('#ghst'); if (st) { st.innerHTML = `Sync code: <code>${esc(GH.gist)}</code>. You only need it if another device does not find the file by itself. Anyone who has this code can read your words, so keep it to yourself.`; st.className = 'status'; } },
   exp: async b => {
@@ -4473,8 +4569,8 @@ const ACT = {
   gmore: () => morePractice(),
   qans: b => quizAnswer(b),
   bdrule: b => { const box = b.closest('.bd'), det = b.parentElement; if (!box || !det) return; const opening = !det.open; let words = []; try { words = JSON.parse(b.dataset.w || '[]'); } catch (e) {} $$('.bdr', box).forEach(d => { if (d !== det) d.open = false; }); $$('.bp, .sb', box).forEach(sb => { const t = (sb.querySelector('b') || sb).textContent.toLowerCase(); sb.classList.toggle('hl', opening && words.some(w => w && t.includes(String(w).toLowerCase()))); }); },
-  wft: b => { const sec = b.closest('.fsec'); if (!sec) return; FT[sec.dataset.wid] = Number(b.dataset.i); const w = getW(sec.dataset.wid); if (w && w.forms) $$(`.fsec[data-wid="${CSS.escape(w.id)}"]`).forEach(x => { x.innerHTML = formsHTML(w.forms, w); }); },
-  loadforms: b => { const sec = b.closest('.fsec'); if (sec) loadFormsInto(sec); },
+  wft: b => { const sec = b.closest('.fsec'); if (!sec) return; FT[sec.dataset.wid] = Number(b.dataset.i); const w = getW(sec.dataset.wid); const f = formsOf(w); if (f) $$(`.fsec[data-wid="${CSS.escape(w.id)}"]`).forEach(x => { x.innerHTML = formsHTML(f, w); }); },
+  loadforms: b => { const sec = b.closest('.fsec') || (b.closest('.fdet') && $('.fsec', b.closest('.fdet'))); if (sec) loadFormsInto(sec); },
   fqload: () => fqLoad(),
   fqnext: () => { FQ.cur = null; FQ.answered = false; renderForms(); },
   fqshow: () => fqAnswer('', true),
@@ -5754,10 +5850,11 @@ function ghHTML() {
   const e = GHS && GHS.err(), renew = e && (e.code === 'gh_token' || e.code === 'gh_scope');
   if (on) return `<div id="set-sync"><h3>Sync between your devices</h3><p style="color:var(--ink)" id="ghstat">${esc(ghStatus())}</p>
 ${renew ? `<p><a href="${tokUrl}" target="_blank" rel="noopener noreferrer">Make a new token</a> (keep only “gist” ticked and set an expiry date), then paste it here to sync again.</p>${tokIn}` : ''}
-<div class="row" style="margin-top:10px"><button class="btn" data-act="syncnow">Sync now</button><button class="lnk" data-act="ghcode">Show the code for another device</button><button class="lnk" data-act="ghoff">Stop syncing on this device</button></div><p class="status" id="ghst" aria-live="polite"></p>${note}</div>`;
+<div class="row" style="margin-top:10px"><button class="btn" data-act="syncnow">Sync now</button><button class="btn" data-act="ghcopy">Copy the connection</button><button class="lnk" data-act="ghcode">Show the code for another device</button><button class="lnk" data-act="ghoff">Stop syncing on this device</button></div><p class="status" id="ghst" aria-live="polite"></p><p class="mut">“Copy the connection” is for a second place on your own devices, for example Safari: press “Paste the connection” there. It holds your token, so paste it nowhere else.</p>${note}</div>`;
   return `<div id="set-sync"><h3>Sync between your devices</h3><p>Your words are saved on this device. To see the same words on your iPhone, iPad and laptop, the app can keep one secret (unlisted) file in a free GitHub account.</p>
 <ol class="ghsteps"><li>Sign in to (or create) a free account at <a href="https://github.com/" target="_blank" rel="noopener noreferrer">github.com</a>.</li><li><a href="${tokUrl}" target="_blank" rel="noopener noreferrer">Make a token</a>: keep only “gist” ticked, set an expiry date (for example in one year; when it ends, sync pauses until you paste a new token), press Generate, and copy it.</li><li>Paste it here, then do the same on your other devices with the same token.</li></ol>
 ${tokIn}
+<p>Already connected in the app or on another device of yours? Press “Copy the connection” there, then: <button class="btn" data-act="ghpaste">Paste the connection</button></p>
 <details class="ghmore"><summary>Already syncing on another device and it does not find the file?</summary><input class="field" id="ghGist" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Paste the sync code from the other device" aria-label="Sync code"><p class="mut">On the other device: Settings → Show the code for another device. Anyone who has this code can read your words, so keep it to yourself.</p></details>
 <details class="ghmore"><summary>Want a token that can only use Gists?</summary><p class="mut">Make a <a href="${fgUrl}" target="_blank" rel="noopener noreferrer">fine-grained token</a> instead. Under “Account permissions”, “Gists” must say “Read and write” (the link tries to fill this in, with a one-year expiry; check before you press Generate). With this kind of token the app may not find the file by itself on your second device: paste the sync code there.</p></details>
 ${note}
@@ -5810,7 +5907,14 @@ function storeErrHTML() {
 }
 const isStandalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
 // iPhone/iPad in a Safari tab, nothing saved, no sync: the words are probably in the Home Screen app, which has its own storage
+const isIOS = () => /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+// links (from a widget or a reminder) open in Safari, not in the Home Screen app: connect this page once, then both show the same words
+function connHintHTML() {
+  if (!S.loaded || !SA_ON || (GH.token && GH.gist) || isStandalone() || !isIOS() || ls.get('wb.connhint')) return '';
+  return `<div class="dnote conn" role="note"><p><b>Show your words here too</b></p><p>This page opens in Safari. Your words are in the app on your Home Screen. Connect them once:</p><ol class="ghsteps"><li>Open the app from its icon: Settings → Sync between your devices → <b>Copy the connection</b>.</li><li>Come back here and press the button.</li></ol><div class="row"><button class="pri" data-act="ghpaste">Paste the connection</button><button class="lnk" data-act="connhintx">Hide this</button></div></div>`;
+}
 function tabHintHTML() {
+  const ch = connHintHTML(); if (ch) return ch;
   if (!S.loaded || !SA_ON || S.words.size || (GH.token && GH.gist) || ls.get('wb.tabhint')) return '';
   const ios = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   if (!ios || isStandalone()) return '';
@@ -6332,6 +6436,7 @@ function renderTranslate() { const s = $('#trdir'); if (s) s.innerHTML = [['auto
 // ---------- the start: four quick buttons, and the first steps in the stand-alone app
 const QI = { today: '<path d="M12 3.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8-5.3-2.8-5.3 2.8 1-5.8-4.2-4.1 5.9-.9z"/>', flash: '<rect x="4" y="5" width="16" height="14" rx="2"/><path d="M8 10h8M8 14h5"/>', check: '<path d="M4 6h11M4 11h7M4 16h6"/><path d="M13 16l3 3 5-6"/>', translate: '<path d="M3 6h10M8 4v2c0 5-3 8-5 9M5 10c1 3 4 5 7 6"/><path d="M12 20l4-10 4 10M13.5 17h5"/>' };
 function renderHome() {
+  { const ch = $('#connhint'), t = connHintHTML(); if (ch && ch.innerHTML !== t && (!t || !ch.firstChild)) ch.innerHTML = t; }
   const el = $('#home'); if (!el) return;
   el.hidden = !!(S.current && S.current.id !== '__example') || !!$('#card [aria-busy]') || !!$('#card > .card:not([data-wid="__example"])');
   if (el.hidden) return;

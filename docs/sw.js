@@ -1,7 +1,7 @@
-// Mein Wortschatz offline worker. Version: 7aa16a36a65a
+// Mein Wortschatz offline worker. Version: 0dcd943510ac
 // The app and its data are kept on the device, so it opens and works without internet.
 // AI, GitHub and LanguageTool requests always go straight to the network.
-const V = 'mw-7aa16a36a65a', LIB = 'mw-lib-2';
+const V = 'mw-0dcd943510ac', LIB = 'mw-lib-2';
 const CORE = ["./", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png", "grammar.json?v=21", "extras.json?v=21", "dict.json?v=21"];
 const SCOPE = new URL(self.registration.scope);
 const isShell = u => u.origin === SCOPE.origin && (u.pathname === SCOPE.pathname || u.pathname === SCOPE.pathname + 'index.html');

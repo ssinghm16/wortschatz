@@ -93,6 +93,9 @@ https://downloads.tatoeba.org/exports/per_language/ (about 41 MB: `deu/deu_sente
 python -I tools/add_sentences.py dict.json <folder>
 ```
 
+`tools/conj.js` builds all verb forms; the same text stands in `index.html` between the `conj` marks.
+Check it with `node tools/test_conj.mjs <kaikki file> dict.json`.
+
 Raise `DATA_V` in `index.html` afterwards.
 
 ## Deploy
