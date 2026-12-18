@@ -70,6 +70,15 @@ account or data was used. "Real build" means the `docs/` folder served by
 | Learn today with the 3 new steps | **Passed**, the session ends normally. |
 | Cards for the widget in the Claude app | **Passed**: unpacked text equals the source (439 cards), every link opens a known page, 7,194 pages drawn without a fault, works offline after the first load. **On a real iPhone: not yet tested.** |
 
+## Quick cards, Hindi links, the new widget (18 December 2026)
+
+| Check | Result |
+|---|---|
+| 39 cheat cards, 23 why cards, 40 new tips, 8 how-to-learn tips | Researched on the web (58 tricks), written, then checked by a German teacher reviewer (111 items, 3 fixes) and a Hindi speaker reviewer (112 items, 9 fixes). Every size limit checked by script. **Not checked by a human teacher.** |
+| Learn > Quick cards, Compare with Hindi (Settings) | **Passed** at 390 px in both versions: 39 + 23 cards, tables fit, switch on and off, no errors. |
+| Word links from the widget into an empty Safari copy | **Passed** for all 147 words: the right word opens (das Vorhaben, not the verb vorhaben), nothing is saved by itself, the connect note shows. |
+| Widget: 8 modes, quiz, page choice, Claude explains | **Passed** in a full simulation: 9,751 pages in 4 sizes without a fault, 300 quiz questions with 3 different answers, offline use, state under 64 KB; the official widget check passes. The squeezed code gives the same output as the plain code. **On a real iPhone: not yet tested.** |
+
 ## Code review rounds
 
 Two rounds of independent review, each followed by a separate check that tried to disprove

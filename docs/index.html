@@ -941,6 +941,7 @@ details.ltwrap summary{cursor:pointer;min-height:48px;display:flex;align-items:c
 .flopt{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:14px 0}.flc .mean{font-size:22px;margin:0}.flnav{display:grid;grid-template-columns:56px 1fr 1fr 56px;gap:10px;margin-top:12px}.flnav .btn,.flnav .pri{padding:0 8px}.flcount{text-align:center;margin:8px 0}
 .flpip{padding:12px;overflow:auto}.flpip .rcard{min-height:0;border:0;padding:8px}.flpip .big{font-size:38px}.flpip .tdex{font-size:17px}.flpip .flc .mean{font-size:19px}
 .trt{font-size:21px;line-height:1.45;margin:4px 0 8px}.trw{margin:14px 0}.trw summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}.trw table{width:100%}.trr{margin-top:16px}
+.bdmir{margin:6px 0;font-size:15px}.qtab{border-collapse:collapse;margin:10px 0;font-size:15px}.qtab th,.qtab td{border:1px solid var(--line);padding:4px 10px;text-align:left}.qtab thead th{color:var(--mut,inherit);font-weight:600}
 .dlist{display:grid;gap:8px;margin:8px 0 22px}.drow{border:1px solid var(--line);border-radius:12px;padding:10px 14px;display:block;text-decoration:none;color:var(--ink)}.drow summary{cursor:pointer;min-height:32px;font-weight:600}.drow small{display:block;color:var(--mut)}
 @media(max-width:600px){.lkmode a{flex:auto}.qa{padding:10px;gap:10px}.qa b{font-size:16px}.tdfoot{position:sticky;bottom:calc(84px + env(safe-area-inset-bottom));background:var(--bg);padding:10px 0;z-index:5}.tdfoot .row{flex:1;justify-content:flex-end}.flopt .seg{width:100%}.flopt .seg button{flex:1}}
 </style>
@@ -1121,7 +1122,7 @@ const endOfToday = () => addDays(startOfDay(), 1) - 1;
 const whenText = t => { const d = Math.round((startOfDay(t) - startOfDay()) / DAY); return d <= 0 ? 'later today' : d === 1 ? 'tomorrow' : d < 7 ? 'on ' + new Date(t).toLocaleDateString('en-GB', { weekday: 'long' }) : 'on ' + new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }); };
 const fold = s => String(s || '').toLowerCase().replace(/ä|ae/g, 'a').replace(/ö|oe/g, 'o').replace(/ü|ue/g, 'u').replace(/ß/g, 'ss').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, ' ').trim();
 // bump when grammar.json, extras.json or dict.json change, so devices fetch the new copy instead of a cached one
-const DATA_V = '22';
+const DATA_V = '23';
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const an = L => (/^A/.test(L) ? 'an ' : 'a ') + L;
 const ALL_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -1805,6 +1806,7 @@ ${opts}${rel}
 ${isEx ? '' : moreSentsHTML(w) + resLinksHTML(w)}
 ${isEx ? '' : `<details class="ask"><summary>Ask Claude about this word</summary><form class="askf" data-form="askw"><input class="field" name="q" placeholder="e.g. How is it different from …?" aria-label="Your question"><button class="pri">Ask</button></form><div class="ans" aria-live="polite"></div></details>`}
 ${isEx ? '' : cardListsHTML(w)}
+${o.link ? connHintHTML(true) : ''}
 <div class="editw" hidden></div>
 <div class="foot">${foot}</div>
 </div></article>`;
@@ -2203,7 +2205,7 @@ async function loadExtras() {
   termRx = null;
   return X;
 }
-const GSUBS = [['spoken', 'grammar-spoken', 'Spoken German'], ['lessons', 'grammar-lessons', 'Lessons'], ['cheats', 'grammar-cheats', 'Cheat sheets'], ['sentences', 'grammar-sentences', 'Sentence building'], ['cards', 'grammar-cards', 'Grammar cards'], ['phrases', 'grammar-phrases', 'Redemittel'], ['daily', 'grammar-daily', 'Tricks and reads'], ['terms', 'grammar-terms', 'Grammar terms']];
+const GSUBS = [['spoken', 'grammar-spoken', 'Spoken German'], ['quick', 'grammar-quick', 'Quick cards'], ['lessons', 'grammar-lessons', 'Lessons'], ['cheats', 'grammar-cheats', 'Cheat sheets'], ['sentences', 'grammar-sentences', 'Sentence building'], ['cards', 'grammar-cards', 'Grammar cards'], ['phrases', 'grammar-phrases', 'Redemittel'], ['daily', 'grammar-daily', 'Tricks and reads'], ['terms', 'grammar-terms', 'Grammar terms']];
 const gsubNav = cur => `<nav class="gsub" aria-label="Learn sections"><a class="ghub" href="#grammar">${ICON.back}Learn</a>${GSUBS.map(([k, h, l]) => `<a href="#${h}" aria-current="${k === cur ? 'page' : 'false'}">${l}</a>`).join('')}</nav>`;
 const gLoading = (t) => `<h1 class="ttl">${esc(t)}</h1><p class="mut" style="margin-top:12px">Loading…</p>`;
 const gFailed = (t) => `<h1 class="ttl">${esc(t)}</h1>${gsubNav(gSub)}<p class="status err" style="margin-top:12px">This part could not load. Check your connection and open it again.</p>`;
@@ -2227,6 +2229,7 @@ async function renderGrammar() {
   if (gSub === 'phrases') { renderPhrases(); return 'new'; }
   if (gSub === 'daily') { el.innerHTML = dailyHTML(); return 'new'; }
   if (gSub === 'spoken') { el.innerHTML = spokenHTML(); return 'new'; }
+  if (gSub === 'quick') { el.innerHTML = quickHTML(); return 'new'; }
   gLevel = gLv();
   el.innerHTML = `<div class="ghome">
 <div class="ghead"><h1 class="ttl">Grammar lessons</h1><form class="gsearch" data-form="gsearch" role="search"><input class="field" id="gq" type="search" value="${esc(gQuery)}" placeholder="Search lessons: dative, weil, Perfekt…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search" aria-label="Search the grammar lessons"></form></div>
@@ -2691,7 +2694,10 @@ Reply with only one JSON object:
  "end": "." or "?" or "!",
  "rules": [3 or 4 rules that explain THIS sentence: why each word stands where it stands and why it has this form (verb position, verb form and tense, case and article or adjective endings, separable verbs, order in the middle field). Each {"name": "short rule name, German term + English, e.g. 'Verb in Position 2'", "why": "1 or 2 plain sentences about this sentence", "words": ["the exact words from the sentence this rule is about"]}],
  "ways": [up to 5 OTHER fully correct, natural ways to write the same sentence with the same words, only the order changed, each {"de": "the full sentence", "moved": "the exact chunk that moved", "note": "what changes: emphasis, sounds more natural in speech, ..."}],
- "total": the number of correct ways including the original
+ "total": the number of correct ways including the original,
+ "mirror": "the same sentence in English words but in the German word order, word for word, so the learner sees the shape"${S.prof.hindi === false ? '' : `,
+ "hi": "the same sentence in natural everyday Hindi written in Latin letters (romanized)",
+ "hiNote": "one short sentence: where the German order or form is like Hindi, or where it is different (at most 160 characters)"`}
 }
 Slot codes: "P0" (und/aber/oder/denn/sondern before a clause), "P1" (position 1), "V1" (conjugated verb), "MF" (middle field), "V2" (verb part at the end: infinitive, participle, separable prefix), "K" (connector opening a subordinate clause), "NMF" (middle of the subordinate clause), "NV" (verb(s) at the end of the subordinate clause), "C" (a comma: {"t": ",", "s": "C"}).
 Roles: subject, verb, object (acc.), object (dat.), time, reason, manner, place, nicht, prefix, infinitive, participle, connector, question word, complement.
@@ -2704,7 +2710,7 @@ function normBD(r) {
   const rules = (Array.isArray(r.rules) ? r.rules : []).map(x => x && typeof x === 'object' ? { name: str(x.name, 120), why: str(x.why, 500), words: (Array.isArray(x.words) ? x.words : []).map(w => str(w, 60)).filter(Boolean).slice(0, 6) } : null).filter(x => x && x.name).slice(0, 6);
   const ways = (Array.isArray(r.ways) ? r.ways : []).map(x => x && typeof x === 'object' ? { de: str(x.de, 400), moved: str(x.moved, 120), note: str(x.note, 300) } : null).filter(x => x && x.de).slice(0, 8);
   const total = Math.max(ways.length + 1, Math.min(20, Math.round(Number(r.total) || 0)));
-  return { type: str(r.type, 120), parts, end: ['.', '?', '!'].includes(r.end) ? r.end : '.', rules, ways, total };
+  return { type: str(r.type, 120), parts, end: ['.', '?', '!'].includes(r.end) ? r.end : '.', rules, ways, total, mirror: str(r.mirror, 300), hi: str(r.hi, 300), hiNote: str(r.hiNote, 300) };
 }
 async function getBreakdown(de, en, lv, canBridge = true) {
   await bdLoad();
@@ -3067,6 +3073,7 @@ function bdHTML(bd, de) {
   const colorOf = w => { const lw = String(w).toLowerCase(), p = items.find(x => !x.comma && String(x.t).toLowerCase().includes(lw)); return p ? partCode(p) : ''; };
   return `<div class="bd">
 ${bdSentence(bd, de)}
+${bd.mirror ? `<p class="bdmir"><b>Word by word:</b> ${esc(bd.mirror)}</p>` : ''}${bd.hi && S.prof.hindi !== false ? `<p class="bdmir"><b>Hindi:</b> ${esc(bd.hi)}${bd.hiNote ? ` <span class="mut">${esc(bd.hiNote)}</span>` : ''}</p>` : ''}
 ${legendHTML(codes)}
 ${bd.rules.length ? `<div class="bdrs">${bd.rules.slice(0, 4).map(r => `<details class="bdr"><summary data-act="bdrule" data-w="${esc(JSON.stringify(r.words))}"><span class="bdn">${fmt(r.name)}</span>${r.words.length ? `<span class="bdw">${r.words.map(w => { const c = colorOf(w); return `<span class="${c ? 'c-' + c : 'c-x'}">${esc(w)}</span>`; }).join('')}</span>` : ''}</summary><p>${fmt(r.why)}</p></details>`).join('')}</div>` : ''}
 <div class="bdfoot">${bd.total > 1 && ways.length ? `<details class="bdways"><summary>${bd.total} correct word orders</summary><ol><li>${esc(de)} <span class="mut">(the example)</span></li>${ways.map(w => `<li>${markMoved(w.de, w.moved)}${w.note ? ` <span class="mut">${esc(w.note)}</span>` : ''}</li>`).join('')}</ol></details>` : '<span class="mut">Only one natural word order.</span>'}<details class="bdslot"><summary>Show as slots</summary>${blocksHTML(items, bd.end)}</details></div>
@@ -3085,6 +3092,7 @@ function renderHub() {
   const tiles = [
     ['today', 'Learn today', 'Five minutes, a bit of everything', 'Your words, a trick, what to say when, a mistake to fix and a short read.'],
     ['grammar-spoken', 'Spoken German', X && X.talk ? `${talkAll().length} everyday phrases` : 'How people really talk', 'What people say in the street, with friends and at work, and who you can say it to.'],
+    ['grammar-quick', 'Quick cards', X && X.quick ? `${X.quick.filter(x => x.id[0] === 'c').length} cheat cards, ${X.quick.filter(x => x.id[0] === 'y').length} why cards` : 'Cheat cards, and why it works so', 'Small tables like ich, mich, mir with a trick each, and why German sentences are built so, compared with English and Hindi.'],
     ['grammar-daily', 'Tricks and reads', X && X.tips ? `${X.tips.length} tricks, ${X.sits.length} situations, ${X.fixes.length} mistakes, ${X.reads.length} reads` : 'Short things worth knowing', 'Cheat codes such as “-ung is always die”, what to say when, and one-minute reads.'],
     ['grammar-lessons', 'Lessons', `${nL} lessons${lvls.length ? `, ${lvls[0]} to ${lvls[lvls.length - 1]}` : ''}, ${done} done`, 'Full explanations with tables, examples and a short quiz.'],
     ['grammar-cheats', 'Cheat sheets', cs ? `${cs} one-page summaries` : 'Coming soon', 'Each topic on one page, colour-coded, with the tricks that make it easier.'],
@@ -4210,7 +4218,7 @@ function say(text, quiet) {
 function settingsHTML() {
   const p = S.prof, n = S.pend.size;
   // each group is named after its heading, so screen readers say what the buttons are for
-  const SEG_L = { setlvl: 'Your level', settheme: 'Appearance', setfast: 'Lookups', setret: 'How much to remember', setdir: 'Flashcards show', setexp: 'Explain the grammar', setvoice: 'Voice' };
+  const SEG_L = { setlvl: 'Your level', settheme: 'Appearance', setfast: 'Lookups', setret: 'How much to remember', setdir: 'Flashcards show', setexp: 'Explain the grammar', sethi: 'Compare with Hindi', setvoice: 'Voice' };
   const seg = (act, cur, opts) => `<div class="seg" role="group" aria-label="${SEG_L[act] || ''}">${opts.map(([v, l]) => `<button data-act="${act}" data-v="${v}" aria-pressed="${String(v) === String(cur)}">${l}</button>`).join('')}</div>`;
   const sync = S.mode === 'cloud' ? (n ? `Saving ${n} change${n > 1 ? 's' : ''} to your Claude account…` : 'Everything is saved to your Claude account. Open this page on your iPhone, iPad or PC and you see the same words.')
     : S.mode === 'offline' ? `You are offline. ${n ? `${n} change${n > 1 ? 's are' : ' is'} kept on this device and will sync when you are back online.` : 'Your words are kept on this device until you are back online.'}`
@@ -4225,6 +4233,7 @@ ${SA_ON ? aiHTML() : ''}
 <div><h3 id="hField">Your work or field</h3><input class="field" id="setField" aria-labelledby="hField" value="${esc(p.field || '')}" placeholder="e.g. mechanical engineering" style="width:100%;max-width:420px" autocomplete="off"><p>Used for the word groups, phrases and stories about your work.</p></div>
 <div><h3>Flashcards show</h3>${seg('setdir', p.dir, [['de', 'German first'], ['en', 'English first'], ['mixed', 'Mixed']])}</div>
 <div><h3>Explain the grammar of example sentences</h3>${seg('setexp', p.explain ? 1 : 0, [[1, 'On'], [0, 'Off']])}<p>When it is on, the example on every word card shows how the sentence is built, the rules behind it, and all the other correct ways to say it. Off: tap “How is this sentence built?” when you want it.${SA_ON ? ' In this app it runs by itself only when “Use my AI in the background” is on (AI connections).' : ''}</p></div>
+<div><h3>Compare with Hindi</h3>${seg('sethi', p.hindi === false ? 0 : 1, [[1, 'On'], [0, 'Off']])}<p>Sentence explanations also show the sentence in Hindi (in Latin letters) and say where German works like Hindi. The English word-for-word line is always there.</p></div>
 <div><h3>Voice</h3>${SA_ON ? '' : seg('setvoice', p.voice, [['device', 'This device'], ['claude', 'Claude']])}
 ${voices.length ? `<label class="vsel"><span>German voice on this device</span><select class="sel" id="setVoiceName">${voices.slice().sort((a, b) => VOICE_RANK(b) - VOICE_RANK(a)).map(v => `<option value="${esc(v.name)}" ${bestVoice() && v.name === bestVoice().name ? 'selected' : ''}>${esc(v.name)} (${esc(v.lang)})</option>`).join('')}</select></label>` : ''}
 <div class="row" style="margin-top:10px"><button class="btn" data-act="testvoice">Listen to a test sentence</button></div>
@@ -4348,8 +4357,9 @@ function parseHash(h) {
   const wd = /^word\/([a-z0-9-]{1,120})$/.exec(h);
   if (wd) return { v: 'words', sub: 'hub', wid: wd[1] };
   // #w/<word>: the saved card of that word, or a lookup when it is not saved here (the widget in the Claude app)
-  const wn = /^w\/(.+)$/.exec(h);
-  if (wn) { let q = ''; try { q = decodeURIComponent(wn[1]); } catch (e) {} return { v: 'lookup', sub: 'hub', q: q.replace(/[\u0000-\u001f]/g, ' ').trim().slice(0, 80), open: true }; }
+  // after a ? the link can carry the card itself (a article, e English, d and s example, f forms, g genitive), for a copy of the app that has no words yet
+  const wn = /^w\/([^?]+)(?:\?(.*))?$/.exec(h);
+  if (wn) { let q = ''; try { q = decodeURIComponent(wn[1]); } catch (e) {} q = q.replace(/[\u0000-\u001f]/g, ' ').trim().slice(0, 80); return { v: 'lookup', sub: 'hub', q, open: true, card: linkCard(q, wn[2]) }; }
   const rv = /^review\/(start|cards|drill|forms)$/.exec(h);
   if (rv) return { v: 'review', sub: rv[1] };
   if (/^settings(\/[a-z0-9-]{1,30})?$/.test(h)) return { v: VIEWS.includes(S.view) ? S.view : 'lookup', sub: 'hub', settings: h.slice(9) || 'top' };
@@ -4358,9 +4368,20 @@ function parseHash(h) {
   if (h === 'stories') return { v: 'review', sub: 'story' };
   if (/^g-[a-z0-9-]+$/.test(h)) return { v: 'grammar', sub: 'lessons', id: h.slice(2) };
   if (/^cs-[a-z0-9-]+$/.test(h)) return { v: 'grammar', sub: 'cheat', id: h };
-  const subs = { 'grammar-spoken': 'spoken', grammar: 'hub', 'grammar-lessons': 'lessons', 'grammar-cheats': 'cheats', 'grammar-sentences': 'sentences', 'grammar-cards': 'cards', 'grammar-terms': 'terms', 'grammar-phrases': 'phrases', 'grammar-daily': 'daily' };
+  const subs = { 'grammar-spoken': 'spoken', 'grammar-quick': 'quick', grammar: 'hub', 'grammar-lessons': 'lessons', 'grammar-cheats': 'cheats', 'grammar-sentences': 'sentences', 'grammar-cards': 'cards', 'grammar-terms': 'terms', 'grammar-phrases': 'phrases', 'grammar-daily': 'daily' };
   if (Object.prototype.hasOwnProperty.call(subs, h)) return { v: 'grammar', sub: subs[h] };
   return { v: VIEWS.includes(h) ? h : 'lookup', sub: 'hub' };
+}
+function linkCard(word, data) {
+  if (!word || !data || data.length > 4000) return null;
+  const u = new URLSearchParams(data), g = k => (u.get(k) || '').replace(/[\u0000-\u001f]/g, ' ').trim(), article = normArt(g('a')), f = g('f').split(';').map(x => x.trim()).filter(Boolean);
+  if (!g('e')) return null;
+  const r = { word, article, english: g('e'), example: { de: g('d'), en: g('s') }, pos: article ? 'noun' : f.length === 3 ? 'verb' : f.length === 2 ? 'adjective' : 'other' };
+  if (article) { r.plural = f[0] && f[0] !== '-' ? f[0] : ''; r.genitive = g('g'); }
+  else if (f.length === 3) r.verb = { present: f[0], past: f[1], perfect: f[2], reflexive: /^sich\s/.test(word) };
+  else if (f.length === 2) r.adj = { comp: f[0], sup: f[1] };
+  const w = normWord(r, S.prof.level); if (w) delete w.freq;   // how common it is, the link does not say
+  return w;
 }
 // deep links wait for the saved words; a word synced from another device may need the first download too (at most 5 s)
 async function wordsLoaded(id) {
@@ -4399,8 +4420,9 @@ async function route() {
     if (q) setTimeout(async () => {
       await wordsLoaded();
       if (r.open) {
-        const same = [...S.words.values()].find(w => w.word === q) || [...S.words.values()].find(w => w.word.toLowerCase() === q.toLowerCase());
+        const same = r.card ? S.words.get(r.card.id) : [...S.words.values()].find(w => w.word === q) || [...S.words.values()].find(w => w.word.toLowerCase() === q.toLowerCase());   // with the card in the link: only that same word, not e.g. the verb vorhaben for das Vorhaben
         if (same) { ACT.open({ dataset: { id: same.id } }); return; }
+        if (r.card) { S.shown.set(r.card.id, r.card); openSheet(cardHTML(r.card, { link: true })); return; }   // not saved here: show it, save nothing
       }
       if ($('#q')) { $('#q').value = q; lookup(q); }
     }, 0);
@@ -4527,7 +4549,7 @@ const ACT = {
     let j = null; try { j = JSON.parse(await navigator.clipboard.readText()); } catch (e) {}
     if (!j || j.app !== 'Mein Wortschatz' || j.kind !== 'widget-connection' || !j.token) { toast('The connection is not on the clipboard yet. In the app: Settings → Sync between your devices → Copy the connection.'); return; }
     toast('Connecting to GitHub…');
-    try { await ghConnect(String(j.token), String(j.gist || '')); navigator.clipboard.writeText('').catch(() => {}); toast(GHS && GHS.remote() ? 'Connected. Your words are here too.' : 'Connected. Your words will come when GitHub can be reached.'); renderHome(); renderLive(); if (!$('#sheet').hidden) openSheet(settingsHTML()); }
+    try { await ghConnect(String(j.token), String(j.gist || '')); navigator.clipboard.writeText('').catch(() => {}); toast(GHS && GHS.remote() ? 'Connected. Your words are here too.' : 'Connected. Your words will come when GitHub can be reached.'); renderHome(); renderLive(); const cd = $('#sheet .card[data-wid]'), was = cd && S.shown.get(cd.dataset.wid), now = was && [...S.words.values()].find(w => w.word === was.word); if (now) ACT.open({ dataset: { id: now.id } }); else if (cd && was) openSheet(cardHTML(was, {})); else if (!$('#sheet').hidden) openSheet(settingsHTML()); }
     catch (e) { if (!GHS) { GH.token = ''; GH.gist = ''; ghSave(); } toast(ghErr(e)); }
   },
   ghoff: () => { ghStop(); toast('Sync stopped on this device. Your words stay here.'); openSheet(settingsHTML()); },
@@ -4580,6 +4602,7 @@ const ACT = {
   bd: b => { const box = b.closest('.bdbox'); if (box) fillBox(box); },
   toggleexp: () => { S.prof.explain = !S.prof.explain; saveProf(); rerenderCards(); },
   setexp: b => { S.prof.explain = b.dataset.v === '1'; saveProf(); openSheet(settingsHTML()); },
+  sethi: b => { S.prof.hindi = b.dataset.v === '1'; saveProf(); openSheet(settingsHTML()); },
   rvlv: b => { S.rvLv = b.dataset.v; D.pool = []; D.cur = null; FQ.q = []; FQ.cur = null; FQ.answered = false; renderReview(); },
   rdlv: b => { RD.lv = b.dataset.v; renderPhrases(); },
   rdcore: b => { RD.core = Number(b.dataset.v); ls.set('wb.rdcore', RD.core); renderPhrases(); },
@@ -5915,9 +5938,9 @@ const isStandalone = () => matchMedia('(display-mode: standalone)').matches || n
 // iPhone/iPad in a Safari tab, nothing saved, no sync: the words are probably in the Home Screen app, which has its own storage
 const isIOS = () => /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 // links (from a widget or a reminder) open in Safari, not in the Home Screen app: connect this page once, then both show the same words
-function connHintHTML() {
-  if (!S.loaded || !SA_ON || (GH.token && GH.gist) || isStandalone() || !isIOS() || ls.get('wb.connhint')) return '';
-  return `<div class="dnote conn" role="note"><p><b>Show your words here too</b></p><p>This page opens in Safari. Your words are in the app on your Home Screen. Connect them once:</p><ol class="ghsteps"><li>Open the app from its icon: Settings → Sync between your devices → <b>Copy the connection</b>.</li><li>Come back here and press the button.</li></ol><div class="row"><button class="pri" data-act="ghpaste">Paste the connection</button><button class="lnk" data-act="connhintx">Hide this</button></div></div>`;
+function connHintHTML(inCard) {
+  if ((!S.loaded && !inCard) || !SA_ON || (GH.token && GH.gist) || isStandalone() || !isIOS() || ls.get('wb.connhint')) return '';
+  return `<div class="dnote conn" role="note"><p><b>Show your words here too</b></p><p>iPhone and iPad open links in Safari, and Safari cannot see what the app on your Home Screen has saved. Your words are not lost: they are in that app. Connect the two once:</p><ol class="ghsteps"><li>Open the app from its icon: Settings → Sync between your devices → <b>Copy the connection</b>.</li><li>Come back here and press the button.</li></ol><div class="row"><button class="pri" data-act="ghpaste">Paste the connection</button>${inCard ? '' : '<button class="lnk" data-act="connhintx">Hide this</button>'}</div></div>`;
 }
 function tabHintHTML() {
   const ch = connHintHTML(); if (ch) return ch;
@@ -6486,6 +6509,20 @@ function spokenHTML() {
 <div id="rdlist">${X.talk.map((c, i) => { const it = c.items.filter(ok); return it.length ? `<details class="rcat"${i === 0 ? ' open' : ''}><summary><span class="rct"><b>${esc(c.title)}</b></span><span class="pill">${it.length}</span></summary>${it.map(x => talkHTML(x)).join('')}</details>` : ''; }).join('')}</div>`;
 }
 
+// ---------- quick cards (content/cheatcards.json, content/why.json): the same cards as in the Home Screen widget
+let qTab = 'cheat';
+function quickHTML() {
+  if (!X || !X.quick) return gLoading('Quick cards');
+  const cs = X.quick.filter(x => x.id[0] === 'c'), ys = X.quick.filter(x => x.id[0] === 'y'), groups = [...new Set(cs.map(c => c.group))];
+  const cheat = c => `<details class="drow"><summary>${esc(c.title)} <span class="pill">${esc(c.lv)}</span></summary><table class="qtab"><thead><tr>${c.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${c.rows.map(r => `<tr>${r.map((v, j) => j ? `<td lang="de">${esc(v)}</td>` : `<th>${esc(v)}</th>`).join('')}</tr>`).join('')}</tbody></table>
+<p><b>Trick:</b> ${esc(c.trick)}</p>${c.hi ? `<p class="mut"><b>Like in Hindi:</b> ${esc(c.hi)}</p>` : ''}${c.exDe ? `<p><span lang="de">${esc(c.exDe)}</span> ${spk(c.exDe)}<br><small class="mut">${esc(c.exEn)}</small></p>` : ''}</details>`;
+  const why = y => `<details class="drow"><summary>${esc(y.title)} <span class="pill">${esc(y.lv)}</span></summary><p class="exde"><span lang="de">${esc(y.de)}</span> ${spk(y.de)}</p>
+<p class="mut">Word by word: ${esc(y.lit)}</p><p class="mut">In English: ${esc(y.en)}</p><p><b>Hindi:</b> ${esc(y.hi)}</p><p>${esc(y.rule)}</p><p class="mut">${esc(y.link)}</p></details>`;
+  return `<h1 class="ttl">Quick cards</h1>${gsubNav('quick')}<p class="gcan">Small tables you keep forgetting, each with a trick, and why German sentences are built the way they are, compared with English and Hindi. The same cards are in your Home Screen widget.</p>
+<div class="seg" role="group" aria-label="Kind">${[['cheat', 'Cheat cards'], ['why', 'Why it is built so']].map(([k, l]) => `<button data-act="qtab" data-v="${k}" aria-pressed="${qTab === k}">${l}</button>`).join('')}</div>
+${qTab === 'cheat' ? groups.map(g => `<h2 class="h2">${esc(g)}</h2><div class="dlist">${cs.filter(c => c.group === g).map(cheat).join('')}</div>`).join('') : `<div class="dlist" style="margin-top:12px">${ys.map(why).join('')}</div>`}`;
+}
+
 // ---------- browse all tricks, situations, mistakes and reads (Learn → Tricks and reads)
 let dTab = 'tips';
 function dailyHTML() {
@@ -6520,6 +6557,7 @@ Object.assign(ACT, {
   trdir: b => { TR.dir = b.dataset.v; renderTranslate(); const t = $('#trq'); if (t && t.value.trim() && $('#trout').innerHTML) translate(t.value); },
   trcheck: () => toCheck(TR.text),
   dtab: b => { dTab = b.dataset.v; renderGrammar(); },
+  qtab: b => { qTab = b.dataset.v; renderGrammar(); },
   suhide: () => { ls.set('wb.setup', 1); renderHome(); },
   suset: b => { openSheet(settingsHTML()); const t = document.getElementById('set-' + b.dataset.s); if (t) t.scrollIntoView({ block: 'start' }); },
   // all words through the clipboard: from the version inside Claude to the stand-alone app (or to another device)

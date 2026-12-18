@@ -224,7 +224,7 @@ def main():
     io.open(os.path.join(out, '404.html'), 'w', encoding='utf-8', newline='\n').write(NOT_FOUND)
     core = ['./', 'manifest.webmanifest'] + ['icons/' + n for n in ICONS] + [f'{f}?v={dv}' for f in DATA]
     h = hashlib.sha256()
-    for name in ['index.html', 'manifest.webmanifest', '404.html', 'daily.json', 'widget.js'] + ['cards-%s.txt' % k for k in 'tpig'] + DATA + ['icons/' + n for n in ICONS]:
+    for name in ['index.html', 'manifest.webmanifest', '404.html', 'daily.json', 'widget.js'] + ['cards-%s.txt' % k for k in 'tpigc'] + DATA + ['icons/' + n for n in ICONS]:
         h.update(name.encode()); h.update(open(os.path.join(out, name), 'rb').read())
     ver = h.hexdigest()[:12]
     io.open(os.path.join(out, 'sw.js'), 'w', encoding='utf-8', newline='\n').write(SW.replace('__V__', ver).replace('__CORE__', json.dumps(core)))

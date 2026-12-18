@@ -47,4 +47,10 @@ def cards(X):
     for n, t in enumerate(tips):
         both.append(t)
         if n % 3 == 2 and n // 3 < len(learn): both.append(learn[n // 3] + '|learn')
-    return {k: pack('\n'.join(v)) for k, v in (('t', talk), ('p', phrases), ('i', both), ('g', gram))}
+    quick = []   # cheat cards (c-) and why cards (y-), 10 parts each; a cheat table: cells by commas, rows by semicolons
+    for x in X.get('quick', []):
+        if x['id'][0] == 'c': f = [x['id'], x['lv'], x['group'], x['title'], ','.join(x['head']), ';'.join(','.join(r) for r in x['rows']), x['trick'], x['hi'], x['exDe'], x['exEn']]
+        else: f = [x['id'], x['lv'], x['pattern'], x['title'], x['de'], x['lit'], x['en'], x['hi'], x['rule'], x['link']]
+        assert not any('|' in v or '\n' in v for v in f), x['id']
+        quick.append('|'.join(f))
+    return {k: pack('\n'.join(v)) for k, v in (('t', talk), ('p', phrases), ('i', both), ('g', gram), ('c', quick))}

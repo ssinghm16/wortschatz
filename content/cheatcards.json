@@ -1,0 +1,1622 @@
+[
+{
+ "id": "c-pron-singular",
+ "lv": "A1",
+ "group": "Pronouns",
+ "title": "Pronouns: ich mich mir",
+ "head": [
+  "Who",
+  "Nom",
+  "Akk",
+  "Dat"
+ ],
+ "rows": [
+  [
+   "I",
+   "ich",
+   "mich",
+   "mir"
+  ],
+  [
+   "you",
+   "du",
+   "dich",
+   "dir"
+  ],
+  [
+   "he",
+   "er",
+   "ihn",
+   "ihm"
+  ],
+  [
+   "she",
+   "sie",
+   "sie",
+   "ihr"
+  ],
+  [
+   "it",
+   "es",
+   "es",
+   "ihm"
+  ]
+ ],
+ "trick": "Akk likes -ch and -n (mich dich ihn). Dat likes -r and -m (mir dir ihm). er goes er, ihn, ihm.",
+ "hi": "mir/dir = mujhe/tujhe: Mir ist kalt = Mujhe thand lag rahi hai.",
+ "exDe": "Ich sehe dich, und du hilfst mir.",
+ "exEn": "I see you, and you help me."
+},
+{
+ "id": "c-pron-plural",
+ "lv": "A1",
+ "group": "Pronouns",
+ "title": "Pronouns: wir uns ihnen",
+ "head": [
+  "Who",
+  "Nom",
+  "Akk",
+  "Dat"
+ ],
+ "rows": [
+  [
+   "we",
+   "wir",
+   "uns",
+   "uns"
+  ],
+  [
+   "you all",
+   "ihr",
+   "euch",
+   "euch"
+  ],
+  [
+   "they",
+   "sie",
+   "sie",
+   "ihnen"
+  ],
+  [
+   "formal",
+   "Sie",
+   "Sie",
+   "Ihnen"
+  ]
+ ],
+ "trick": "Plural Akk = Dat (uns, euch). Only sie changes: sie in Akk, ihnen in Dat. Formal Sie is they with a capital S.",
+ "hi": "Sie = aap: Hindi uses a plural form (aap) to be polite, and German uses they (Sie).",
+ "exDe": "Ich danke Ihnen. Wir sehen euch morgen.",
+ "exEn": "Thank you. We will see you all tomorrow."
+},
+{
+ "id": "c-present-endings",
+ "lv": "A1",
+ "group": "Verbs",
+ "title": "Present endings: -e -st -t",
+ "head": [
+  "Person",
+  "Ending",
+  "machen"
+ ],
+ "rows": [
+  [
+   "ich",
+   "-e",
+   "mache"
+  ],
+  [
+   "du",
+   "-st",
+   "machst"
+  ],
+  [
+   "er / sie / es",
+   "-t",
+   "macht"
+  ],
+  [
+   "wir",
+   "-en",
+   "machen"
+  ],
+  [
+   "ihr",
+   "-t",
+   "macht"
+  ],
+  [
+   "sie / Sie",
+   "-en",
+   "machen"
+  ]
+ ],
+ "trick": "e, st, t, en, t, en. wir and sie look like the infinitive. Stem ends in -t or -d? Add e: du arbeitest.",
+ "hi": "Like Hindi main karta hoon, tum karte ho, woh karta hai: the verb changes with the person.",
+ "exDe": "Ich mache Tee, und du machst Kaffee.",
+ "exEn": "I am making tea, and you are making coffee."
+},
+{
+ "id": "c-sein-present",
+ "lv": "A1",
+ "group": "Verbs",
+ "title": "sein (to be): bin bist ist",
+ "head": [
+  "One",
+  "Form",
+  "Many",
+  "Form"
+ ],
+ "rows": [
+  [
+   "ich",
+   "bin",
+   "wir",
+   "sind"
+  ],
+  [
+   "du",
+   "bist",
+   "ihr",
+   "seid"
+  ],
+  [
+   "er/sie/es",
+   "ist",
+   "sie/Sie",
+   "sind"
+  ]
+ ],
+ "trick": "ihr seid (with d) is the verb. seit (with t) means since. wir and sie both use sind.",
+ "hi": "bin, bist, ist = hoon, ho, hai: Ich bin müde = Main thaka hua hoon.",
+ "exDe": "Wir sind aus Indien. Bist du müde?",
+ "exEn": "We are from India. Are you tired?"
+},
+{
+ "id": "c-haben-present",
+ "lv": "A1",
+ "group": "Verbs",
+ "title": "haben (to have): habe hast hat",
+ "head": [
+  "One",
+  "Form",
+  "Many",
+  "Form"
+ ],
+ "rows": [
+  [
+   "ich",
+   "habe",
+   "wir",
+   "haben"
+  ],
+  [
+   "du",
+   "hast",
+   "ihr",
+   "habt"
+  ],
+  [
+   "er/sie/es",
+   "hat",
+   "sie/Sie",
+   "haben"
+  ]
+ ],
+ "trick": "The b drops out only with du and er: du hast, er hat. Everyone else keeps the b.",
+ "hi": "Hindi says Mere paas ... hai. German says Ich habe ...: Ich habe ein Auto = Mere paas gaadi hai.",
+ "exDe": "Hast du Zeit? Ich habe heute frei.",
+ "exEn": "Do you have time? I am off today."
+},
+{
+ "id": "c-possessives",
+ "lv": "A1",
+ "group": "Pronouns",
+ "title": "Possessives: mein dein sein",
+ "head": [
+  "Who",
+  "Word",
+  "Who",
+  "Word"
+ ],
+ "rows": [
+  [
+   "ich",
+   "mein",
+   "wir",
+   "unser"
+  ],
+  [
+   "du",
+   "dein",
+   "ihr",
+   "euer"
+  ],
+  [
+   "er / es",
+   "sein",
+   "sie (pl)",
+   "ihr"
+  ],
+  [
+   "sie",
+   "ihr",
+   "Sie",
+   "Ihr"
+  ]
+ ],
+ "trick": "They take ein endings: meine Frau, meinen Bruder. euer drops an e: eure Stadt. Capital Ihr = your (formal).",
+ "hi": "mein = mera, dein = tera, unser = hamara, Ihr = aapka. Like mera/meri, the ending follows the noun: meine Frau.",
+ "exDe": "Das ist mein Bruder und seine Frau.",
+ "exEn": "That is my brother and his wife."
+},
+{
+ "id": "c-articles-nom-akk",
+ "lv": "A1",
+ "group": "Articles",
+ "title": "Articles: der die das (Nom Akk)",
+ "head": [
+  "Gender",
+  "Nom",
+  "Akk"
+ ],
+ "rows": [
+  [
+   "masculine",
+   "der",
+   "den"
+  ],
+  [
+   "feminine",
+   "die",
+   "die"
+  ],
+  [
+   "neuter",
+   "das",
+   "das"
+  ],
+  [
+   "plural",
+   "die",
+   "die"
+  ]
+ ],
+ "trick": "In Akk only der changes: der becomes den. Feminine, neuter and plural stay exactly the same.",
+ "hi": "",
+ "exDe": "Der Kollege kauft den Kaffee.",
+ "exEn": "The colleague buys the coffee."
+},
+{
+ "id": "c-ein-kein",
+ "lv": "A1",
+ "group": "Articles",
+ "title": "ein / kein by case",
+ "head": [
+  "Case",
+  "masc",
+  "fem",
+  "neut"
+ ],
+ "rows": [
+  [
+   "Nom",
+   "ein",
+   "eine",
+   "ein"
+  ],
+  [
+   "Akk",
+   "einen",
+   "eine",
+   "ein"
+  ],
+  [
+   "Dat",
+   "einem",
+   "einer",
+   "einem"
+  ],
+  [
+   "Gen",
+   "eines",
+   "einer",
+   "eines"
+  ]
+ ],
+ "trick": "kein takes the same endings (keinen, keinem) and also has a plural: keine Kinder. Compare einen/den, einem/dem.",
+ "hi": "",
+ "exDe": "Ich habe einen Bruder, aber keine Schwester.",
+ "exEn": "I have a brother, but no sister."
+},
+{
+ "id": "c-verb-position",
+ "lv": "A1",
+ "group": "Word order",
+ "title": "Verb position: 2nd 1st last",
+ "head": [
+  "Sentence type",
+  "Where the verb goes"
+ ],
+ "rows": [
+  [
+   "Statement",
+   "2nd spot"
+  ],
+  [
+   "W-question",
+   "2nd spot after W-word"
+  ],
+  [
+   "Yes/no question",
+   "1st spot"
+  ],
+  [
+   "After weil / dass",
+   "at the very end"
+  ],
+  [
+   "Modal or Perfekt",
+   "split: 2nd and last"
+  ]
+ ],
+ "trick": "Think of a bracket: the small verb sits in spot 2, the meaning verb waits at the end. Ich muss heute arbeiten.",
+ "hi": "Hindi always puts the verb last. German does this after weil/dass: weil ich müde bin = kyunki main thaka hoon.",
+ "exDe": "Heute arbeite ich, weil ich Zeit habe.",
+ "exEn": "Today I am working because I have time."
+},
+{
+ "id": "c-nicht-kein",
+ "lv": "A1",
+ "group": "Small words",
+ "title": "nicht or kein?",
+ "head": [
+  "Word",
+  "Used with",
+  "Example"
+ ],
+ "rows": [
+  [
+   "kein",
+   "ein + noun",
+   "kein Auto"
+  ],
+  [
+   "kein",
+   "bare noun",
+   "keine Zeit"
+  ],
+  [
+   "nicht",
+   "verb",
+   "komme nicht"
+  ],
+  [
+   "nicht",
+   "adjective",
+   "nicht müde"
+  ],
+  [
+   "nicht",
+   "der + noun",
+   "nicht der Bus"
+  ]
+ ],
+ "trick": "kein = k + ein. If the noun would have ein or no article, use kein. Everything else gets nicht.",
+ "hi": "Both = nahi: Ich habe keine Zeit = Mere paas time nahi hai. Ich komme nicht = Main nahi aa raha.",
+ "exDe": "Ich habe kein Auto, aber das ist nicht schlimm.",
+ "exEn": "I have no car, but that is not bad."
+},
+{
+ "id": "c-modals",
+ "lv": "A1",
+ "group": "Verbs",
+ "title": "Modal verbs: kann muss will",
+ "head": [
+  "Verb",
+  "ich / er",
+  "du",
+  "wir"
+ ],
+ "rows": [
+  [
+   "können",
+   "kann",
+   "kannst",
+   "können"
+  ],
+  [
+   "müssen",
+   "muss",
+   "musst",
+   "müssen"
+  ],
+  [
+   "wollen",
+   "will",
+   "willst",
+   "wollen"
+  ],
+  [
+   "dürfen",
+   "darf",
+   "darfst",
+   "dürfen"
+  ],
+  [
+   "sollen",
+   "soll",
+   "sollst",
+   "sollen"
+  ],
+  [
+   "mögen",
+   "mag",
+   "magst",
+   "mögen"
+  ]
+ ],
+ "trick": "ich and er are the same and have no ending. The singular often changes the vowel (kann, muss, darf). Main verb goes last.",
+ "hi": "Like Hindi sakna: Main German bol sakta hoon = Ich kann Deutsch sprechen. Main verb near the end in both.",
+ "exDe": "Ich muss heute lange arbeiten.",
+ "exEn": "I have to work late today."
+},
+{
+ "id": "c-imperative",
+ "lv": "A1",
+ "group": "Verbs",
+ "title": "Imperative: Komm! Kommen Sie!",
+ "head": [
+  "To whom",
+  "How",
+  "Example"
+ ],
+ "rows": [
+  [
+   "du",
+   "drop du + -st",
+   "Komm! Mach!"
+  ],
+  [
+   "ihr",
+   "ihr form",
+   "Kommt mit!"
+  ],
+  [
+   "Sie",
+   "verb + Sie",
+   "Kommen Sie!"
+  ],
+  [
+   "fahren (du)",
+   "no umlaut",
+   "Fahr langsam!"
+  ],
+  [
+   "lesen (du)",
+   "keeps the ie",
+   "Lies das!"
+  ],
+  [
+   "sein",
+   "special",
+   "Sei ruhig!"
+  ]
+ ],
+ "trick": "Take the du form, drop du and -st: du kommst becomes Komm! The umlaut goes (fahr!) but e to i stays (gib! lies!).",
+ "hi": "Komm! = aa / aao, Kommen Sie! = aaiye. Sie is the aap form, so it always sounds polite.",
+ "exDe": "Komm bitte mit und mach die Tür zu!",
+ "exEn": "Please come along and close the door!"
+},
+{
+ "id": "c-kennen-wissen",
+ "lv": "A1",
+ "group": "Verbs",
+ "title": "kennen or wissen?",
+ "head": [
+  "Verb",
+  "Use it for"
+ ],
+ "rows": [
+  [
+   "kennen",
+   "know a person or place"
+  ],
+  [
+   "wissen",
+   "know a fact or answer"
+  ],
+  [
+   "wissen forms",
+   "ich weiß / er weiß"
+  ],
+  [
+   "wissen + ...",
+   "dass / wo / wie / ob"
+  ]
+ ],
+ "trick": "kennen = know by contact (Ich kenne Berlin). wissen = know information. ich weiß and er weiß have no ending.",
+ "hi": "kennen = jaanna / pehchanna. wissen = pata hona: Ich weiß es nicht = Mujhe nahi pata.",
+ "exDe": "Ich kenne den Chef, aber ich weiß nicht, wo er ist.",
+ "exEn": "I know the boss, but I do not know where he is."
+},
+{
+ "id": "c-clock",
+ "lv": "A1",
+ "group": "Time and numbers",
+ "title": "Clock: halb Viertel nach vor",
+ "head": [
+  "Time",
+  "Say it"
+ ],
+ "rows": [
+  [
+   "8:15",
+   "Viertel nach acht"
+  ],
+  [
+   "8:20",
+   "zwanzig nach acht"
+  ],
+  [
+   "8:25",
+   "fünf vor halb neun"
+  ],
+  [
+   "8:30",
+   "halb neun"
+  ],
+  [
+   "8:45",
+   "Viertel vor neun"
+  ],
+  [
+   "20:00",
+   "zwanzig Uhr"
+  ]
+ ],
+ "trick": "halb looks ahead to the next hour: halb neun = halfway to nine = 8:30. nach = past, vor = to.",
+ "hi": "halb neun = saadhe aath (8:30), not saadhe nau! Viertel vor neun = paune nau, just like Hindi.",
+ "exDe": "Der Zug fährt um halb neun.",
+ "exEn": "The train leaves at half past eight."
+},
+{
+ "id": "c-am-im-um",
+ "lv": "A1",
+ "group": "Time and numbers",
+ "title": "Time words: am im um",
+ "head": [
+  "Word",
+  "Prep",
+  "Example"
+ ],
+ "rows": [
+  [
+   "days",
+   "am",
+   "am Montag"
+  ],
+  [
+   "part of day",
+   "am",
+   "am Abend"
+  ],
+  [
+   "night",
+   "in der",
+   "in der Nacht"
+  ],
+  [
+   "months",
+   "im",
+   "im Mai"
+  ],
+  [
+   "seasons",
+   "im",
+   "im Winter"
+  ],
+  [
+   "clock time",
+   "um",
+   "um 9 Uhr"
+  ]
+ ],
+ "trick": "Days and parts of the day = am, months and seasons = im, clock = um. Years: just the number, never in 2026.",
+ "hi": "um 9 Uhr = 9 baje. am Montag = Somvaar ko.",
+ "exDe": "Ich habe am Freitag um drei Uhr einen Termin.",
+ "exEn": "I have an appointment on Friday at three."
+},
+{
+ "id": "c-gender-endings",
+ "lv": "A1",
+ "group": "Gender and plural",
+ "title": "Gender by ending",
+ "head": [
+  "Gender",
+  "Endings"
+ ],
+ "rows": [
+  [
+   "die",
+   "-ung -heit -keit"
+  ],
+  [
+   "die",
+   "-schaft -ion -tät"
+  ],
+  [
+   "das",
+   "-chen -lein"
+  ],
+  [
+   "das",
+   "-ment -um"
+  ],
+  [
+   "der",
+   "-er (person) -ling"
+  ],
+  [
+   "der",
+   "-ismus -ist"
+  ]
+ ],
+ "trick": "-chen and -lein are always das, even das Mädchen. -ung -heit -keit are always die. Learn every noun with its article.",
+ "hi": "",
+ "exDe": "Die Zeitung ist für das Mädchen.",
+ "exEn": "The newspaper is for the girl."
+},
+{
+ "id": "c-werden-present",
+ "lv": "A2",
+ "group": "Verbs",
+ "title": "werden: werde wirst wird",
+ "head": [
+  "One",
+  "Form",
+  "Many",
+  "Form"
+ ],
+ "rows": [
+  [
+   "ich",
+   "werde",
+   "wir",
+   "werden"
+  ],
+  [
+   "du",
+   "wirst",
+   "ihr",
+   "werdet"
+  ],
+  [
+   "er/sie/es",
+   "wird",
+   "sie/Sie",
+   "werden"
+  ]
+ ],
+ "trick": "werden = to become. It also builds the future: Ich werde morgen arbeiten. du wirst and er wird switch e to i.",
+ "hi": "werden = banna: Es wird kalt = Thand ho rahi hai. Er wird Arzt = Woh doctor ban raha hai.",
+ "exDe": "Es wird dunkel. Wirst du müde?",
+ "exEn": "It is getting dark. Are you getting tired?"
+},
+{
+ "id": "c-articles-dat-gen",
+ "lv": "A2",
+ "group": "Articles",
+ "title": "Articles: dem der des (Dat Gen)",
+ "head": [
+  "Gender",
+  "Dat",
+  "Gen"
+ ],
+ "rows": [
+  [
+   "masculine",
+   "dem",
+   "des (+s)"
+  ],
+  [
+   "feminine",
+   "der",
+   "der"
+  ],
+  [
+   "neuter",
+   "dem",
+   "des (+s)"
+  ],
+  [
+   "plural",
+   "den (+n)",
+   "der"
+  ]
+ ],
+ "trick": "Dat: dem der dem den, and plural nouns add -n (den Kindern). Gen adds -s to masc and neuter nouns: des Mannes.",
+ "hi": "Dat often = ko: dem Mann = aadmi ko. Gen = ka/ki/ke: des Mannes = aadmi ka.",
+ "exDe": "Ich gebe dem Kind das Auto des Vaters.",
+ "exEn": "I give the child the father's car."
+},
+{
+ "id": "c-reflexive",
+ "lv": "A2",
+ "group": "Pronouns",
+ "title": "Reflexive: mich or mir?",
+ "head": [
+  "Person",
+  "Akk",
+  "Dat"
+ ],
+ "rows": [
+  [
+   "ich",
+   "mich",
+   "mir"
+  ],
+  [
+   "du",
+   "dich",
+   "dir"
+  ],
+  [
+   "er / sie / es",
+   "sich",
+   "sich"
+  ],
+  [
+   "wir",
+   "uns",
+   "uns"
+  ],
+  [
+   "ihr",
+   "euch",
+   "euch"
+  ],
+  [
+   "sie / Sie",
+   "sich",
+   "sich"
+  ]
+ ],
+ "trick": "Use mir only when another object is already there: Ich wasche mich. Ich wasche mir die Hände. He/she/it/they = sich.",
+ "hi": "mich/sich = apne aap ko: Ich wasche mich = Main apne aap ko dhota hoon (word for word).",
+ "exDe": "Ich putze mir die Zähne und ziehe mich an.",
+ "exEn": "I brush my teeth and get dressed."
+},
+{
+ "id": "c-question-words",
+ "lv": "A2",
+ "group": "Questions",
+ "title": "Question words: wer wen wem",
+ "head": [
+  "Case",
+  "Word",
+  "Means"
+ ],
+ "rows": [
+  [
+   "Nom",
+   "wer",
+   "who"
+  ],
+  [
+   "Akk",
+   "wen",
+   "whom"
+  ],
+  [
+   "Dat",
+   "wem",
+   "to whom"
+  ],
+  [
+   "Gen",
+   "wessen",
+   "whose"
+  ],
+  [
+   "thing",
+   "was",
+   "what"
+  ]
+ ],
+ "trick": "Same endings as the article: der den dem des = wer wen wem wessen. Just remember r n m s.",
+ "hi": "wer = kaun, wen = kisko, wem = kisko, wessen = kiska. Hindi ko covers both: kisko dekha (Akk), kisko diya (Dat).",
+ "exDe": "Wem gehört das Handy? Wen rufst du an?",
+ "exEn": "Who does the phone belong to? Who are you calling?"
+},
+{
+ "id": "c-prep-akk",
+ "lv": "A2",
+ "group": "Prepositions",
+ "title": "Akkusativ: durch für gegen ohne",
+ "head": [
+  "Word",
+  "Means",
+  "Example"
+ ],
+ "rows": [
+  [
+   "durch",
+   "through",
+   "durch die Tür"
+  ],
+  [
+   "für",
+   "for",
+   "für dich"
+  ],
+  [
+   "gegen",
+   "against",
+   "gegen ihn"
+  ],
+  [
+   "ohne",
+   "without",
+   "ohne Zucker"
+  ],
+  [
+   "um",
+   "around / at",
+   "um 8 Uhr"
+  ],
+  [
+   "bis",
+   "until",
+   "bis Montag"
+  ]
+ ],
+ "trick": "DOGFU: durch ohne gegen für um (plus bis). Always Akk, so der becomes den: für den Chef.",
+ "hi": "für = ke liye: für dich = tere liye. ohne = ke bina: ohne Zucker = cheeni ke bina.",
+ "exDe": "Ich gehe ohne Schirm durch den Regen.",
+ "exEn": "I walk through the rain without an umbrella."
+},
+{
+ "id": "c-prep-dat",
+ "lv": "A2",
+ "group": "Prepositions",
+ "title": "Dativ: aus bei mit nach seit",
+ "head": [
+  "Word",
+  "Means"
+ ],
+ "rows": [
+  [
+   "aus",
+   "from / out of"
+  ],
+  [
+   "bei",
+   "at (someone's place)"
+  ],
+  [
+   "mit",
+   "with"
+  ],
+  [
+   "nach",
+   "to (cities) / after"
+  ],
+  [
+   "seit / von",
+   "since / from"
+  ],
+  [
+   "zu",
+   "to (people / places)"
+  ]
+ ],
+ "trick": "aus bei mit nach seit von zu: always Dat. zu dem = zum, zu der = zur, bei dem = beim, von dem = vom.",
+ "hi": "mit = ke saath, bei = ke yahan, zu = ke paas: zum Arzt = doctor ke paas.",
+ "exDe": "Ich fahre mit dem Bus zur Arbeit.",
+ "exEn": "I go to work by bus."
+},
+{
+ "id": "c-prep-two-way",
+ "lv": "A2",
+ "group": "Prepositions",
+ "title": "Wechsel: wo? Dat / wohin? Akk",
+ "head": [
+  "Question",
+  "Case",
+  "Example"
+ ],
+ "rows": [
+  [
+   "wo? (staying)",
+   "Dativ",
+   "im Büro"
+  ],
+  [
+   "wohin? (move)",
+   "Akkusativ",
+   "ins Büro"
+  ],
+  [
+   "staying",
+   "Dativ",
+   "an der Wand"
+  ],
+  [
+   "moving",
+   "Akkusativ",
+   "an die Wand"
+  ]
+ ],
+ "trick": "an auf hinter in neben über unter vor zwischen: Dat if it stays there, Akk if it moves there. im = in dem, ins = in das.",
+ "hi": "Hindi uses kahan for both. German splits it: wo? = kahan hai, wohin? = kahan ja rahe ho.",
+ "exDe": "Ich gehe ins Büro. Jetzt bin ich im Büro.",
+ "exEn": "I go into the office. Now I am in the office."
+},
+{
+ "id": "c-aduso",
+ "lv": "A2",
+ "group": "Word order",
+ "title": "Connectors: ADUSO vs weil",
+ "head": [
+  "Connector",
+  "What the verb does"
+ ],
+ "rows": [
+  [
+   "aber denn und",
+   "stays in spot 2"
+  ],
+  [
+   "sondern oder",
+   "stays in spot 2"
+  ],
+  [
+   "weil dass ob",
+   "jumps to the end"
+  ],
+  [
+   "wenn als obwohl",
+   "jumps to the end"
+  ],
+  [
+   "deshalb trotzdem",
+   "verb comes right after"
+  ]
+ ],
+ "trick": "ADUSO (aber denn und sondern oder) sits at spot 0 and changes nothing. weil dass ob wenn kick the verb to the end.",
+ "hi": "weil = kyunki, and the verb goes to the end like in Hindi: weil ich krank bin = kyunki main beemar hoon.",
+ "exDe": "Ich bin müde, aber ich arbeite, weil ich muss.",
+ "exEn": "I am tired, but I am working because I have to."
+},
+{
+ "id": "c-tekamolo",
+ "lv": "A2",
+ "group": "Word order",
+ "title": "TeKaMoLo: when why how where",
+ "head": [
+  "Order",
+  "Question",
+  "Example"
+ ],
+ "rows": [
+  [
+   "Te (time)",
+   "wann?",
+   "morgen"
+  ],
+  [
+   "Ka (reason)",
+   "warum?",
+   "aus Spaß"
+  ],
+  [
+   "Mo (how)",
+   "wie?",
+   "mit dem Auto"
+  ],
+  [
+   "Lo (place)",
+   "wo? wohin?",
+   "nach Köln"
+  ]
+ ],
+ "trick": "Time, cause, manner, place: Te-Ka-Mo-Lo. Rule of thumb: when comes before how, and how before where.",
+ "hi": "Hindi also puts time first: Main kal car se Köln jaaunga = Ich fahre morgen mit dem Auto nach Köln.",
+ "exDe": "Ich fahre morgen mit dem Auto nach Köln.",
+ "exEn": "I am driving to Cologne by car tomorrow."
+},
+{
+ "id": "c-perfekt-sein",
+ "lv": "A2",
+ "group": "Verbs",
+ "title": "Perfekt with sein: which verbs",
+ "head": [
+  "Use sein for",
+  "Examples"
+ ],
+ "rows": [
+  [
+   "move A to B",
+   "gehen fahren fliegen"
+  ],
+  [
+   "change of state",
+   "aufstehen einschlafen"
+  ],
+  [
+   "fixed members",
+   "sein bleiben passieren"
+  ],
+  [
+   "everything else",
+   "use haben"
+  ]
+ ],
+ "trick": "If you move from A to B or change state, use sein: ich bin gefahren. Also sein and bleiben: ich bin geblieben.",
+ "hi": "Roughly like Hindi: Main gaya (no ne) = ich bin gegangen. Maine khaya (with ne) = ich habe gegessen.",
+ "exDe": "Ich bin nach Berlin gefahren und habe gegessen.",
+ "exEn": "I drove to Berlin and ate."
+},
+{
+ "id": "c-participles",
+ "lv": "A2",
+ "group": "Verbs",
+ "title": "Participles: ge-t ge-en no ge",
+ "head": [
+  "Type",
+  "Pattern",
+  "Example"
+ ],
+ "rows": [
+  [
+   "regular",
+   "ge- + -t",
+   "gemacht"
+  ],
+  [
+   "irregular",
+   "ge- + -en",
+   "gefahren"
+  ],
+  [
+   "mixed",
+   "ge-t + change",
+   "gebracht"
+  ],
+  [
+   "separable",
+   "ge in middle",
+   "eingekauft"
+  ],
+  [
+   "be- ver- er-",
+   "no ge-",
+   "bezahlt"
+  ],
+  [
+   "-ieren",
+   "no ge-",
+   "studiert"
+  ]
+ ],
+ "trick": "No ge- when the first syllable is not stressed: beZAHLT, stuDIERT. Separable verbs put ge inside: aufgestanden.",
+ "hi": "",
+ "exDe": "Ich habe eingekauft und die Rechnung bezahlt.",
+ "exEn": "I went shopping and paid the bill."
+},
+{
+ "id": "c-prefixes",
+ "lv": "A2",
+ "group": "Verbs",
+ "title": "Prefixes: an-/auf- vs be-/ver-",
+ "head": [
+  "Type",
+  "Prefixes",
+  "Example"
+ ],
+ "rows": [
+  [
+   "separable",
+   "an auf aus",
+   "Ich rufe an."
+  ],
+  [
+   "separable",
+   "ein mit zu",
+   "Komm mit!"
+  ],
+  [
+   "separable",
+   "ab vor weg",
+   "Er fährt ab."
+  ],
+  [
+   "inseparable",
+   "be ge er ver",
+   "Ich bezahle."
+  ],
+  [
+   "inseparable",
+   "ent emp zer",
+   "Ich empfehle."
+  ]
+ ],
+ "trick": "Separable prefixes are real words (an auf mit) and get the stress. be ver er ent are not words, so they stay glued on.",
+ "hi": "",
+ "exDe": "Ich rufe dich morgen an.",
+ "exEn": "I will call you tomorrow."
+},
+{
+ "id": "c-praeteritum",
+ "lv": "A2",
+ "group": "Verbs",
+ "title": "Präteritum: war hatte konnte",
+ "head": [
+  "Verb",
+  "ich / er",
+  "du",
+  "wir"
+ ],
+ "rows": [
+  [
+   "sein",
+   "war",
+   "warst",
+   "waren"
+  ],
+  [
+   "haben",
+   "hatte",
+   "hattest",
+   "hatten"
+  ],
+  [
+   "können",
+   "konnte",
+   "konntest",
+   "konnten"
+  ],
+  [
+   "müssen",
+   "musste",
+   "musstest",
+   "mussten"
+  ],
+  [
+   "wollen",
+   "wollte",
+   "wolltest",
+   "wollten"
+  ],
+  [
+   "dürfen",
+   "durfte",
+   "durftest",
+   "durften"
+  ]
+ ],
+ "trick": "In speech Germans say war and hatte, not ist gewesen. Modals drop the umlaut and add -te: können becomes konnte.",
+ "hi": "war = tha: Ich war müde = Main thaka hua tha. Ich hatte Zeit = Mere paas time tha.",
+ "exDe": "Gestern war ich krank und konnte nicht arbeiten.",
+ "exEn": "Yesterday I was sick and could not work."
+},
+{
+ "id": "c-konjunktiv-polite",
+ "lv": "A2",
+ "group": "Verbs",
+ "title": "Polite: hätte könnte würde",
+ "head": [
+  "Polite form",
+  "Use it for"
+ ],
+ "rows": [
+  [
+   "Ich hätte gern ...",
+   "ordering"
+  ],
+  [
+   "Könnten Sie ...?",
+   "asking for help"
+  ],
+  [
+   "Würden Sie ...?",
+   "asking someone to act"
+  ],
+  [
+   "Ich würde gern ...",
+   "saying a wish"
+  ],
+  [
+   "Das wäre toll.",
+   "would be"
+  ],
+  [
+   "Ich möchte ...",
+   "I would like"
+  ]
+ ],
+ "trick": "Add an umlaut and you sound polite: habe becomes hätte, kann becomes könnte, war becomes wäre.",
+ "hi": "Könnten Sie mir helfen? = Kya aap meri madad kar sakte hain? Same polite sakte hain idea.",
+ "exDe": "Ich hätte gern einen Kaffee, bitte.",
+ "exEn": "I would like a coffee, please."
+},
+{
+ "id": "c-seit-vor-fuer",
+ "lv": "A2",
+ "group": "Time and numbers",
+ "title": "Time: seit vor für in",
+ "head": [
+  "Word",
+  "Means",
+  "Verb tense"
+ ],
+ "rows": [
+  [
+   "seit",
+   "still going",
+   "Präsens"
+  ],
+  [
+   "vor",
+   "ago",
+   "Perfekt"
+  ],
+  [
+   "für",
+   "a set period",
+   "any tense"
+  ],
+  [
+   "in",
+   "from now",
+   "Präsens"
+  ]
+ ],
+ "trick": "seit = still true now, so German uses the present: Ich wohne seit 2 Jahren hier. seit vor in take Dat: vor einem Jahr.",
+ "hi": "seit = se: seit zwei Jahren = do saal se. Hindi also uses present: Main do saal se yahan rehta hoon.",
+ "exDe": "Ich wohne seit zwei Jahren in Deutschland.",
+ "exEn": "I have lived in Germany for two years."
+},
+{
+ "id": "c-wenn-als-wann",
+ "lv": "A2",
+ "group": "Small words",
+ "title": "wenn als wann",
+ "head": [
+  "Word",
+  "Use it for"
+ ],
+ "rows": [
+  [
+   "wann",
+   "questions: when?"
+  ],
+  [
+   "wenn",
+   "if / every time"
+  ],
+  [
+   "wenn",
+   "one time in the future"
+  ],
+  [
+   "als",
+   "one time in the past"
+  ]
+ ],
+ "trick": "als = once in the past. wenn = if, every time, or later. wann = asking when. als and wenn push the verb to the end.",
+ "hi": "wann = kab? als = jab (ek baar, past). wenn = agar / jab bhi.",
+ "exDe": "Als ich Kind war, wohnte ich in Delhi.",
+ "exEn": "When I was a child, I lived in Delhi."
+},
+{
+ "id": "c-plural",
+ "lv": "A2",
+ "group": "Gender and plural",
+ "title": "Plural patterns",
+ "head": [
+  "Ending",
+  "Often for",
+  "Example"
+ ],
+ "rows": [
+  [
+   "-e",
+   "der words",
+   "Tage"
+  ],
+  [
+   "-(e)n",
+   "die words",
+   "Frauen"
+  ],
+  [
+   "-er + umlaut",
+   "das words",
+   "Häuser"
+  ],
+  [
+   "-s",
+   "foreign words",
+   "Autos"
+  ],
+  [
+   "no change",
+   "-er -el -en",
+   "Lehrer"
+  ],
+  [
+   "umlaut only",
+   "some der",
+   "Väter"
+  ]
+ ],
+ "trick": "The plural article is always die. Most die words take -(e)n. In Dat plural add -n: mit den Kindern.",
+ "hi": "Hindi changes endings too (ladka, ladke), but German has many patterns, so learn the plural with the word.",
+ "exDe": "Die Kinder spielen mit den Autos.",
+ "exEn": "The children are playing with the cars."
+},
+{
+ "id": "c-legen-liegen",
+ "lv": "A2",
+ "group": "Verbs",
+ "title": "legen/liegen stellen/stehen",
+ "head": [
+  "Put (wohin?)",
+  "Is (wo?)",
+  "Position"
+ ],
+ "rows": [
+  [
+   "legen",
+   "liegen",
+   "flat"
+  ],
+  [
+   "stellen",
+   "stehen",
+   "upright"
+  ],
+  [
+   "setzen",
+   "sitzen",
+   "seated"
+  ],
+  [
+   "hängen",
+   "hängen",
+   "hanging"
+  ],
+  [
+   "hat gelegt",
+   "hat gelegen",
+   "Perfekt"
+  ]
+ ],
+ "trick": "Put verbs = action + Akk (wohin?). Is verbs = result + Dat (wo?). Ich lege das Handy hin. Jetzt liegt es da.",
+ "hi": "legen = rakhna, liegen = rakha hua hona: Das Buch liegt da = Kitaab wahan rakhi hui hai.",
+ "exDe": "Ich stelle die Flasche auf den Tisch. Sie steht da.",
+ "exEn": "I put the bottle on the table. It is standing there."
+},
+{
+ "id": "c-adj-after-der",
+ "lv": "A2",
+ "group": "Adjectives",
+ "title": "Adjectives after der: -e / -en",
+ "head": [
+  "Case",
+  "masc",
+  "fem",
+  "neut"
+ ],
+ "rows": [
+  [
+   "Nom",
+   "-e",
+   "-e",
+   "-e"
+  ],
+  [
+   "Akk",
+   "-en",
+   "-e",
+   "-e"
+  ],
+  [
+   "Dat",
+   "-en",
+   "-en",
+   "-en"
+  ],
+  [
+   "Gen",
+   "-en",
+   "-en",
+   "-en"
+  ],
+  [
+   "Plural",
+   "-en",
+   "-en",
+   "-en"
+  ]
+ ],
+ "trick": "After der/die/das only -e or -en. -e in 5 spots: all Nom singular plus Akk fem and neut. Everything else -en.",
+ "hi": "",
+ "exDe": "Der neue Kollege hilft dem alten Chef.",
+ "exEn": "The new colleague helps the old boss."
+},
+{
+ "id": "c-prep-gen",
+ "lv": "B1",
+ "group": "Prepositions",
+ "title": "Genitiv: wegen trotz während",
+ "head": [
+  "Word",
+  "Means"
+ ],
+ "rows": [
+  [
+   "wegen",
+   "because of"
+  ],
+  [
+   "trotz",
+   "despite"
+  ],
+  [
+   "während",
+   "during"
+  ],
+  [
+   "statt",
+   "instead of"
+  ],
+  [
+   "innerhalb",
+   "within"
+  ],
+  [
+   "außerhalb",
+   "outside of"
+  ]
+ ],
+ "trick": "Mostly written and formal. In speech people often use Dat: wegen dem Regen. Written: wegen des Regens.",
+ "hi": "wegen = ki wajah se: wegen des Regens = baarish ki wajah se. Gen = ka/ki/ke.",
+ "exDe": "Wegen des Staus komme ich später.",
+ "exEn": "Because of the traffic jam I am coming later."
+},
+{
+ "id": "c-da-wo-words",
+ "lv": "B1",
+ "group": "Small words",
+ "title": "da-words and wo-words",
+ "head": [
+  "Prep",
+  "For a thing",
+  "Question"
+ ],
+ "rows": [
+  [
+   "mit",
+   "damit",
+   "womit?"
+  ],
+  [
+   "für",
+   "dafür",
+   "wofür?"
+  ],
+  [
+   "auf",
+   "darauf",
+   "worauf?"
+  ],
+  [
+   "an",
+   "daran",
+   "woran?"
+  ],
+  [
+   "über",
+   "darüber",
+   "worüber?"
+  ]
+ ],
+ "trick": "For things use da-/wo-. For people keep prep + pronoun: mit ihm, mit wem? Vowel start adds r: darauf, worauf.",
+ "hi": "",
+ "exDe": "Ich warte auf den Bus. Ich warte darauf.",
+ "exEn": "I am waiting for the bus. I am waiting for it."
+},
+{
+ "id": "c-adj-after-ein",
+ "lv": "B1",
+ "group": "Adjectives",
+ "title": "Adjectives after ein: mixed",
+ "head": [
+  "Case",
+  "masc",
+  "fem",
+  "neut"
+ ],
+ "rows": [
+  [
+   "Nom",
+   "-er",
+   "-e",
+   "-es"
+  ],
+  [
+   "Akk",
+   "-en",
+   "-e",
+   "-es"
+  ],
+  [
+   "Dat",
+   "-en",
+   "-en",
+   "-en"
+  ],
+  [
+   "Gen",
+   "-en",
+   "-en",
+   "-en"
+  ],
+  [
+   "Plural",
+   "-en",
+   "-en",
+   "-en"
+  ]
+ ],
+ "trick": "ein does not show der or das, so the adjective shows it: ein neuer Laptop, ein neues Handy. Elsewhere like der.",
+ "hi": "",
+ "exDe": "Ich habe einen neuen Laptop und ein neues Handy.",
+ "exEn": "I have a new laptop and a new phone."
+},
+{
+ "id": "c-adj-no-article",
+ "lv": "B1",
+ "group": "Adjectives",
+ "title": "Adjectives with no article",
+ "head": [
+  "Case",
+  "masc",
+  "fem",
+  "neut"
+ ],
+ "rows": [
+  [
+   "Nom",
+   "-er",
+   "-e",
+   "-es"
+  ],
+  [
+   "Akk",
+   "-en",
+   "-e",
+   "-es"
+  ],
+  [
+   "Dat",
+   "-em",
+   "-er",
+   "-em"
+  ],
+  [
+   "Gen",
+   "-en",
+   "-er",
+   "-en"
+  ]
+ ],
+ "trick": "No article? The adjective takes the der ending: kalter Kaffee, mit kaltem Wasser. Plural: -e, Dat -en, Gen -er.",
+ "hi": "",
+ "exDe": "Ich trinke heißen Tee mit kalter Milch.",
+ "exEn": "I drink hot tea with cold milk."
+}
+]

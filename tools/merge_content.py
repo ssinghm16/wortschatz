@@ -105,6 +105,11 @@ for n, l in enumerate(l for l in open(os.path.join(SRC, 'content/learn.txt'), en
     f = l.split('|')
     if len(f) != 3: problems.append('learn.txt: ' + l[:60]); continue
     learn.append({'id': 'l-%02d' % (n + 1), 'lv': 'A1', 't': f[0], 'say': f[1], 'do': f[2]})
+# quick cards (the widget and Learn > Quick cards): small cheat tables (c-) and why a sentence is built so, with Hindi (y-)
+quick = J('content/cheatcards.json') + J('content/why.json')
+for x in quick:
+    if x['id'][:2] == 'c-' and any(len(r) != len(x['head']) for r in x['rows']): problems.append('cheat card %s: a row has the wrong number of cells' % x['id'])
+if len({x['id'] for x in quick}) != len(quick): problems.append('double id in the quick cards')
 # the Redemittel people need most: shown first
 core = J('content/core.json')
 for c in rede:
@@ -117,7 +122,7 @@ def dump_arr(items):
 
 if '--write' in sys.argv:
     open(os.path.join(SRC, 'grammar.json'), 'w', encoding='utf-8').write(dump_arr(lessons) + '\n')
-    keys = [('frames', frames), ('practice', practice), ('cards', cards), ('terms', terms), ('rede', rede), ('cheats', cheats), ('tips', tips), ('sits', sits), ('fixes', fixes), ('reads', reads), ('talk', talk), ('learn', learn)]
+    keys = [('frames', frames), ('practice', practice), ('cards', cards), ('terms', terms), ('rede', rede), ('cheats', cheats), ('tips', tips), ('sits', sits), ('fixes', fixes), ('reads', reads), ('talk', talk), ('learn', learn), ('quick', quick)]
     out = '{\n' + ',\n'.join('"%s": %s' % (k, dump_arr(v)) for k, v in keys) + '\n}\n'
     open(os.path.join(SRC, 'extras.json'), 'w', encoding='utf-8').write(out)
     json.load(open(os.path.join(SRC, 'extras.json'), encoding='utf-8'))
@@ -132,6 +137,7 @@ print('lessons', len(lessons), lv)
 from collections import Counter
 print('practice', Counter(p.get('level') for p in practice), 'cards', Counter(c.get('level') for c in cards))
 print('cards', len(cards), 'cheats', len(cheats), 'rede', len(rede), 'categories,', sum(len(c['phrases']) for c in rede), 'phrases', rl)
+print('quick cards: %d cheat, %d why' % (sum(x['id'][0] == 'c' for x in quick), sum(x['id'][0] == 'y' for x in quick)))
 print('spoken: %d phrases, how to learn: %d, most useful Redemittel: %d' % (len(ids), len(learn), sum(1 for c in rede for p in c['phrases'] if p.get('core'))))
 print('daily: %d tips, %d situations, %d mistakes, %d reads' % (len(tips), len(sits), len(fixes), len(reads)))
 print('sizes: grammar %d KB, extras %d KB' % (os.path.getsize(os.path.join(SRC, 'grammar.json')) // 1024, os.path.getsize(os.path.join(SRC, 'extras.json')) // 1024))
