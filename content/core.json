@@ -106,7 +106,9 @@
  "opinion": [
   "Ich finde ...",
   "Ich glaube, ...",
-  "Was meinst du dazu?"
+  "Was meinst du dazu?",
+  "Meiner Meinung nach ...",
+  "Ich bin der Meinung, dass ..."
  ],
  "agree-disagree": [
   "Ja, schon, aber ...",

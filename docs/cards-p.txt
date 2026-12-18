@@ -1,119 +1,121 @@
- ...| the | ich | you|Ich |en |Entschuldigung,|ing|st du |ppointment|I'm afraid |ssage to a frie|In a restaurant| and |ein|Not understand|I'd like to| nicht|er | for| to| ist |in |Keep talk|hanks|sch|ie | Wochenende| think|as |, please| really |ich|möchte|habe|What do|Directions| – | a | me|here|Introduc| like| have|ir |en.|leid|ould |I've |hat's |orry|nächste|en?| with|all| ge|st |doctor|anke|How |German|spät|it |bitte|nd |komm| / |roblem|ach|Kann| help| we|auch|I'm |plans|für | that|estion|Wishes|Travel| this | don't|an |t es |sehr |rself|phone|muss |eut|Shopp|Invit|ree|n't |he | my | da
-GћtЇ|WКgehѓIhnд|лareЃ?|GutЅTag, Herr Schulz! WКgehѓIhnд|Hello, Mr Schulz! лareЃ?
-GћtЇ|WКgeht's (dir)?|How's оgoЇ?тлareЃ?|Hжo Lena, wКgeht's dir? Alles gut?|Hi Lena, how areЃ? EverythЇ OK?
-GћtЇ|Gut, dк. UрIhnдтUрdir?|Fine, tИ. AndЃ?|Dк, єgut. UрIhnen, Frau KlЎ?|Veryчll, thankЃ. AndЃ, Ms KlЎ?
-GћtЇ|EinЅЙönЅTag noch!|HaveЦniceџy!|Dк Йön uрЎЅЙönЅTag noch!|TИЦlotЍhaveЦniceџy!
-GћtЇ|Dк, gleРfжs!тDк, IhnЅш!|TИ,ЃДo!|SchönesЛ, Herr Braun!ХDк, IhnЅш!|HaveЦniceчekend, Mr Braun!ХTИ,ЃДo!
-ЩЇЃѕ|WohВсЅSie?тWohВсиdu?|WШ areЃ from?|WohВсиdu? DЎ DјЙЕecht gut!|WШ areЃ from? Your м isПgood!
-ЩЇЃѕ|Єwohne seitЀ inЀ|аbeЅlivЇ inЀГЀ|Єwohne seоdrei JahrЅЖHamburg.|аbeЅlivЇ ЖHamburgГ thћ years.
-ЩЇЃѕ|ЄsprecheЀ uрЎ bisЙЅDјЙ.|I speakЀЍa little м.|ЄsprecѝEngliЙ, SpaniЙ uрЎ bisЙЅDјЙ.|I speak English, SpanishЍa little м.
-ЩЇЃѕ|In mЎВFreizeitЀЂgernЀ|Inўfћ time IЪДЀ|In mЎВFreizeоleseЂgern undзѝoft ЙwimmЭ|Inўfћ time IЪ readЇЍoftЅgo swimmЇ.
-ЩЇЃѕ|Frј mР!тFrј mР, SКkennenzulernЭ|NiceДЧetЃ!|Frј mР, SКkennenzulernen, Frau Becker!|NiceДЧetЃ, Ms Becker!
-ЩЇЃѕ|WНmфЅSКberuflР?тWНmфЈberuflР?|УЃ doГЦlivЇ?|UрwНmфЅSКberuflР,чnnЂfragЅdarf?|Aрwhat doЃ doГЦlivЇ, if I may ask?
-ЏЇ|WКп?|Sв?тPardon?|WКп? ЄТ SКЮerБ verstandЭ|Sв? ЊI didќunderstandЃ.
-ЏЇ|WНbedјetЀ?|УesЀЧan?|WНbedјet dНWort Feierabend?|УesЁword FeierabendЧan?
-ЏЇ|WКsagt manЀ auf DјЙ?|лdoЃ sayЀ Жм?|WКsagt mђ„toothbrush“ auf DјЙ?|лdoЃ say 'toothbrush' Жм?
-ЏЇ|WКsprРt mђdНaus?|лdoЃ pronounceь?|WКsprРt mђdНWort EРhörnchЅaus?|лdoЃ pronounceЁword EРhörnchд
-ЏЇ|Moment,Ђїkurz überlegЭ|Hang on, letЧМГЦsecond.|Gute Frage! Moment,Ђїkurz überlegЭ|Good quэ! Hang on, letЧМГЦsecond.
-ЏЇ|WНmЎЅSКdamit?тWНmЎЈdamit?|УЃЧђbyь?|WНmЎЅSКgenauџmit? KönnЅSКЎ Beispielзbд|What exactly doЃЧђbyь? CouldЃ give ђexample?
-TИЍsв|Dк fürЀ!|TИГЀ!|Dк ыdКEinladung! Єсeзrn.|TИГЁinvitation! I'd loveД come.
-TИЍsв|DasЕєnett von IhnЭтDasЕєnett von dir.|Tбvery kiрofЃ.|SКtragЅmЎЅKoffer? DasЕєnett von Ihnen!|You're carryЇўsuitcase? Tбvery kiрofЃ!
-TИЍsв|Tut mЬЮ!|щsв!|Tut mЬЮ,ЂТ dЎe NфrРt zu нзlesЭ|Sв, I readЃrЧssageДo late.
-TИЍsв|DНmфtБs.тSchon gut.|TбOK.тNevВmind.|ІЂТ dЎЅNamЅvergessЭХDНmфtБs!|Sв, I'veГgottenЃr name.ХTбOK!
-TИЍsв|ІџssЂzu н сe.|Sв щlate.|ІџssЂzu н сe. MЎ Bus hatte Verнung.|Sв щlate. My bus wНdelayed.
-AskЇГц|DarfЂkurzЀ?|CЯI justЀ?тMay I quicklyЀ?|DarfЂkurz IhrЅStift benutzд|CЯI useЃr pЅforЦsecond?
-AskЇГц|Єbrшe Hilfe beiЀ|I needцеЀ|Єbrшe am Samstag Hilfe beim Umzug. HaЈZeit?|I needцеўmove on Saturday. DoЃЫ time?
-AskЇГц|Weißt du, wieЀ?|DoЃ know howЀ?|Weißt du, wКmђdiese KaffeemaЙine anmфt?|DoЃ know howД turn onѐcoffee mфine?
-AskЇГц|хЈmirЀ leihд|CanЃ lendЧЀ?|хЈmЬbis morgЅdЎ Ladekabel leihд|CanЃ lendЧЃr chargВuntilДmorrow?
-AskЇГц|Tut mЬЮ, dНgeht ЮerБ.|Sв, Њtбnot possible.|Tut mЬЮ, dНgeht ЮerБ. Єїhјe längВarbeitЭ|Sв, ЊI can't. IЫД work lateДday.
-њЇ|KommЈmit?|DoЃ wantД come along?|WЬgehЅhјe AbeрtanzЭ KommЈmit?|We're goЇџncЇДnight. DoЃ wantД come along?
-њЇ|WollЅwЬzusammenЀ?|ShжчЀДgether?|WollЅwЬmorgЅzusammЅjoggЅgehд|Shжч go joggЇДgethВtomorrow?
-њЇ|HaЈLuиaufЀ?тHaЈLust,Ѐ zuЀ?|DoЃ fancyЀ?тDoЃ feelЪЀ?|HaЈam Samstag Lust, mоuns zu grillд|DoЃ fancy havЇЦbarbecueе us on Saturday?
-њЇ|Schade,џ ТЂЙon etwНvor.|WhatЦpity, аalready got ъ thЭ|Oh, Йade! Am Freitag ТЂЮВЙon etwНvor.|Oh, whatЦpity! аalready got ъ on Friday.
-њЇ|VielleРt Ў anderes Mal?|Maybe anothВtime?|Hјe ЙaffeЂes ЮerБ. VielleРt Ў anderes Mal?|ЊI caќmake itДday. Maybe anothВtime?
-њЇ|ЄїdЬЮВabsagЭ|ЊI'llЫД cancel.|Für Samstag mussЂdЬЮВabsagen,ЂbЖkrankзwordЭ|ЊIЫД cancelГ SaturdayХаfжЅill.
-AЉs|Ja, dНpasиmЬgut. Bisџnn!|Yes,ь suitsЧ fine. SeeЃ then!|Dienstag um zehn? Ja, dНpasиmЬgut. Bisџnn!|Tuesday at tд Yes,ь suitsЧ fine. SeeЃ then!
-AЉs|TreffЅwЬuns umЀ vorЀ?|ShжчЧet atЀ outsideЀ?|TreffЅwЬuns um фt vor dem Kino?|ShжчЧet at eight outsideЁcinema?
-AЉs|KönnЅwЬdЅTermЖverЙiebд|Canч moveЁaЉ?|KönnЅwЬdЅTermЖauf г WocѝverЙiebд|Canч moveЁaЉД nextчek?
-AЉs|ЄїdЅTermЖЮВabsagЭ|ЊIЫД cancelЁaЉ.|ЄbЖkrank uрїdЅTermЖmorgЅЮВabsagЭ|щillЍunfortunatelyЫД cancelДmorrow's aЉ.
-Ќ|EinЅTiЙ fürЀ Personen, п.|A tableГЀО.|GutЅAbend, ЎЅTiЙ ыzwei Personen, п.|Good evenЇ,ЦtableГ twoО.
-Ќ|IиhiВnoch frei?|Isѐseat fћ?|ІЕhiВnoch frei?ХJa, natürlР.|ExcuseЧ, isѐseat fћ?ХYes, of course.
-Ќ|ЄhätteзrnЀ|I'dЪЀ|Єhätteзrn ЎЅSalat mоHähnchЅuрЎ Wasser.|I'dЪЦsaladе chickЅandЦwater.
-Ќ|хЂmоKarte zahlд|CђI pay by card?|хЂmоKarte zahlen, odВgeht nur bar?|CђI pay by card, or is оcash only?
-Ќ|DКRechnung, п.|TѝbillО.|DНwar жes, dк. DКRechnung, п.|TбeverythЇ, tИ. TѝbillО.
-Ќ|IиdaЀ drin?|Is tШЀ Жit?|Iиda FleiЙ drin? ЄbЖVegetarierin.|Is tШЧat Жit? I'mЦvegetarian.
-љЇ|WНkostetЀ?|лmuch isЀ?|І wНkostet dКJacke hier?|ExcuseЧ, how much isѐjacket?
-љЇ|ЄЙaue nur, dк.|щjuиlookЇ, tИ.|хЂIhnЅhelfдХNЎ, dк,ЂЙaue nur.|CђIцЃ?ХNo tИ, щjuиlookЇ.
-љЇ|х РЀ anprobierд|CђI tryЀ on?|хЂdНKЮ anprobierд WoЕdКUmkЮekabine?|CђI tryѐdress on? WШ'sЁchangЇ room?
-љЇ|GibѓdНш inЀ?|Does оcome inЀДo?|DКTaЙeзfällt mir. GibѓdКш ЖSchwarz?|IЪЁbag. Does оcome ЖblackДo?
-љЇ|DasЕmЬzuЀ|It'sДoЀГЧ.|DКJackeЕЙön, abВsieЕmЬzu teuer.|Tѝjacket is nice, but it'sДo expensiveГЧ.
-љЇ|... pasиmirБ.|... doesќfitЧ.|DКSchuѝpassЅmirБ. HabЅSКdКЎe NummВgrößer?|Tѝshoesё fitЧ. DoЃЫ themЦsize bigger?
-Ф|WКсeЂzumтzurЀ?|лdo IзtДЀ?|WКсeЂam bestЅzur Post?|What'sЁbeиwayДЁpoиoffice?
-Ф|GibѓhiВЖdВNäheЀ?|Is tШ aЀ near Ш?|GibѓhiВЖdВNäѝЎe Apotheke?|Is tШЦpharmacy near Ш?
-Ф|IиdНweit?|Is оfar?|IиdНweоvon hier?ХNЎ, nur fünf MinutЅzu Fuß.|Is оfar from Ш?ХNo, only five minutes on foot.
-Ф|WelchВBus fährt zumтzurЀ?|WhР bus goesДЀ?|WelchВBus fährt zum Krкnhaus?|WhР bus goesДЁhospital?
-Ф|Weißt du, woЀ ist?|DoЃ know wШЀ is?|Weißt du, wo hiВdКг Bushaltestelle ist?|DoЃ know wШЁneareиbus stop is arouрШ?
-AtЁй|ЄС ЎЅTermЖmфЭ|А make ђaЉ.|GutЅTag,ЂС п ЎЅTermЖbei Dr. WebВmфЭ|Hello, А make ђaЉе Dr WeberО.
-AtЁй|ЄТЀЙmerzЭ|IЫ aЀфe /ЦpaЖЖmyЀ|ЄТ KopfЙmerzЅuрHalsЙmerzЭ|IЫЦheadфeЍa sore throat.
-AtЁй|MirЕЙlecht.|I feel sick.тI feel nauseous.|MirЕseоdem EssЅЙlecht.|аbeЅfeelЇ sick sinceЁmeal.
-AtЁй|ЄbЖerkältet.|аgotЦcold.|ЄbЖerkältet uрТ HustЭ|аgotЦcoldЍa cough.
-AtЁй|Gute Besserung!|Getчll soon!|Du biиkrank? Oh nЎ, gute Besserung!|You're ill? Oh no,зtчll soon!
-AtЁй|MЬtutЀчh.|MyЀ hurts.|MЬtut seоdrei TagЅdВRückЅweh.|My back hНbeЅhurtЇГ thћџys.
-AtЁй|ЄbЖseitЀ krank.|аbeЅill since /ГЀ|ЄbЖseоЎВWocѝkrank uрkannБ arbeitЭ|аbeЅillГЦweekЍcaќwork.
-OnЁі|Hжo, hiВistЀ|Hi, it'sЀ|Hжo Lena, hiВiиTom. HaЈkurz Zeit?|Hi Lena, it's Tom. HaveЃ gotЦminute?
-OnЁі|хЂп mitЀ sprechд|CЯI speakДЀО?|GutЅTag, kannЂп mоFrau BeckВsprechд|Hello, cЯI speakД Ms BeckerО?
-OnЁі|Єrufe an,чilЀ|щcжЇ becauseЀ|Єrufe an,чilЂmЎЅTermЖverЙiebЅС.|щcжЇ because А moveўaЉ.
-OnЁі|Єrufe нВnoch mal an.|I'll cж agaЖlater.|KЎ Pу,џnn rufeЂнВnoch mal an.|No pу, I'll cж agaЖlatВthЭ
-OnЁі|хЈmР zurückrufд|CanЃ cжЧ back?|Єsitzeзrade im Zug. хЈmР ЖЎВStunde zurückrufд|щonЁtraЖright now. CanЃ cжЧ back Жђhour?
-яЍhome|Wann fährt dВг Zug nфЀ?|WhЅisЁnext trainДЀ?|Wann fährt dВг Zug nф Köln?ХUm 14:35 Uhr von Gleis 7.|WhЅisЁnext trainД Cologne?ХAt 2.35 pm from platform 7.
-яЍhome|Wo beсe РЀ?|WШ cђIзtЀ?|Wo beсeЂЎe Monatskarte ыdЅBus?|WШ cђIзtЦmonthly bus pass?
-яЍhome|MЎ Zug hat Verнung.|My traЖis delayed.|MЎ Zug hat 30 MinutЅVerнung. Єсe ЮВetwНнer.|My traЖis 30 minutes late. ЊI'll beЦbоlate.
-яЍhome|WКhochЕdКMiete?|лmuch isЁrent?|WКhochЕdКMiete mоNebenkostд|лmuch isЁrent includЇ service charges?
-яЍhome|WelcѝUnterlagЅbrшe Р?|WhР documents do I need?|WelcѝUnterlagЅbrшeЂыdЅAntrag?|WhР documents do I needГЁapplication?
-FeelЇs|IchЀзrn.|IЪЀЇ.|Єkocheзrn, aberЂspüleБзrn.|IЪ cookЇ, but IёЪ washЇ up.
-FeelЇs|...зfällt mir.|IЪЀ|DЎe neue Wohnungзfällt mЬєgut!|IПlikeЃr new flat!
-FeelЇs|ЄТ (kЎe) LuиaufЀ|I (don't) feelЪЀ|ЄТДtal Luиauf Pizza. HaЈLust, mоmЬessЅzuзhд|IПfancyЦpizza. DoЃ feelЪ goЇ outД eatеЧ?
-FeelЇs|Єfreue mР aufЀ|щlookЇГwardДЀ|Єfreue mР Йon auf dЅUrlaub im August!|щalready lookЇГwardДЁholiday ЖAugust!
-FeelЇs|ЄТ AngиvorЀ|ЊofЀ|ЄТ Ў bisЙЅAngиvor dВPrüfung.|I'mЦlittle scared ofЁexam.
-Your opinion|ЄfindeЀ|IМЀтI findЀ|Єfinde dЅFilm єspannend.|IМЁfilm isПexcitЇ.
-Your opinion|Єglaube,Ѐ|IМЀтI believeЀ|Єglaube, Всt hјeБ.|IёМ he's comЇДday.
-Your opinion|WНmЎЈdazu?|УЃМ (about it)?|ЄС im SommВnф SpaniЅfahrЭ WНmЎЈdazu?|А goД SpaЖinЁsummer. УЃМ?
-AgћЇ|Ja, Йon, aberЀ|Yes, sure, butЀ|Ja, Йon, abВwВbezahltџs?|Yes, sure, but who's goЇД payГ it?
-AgћЇ|Da haЈrecht.|You're right tШ.|Da haЈrecht, wЬsolltЅfrühВlosfahrЭ|You're right,ч shЯset off earlier.
-AgћЇ|DНseheЂш so.|IМ soДo.тI see itЁsame way.|Du mЎst, wЬbrшЅЎe Pause? DНseheЂш so.|YouМч needЦbreak? IМ soДo.
-AgћЇ|Auf jedЅFж!|Definitely!тAbsolutely!|KommЈmorgЅzur Party? - Auf jedЅFж!|AreЃ comЇДЁpartyДmorrow? - Definitely!
-AgћЇ|Auf kЎЅFж!|No way!тDefinitely not!|Bei diesem WettВmоdem Fahrrad fahrд Auf kЎЅFж!|CyclЇ Жthisчather? No way!
-Suggэs|Lass unsЀ!|Let'sЀ!|Lass uns hјe AbeрPizza bestellen!|Let's ordВpizzaДnight!
-Suggэs|WКwäre es mitЀ?|лaboutЀ?|WКwäre es mоЎem Ausflug ђdЅSee?|лaboutЦtripДЁlake?
-Suggэs|WЬkönntenЀ|We couldЀ|WЬkönntЅыAnna ЎЅKuchЅbackЭ|We cЯbakeЦcakeГ Anna.
-Suggэs|SollЅwЬlieberЀ?|ShЯweЀ instead?|Es regnet. SollЅwЬliebВins Museumзhд|It's rainЇ. ShЯwe goДЁmuseum instead?
-Advice|Du solltestЀ|You shouldЀ|Du solltestЧhr WassВtrinkЭ|You shЯdrink more water.
-Advice|WНsollЂmфд|What shЯI do?|Єkann nфtsБ ЙlafЭ WНsollЂmфд|I caќsleep at night. What shЯI do?
-Advice|WarumЀ duБ ЎfфЀ?|WhyёЃ justЀ?|Warum rufЈsieБ Ўfф an?|WhyёЃ juиcж her?
-Advice|An dЎВStelle würde РЀ|If IчreЃ, I'dЀ|An dЎВStelle würdeЂdЅJob annehmЭ|If IчreЃ, I'd takeЁjob.
-AboutЁpast|LetztesЛЀ|LaиweekendЀ|LetztesЛ ТЂmЎe Eltern besucht.|LaиweekeрI visitedўparents.
-AboutЁpast|VorЀ JahrenЀ|... years ago|Vor zwei JahrЅbinЂnф DјЙlandзсЭ|I cameД мy two years ago.
-AboutЁpast|FrüherЀ|InЁpastЀтI usedДЀ|FrühВТЂЖЎem klЎЅDorfзwohnt.|I usedД live Жa smж village.
-AboutЁpast|PlötzlРЀ|SuddenlyЀ|PlötzlР hat mЎ HandyзklЇelt.|Suddenlyўі rang.
-ЗЇ|Na ja,Ѐ|Well,Ѐ (not reжy)|Na ja, dНEssЅwar okay, aberБ super.|Well,Ёfood wНOK, but nothЇ special.
-ЗЇ|WКsollЂsagenЀ|лshж I put itЀ|DВAbeрwar, wКsollЂsagen, etwНseltsam.|TѝevenЇ was, how shж I put it,Цbоstrange.
-ЗЇ|ЄmЎe,Ѐ|IЧan,Ѐ|ЄmЎe, wЬhabЅja noch Ўe WocѝZeit.|IЧan,ч've still gotЦweek.
-ЗЇ|DasЕja interessant!|Oh, tбinterestЇ!|Du haиЖJapanзlebt? DasЕja interessant!|You've lived ЖJapan? Oh, tбinterestЇ!
-ЗЇ|WКmЎЈdas?|УЃЧђ(byь)?|WКmЎЈdas? IиdНProjekt zu teuer?|УЃЧan? IsЁprojectДo expensive?
-ЗЇ|ÜbrigensЀ|ByЁwayЀ|Übrigens ТЂgestern TomзtroffЭ|ByЁway, I bumped into Tom yesterday.
-ЗЇ|Wo warЂstehЅgebliebд|WШ wНI?|І wo warЂstehЅgebliebд Ach ja, bei dВReise.|Sв, wШ wНI? Oh yes,Ёtrip.
-MeЋnd|Dк ыdЎe NфrРt!|TИГЃrЧssage!|Dк ыdЎe NфrРt,ЂТ mР sehrзfrј!|TИГЃrЧssage, оmadeЧПhappy!
-MeЋnd|Stell dЬvor,Ѐ!|Guess what,Ѐ!|Stell dЬvor,ЂТ endlР Ўe Wohnungзfunden!|Guess what, аfinжy foundЦflat!
-MeЋnd|хЈmЬЎЅGefжЅtun?|CanЃ doЧЦfavour?|хЈmЬЎЅGefжЅtun uрmЎe BlumЅgießд|CanЃ doЧЦfavourЍwatВmy plants?
-MeЋnd|Єfreue mР Йon aufЀ!|I'mПlookЇГwardДЀ!|Єfreue mР Йon aufџsЛ mоdir!|I'mПlookЇГwardДЁweekendеЃ!
-MeЋnd|Melde dР,чnnЀ!|Get inДuch whenЀ!|Melde dР,чnn du wiedВЖBerlЖbist!|Get inДuch whenЃ're back ЖBerlin!
-MeЋnd|Liebe GrüßeтViele Grüße|LoveтBeиwishes|Liebe Grüße aus MünchЅuрbis bald!|Love from MunР,ЍseeЃ soon!
-ComplainЇ|ІЂТ Ў Pу mitЀ|ExcuseЧ, IЫЦpуеЀ|ІЂТ Ў Pу mоmЎem Zimmer.|ExcuseЧ, IЫЦpуеўroom.
-ComplainЇ|... funktioniertБ.|... doesќwork.|DКHeizung ЖmЎem ZimmВfunktioniertБ.|TѝheatЇ Жmy room doesќwork.
-ComplainЇ|...Еkaputt.|... is brokЭ|DНFenstВim BadЕkaputt uрЙließtБЧhr rРtig.|Tѝbathroom window is brokЅaрdoesќclose properly any more.
-ComplainЇ|ЄСЀ umtauЙЭ|А exchangeЀ|DКHoseЕЮВzu klЎ. ЄС sКumtauЙЭ|UnfortunatelyЁtrousers areДo smж. А exchange them.
-юЍъ|ЄСЀ|АЀ|ЄС гs Jahr ЖDјЙlaрarbeitЭ|А work Жмy next year.
-юЍъ|ЄwürdeзrnЀ|I'd loveДЀ|Єwürdeзrn Ўmal ЖWiЅwohnЭ|I'd loveД live ЖVienna oneџy.
-юЍъ|ЄwünЙe dЬ/ IhnenЀ!|I wishЃЀ!|ЄwünЙe dЬviel Erfolg bei dВPrüfung!|Good luckеЃr exam!
-юЍъ|Єhoffe,џssЀ|I hopeьЀ|Єhoffe,џssЂbald Ўe gute Arbeоfinde.|I hope I'll findЦgood job soon.
-юЍъ|HoffentlРЀ|HopefullyЀ|HoffentlР ТЂamЛ frei.|Hopefully I'llЫЁweekeрoff.
+ ...| the | ich | you|Ich |en |Entschuldigung,|ing|st du |ppointment|I'm afraid |ein|ssage to a frie|In a restaurant| and |er |Not understand|I'd like to| for| to|ich| ist |in |Your opinion|Keep talk|ie |hanks|sch| Wochenende| think|as |, please| really |möchte|habe|What do|Directions| – | a | me|ir | I |here|Introduc|en.|leid|I've | that|ould|orry|nächste|en?| with| like|all|st |doctor|anke|How |German|spät|nd |it |bitte|ach| have|komm|That's |roblem|e gern|Kann|I'm | we|auch|sehr |plans|für | help|estion|Wishes|Travel| this | my | / |ute |t es |rself|phone|n't |muss |Shopp|Invit| dass| an|ung| ge
+GreetЇ|WЙgehѕIhnг|кareЃ?|GutЅTag, Herr Schulz! WЙgehѕIhnг|Hello, Mr Schulz! кareЃ?
+GreetЇ|WЙgeht's (dir)?|How's оgoЇ?ѓкareЃ?|Hжo Lena, wЙgeht's dir? Alles gut?|Hi Lena, how areЃ? EverythЇ OK?
+GreetЇ|Gut, dй. UнIhnгѓUнdir?|Fine, tК. AndЃ?|Dй, ъgut. UнIhnen, Frau KlЋ?|Veryшll, thankЃ. AndЃ, Ms KlЋ?
+GreetЇ|EinЅЛönЅTag noch!|HaveЦnice day!|Dй Лön uнЋЅЛönЅTag noch!|TКЦlotЎhaveЦnice day!
+GreetЇ|Dй, gleДfжs!ѓDй, IhnЅщ!|TК,ЃГo!|SchönesМ, Herr Braun!ХDй, IhnЅщ!|HaveЦniceшekend, Mr Braun!ХTК,ЃГo!
+ЫЇЃі|WohЏтЅSie?ѓWohЏтзdu?|WЪ areЃ from?|WohЏтзdu? DЋ DeutЛЕecht gut!|WЪ areЃ from? Your л isРgood!
+ЫЇЃі|Єwohne seitЀ inЀ|ЮbeЅlivЇ inЀВЀ|Єwohne seоdrei JahrЅЖHamburg.|ЮbeЅlivЇ ЖHamburgВ three years.
+ЫЇЃі|ЄsprecheЀ uнЋ bisЛЅDeutЛ.|I speakЀЎa little л.|Єspreche EngliЛ, SpaniЛ uнЋ bisЛЅDeutЛ.|I speak English, SpanishЎa little л.
+ЫЇЃі|In mЋЏFreizeitЀЂgernЀ|Inђfree timeЩlikeГЀ|In mЋЏFreizeоleseЂgern uнgehe oft ЛwimmЬ|Inђfree timeЩlike readЇЎoftЅgo swimmЇ.
+ЫЇЃі|Freut mД!ѓFreut mД, SЙkennenzulernЬ|NiceГЧetЃ!|Freut mД, SЙkennenzulernen, Frau Becker!|NiceГЧetЃ, Ms Becker!
+ЫЇЃі|WОmрЅSЙberuflД?ѓWОmрЈberuflД?|УЃ doВЦlivЇ?|UнwОmрЅSЙberuflД,шnnЂfragЅdarf?|Aнwhat doЃ doВЦlivЇ, ifЩmay ask?
+АЇ|WЙп?|Sб?ѓPardon?|WЙп? ЄТ SЙЭЏnДt verstandЬ|Sб? ЊI didјunderstandЃ.
+АЇ|WОbedeutetЀ?|УesЀЧan?|WОbedeutet dОWort Feierabend?|УesЁword FeierabendЧan?
+АЇ|WЙsagt manЀ auf DeutЛ?|кdoЃ sayЀ Жл?|WЙsagt man „toothbrush“ auf DeutЛ?|кdoЃ say 'toothbrush' Жл?
+АЇ|WЙsprДt man dОaus?|кdoЃ pronounceЯ?|WЙsprДt man dОWort EДhörnchЅaus?|кdoЃ pronounceЁword EДhörnchг
+АЇ|Moment,Ђљkurz überlegЬ|Hang on, letЧНВЦsecond.|GєFrage! Moment,Ђљkurz überlegЬ|Good quю! Hang on, letЧНВЦsecond.
+АЇ|WОmЋЅSЙdamit?ѓWОmЋЈdamit?|УЃЧan byЯ?|WОmЋЅSЙgenau damit? KönnЅSЙЋ Beispielџbг|What exactly doЃЧan byЯ? CаЃ giveѝ example?
+TКЎsб|Dй fürЀ!|TКВЀ!|Dй ьdЙEinladў! Єтх.|TКВЁinvitation! I'd loveГ come.
+TКЎsб|DasЕъnett von IhnЬѓDasЕъnett von dir.|уvery kiнofЃ.|SЙtragЅmЋЅKoffer? DasЕъnett von Ihnen!|You're carryЇђsuitcase? уvery kiнofЃ!
+TКЎsб|Tut mШЭ!|чsб!|Tut mШЭ,ЂТ dЋe NрrДt zu мџlesЬ|Sб,ЩreadЃrЧssageГo late.
+TКЎsб|DОmрt nДts.ѓSchon gut.|уOK.ѓNevЏmind.|ІЂТ dЋЅNamЅvergessЬХDОmрt nДts!|Sб, I'veВgottenЃr name.ХуOK!
+TКЎsб|ІќЂzu м тe.|Sб чlate.|ІќЂzu м тe. MЋ Bus hatte Verмў.|Sб чlate. My bus wОdelayed.
+AskЇВэ|DarfЂkurzЀ?|CаЩjustЀ?ѓMayЩquicklyЀ?|DarfЂkurz IhrЅStift benutzг|CаЩuseЃr pЅforЦsecond?
+AskЇВэ|Єbrщe Hilfe beiЀ|I needэдЀ|Єbrщe am Samstag Hilfe beim Umzug. HaЈZeit?|I needэдђmove on Saturday. DoЃс time?
+AskЇВэ|Weißt du, wieЀ?|DoЃ know howЀ?|Weißt du, wЙman diese KaffeemaЛineѝmрt?|DoЃ know howГ turn onёcoffee mрine?
+AskЇВэ|цЈmirЀ leihг|CanЃ lendЧЀ?|цЈmШbis morgЅdЋ Ladekabel leihг|CanЃ lendЧЃr chargЏuntilГmorrow?
+AskЇВэ|Tut mШЭ, dОgeht ЭЏnДt.|Sб, Њthat's not possible.|Tut mШЭ, dОgeht ЭЏnДt. ЄљheєlängЏarbeitЬ|Sб, ЊI can't.ЩhaveГ work lateГday.
+ћЇ|KommЈmit?|DoЃ wantГ come along?|WШgehЅheєAbeнtanzЬ KommЈmit?|We're goЇ dancЇГnight. DoЃ wantГ come along?
+ћЇ|WollЅwШzusammenЀ?|ShжшЀГgether?|WollЅwШmorgЅzusammЅjoggЅgehг|Shжш go joggЇГgethЏtomorrow?
+ћЇ|HaЈLuзaufЀ?ѓHaЈLust,Ѐ zuЀ?|DoЃ fancyЀ?ѓDoЃ feelеЀ?|HaЈam Samstag Lust, mоuns zu grillг|DoЃ fancy havЇЦbarbecueд us on Saturday?
+ћЇ|Schade, da ТЂЛon etwОvor.|WhatЦpity, Юalready got ы thЬ|Oh, Лade! Am Freitag ТЂЭЏЛon etwОvor.|Oh, whatЦpity! Юalready got ы on Friday.
+ћЇ|VielleДt Ћѝderes Mal?|MaybeѝothЏtime?|HeєЛaffeЂes ЭЏnДt. VielleДt Ћѝderes Mal?|ЊI caјmake itГday. MaybeѝothЏtime?
+ћЇ|ЄљdШЭЏabsagЬ|ЊI'llсГ cancel.|Für Samstag mussЂdШЭЏabsagen,ЂbЖkrankџwordЬ|ЊIсГ cancelВ SaturdayХЮfжЅill.
+AЉs|Ja, dОpasзmШgut. Bis dann!|Yes,Я suitsЧ fine. SeeЃ then!|Dienstag um zehn? Ja, dОpasзmШgut. Bis dann!|Tuesday at tг Yes,Я suitsЧ fine. SeeЃ then!
+AЉs|TreffЅwШuns umЀ vorЀ?|ShжшЧet atЀ outsideЀ?|TreffЅwШuns um рt vor dem Kino?|ShжшЧet at eight outsideЁcinema?
+AЉs|KönnЅwШdЅTermЖverЛiebг|Canш moveЁaЉ?|KönnЅwШdЅTermЖauf в Woche verЛiebг|Canш moveЁaЉГ nextшek?
+AЉs|ЄљdЅTermЖЭЏabsagЬ|ЊIсГ cancelЁaЉ.|ЄbЖkrank uнљdЅTermЖmorgЅЭЏabsagЬ|чillЎunfortunatelyсГ cancelГmorrow's aЉ.
+Ѝ|EinЅTiЛ fürЀ Personen, п.|A tableВЀП.|GutЅAbend, ЋЅTiЛ ьzwei Personen, п.|Good evenЇ,ЦtableВ twoП.
+Ѝ|IзhiЏnoch frei?|Isёseat free?|ІЕhiЏnoch frei?ХJa, natürlД.|ExcuseЧ, isёseat free?ХYes, of course.
+Ѝ|ЄhättхЀ|I'dеЀ|Єhättх ЋЅSalat mоHähnchЅuнЋ Wasser.|I'dеЦsaladд chickЅandЦwater.
+Ѝ|цЂmоKarte zahlг|CanЩpay by card?|цЂmоKarte zahlen, odЏgeht nur bar?|CanЩpay by card, or is оcash only?
+Ѝ|DЙRechnў, п.|The billП.|DОwar жes, dй. DЙRechnў, п.|уeverythЇ, tК. The billП.
+Ѝ|IзdaЀ drin?|Is tЪЀ Жit?|Iзda FleiЛ drin? ЄbЖVegetarierin.|Is tЪЧat Жit? I'mЦvegetarian.
+њЇ|WОkostetЀ?|кmuch isЀ?|І wОkostet dЙJacke hier?|ExcuseЧ, how much isёjacket?
+њЇ|ЄЛaue nur, dй.|чjuзlookЇ, tК.|цЂIhnЅhelfгХNЋ, dй,ЂЛaue nur.|CanЩhelpЃ?ХNo tК, чjuзlookЇ.
+њЇ|ц ДЀѝprobierг|CanЩtryЀ on?|цЂdОKЭѝprobierг WoЕdЙUmkЭekabine?|CanЩtryёdress on? WЪ'sЁchangЇ room?
+њЇ|GibѕdОщ inЀ?|Does оcome inЀГo?|DЙTaЛeџfällt mir. GibѕdЙщ ЖSchwarz?|IеЁbag. Does оcome ЖblackГo?
+њЇ|DasЕmШzuЀ|It'sГoЀВЧ.|DЙJackeЕЛön, abЏsieЕmШzu teuer.|The jacket is nice, but it'sГo expensiveВЧ.
+њЇ|... pasзmШnДt.|... doesјfitЧ.|DЙSchuhe passЅmШnДt. HabЅSЙdЙЋe NummЏgrößer?|The shoes doјfitЧ. DoЃс themЦsize bigger?
+Ф|WЙтeЂzumѓzurЀ?|кdoЩgetГЀ?|WЙтeЂam bestЅzur Post?|What'sЁbeзwayГЁpoзoffice?
+Ф|GibѕhiЏЖdЏNäheЀ?|Is tЪ aЀ near Ъ?|GibѕhiЏЖdЏNähe Ћe Apotheke?|Is tЪЦpharmacy near Ъ?
+Ф|IзdОweit?|Is оfar?|IзdОweоvon hier?ХNЋ, nur fünf MinutЅzu Fuß.|Is оfar from Ъ?ХNo, only five minutes on foot.
+Ф|WelchЏBus fährt zumѓzurЀ?|WhД bus goesГЀ?|WelchЏBus fährt zum Krйnhaus?|WhД bus goesГЁhospital?
+Ф|Weißt du, woЀ ist?|DoЃ know wЪЀ is?|Weißt du, wo hiЏdЙв Bushaltestelle ist?|DoЃ know wЪЁneareзbus stop is arouнЪ?
+AtЁи|ЄС ЋЅTermЖmрЬ|Б makeѝ aЉ.|GutЅTag,ЂС п ЋЅTermЖbei Dr. WebЏmрЬ|Hello, Б makeѝ aЉд Dr WeberП.
+AtЁи|ЄТЀЛmerzЬ|Iс aЀрe /ЦpaЖЖmyЀ|ЄТ KopfЛmerzЅuнHalsЛmerzЬ|IсЦheadрeЎa sore throat.
+AtЁи|MirЕЛlecht.|I feel sick. /Щfeel nauseous.|MirЕseоdem EssЅЛlecht.|ЮbeЅfeelЇ sick sinceЁmeal.
+AtЁи|ЄbЖerkältet.|ЮgotЦcold.|ЄbЖerkältet uнТ HustЬ|ЮgotЦcoldЎa cough.
+AtЁи|GєBesserў!|Getшll soon!|Du biзkrank? Oh nЋ, gєBesserў!|You're ill? Oh no,џtшll soon!
+AtЁи|MШtutЀшh.|MyЀ hurts.|MШtut seоdrei TagЅdЏRückЅweh.|My back hОbeЅhurtЇВ three days.
+AtЁи|ЄbЖseitЀ krank.|ЮbeЅill since /ВЀ|ЄbЖseоЋЏWoche krank uнkann nДt arbeitЬ|ЮbeЅillВЦweekЎcaјwork.
+OnЁї|Hжo, hiЏistЀ|Hi, it'sЀ|Hжo Lena, hiЏiзTom. HaЈkurz Zeit?|Hi Lena, it's Tom. HaveЃ gotЦminute?
+OnЁї|цЂп mitЀ sprechг|CаЩspeakГЀП?|GutЅTag, kannЂп mоFrau BeckЏsprechг|Hello, cаЩspeakГ Ms BeckerП?
+OnЁї|Єrufeѝ,шilЀ|чcжЇ becauseЀ|Єrufeѝ,шilЂmЋЅTermЖverЛiebЅС.|чcжЇ because Б moveђaЉ.
+OnЁї|Єrufe мЏnoch malѝ.|I'll cж agaЖlater.|KЋ Pф, dann rufeЂмЏnoch malѝ.|No pф, I'll cж agaЖlatЏthЬ
+OnЁї|цЈmД zurückrufг|CanЃ cжЧ back?|Єsitzeџrade im Zug. цЈmД ЖЋЏStunde zurückrufг|чonЁtraЖright now. CanЃ cжЧ back Жan hour?
+ѐЎhome|Wann fährt dЏв Zug nрЀ?|WhЅisЁnext trainГЀ?|Wann fährt dЏв Zug nр Köln?ХUm 14:35 Uhr von Gleis 7.|WhЅisЁnext trainГ Cologne?ХAt 2.35 pm from platform 7.
+ѐЎhome|Wo beтe ДЀ?|WЪ canЩgetЀ?|Wo beтeЂЋe Monatskarte ьdЅBus?|WЪ canЩgetЦmonthly bus pass?
+ѐЎhome|MЋ Zug hat Verмў.|My traЖis delayed.|MЋ Zug hat 30 MinutЅVerмў. Єтe ЭЏetwОмer.|My traЖis 30 minutes late. ЊI'll beЦbоlate.
+ѐЎhome|WЙhochЕdЙMiete?|кmuch isЁrent?|WЙhochЕdЙMiete mоNebenkostг|кmuch isЁrent includЇ service charges?
+ѐЎhome|Welche UnterlagЅbrщe Д?|WhД documents doЩneed?|Welche UnterlagЅbrщeЂьdЅAntrag?|WhД documents doЩneedВЁapplication?
+FeelЇs|IchЀџrn.|IеЀЇ.|Єkochх, aberЂspüle nДtџrn.|Iе cookЇ, butЩdon'tе washЇ up.
+FeelЇs|...џfällt mir.|IеЀ|DЋe neue Wohnўџfällt mШъgut!|IРlikeЃr new flat!
+FeelЇs|ЄТ (kЋe) LuзaufЀ|I (don't) feelеЀ|ЄТГtal Luзauf Pizza. HaЈLust, mоmШessЅzuџhг|IРfancyЦpizza. DoЃ feelе goЇ outГ eatдЧ?
+FeelЇs|Єfreue mД aufЀ|чlookЇВwardГЀ|Єfreue mД Лon auf dЅUrlaub im August!|чalready lookЇВwardГЁholiday ЖAugust!
+FeelЇs|ЄТ AngзvorЀ|ЊofЀ|ЄТ Ћ bisЛЅAngзvor dЏPrüfў.|I'mЦlittle scared ofЁexam.
+З|ЄfindeЀ|IНЀ /ЩfindЀ|Єfinde dЅFilm ъspannend.|IНЁfilm isРexcitЇ.
+З|Єglaube,Ѐ|IНЀ /ЩbelieveЀ|Єglaube, Џтt heєnДt.|I don'tН he's comЇГday.
+З|MЋЏMЋў nрЀ|InђopinionЀ|MЋЏMЋў nрЕdОLebЅЖdЏStadt zu stressig.|Inђopinion, life inЁcity isГo stressful.
+З|WОmЋЈdazu?|УЃН (about it)?|ЄС im SommЏnр SpaniЅfahrЬ WОmЋЈdazu?|Б goГ SpaЖinЁsummer. УЃН?
+З|ЄbЖdЏMЋў,ќЀ|чofЁopinionЯЀ /ЩbelieveЯЀ|ЄbЖdЏMЋў,ќ jedЏЋe Fremdsprрe lernЅsollte.|I believe everyone shа learn aВeign language.
+AgreeЇ|Ja, Лon, aberЀ|Yes, sure, butЀ|Ja, Лon, abЏwЏbezahlt das?|Yes, sure, but who's goЇГ payВ it?
+AgreeЇ|Da haЈrecht.|You're right tЪ.|Da haЈrecht, wШsolltЅfrühЏlosfahrЬ|You're right,ш shа set off earlier.
+AgreeЇ|DОseheЂщ so.|IН soГo. /Щsee itЁsame way.|Du mЋst, wШbrщЅЋe Pause? DОseheЂщ so.|YouНш needЦbreak? IН soГo.
+AgreeЇ|Auf jedЅFж!|Definitely!ѓAbsolutely!|KommЈmorgЅzur Party? - Auf jedЅFж!|AreЃ comЇГЁpartyГmorrow? - Definitely!
+AgreeЇ|Auf kЋЅFж!|No way!ѓDefinitely not!|Bei diesem WettЏmоdem Fahrrad fahrг Auf kЋЅFж!|CyclЇ Жthisшather? No way!
+Suggюs|Lass unsЀ!|Let'sЀ!|Lass uns heєAbeнPizza bestellen!|Let's ordЏpizzaГnight!
+Suggюs|WЙwäre es mitЀ?|кaboutЀ?|WЙwäre es mоЋem Ausflugѝ dЅSee?|кaboutЦtripГЁlake?
+Suggюs|WШkönntenЀ|We cаЀ|WШkönntЅьAnna ЋЅKuchЅbackЬ|We cа bakeЦcakeВ Anna.
+Suggюs|SollЅwШlieberЀ?|ShашЀ instead?|Es regnet. SollЅwШliebЏins Museumџhг|It's rainЇ. Shаш goГЁmuseum instead?
+Advice|Du solltestЀ|You shаЀ|Du solltestЧhr WassЏtrinkЬ|You shа drink more water.
+Advice|WОsollЂmрг|What shаЩdo?|Єkann nрts nДt ЛlafЬ WОsollЂmрг|I caјsleep at night. What shаЩdo?
+Advice|WarumЀ du nДt ЋfрЀ?|Why don'tЃ justЀ?|Warum rufЈsЙnДt Ћfрѝ?|Why don'tЃ juзcж her?
+Advice|An dЋЏStelle würde ДЀ|IfЩwereЃ, I'dЀ|An dЋЏStelle würdeЂdЅJobѝnehmЬ|IfЩwereЃ, I'd takeЁjob.
+AboutЁpast|LetztesМЀ|LaзweekendЀ|LetztesМ ТЂmЋe Eltern besucht.|LaзweekendЩvisitedђparents.
+AboutЁpast|VorЀ JahrenЀ|... years ago|Vor zwei JahrЅbinЂnр DeutЛlaнgeтЬ|I cameГ лy two years ago.
+AboutЁpast|FrüherЀ|InЁpastЀ /ЩusedГЀ|FrühЏТЂЖЋem klЋЅDorfџwohnt.|I usedГ live Жa smж village.
+AboutЁpast|PlötzlДЀ|SuddenlyЀ|PlötzlД hat mЋ HandyџklЇelt.|Suddenlyђї rang.
+ИЇ|Na ja,Ѐ|Well,Ѐ (not reжy)|Na ja, dОEssЅwar okay, abЏnДt super.|Well,Ёfood wОOK, but nothЇ special.
+ИЇ|WЙsollЂsagenЀ|кshжЩput itЀ|DЏAbeнwar, wЙsollЂsagen, etwОseltsam.|The evenЇ was, how shжЩput it,Цbоstrange.
+ИЇ|ЄmЋe,Ѐ|IЧan,Ѐ|ЄmЋe, wШhabЅja noch Ћe Woche Zeit.|IЧan,ш've still gotЦweek.
+ИЇ|DasЕja interessant!|Oh,Я's interestЇ!|Du haзЖJapanџlebt? DasЕja interessant!|You've lived ЖJapan? Oh,Я's interestЇ!
+ИЇ|WЙmЋЈdas?|УЃЧan (byЯ)?|WЙmЋЈdas? IзdОProjekt zu teuer?|УЃЧan? IsЁprojectГo expensive?
+ИЇ|ÜbrigensЀ|ByЁwayЀ|Übrigens ТЂgestern TomџtroffЬ|ByЁway,Щbumped into Tom yesterday.
+ИЇ|Wo warЂstehЅgebliebг|WЪ wОI?|І wo warЂstehЅgebliebг Ach ja, bei dЏReise.|Sб, wЪ wОI? Oh yes,Ёtrip.
+MeЌnd|Dй ьdЋe NрrДt!|TКВЃrЧssage!|Dй ьdЋe NрrДt,ЂТ mД ъgefreut!|TКВЃrЧssage, оmadeЧРhappy!
+MeЌnd|Stell dШvor,Ѐ!|Guess what,Ѐ!|Stell dШvor,ЂТ endlД Ћe Wohnўџfunden!|Guess what, Юfinжy foundЦflat!
+MeЌnd|цЈmШЋЅGefжЅtun?|CanЃ doЧЦfavour?|цЈmШЋЅGefжЅtun uнmЋe BlumЅgießг|CanЃ doЧЦfavourЎwatЏmy plants?
+MeЌnd|Єfreue mД Лon aufЀ!|I'mРlookЇВwardГЀ!|Єfreue mД Лon auf dasМ mоdir!|I'mРlookЇВwardГЁweekendдЃ!
+MeЌnd|Melde dД,шnnЀ!|Get inГuch whenЀ!|Melde dД,шnn du wiedЏЖBerlЖbist!|Get inГuch whenЃ're back ЖBerlin!
+MeЌnd|Liebe GrüßeѓViele Grüße|LoveѓBeзwishes|Liebe Grüße aus MünchЅuнbis bald!|Love from MunД,ЎseeЃ soon!
+ComplainЇ|ІЂТ Ћ Pф mitЀ|ExcuseЧ,ЩhaveЦpфдЀ|ІЂТ Ћ Pф mоmЋem Zimmer.|ExcuseЧ,ЩhaveЦpфдђroom.
+ComplainЇ|... funktioniert nДt.|... doesјwork.|DЙHeizў ЖmЋem ZimmЏfunktioniert nДt.|The heatЇ Жmy room doesјwork.
+ComplainЇ|...Еkaputt.|... is brokЬ|DОFenstЏim BadЕkaputt uнЛließt nДtЧhr rДtig.|The bathroom window is brokЅaнdoesјclose properlyѝy more.
+ComplainЇ|ЄСЀ umtauЛЬ|Б exchangeЀ|DЙHoseЕЭЏzu klЋ. ЄС sЙumtauЛЬ|UnfortunatelyЁtrousers areГo smж. Б exchange them.
+яЎы|ЄСЀ|БЀ|ЄС вs Jahr ЖDeutЛlaнarbeitЬ|Б work Жлy next year.
+яЎы|ЄwürdхЀ|I'd loveГЀ|Єwürdх Ћmal ЖWiЅwohnЬ|I'd loveГ live ЖVienna one day.
+яЎы|ЄwünЛe dШ/ IhnenЀ!|I wishЃЀ!|ЄwünЛe dШviel Erfolg bei dЏPrüfў!|Good luckдЃr exam!
+яЎы|Єhoffe,ќЀ|I hopeЯЀ|Єhoffe,ќЂbald Ћe gєArbeоfinde.|I hope I'll findЦgood job soon.
+яЎы|HoffentlДЀ|HopefullyЀ|HoffentlД ТЂamМ frei.|Hopefully I'llсЁweekeнoff.

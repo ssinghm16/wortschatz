@@ -53,4 +53,9 @@ def cards(X):
         else: f = [x['id'], x['lv'], x['pattern'], x['title'], x['de'], x['lit'], x['en'], x['hi'], x['rule'], x['link']]
         assert not any('|' in v or '\n' in v for v in f), x['id']
         quick.append('|'.join(f))
+    for x in X.get('terms', []):   # grammar terms (b-): the term, an example with English, what it is, how to spot it
+        e = (x.get('ex') or [{}])[0]
+        f = ['b-' + x['id'], 'A1', '', pl(x['de']) + ' = ' + pl(x['en']), pl(e.get('de', '')), pl(e.get('en', '')), '', '', short(x['what'], 150) or pl(x['what'])[:150], short(x.get('spot', ''), 150)]
+        assert not any('|' in v or '\n' in v for v in f), x['id']
+        quick.append('|'.join(f))
     return {k: pack('\n'.join(v)) for k, v in (('t', talk), ('p', phrases), ('i', both), ('g', gram), ('c', quick))}
