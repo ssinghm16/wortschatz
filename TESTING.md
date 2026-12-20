@@ -85,6 +85,8 @@ account or data was used. "Real build" means the `docs/` folder served by
 
 **One sentence, every tense** (Learn > Sentence building, offline): 4 sentences x 5 levels x 6 tenses, all 120 read through. **Not checked by a human teacher.**
 
+Explanation per tense: made by the app from the two sentences (no AI). An AI breakdown whose words differ from the sentence (seen for real: "tanzt" for "getanzt") is asked again once and otherwise not shown. **Passed** with a stand-in AI.
+
 ## Code review rounds
 
 Two rounds of independent review, each followed by a separate check that tried to disprove
