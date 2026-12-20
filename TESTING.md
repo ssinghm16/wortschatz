@@ -87,6 +87,8 @@ account or data was used. "Real build" means the `docs/` folder served by
 
 Explanation per tense: made by the app from the two sentences (no AI). An AI breakdown whose words differ from the sentence (seen for real: "tanzt" for "getanzt") is asked again once and otherwise not shown. **Passed** with a stand-in AI.
 
+Colours in every tense come from one checked breakdown of the word's own sentence; the verbs are found by comparing the sentences. **Passed** with a stand-in AI in both versions.
+
 ## Code review rounds
 
 Two rounds of independent review, each followed by a separate check that tried to disprove

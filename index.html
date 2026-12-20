@@ -944,6 +944,7 @@ details.ltwrap summary{cursor:pointer;min-height:48px;display:flex;align-items:c
 .bdmir{margin:6px 0;font-size:15px}.tnrow{display:flex;gap:8px;overflow-x:auto;margin:0 0 10px;padding:2px}.tnrow button{flex:none;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:22px;background:var(--bg);font-weight:600;white-space:nowrap}.tnrow button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 @media (min-width:700px){.tnrow{flex-wrap:wrap}}
 .tnch{background:var(--yel);color:#15171b;border-radius:4px;padding:0 4px}.tnkey{margin:0 0 10px;font-size:14px}.tnit+.tnkey{margin:14px 0 0}.tnfrom{font-weight:500}
+.tnchg{outline:2px solid var(--ink);outline-offset:1px;margin:0 4px}.bd.tnbd{border-top:0;margin-top:0;padding-top:0}.tnlg{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;margin-bottom:10px}.tnlg .cleg{margin:0}.tnlg .tnring{outline-width:2px}.tnbd .bds{margin:4px 0}
 .tnsteps{margin:10px 0;padding-left:22px;display:grid;gap:6px}.tntip{margin:10px 0}
 .sb-ch,.tnring{outline:3px solid var(--ink);outline-offset:2px}.tnring{border-radius:6px;padding:0 6px;margin:0 4px 0 2px}.tnp .srow{gap:10px 9px;margin:8px 2px}.tnp>p{margin:0 0 10px}
 .tnit+.tnit{border-top:1px solid var(--line);margin-top:12px;padding-top:12px}.tnh{margin:0 0 4px}.tnans summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:underline}
@@ -1798,7 +1799,7 @@ ${isEx ? '' : formsSectionHTML(w)}
 <div><div class="exh"><h3>Example sentence</h3><div class="seg" role="group" aria-label="Sentence level">${LEVELS.map(l => `<button data-act="lvl" data-l="${l}" aria-pressed="${l === L}">${l}</button>`).join('')}</div></div>
 ${ex && !isEx ? tenseRowHTML() : ''}
 <div class="exbox">${ex && tense && !isEx ? tenseHTML(w, ex, L) : ex ? exHTML(ex, w) + bdBoxHTML(ex.de, ex.en, !isEx && !!S.prof.explain) : `<p class="mut">No ${L} sentence yet.</p><div><button class="btn" data-act="mkex">Write ${an(L)} sentence</button></div>`}</div>
-<div class="row exfoot">${ex && !isEx ? `<button class="lnk" data-act="mkex" data-new="1">Another ${L} sentence</button>` : '<span></span>'}${tense && ex && !isEx ? `<button class="tog" data-act="tensehide" aria-pressed="${tenseHide}"><i aria-hidden="true"></i>Hide the German first</button>` : ''}${tense && ex && !isEx ? '' : `<button class="tog" data-act="toggleexp" aria-pressed="${!!S.prof.explain}"><i aria-hidden="true"></i>Explain the grammar</button>`}</div></div>
+<div class="row exfoot">${ex && !isEx ? `<button class="lnk" data-act="mkex" data-new="1">Another ${L} sentence</button>` : '<span></span>'}${tense && ex && !isEx ? `<button class="tog" data-act="tensehide" aria-pressed="${tenseHide}"><i aria-hidden="true"></i>Hide the German first</button>` : ''}<button class="tog" data-act="toggleexp" aria-pressed="${!!S.prof.explain}"><i aria-hidden="true"></i>Explain the grammar</button></div></div>
 ${w.note ? `<p class="tip"><b>Tip</b>${esc(w.note)}</p>` : ''}
 ${opts}${rel}
 ${isEx ? '' : moreSentsHTML(w) + resLinksHTML(w)}
@@ -1837,7 +1838,7 @@ const TENSE_HOW = {
 const TENSE_AUX = { perfekt: /^(habe|hast|hat|haben|habt|bin|bist|ist|sind|seid)$/i, plusquam: /^(hatten?|hattest|hattet|war|warst|waren|wart)$/i, futur: /^(werde|wirst|wird|werden|werdet)$/i, konjunktiv: /^würde(n|st|t)?$/i };
 const TWO_INF = /\p{L}+(?:en|ern|eln) (?:können|müssen|wollen|sollen|dürfen|mögen)(?=[,.!?]|$)/u;   // arbeiten müssen
 function tenseSteps(k, from, de) {
-  const b = x => `<b lang="de">${esc(x)}</b>`, modal = (k === 'perfekt' || k === 'plusquam') && TWO_INF.exec(de), words = ckTok(de);
+  const b = x => `<b class="c-v" lang="de">${esc(x)}</b>`, modal = (k === 'perfekt' || k === 'plusquam') && TWO_INF.exec(de), words = ckTok(de);
   const how = modal ? [TENSE_HOW[k][0], `Both verbs wait at the end, in their basic form: ${b(modal[0])}.`]
     : k === 'konjunktiv' && (!words.some(x => TENSE_AUX.konjunktiv.test(x)) || words.some(x => /^(müsste|könnte|dürfte|sollte)(n|st|t)?$/i.test(x))) ? ['The verb stays where it is. One word is enough here, without würde.'] : TENSE_HOW[k];
   if (k === 'praesens' || /[,;:]/.test(de + from)) return how;
@@ -1871,24 +1872,62 @@ let tense = ls.get('wb.tense') || '', tenseHide = !!ls.get('wb.tensehide');
 const tensesOf = (w, L) => { const ex = w.examples && w.examples[L], x = w.tex && w.tex[L]; return ex && x && x.of === ex.de && x.t ? x.t : null; };
 function normTenses(r) {
   const t = {}; let n = 0;
-  for (const [k] of TENSES) { const e = normEx(r && r[k]); if (e && (!TENSE_AUX[k] || k === 'konjunktiv' || ckTok(e.de).some(x => TENSE_AUX[k].test(x)))) { t[k] = e; n++; } }
+  for (const [k] of TENSES) { const e = normEx(r && r[k]); if (e && (!TENSE_AUX[k] || k === 'konjunktiv' || ckTok(e.de).some(x => TENSE_AUX[k].test(x)))) { const m = str(r[k].mirror, 300); t[k] = m ? { ...e, mirror: m } : e; n++; } }
   return n >= 4 ? t : null;
 }
 function tenseRowHTML() {
   return `<div class="tnrow" role="group" aria-label="Tense of the sentence">${[['', 'As it is'], ...TENSES, ['all', 'All tenses']].map(([k, l]) => `<button data-act="tense" data-v="${k}" aria-pressed="${k === tense}">${l}</button>`).join('')}</div>`;
 }
+// the colours of the sentence in any tense: the explanation of the word's own sentence (checked word by word, bdFits) gives each word its
+// colour; only verbs change with the tense, and those are found by comparing the sentences, so no new AI answer is needed
+const NOT_VERB = /^(gerne?|gestern|morgen|heute|früher|damals|bald|später|schon|wenn|weil|dann|immer|jetzt)$/i;
+function tenseColour(de, base, bd, ref) {
+  const pieces = []; for (const p of frameItems(bd.parts)) if (!p.comma) for (const x of String(p.t).match(/[\p{L}\p{N}]+/gu) || []) pieces.push({ x, c: partCode(p) });
+  let n = 0; const codes = ckTok(base).map(x => { const m = x.match(/[\p{L}\p{N}]+/gu); if (!m) return ''; const c = (pieces[n] || {}).c || ''; n += m.length; return c; });
+  const d = ckDiff(base, de), kept = []; d.a.forEach((x, i) => { if (x.op === 'same') kept.push(codes[i]); });
+  const moved = ref ? ckDiff(ref, de).b : [], used = new Set(), runs = []; let k = 0;
+  d.b.forEach((x, i) => {
+    const word = /[\p{L}\p{N}]/u.test(x.t), c = !word ? '' : x.op === 'same' ? kept[k] : NOT_VERB.test(x.t) ? '' : 'v'; if (x.op === 'same') k++;
+    const ch = word && !!ref && moved[i] && moved[i].op === 'ins', last = runs[runs.length - 1]; if (c) used.add(c);
+    if (!word && last) last.end += x.t; else if (last && !last.end && last.c === c && last.ch === ch) last.t += ' ' + x.t; else runs.push({ t: x.t, c, ch, end: '' });
+  });
+  return { html: runs.map(r => `<span class="bp${r.c ? ' c-' + r.c : ''}${r.ch ? ' tnchg' : ''}">${esc(r.t)}${esc(r.end)}</span>`).join(' '), codes: [...used] };
+}
+// the rules that stay true in every tense (endings, cases, order); what the verb does is told by the steps
+function tenseRules(bd, de) {
+  const verbs = new Set(frameItems(bd.parts).filter(p => !p.comma && partCode(p) === 'v').flatMap(p => bdWords(p.t).split(' '))), here = new Set(bdWords(de).split(' '));
+  const codeOf = x => { const p = frameItems(bd.parts).find(y => !y.comma && bdWords(y.t).split(' ').includes(bdWords(x).split(' ')[0])); return p ? partCode(p) : ''; };
+  const list = bd.rules.filter(r => r.words.length && r.words.every(x => bdWords(x).split(' ').every(y => here.has(y) && !verbs.has(y)))).slice(0, 3);
+  return list.length ? `<div class="bdrs">${list.map(r => `<details class="bdr"><summary data-act="bdrule" data-w="${esc(JSON.stringify(r.words))}"><span class="bdn">${fmt(r.name)}</span><span class="bdw">${r.words.map(x => { const c = codeOf(x); return `<span class="${c ? 'c-' + c : 'c-x'}">${esc(x)}</span>`; }).join('')}</span></summary><p>${fmt(r.why)}</p></details>`).join('')}</div>` : '';
+}
+const tenseBD = ex => { const bd = S.prof.explain && ex ? BD.get(bdKey(ex.de)) : null; return bd && bdFits(bd, bdKey(ex.de)) ? bd : null; };
+async function tenseExplain(w, asked) {
+  const L = S.prof.level, ex = w.examples && w.examples[L]; if (!ex || !S.prof.explain || tenseBD(ex) || (!asked && !aiBg())) return;
+  $$(`[data-wid="${CSS.escape(w.id)}"] .tncol`).forEach(b => { b.innerHTML = '<p class="mut">Adding the colours…</p>'; });
+  try { await getBreakdown(ex.de, ex.en, L, !!asked); rerenderCards(); }
+  catch (e) { $$(`[data-wid="${CSS.escape(w.id)}"] .tncol`).forEach(b => { b.innerHTML = `${asked && !(e && e.code === 'cancelled') ? `<p class="status err">${esc(errMsg(e))}</p>` : ''}<button class="lnk" data-act="tncol">Show colours and grammar</button>`; }); }
+}
 function tenseHTML(w, ex, L) {
   const t = tensesOf(w, L), one = TENSES.find(x => x[0] === tense);
   if (!t) return `<p class="exde"><span lang="de">${esc(ex.de)}</span></p><p class="exen">${esc(ex.en)}</p><div style="margin-top:10px"><button class="btn" data-act="mktense">${one ? `Show it in the ${one[1]}` : 'Show it in all tenses'}</button></div>`;
-  const from = t.praesens || ex, say = x => `<button class="ib" data-act="say" data-t="${esc(x)}" aria-label="Read the sentence aloud">${ICON.spk}</button>`;
+  const from = t.praesens || ex, base = bdKey(ex.de), bd = tenseBD(ex), say = x => `<button class="ib" data-act="say" data-t="${esc(x)}" aria-label="Read the sentence aloud">${ICON.spk}</button>`, codes = [];
+  const line = (k, x, ref) => {
+    if (bd) { const c = tenseColour(x, base, bd, ref); codes.push(...c.codes); return `<p class="bds" lang="de">${c.html} ${say(x)}</p>`; }
+    return `<p class="exde"><span lang="de">${k === 'praesens' && tense === 'praesens' ? hlWord(x, w) : tenseMark(x, ref || (t.praeteritum || t.perfekt || ex).de)}</span> ${say(x)}</p>`;
+  };
   const row = ([k, name, use]) => {
     const e = t[k]; if (!e) return `<div class="tnit"><p class="tnh"><b>${name}</b></p><p class="mut">This sentence is not used in this tense.</p></div>`;
-    const de = `<p class="exde"><span lang="de">${k === 'praesens' && tense === 'praesens' ? hlWord(e.de, w) : tenseMark(e.de, k === 'praesens' ? (t.praeteritum || t.perfekt || ex).de : from.de)}</span> ${say(e.de)}</p>${tense === 'all' ? '' : tenseLesson(k, from.de, t) + bdBoxHTML(e.de, e.en, false).replace('How is this sentence built?', 'More grammar for this sentence')}`;
+    const word = e.mirror || (bd && bdKey(e.de) === base ? bd.mirror : ''), mirror = word && S.prof.explain ? `<p class="bdmir"><b>Word by word:</b> ${esc(word)}</p>` : '';
+    const sent = line(k, e.de, k === 'praesens' ? '' : from.de);
+    const de = sent + (tense === 'all' ? '' : mirror + tenseLesson(k, from.de, t) + (bd ? tenseRules(bd, e.de) : ''));
     return `<div class="tnit"><p class="tnh"><b>${name}</b> <span class="mut">${use}</span></p>${tenseHide || tense !== 'all' ? `<p class="exen">${esc(e.en)}</p>` : ''}${tenseHide && k !== 'praesens' ? `<details class="tnans"><summary>Say it in German, then look</summary>${de}</details>` : de}</div>`;
   };
   // one tense alone: the present stands above it, to see what moved
-  const above = tense !== 'all' && tense !== 'praesens' ? `<div class="tnit"><p class="tnh"><b>${t.praesens ? 'Präsens' : 'The sentence'}</b></p><p class="exde tnfrom"><span lang="de">${esc(from.de)}</span> ${say(from.de)}</p></div>` : '';
-  return `${tense === 'all' ? '<p class="mut tnkey"><mark class="tnch">Yellow</mark> = only these words change. Tap one tense above to see how it works.</p>' : ''}${above}${(tense === 'all' ? TENSES : [one]).map(row).join('')}${tense === 'all' ? '<p class="mut tnkey">After weil, dass, wenn and ob, the verb from position 2 goes to the very end.</p>' : ''}`;
+  const above = tense !== 'all' && tense !== 'praesens' ? `<div class="tnit"><p class="tnh"><b>${t.praesens ? 'Präsens' : 'The sentence'}</b></p>${bd ? line('praesens', from.de, '') : `<p class="exde tnfrom"><span lang="de">${esc(from.de)}</span> ${say(from.de)}</p>`}</div>` : '';
+  const rows = (tense === 'all' ? TENSES : [one]).map(row).join('');
+  const key = bd ? `<div class="tnlg">${legendHTML(codes)}${tense === 'praesens' ? '' : '<p class="cleg"><span class="tnring">Frame</span> changed</p>'}</div>` : tense === 'all' ? '<p class="mut tnkey"><mark class="tnch">Yellow</mark> = only these words change.</p>' : '';
+  const more = `${S.prof.explain && !bd ? '<div class="tncol"><button class="lnk" data-act="tncol">Show colours and grammar</button></div>' : ''}${S.prof.explain && tense !== 'all' && !TENSES.some(([k]) => t[k] && t[k].mirror) ? '<p><button class="lnk" data-act="mktense">Add word by word for every tense</button></p>' : ''}`;
+  return `<div class="bd tnbd">${key}${above}${rows}${more}${tense === 'all' ? '<p class="mut tnkey">Tap one tense above for the steps and a tip. After weil, dass, wenn and ob, the verb from position 2 goes to the very end.</p>' : ''}</div>`;
 }
 // the chosen tense stays in view whenever a card is drawn again
 function tenseInView() { for (const r of $$('.tnrow')) { const b = $('[aria-pressed=true]', r); if (!b) continue; const x = r.getBoundingClientRect(), y = b.getBoundingClientRect(); if (y.left < x.left || y.right > x.right) r.scrollLeft += y.left - x.left - (x.width - y.width) / 2; } }
@@ -1900,13 +1939,13 @@ async function makeTenses(w) {
     const r = await claudeJSON(`Put this German sentence into six tenses for a learner at CEFR level ${L} who wants to practise them.
 Sentence: "${ex.de}" (${ex.en})
 Keep the meaning, the person and the words the same; change only the verb forms, and the time word where the old one no longer fits (gestern, morgen). Every sentence must be correct, complete and natural German. The past of "möchte" is "wollte". Give the full, correct participle (getanzt, not tanzt).
-Reply with only JSON: {${TENSES.map(([k, name]) => `"${k}": {"de": "the sentence in the ${name}", "en": "accurate, natural English"}`).join(', ')}}`, { modelTier: 'quick' });
+Reply with only JSON: {${TENSES.map(([k, name]) => `"${k}": {"de": "the sentence in the ${name}", "en": "accurate, natural English", "mirror": "the same sentence in English words but in the German word order, word for word, e.g. We have gladly a slow waltz together danced."}`).join(', ')}}`, { modelTier: 'quick' });
     const t = normTenses(r);
     if (!t) throw { code: 'invalid_json' };
     const nw = Object.assign({}, getW(w.id) || w);
     nw.tex = Object.assign({}, nw.tex, { [L]: { of: ex.de, t } });
     if (S.words.has(w.id)) putWord(nw); else S.shown.set(w.id, nw);
-    rerenderCards();
+    rerenderCards(); tenseExplain(nw);
   } catch (e) {
     if (e && e.code === 'cancelled') { rerenderCards(); return; }
     $$(`[data-wid="${CSS.escape(w.id)}"] .exbox`).forEach(b => { b.innerHTML = `<p class="corr">${esc(errMsg(e))}</p><div><button class="btn" data-act="mktense">Try again</button></div>`; });
@@ -4603,7 +4642,8 @@ const ACT = {
   chkupd: () => checkUpdate(true),
   tns: b => { const k = b.dataset.k, v = b.dataset.v; TN[k] = k === 's' ? Number(v) : v; ls.set('wb.tn', TN); tnPaint(); const n = $(`#tnx [data-k="${k}"][data-v="${v}"]`); if (n) n.focus({ preventScroll: true }); },
   tnshide: () => { tenseHide = !tenseHide; ls.set('wb.tensehide', tenseHide ? 1 : ''); tnPaint(); },
-  tense: b => { tense = b.dataset.v; ls.set('wb.tense', tense); const c = b.closest('[data-wid]'), w = c && getW(c.dataset.wid); rerenderCards(); if (w && tense && !tensesOf(w, S.prof.level)) makeTenses(w); },
+  tense: b => { tense = b.dataset.v; ls.set('wb.tense', tense); const c = b.closest('[data-wid]'), w = c && getW(c.dataset.wid); rerenderCards(); if (w && tense) { if (tensesOf(w, S.prof.level)) tenseExplain(w); else makeTenses(w); } },
+  tncol: b => { const w = getW(b.closest('[data-wid]').dataset.wid); if (w) tenseExplain(w, true); },
   mktense: b => { const w = getW(b.closest('[data-wid]').dataset.wid); if (w) makeTenses(w); },
   tensehide: () => { tenseHide = !tenseHide; ls.set('wb.tensehide', tenseHide ? 1 : ''); rerenderCards(); },
   mkex: b => { const w = getW(b.closest('[data-wid]').dataset.wid); if (w) makeExample(w, !!b.dataset.new); },
