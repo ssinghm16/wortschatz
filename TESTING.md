@@ -79,6 +79,10 @@ account or data was used. "Real build" means the `docs/` folder served by
 | Word links from the widget into an empty Safari copy | **Passed** for all 147 words: the right word opens (das Vorhaben, not the verb vorhaben), nothing is saved by itself, the connect note shows. |
 | Widget: 8 modes, quiz, page choice, Claude explains | **Passed** in a full simulation: 9,751 pages in 4 sizes without a fault, 300 quiz questions with 3 different answers, offline use, state under 64 KB; the official widget check passes. The squeezed code gives the same output as the plain code. **On a real iPhone: not yet tested.** |
 
+## Example sentence in every tense (20 December 2026)
+
+**Passed** with a stand-in AI at 390 px: one request fills six tenses, switching needs no new request, "Hide the German first", "Another sentence" renews the tenses, level change, no errors. **With a real AI: not yet tested.**
+
 ## Code review rounds
 
 Two rounds of independent review, each followed by a separate check that tried to disprove

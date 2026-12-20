@@ -941,7 +941,10 @@ details.ltwrap summary{cursor:pointer;min-height:48px;display:flex;align-items:c
 .flopt{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:14px 0}.flc .mean{font-size:22px;margin:0}.flnav{display:grid;grid-template-columns:56px 1fr 1fr 56px;gap:10px;margin-top:12px}.flnav .btn,.flnav .pri{padding:0 8px}.flcount{text-align:center;margin:8px 0}
 .flpip{padding:12px;overflow:auto}.flpip .rcard{min-height:0;border:0;padding:8px}.flpip .big{font-size:38px}.flpip .tdex{font-size:17px}.flpip .flc .mean{font-size:19px}
 .trt{font-size:21px;line-height:1.45;margin:4px 0 8px}.trw{margin:14px 0}.trw summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}.trw table{width:100%}.trr{margin-top:16px}
-.bdmir{margin:6px 0;font-size:15px}.qtab{border-collapse:collapse;margin:10px 0;font-size:15px}.qtab th,.qtab td{border:1px solid var(--line);padding:4px 10px;text-align:left}.qtab thead th{color:var(--mut,inherit);font-weight:600}
+.bdmir{margin:6px 0;font-size:15px}.tnrow{display:flex;gap:8px;overflow-x:auto;margin:0 0 10px;padding:2px}.tnrow button{flex:none;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:22px;background:var(--bg);font-weight:600;white-space:nowrap}.tnrow button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media (min-width:700px){.tnrow{flex-wrap:wrap}}
+.tnit+.tnit{border-top:1px solid var(--line);margin-top:12px;padding-top:12px}.tnh{margin:0 0 4px}.tnans summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:underline}
+.qtab{border-collapse:collapse;margin:10px 0;font-size:15px}.qtab th,.qtab td{border:1px solid var(--line);padding:4px 10px;text-align:left}.qtab thead th{color:var(--mut,inherit);font-weight:600}
 .dlist{display:grid;gap:8px;margin:8px 0 22px}.drow{border:1px solid var(--line);border-radius:12px;padding:10px 14px;display:block;text-decoration:none;color:var(--ink)}.drow summary{cursor:pointer;min-height:32px;font-weight:600}.drow small{display:block;color:var(--mut)}
 @media(max-width:600px){.lkmode a{flex:auto}.qa{padding:10px;gap:10px}.qa b{font-size:16px}.tdfoot{position:sticky;bottom:calc(84px + env(safe-area-inset-bottom));background:var(--bg);padding:10px 0;z-index:5}.tdfoot .row{flex:1;justify-content:flex-end}.flopt .seg{width:100%}.flopt .seg button{flex:1}}
 </style>
@@ -1799,8 +1802,9 @@ ${vf}
 ${compHTML(w)}
 ${isEx ? '' : formsSectionHTML(w)}
 <div><div class="exh"><h3>Example sentence</h3><div class="seg" role="group" aria-label="Sentence level">${LEVELS.map(l => `<button data-act="lvl" data-l="${l}" aria-pressed="${l === L}">${l}</button>`).join('')}</div></div>
-<div class="exbox">${ex ? exHTML(ex, w) + bdBoxHTML(ex.de, ex.en, !isEx && !!S.prof.explain) : `<p class="mut">No ${L} sentence yet.</p><div><button class="btn" data-act="mkex">Write ${an(L)} sentence</button></div>`}</div>
-<div class="row exfoot">${ex && !isEx ? `<button class="lnk" data-act="mkex" data-new="1">Another ${L} sentence</button>` : '<span></span>'}<button class="tog" data-act="toggleexp" aria-pressed="${!!S.prof.explain}"><i aria-hidden="true"></i>Explain the grammar</button></div></div>
+${ex && !isEx ? tenseRowHTML() : ''}
+<div class="exbox">${ex && tense && !isEx ? tenseHTML(w, ex, L) : ex ? exHTML(ex, w) + bdBoxHTML(ex.de, ex.en, !isEx && !!S.prof.explain) : `<p class="mut">No ${L} sentence yet.</p><div><button class="btn" data-act="mkex">Write ${an(L)} sentence</button></div>`}</div>
+<div class="row exfoot">${ex && !isEx ? `<button class="lnk" data-act="mkex" data-new="1">Another ${L} sentence</button>` : '<span></span>'}${tense && ex && !isEx ? `<button class="tog" data-act="tensehide" aria-pressed="${tenseHide}"><i aria-hidden="true"></i>Hide the German first</button>` : ''}<button class="tog" data-act="toggleexp" aria-pressed="${!!S.prof.explain}"><i aria-hidden="true"></i>Explain the grammar</button></div></div>
 ${w.note ? `<p class="tip"><b>Tip</b>${esc(w.note)}</p>` : ''}
 ${opts}${rel}
 ${isEx ? '' : moreSentsHTML(w) + resLinksHTML(w)}
@@ -1818,6 +1822,50 @@ function rerenderCards() {
   const sc = $('#sheetBody [data-wid]');
   if (sc && !$('#sheet').hidden && !editOpen(sc)) { const w = getW(sc.dataset.wid); if (w) $('#sheetBody').innerHTML = cardHTML(w, { saved: true }); }
 }
+// ---------- the example sentence in every tense: one AI answer holds all of them, kept on the word as w.tex[level] = { of: the sentence, t: { tense: { de, en, note } } }
+const TENSES = [['praesens', 'Präsens', 'now, or every day'], ['praeteritum', 'Präteritum', 'past, mostly in writing'], ['perfekt', 'Perfekt', 'past, when you speak'], ['plusquam', 'Plusquamperfekt', 'before something else in the past'], ['futur', 'Futur I', 'later, or a promise'], ['konjunktiv', 'Konjunktiv II', 'would, could: polite or not real']];
+let tense = ls.get('wb.tense') || '', tenseHide = !!ls.get('wb.tensehide');
+const tensesOf = (w, L) => { const ex = w.examples && w.examples[L], x = w.tex && w.tex[L]; return ex && x && x.of === ex.de && x.t ? x.t : null; };
+function normTenses(r) {
+  const t = {}; let n = 0;
+  for (const [k] of TENSES) { const e = normEx(r && r[k]); if (e) { const note = str(r[k].note, 200); t[k] = note ? { ...e, note } : e; n++; } }
+  return n >= 4 ? t : null;
+}
+function tenseRowHTML() {
+  return `<div class="tnrow" role="group" aria-label="Tense of the sentence">${[['', 'As it is'], ...TENSES, ['all', 'All tenses']].map(([k, l]) => `<button data-act="tense" data-v="${k}" aria-pressed="${k === tense}">${l}</button>`).join('')}</div>`;
+}
+function tenseHTML(w, ex, L) {
+  const t = tensesOf(w, L), one = TENSES.find(x => x[0] === tense);
+  if (!t) return `<p class="exde"><span lang="de">${esc(ex.de)}</span></p><p class="exen">${esc(ex.en)}</p><div style="margin-top:10px"><button class="btn" data-act="mktense">${one ? `Show it in the ${one[1]}` : 'Show it in all tenses'}</button></div>`;
+  const row = ([k, name, use]) => {
+    const e = t[k]; if (!e) return `<div class="tnit"><p class="tnh"><b>${name}</b></p><p class="mut">This sentence is not used in this tense.</p></div>`;
+    const de = `<p class="exde"><span lang="de">${hlWord(e.de, w)}</span> <button class="ib" data-act="say" data-t="${esc(e.de)}" aria-label="Read the sentence aloud">${ICON.spk}</button></p>${e.note ? `<p class="mut">${esc(e.note)}</p>` : ''}${tense === 'all' ? '' : bdBoxHTML(e.de, e.en, !tenseHide && !!S.prof.explain)}`;
+    return `<div class="tnit"><p class="tnh"><b>${name}</b> <span class="mut">${use}</span></p><p class="exen">${esc(e.en)}</p>${tenseHide ? `<details class="tnans"><summary>Say it in German, then look</summary>${de}</details>` : de}</div>`;
+  };
+  return (tense === 'all' ? TENSES : [one]).map(row).join('');
+}
+// the chosen tense stays in view whenever a card is drawn again
+function tenseInView() { for (const r of $$('.tnrow')) { const b = $('[aria-pressed=true]', r); if (!b) continue; const x = r.getBoundingClientRect(), y = b.getBoundingClientRect(); if (y.left < x.left || y.right > x.right) r.scrollLeft += y.left - x.left - (x.width - y.width) / 2; } }
+{ const seen = new MutationObserver(tenseInView); for (const id of ['#card', '#sheetBody']) { const el = $(id); if (el) seen.observe(el, { childList: true }); } }
+async function makeTenses(w) {
+  const L = S.prof.level, ex = w.examples && w.examples[L]; if (!ex) return;
+  $$(`[data-wid="${CSS.escape(w.id)}"] .exbox`).forEach(b => { b.innerHTML = '<p class="mut">Writing the sentence in every tense…</p>'; });
+  try {
+    const r = await claudeJSON(`Put this German sentence into six tenses for a learner at CEFR level ${L} who wants to practise them.
+Sentence: "${ex.de}" (${ex.en})
+Keep the meaning, the person and the words the same; change only the verb forms, and the time word where the old one no longer fits (gestern, morgen). Every sentence must be correct, complete and natural German. The past of "möchte" is "wollte". If a form is correct but rarely said, for example the Perfekt of a modal verb, still give it and say in "note" what people say instead.
+Reply with only JSON: {${TENSES.map(([k, name]) => `"${k}": {"de": "the sentence in the ${name}", "en": "accurate, natural English", "note": "only if needed, one short plain English sentence, else an empty string"}`).join(', ')}}`, { modelTier: 'quick' });
+    const t = normTenses(r);
+    if (!t) throw { code: 'invalid_json' };
+    const nw = Object.assign({}, getW(w.id) || w);
+    nw.tex = Object.assign({}, nw.tex, { [L]: { of: ex.de, t } });
+    if (S.words.has(w.id)) putWord(nw); else S.shown.set(w.id, nw);
+    rerenderCards();
+  } catch (e) {
+    if (e && e.code === 'cancelled') { rerenderCards(); return; }
+    $$(`[data-wid="${CSS.escape(w.id)}"] .exbox`).forEach(b => { b.innerHTML = `<p class="corr">${esc(errMsg(e))}</p><div><button class="btn" data-act="mktense">Try again</button></div>`; });
+  }
+}
 async function makeExample(w, fresh) {
   const L = S.prof.level, old = w.examples && w.examples[L];
   const label = (w.article ? w.article + ' ' : '') + w.word;
@@ -1832,6 +1880,7 @@ Reply with only JSON: {"de": "the German sentence", "en": "an accurate, natural 
     nw.examples = Object.assign({}, nw.examples, { [L]: e });
     if (S.words.has(w.id)) putWord(nw); else S.shown.set(w.id, nw);
     rerenderCards();
+    if (tense && L === S.prof.level) makeTenses(nw);
   } catch (e) {
     if (e && e.code === 'cancelled') { rerenderCards(); return; }
     $$(`[data-wid="${CSS.escape(w.id)}"] .exbox`).forEach(b => { b.innerHTML = `<p class="corr">${esc(errMsg(e))}</p>`; });
@@ -4479,6 +4528,9 @@ const ACT = {
   ckchat: () => runCheck(CK.lastText || ($('#ckq') || {}).value, false, true),
   say: b => say(b.dataset.t),
   lvl: b => { S.prof.level = b.dataset.l; saveProf(); renderLive(); rerenderCards(); const card = b.closest('[data-wid]'); const w = card && getW(card.dataset.wid); if (w && w.id !== '__example' && !(w.examples && w.examples[S.prof.level])) makeExample(w); },
+  tense: b => { tense = b.dataset.v; ls.set('wb.tense', tense); const c = b.closest('[data-wid]'), w = c && getW(c.dataset.wid); rerenderCards(); if (w && tense && !tensesOf(w, S.prof.level)) makeTenses(w); },
+  mktense: b => { const w = getW(b.closest('[data-wid]').dataset.wid); if (w) makeTenses(w); },
+  tensehide: () => { tenseHide = !tenseHide; ls.set('wb.tensehide', tenseHide ? 1 : ''); rerenderCards(); },
   mkex: b => { const w = getW(b.closest('[data-wid]').dataset.wid); if (w) makeExample(w, !!b.dataset.new); },
   save: b => { const w = getW(b.closest('[data-wid]').dataset.wid); if (w) { storeWord(w, 'lookup'); rerenderCards(); } },
   fresh: b => { const id = b.closest('[data-wid]').dataset.wid, w = getW(id); if (w) { closeSheet(); lookup(w.word, true, 'default', id); } },
@@ -5967,6 +6019,7 @@ function restoreWord(r) {
   if (r.stub === true && !full.english) full.stub = true;
   if (tstamp(r.looked)) full.looked = tstamp(r.looked);
   if (r.dict === true) full.dict = true;
+  if (r.tex && typeof r.tex === 'object') { const x = {}; for (const L of LEVELS) { const v = r.tex[L], t = v && typeof v === 'object' && str(v.of, 400) ? normTenses(v.t) : null; if (t) x[L] = { of: str(v.of, 400), t }; } if (Object.keys(x).length) full.tex = x; }
   return full;
 }
 function restoreStory(s) {

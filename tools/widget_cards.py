@@ -1,6 +1,6 @@
 """The cards of the word widget in the Claude app, one card a line: spoken German (t), Redemittel (p), tips (i), grammar questions (g).
 Used by build_site.py, which writes them to docs/cards-<letter>.txt. Nothing personal is in them."""
-import json, re
+import json, os, re
 pl = lambda s: re.sub(r'\{[a-z]:([^{}]+?)\}', r'\1', s or '').replace('**', '').replace('_', '').replace('`', "'").replace('|', '/').replace('\\', '').strip()
 def short(t, n):   # whole sentences only
     out = ''
@@ -24,6 +24,19 @@ def pack(text):
         best = max((t for t in n if n[t] > 4 and not sign.search(t)), key=lambda t: (text.count(t) * (len(t.encode()) - 2), t))
         found.append(best); text = text.replace(best, code)
     return '|'.join(found) + '\n' + text
+
+def unpack(text):
+    head, body = text.split('\n', 1)
+    for code, part in reversed(list(zip(CODES, head.split('|')))): body = body.replace(code, part)
+    return body
+
+def packed(k, text):
+    """Packing is slow: a file that already holds exactly these cards is used again."""
+    p = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'docs', 'cards-%s.txt' % k)
+    if os.path.exists(p):
+        old = open(p, encoding='utf-8', newline='').read()
+        if old.endswith('\n') and old.count('\n') > 1 and unpack(old[:-1]) == text: return old[:-1]
+    return pack(text)
 
 def cards(X):
     TOPIC = {'greetings': 'Greeting', 'introducing': 'Introducing yourself', 'not-understanding': 'Not understanding', 'thanks-sorry': 'Thanks and sorry', 'asking-help': 'Asking for help', 'invitations': 'Inviting', 'appointments': 'Appointments', 'restaurant': 'In a restaurant', 'shopping': 'Shopping', 'directions': 'Directions', 'doctor': 'At the doctor', 'phone': 'On the phone', 'travel-living': 'Travel and home', 'feelings': 'Feelings', 'opinion': 'Your opinion', 'agree-disagree': 'Agreeing', 'suggestions': 'Suggestions', 'advice': 'Advice', 'past': 'About the past', 'fillers': 'Keep talking', 'informal-message': 'Message to a friend', 'complaint': 'Complaining', 'wishes-plans': 'Wishes and plans'}
@@ -58,4 +71,4 @@ def cards(X):
         f = ['b-' + x['id'], 'A1', '', pl(x['de']) + ' = ' + pl(x['en']), pl(e.get('de', '')), pl(e.get('en', '')), '', '', short(x['what'], 150) or pl(x['what'])[:150], short(x.get('spot', ''), 150)]
         assert not any('|' in v or '\n' in v for v in f), x['id']
         quick.append('|'.join(f))
-    return {k: pack('\n'.join(v)) for k, v in (('t', talk), ('p', phrases), ('i', both), ('g', gram), ('c', quick))}
+    return {k: packed(k, '\n'.join(v)) for k, v in (('t', talk), ('p', phrases), ('i', both), ('g', gram), ('c', quick))}
