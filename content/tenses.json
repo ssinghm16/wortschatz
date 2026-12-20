@@ -1,0 +1,5119 @@
+[
+ {
+  "id": "kochen",
+  "t": "Ich koche eine Suppe",
+  "note": "A regular verb, Perfekt with haben",
+  "lv": {
+   "A1": [
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "koche",
+       "s": "V1",
+       "r": "verb"
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      }
+     ],
+     "en": "I'm cooking soup."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "kochte",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      }
+     ],
+     "en": "I cooked soup."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "habe",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "gekocht",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I cooked soup."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "hatte",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "gekocht",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I had cooked soup."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "werde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "kochen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I will cook soup."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "würde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "kochen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I would cook soup."
+    }
+   ],
+   "A2": [
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "koche",
+       "s": "V1",
+       "r": "verb"
+      },
+      {
+       "t": "für meine Freunde",
+       "s": "MF",
+       "r": "complement"
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      }
+     ],
+     "en": "I'm cooking soup for my friends."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "kochte",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "für meine Freunde",
+       "s": "MF",
+       "r": "complement"
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      }
+     ],
+     "en": "I cooked soup for my friends."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "habe",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "für meine Freunde",
+       "s": "MF",
+       "r": "complement"
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "gekocht",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I cooked soup for my friends."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "hatte",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "für meine Freunde",
+       "s": "MF",
+       "r": "complement"
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "gekocht",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I had cooked soup for my friends."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "werde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "für meine Freunde",
+       "s": "MF",
+       "r": "complement"
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "kochen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I will cook soup for my friends."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "würde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "für meine Freunde",
+       "s": "MF",
+       "r": "complement"
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "kochen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I would cook soup for my friends."
+    }
+   ],
+   "B1": [
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "koche",
+       "s": "V1",
+       "r": "verb"
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "meine Freunde Hunger",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "haben",
+       "s": "NV",
+       "r": ""
+      }
+     ],
+     "en": "I'm cooking soup because my friends are hungry."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "kochte",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "meine Freunde Hunger",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "hatten",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I cooked soup because my friends were hungry."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "habe",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "gekocht",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "meine Freunde Hunger",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "hatten",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I cooked soup because my friends were hungry."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "hatte",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "gekocht",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "meine Freunde Hunger",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "hatten",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I had cooked soup because my friends were hungry."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "werde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "kochen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "meine Freunde Hunger",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "haben",
+       "s": "NV",
+       "r": ""
+      }
+     ],
+     "en": "I will cook soup because my friends are hungry."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "würde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "kochen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "wenn",
+       "s": "K",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": "meine Freunde Hunger",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "hätten",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I would cook soup if my friends were hungry."
+    }
+   ],
+   "B2": [
+    {
+     "p": [
+      {
+       "t": "Obwohl",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "ich wenig Zeit",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "habe",
+       "s": "NV",
+       "r": ""
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "koche",
+       "s": "V1",
+       "r": "verb"
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "für meine Freunde",
+       "s": "MF",
+       "r": "complement"
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      }
+     ],
+     "en": "Although I have little time, I'm cooking soup for my friends."
+    },
+    {
+     "p": [
+      {
+       "t": "Obwohl",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "ich wenig Zeit",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "hatte",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "kochte",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "für meine Freunde",
+       "s": "MF",
+       "r": "complement"
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      }
+     ],
+     "en": "Although I had little time, I cooked soup for my friends."
+    },
+    {
+     "p": [
+      {
+       "t": "Obwohl",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "ich wenig Zeit",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "hatte",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "habe",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "für meine Freunde",
+       "s": "MF",
+       "r": "complement"
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "gekocht",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "Although I had little time, I cooked soup for my friends."
+    },
+    {
+     "p": [
+      {
+       "t": "Obwohl",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "ich wenig Zeit",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "hatte",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "hatte",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "für meine Freunde",
+       "s": "MF",
+       "r": "complement"
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "gekocht",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "Although I had little time, I had cooked soup for my friends."
+    },
+    {
+     "p": [
+      {
+       "t": "Obwohl",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "ich wenig Zeit",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "habe",
+       "s": "NV",
+       "r": ""
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "werde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "für meine Freunde",
+       "s": "MF",
+       "r": "complement"
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "kochen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "Although I have little time, I will cook soup for my friends."
+    },
+    {
+     "p": [
+      {
+       "t": "Auch wenn",
+       "s": "K",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": "ich wenig Zeit",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "hätte",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "würde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "für meine Freunde",
+       "s": "MF",
+       "r": "complement"
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "kochen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "Even if I had little time, I would cook soup for my friends."
+    }
+   ],
+   "C1": [
+    {
+     "p": [
+      {
+       "t": "Statt essen zu gehen",
+       "s": "P1",
+       "r": "manner"
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "koche",
+       "s": "V1",
+       "r": "verb"
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "für meine Freunde",
+       "s": "MF",
+       "r": "complement"
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "die",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "allen",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "schmeckt",
+       "s": "NV",
+       "r": ""
+      }
+     ],
+     "en": "Instead of eating out, I'm cooking soup for my friends that everyone likes."
+    },
+    {
+     "p": [
+      {
+       "t": "Statt essen zu gehen",
+       "s": "P1",
+       "r": "manner"
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "kochte",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "für meine Freunde",
+       "s": "MF",
+       "r": "complement"
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "die",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "allen",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "schmeckte",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "Instead of eating out, I cooked soup for my friends that everyone liked."
+    },
+    {
+     "p": [
+      {
+       "t": "Statt essen zu gehen",
+       "s": "P1",
+       "r": "manner"
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "habe",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "für meine Freunde",
+       "s": "MF",
+       "r": "complement"
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "gekocht",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "die",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "allen",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "geschmeckt hat",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "Instead of eating out, I cooked soup for my friends that everyone liked."
+    },
+    {
+     "p": [
+      {
+       "t": "Statt essen zu gehen",
+       "s": "P1",
+       "r": "manner"
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "hatte",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "für meine Freunde",
+       "s": "MF",
+       "r": "complement"
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "gekocht",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "die",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "allen",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "schmeckte",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "Instead of eating out, I had cooked soup for my friends that everyone liked."
+    },
+    {
+     "p": [
+      {
+       "t": "Statt essen zu gehen",
+       "s": "P1",
+       "r": "manner"
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "werde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "für meine Freunde",
+       "s": "MF",
+       "r": "complement"
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "kochen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "die",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "allen",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "schmecken wird",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "Instead of eating out, I will cook soup for my friends that everyone will like."
+    },
+    {
+     "p": [
+      {
+       "t": "Statt essen zu gehen",
+       "s": "P1",
+       "r": "manner"
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "würde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "für meine Freunde",
+       "s": "MF",
+       "r": "complement"
+      },
+      {
+       "t": "eine Suppe",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "kochen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "die",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "allen",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "schmecken würde",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "Instead of eating out, I would cook soup for my friends that everyone would like."
+    }
+   ]
+  }
+ },
+ {
+  "id": "fahren",
+  "t": "Ich fahre nach Berlin",
+  "note": "Movement from A to B, Perfekt with sein",
+  "lv": {
+   "A1": [
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "fahre",
+       "s": "V1",
+       "r": "verb"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      }
+     ],
+     "en": "I'm going to Berlin."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "fuhr",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      }
+     ],
+     "en": "I went to Berlin."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "bin",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      },
+      {
+       "t": "gefahren",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I went to Berlin."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "war",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      },
+      {
+       "t": "gefahren",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I had gone to Berlin."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "werde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      },
+      {
+       "t": "fahren",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I will go to Berlin."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "würde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      },
+      {
+       "t": "fahren",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I would go to Berlin."
+    }
+   ],
+   "A2": [
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "fahre",
+       "s": "V1",
+       "r": "verb"
+      },
+      {
+       "t": "mit dem Zug",
+       "s": "MF",
+       "r": "manner"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      }
+     ],
+     "en": "I'm going to Berlin by train."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "fuhr",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "mit dem Zug",
+       "s": "MF",
+       "r": "manner"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      }
+     ],
+     "en": "I went to Berlin by train."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "bin",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "mit dem Zug",
+       "s": "MF",
+       "r": "manner"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      },
+      {
+       "t": "gefahren",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I went to Berlin by train."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "war",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "mit dem Zug",
+       "s": "MF",
+       "r": "manner"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      },
+      {
+       "t": "gefahren",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I had gone to Berlin by train."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "werde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "mit dem Zug",
+       "s": "MF",
+       "r": "manner"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      },
+      {
+       "t": "fahren",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I will go to Berlin by train."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "würde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "mit dem Zug",
+       "s": "MF",
+       "r": "manner"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      },
+      {
+       "t": "fahren",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I would go to Berlin by train."
+    }
+   ],
+   "B1": [
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "fahre",
+       "s": "V1",
+       "r": "verb"
+      },
+      {
+       "t": "mit dem Zug",
+       "s": "MF",
+       "r": "manner"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "ich dort einen Termin",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "habe",
+       "s": "NV",
+       "r": ""
+      }
+     ],
+     "en": "I'm going to Berlin by train because I have an appointment there."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "fuhr",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "mit dem Zug",
+       "s": "MF",
+       "r": "manner"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "ich dort einen Termin",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "hatte",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I went to Berlin by train because I had an appointment there."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "bin",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "mit dem Zug",
+       "s": "MF",
+       "r": "manner"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      },
+      {
+       "t": "gefahren",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "ich dort einen Termin",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "hatte",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I went to Berlin by train because I had an appointment there."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "war",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "mit dem Zug",
+       "s": "MF",
+       "r": "manner"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      },
+      {
+       "t": "gefahren",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "ich dort einen Termin",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "hatte",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I had gone to Berlin by train because I had an appointment there."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "werde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "mit dem Zug",
+       "s": "MF",
+       "r": "manner"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      },
+      {
+       "t": "fahren",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "ich dort einen Termin",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "habe",
+       "s": "NV",
+       "r": ""
+      }
+     ],
+     "en": "I will go to Berlin by train because I have an appointment there."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "würde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "mit dem Zug",
+       "s": "MF",
+       "r": "manner"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      },
+      {
+       "t": "fahren",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "wenn",
+       "s": "K",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": "ich dort einen Termin",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "hätte",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I would go to Berlin by train if I had an appointment there."
+    }
+   ],
+   "B2": [
+    {
+     "p": [
+      {
+       "t": "Weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "das Auto kaputt",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "ist",
+       "s": "NV",
+       "r": ""
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "fahre",
+       "s": "V1",
+       "r": "verb"
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "mit dem Zug",
+       "s": "MF",
+       "r": "manner"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      }
+     ],
+     "en": "Because the car is broken, I'm going to Berlin by train."
+    },
+    {
+     "p": [
+      {
+       "t": "Weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "das Auto kaputt",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "war",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "fuhr",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "mit dem Zug",
+       "s": "MF",
+       "r": "manner"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      }
+     ],
+     "en": "Because the car was broken, I went to Berlin by train."
+    },
+    {
+     "p": [
+      {
+       "t": "Weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "das Auto kaputt",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "war",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "bin",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "mit dem Zug",
+       "s": "MF",
+       "r": "manner"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      },
+      {
+       "t": "gefahren",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "Because the car was broken, I went to Berlin by train."
+    },
+    {
+     "p": [
+      {
+       "t": "Weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "das Auto kaputt",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "war",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "war",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "mit dem Zug",
+       "s": "MF",
+       "r": "manner"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      },
+      {
+       "t": "gefahren",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "Because the car was broken, I had gone to Berlin by train."
+    },
+    {
+     "p": [
+      {
+       "t": "Weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "das Auto kaputt",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "ist",
+       "s": "NV",
+       "r": ""
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "werde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "mit dem Zug",
+       "s": "MF",
+       "r": "manner"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      },
+      {
+       "t": "fahren",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "Because the car is broken, I will go to Berlin by train."
+    },
+    {
+     "p": [
+      {
+       "t": "Wenn",
+       "s": "K",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": "das Auto kaputt",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "wäre",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "würde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "mit dem Zug",
+       "s": "MF",
+       "r": "manner"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      },
+      {
+       "t": "fahren",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "If the car were broken, I would go to Berlin by train."
+    }
+   ],
+   "C1": [
+    {
+     "p": [
+      {
+       "t": "Da",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "der Flug",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "gestrichen wird",
+       "s": "NV",
+       "r": ""
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "fahre",
+       "s": "V1",
+       "r": "verb"
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "mit dem Zug",
+       "s": "MF",
+       "r": "manner"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "um",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "den Termin nicht",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "zu verpassen",
+       "s": "NV",
+       "r": ""
+      }
+     ],
+     "en": "As the flight is being cancelled, I'm going to Berlin by train so as not to miss the appointment."
+    },
+    {
+     "p": [
+      {
+       "t": "Da",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "der Flug",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "gestrichen wurde",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "fuhr",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "mit dem Zug",
+       "s": "MF",
+       "r": "manner"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "um",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "den Termin nicht",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "zu verpassen",
+       "s": "NV",
+       "r": ""
+      }
+     ],
+     "en": "As the flight was cancelled, I went to Berlin by train so as not to miss the appointment."
+    },
+    {
+     "p": [
+      {
+       "t": "Da",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "der Flug",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "gestrichen wurde",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "bin",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "mit dem Zug",
+       "s": "MF",
+       "r": "manner"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      },
+      {
+       "t": "gefahren",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "um",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "den Termin nicht",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "zu verpassen",
+       "s": "NV",
+       "r": ""
+      }
+     ],
+     "en": "As the flight was cancelled, I went to Berlin by train so as not to miss the appointment."
+    },
+    {
+     "p": [
+      {
+       "t": "Da",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "der Flug",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "gestrichen worden war",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "war",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "mit dem Zug",
+       "s": "MF",
+       "r": "manner"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      },
+      {
+       "t": "gefahren",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "um",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "den Termin nicht",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "zu verpassen",
+       "s": "NV",
+       "r": ""
+      }
+     ],
+     "en": "As the flight had been cancelled, I had gone to Berlin by train so as not to miss the appointment."
+    },
+    {
+     "p": [
+      {
+       "t": "Da",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "der Flug",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "gestrichen wird",
+       "s": "NV",
+       "r": ""
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "werde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "mit dem Zug",
+       "s": "MF",
+       "r": "manner"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      },
+      {
+       "t": "fahren",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "um",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "den Termin nicht",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "zu verpassen",
+       "s": "NV",
+       "r": ""
+      }
+     ],
+     "en": "As the flight is being cancelled, I will go to Berlin by train so as not to miss the appointment."
+    },
+    {
+     "p": [
+      {
+       "t": "Wenn",
+       "s": "K",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": "der Flug",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "gestrichen würde",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "würde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "mit dem Zug",
+       "s": "MF",
+       "r": "manner"
+      },
+      {
+       "t": "nach Berlin",
+       "s": "MF",
+       "r": "place"
+      },
+      {
+       "t": "fahren",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "um",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "den Termin nicht",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "zu verpassen",
+       "s": "NV",
+       "r": ""
+      }
+     ],
+     "en": "If the flight were cancelled, I would go to Berlin by train so as not to miss the appointment."
+    }
+   ]
+  }
+ },
+ {
+  "id": "anrufen",
+  "t": "Ich rufe den Chef an",
+  "note": "A separable verb: an splits off and comes back",
+  "lv": {
+   "A1": [
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "rufe",
+       "s": "V1",
+       "r": "verb"
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "an",
+       "s": "V2",
+       "r": ""
+      }
+     ],
+     "en": "I'm calling the boss."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "rief",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "an",
+       "s": "V2",
+       "r": ""
+      }
+     ],
+     "en": "I called the boss."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "habe",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "angerufen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I called the boss."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "hatte",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "angerufen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I had called the boss."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "werde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "anrufen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I will call the boss."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "würde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "anrufen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I would call the boss."
+    }
+   ],
+   "A2": [
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "rufe",
+       "s": "V1",
+       "r": "verb"
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "wegen der Rechnung",
+       "s": "MF",
+       "r": "reason"
+      },
+      {
+       "t": "an",
+       "s": "V2",
+       "r": ""
+      }
+     ],
+     "en": "I'm calling the boss about the invoice."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "rief",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "wegen der Rechnung",
+       "s": "MF",
+       "r": "reason"
+      },
+      {
+       "t": "an",
+       "s": "V2",
+       "r": ""
+      }
+     ],
+     "en": "I called the boss about the invoice."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "habe",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "wegen der Rechnung",
+       "s": "MF",
+       "r": "reason"
+      },
+      {
+       "t": "angerufen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I called the boss about the invoice."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "hatte",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "wegen der Rechnung",
+       "s": "MF",
+       "r": "reason"
+      },
+      {
+       "t": "angerufen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I had called the boss about the invoice."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "werde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "wegen der Rechnung",
+       "s": "MF",
+       "r": "reason"
+      },
+      {
+       "t": "anrufen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I will call the boss about the invoice."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "würde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "wegen der Rechnung",
+       "s": "MF",
+       "r": "reason"
+      },
+      {
+       "t": "anrufen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I would call the boss about the invoice."
+    }
+   ],
+   "B1": [
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "rufe",
+       "s": "V1",
+       "r": "verb"
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "an",
+       "s": "V2",
+       "r": ""
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "die Maschine nicht",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "funktioniert",
+       "s": "NV",
+       "r": ""
+      }
+     ],
+     "en": "I'm calling the boss because the machine isn't working."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "rief",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "an",
+       "s": "V2",
+       "r": ""
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "die Maschine nicht",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "funktionierte",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I called the boss because the machine wasn't working."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "habe",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "angerufen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "die Maschine nicht",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "funktioniert hat",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I called the boss because the machine wasn't working."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "hatte",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "angerufen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "die Maschine nicht",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "funktioniert hatte",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I had called the boss because the machine hadn't been working."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "werde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "anrufen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "die Maschine nicht",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "funktioniert",
+       "s": "NV",
+       "r": ""
+      }
+     ],
+     "en": "I will call the boss because the machine isn't working."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "würde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "anrufen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "wenn",
+       "s": "K",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": "die Maschine nicht",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "funktionieren würde",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I would call the boss if the machine weren't working."
+    }
+   ],
+   "B2": [
+    {
+     "p": [
+      {
+       "t": "Weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "der Fehler wieder",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "auftritt",
+       "s": "NV",
+       "r": ""
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "rufe",
+       "s": "V1",
+       "r": "verb"
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "an",
+       "s": "V2",
+       "r": ""
+      }
+     ],
+     "en": "Because the error is occurring again, I'm calling the boss."
+    },
+    {
+     "p": [
+      {
+       "t": "Weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "der Fehler wieder",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "auftrat",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "rief",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "an",
+       "s": "V2",
+       "r": ""
+      }
+     ],
+     "en": "Because the error occurred again, I called the boss."
+    },
+    {
+     "p": [
+      {
+       "t": "Weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "der Fehler wieder",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "aufgetreten ist",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "habe",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "angerufen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "Because the error occurred again, I called the boss."
+    },
+    {
+     "p": [
+      {
+       "t": "Weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "der Fehler wieder",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "aufgetreten war",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "hatte",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "angerufen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "Because the error had occurred again, I had called the boss."
+    },
+    {
+     "p": [
+      {
+       "t": "Weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "der Fehler wieder",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "auftritt",
+       "s": "NV",
+       "r": ""
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "werde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "anrufen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "Because the error is occurring again, I will call the boss."
+    },
+    {
+     "p": [
+      {
+       "t": "Wenn",
+       "s": "K",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": "der Fehler wieder",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "auftreten würde",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "würde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "anrufen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "If the error occurred again, I would call the boss."
+    }
+   ],
+   "C1": [
+    {
+     "p": [
+      {
+       "t": "Ohne lange zu überlegen",
+       "s": "P1",
+       "r": "manner"
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "rufe",
+       "s": "V1",
+       "r": "verb"
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "an",
+       "s": "V2",
+       "r": ""
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "der",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "sofort eine Lösung",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "findet",
+       "s": "NV",
+       "r": ""
+      }
+     ],
+     "en": "Without thinking twice, I'm calling the boss, who finds a solution straight away."
+    },
+    {
+     "p": [
+      {
+       "t": "Ohne lange zu überlegen",
+       "s": "P1",
+       "r": "manner"
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "rief",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "an",
+       "s": "V2",
+       "r": ""
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "der",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "sofort eine Lösung",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "fand",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "Without thinking twice, I called the boss, who found a solution straight away."
+    },
+    {
+     "p": [
+      {
+       "t": "Ohne lange zu überlegen",
+       "s": "P1",
+       "r": "manner"
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "habe",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "angerufen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "der",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "sofort eine Lösung",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "gefunden hat",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "Without thinking twice, I called the boss, who found a solution straight away."
+    },
+    {
+     "p": [
+      {
+       "t": "Ohne lange zu überlegen",
+       "s": "P1",
+       "r": "manner"
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "hatte",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "angerufen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "der",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "sofort eine Lösung",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "gefunden hatte",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "Without thinking twice, I had called the boss, who had found a solution straight away."
+    },
+    {
+     "p": [
+      {
+       "t": "Ohne lange zu überlegen",
+       "s": "P1",
+       "r": "manner"
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "werde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "anrufen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "der",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "sofort eine Lösung",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "finden wird",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "Without thinking twice, I will call the boss, who will find a solution straight away."
+    },
+    {
+     "p": [
+      {
+       "t": "Ohne lange zu überlegen",
+       "s": "P1",
+       "r": "manner"
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "würde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "den Chef",
+       "s": "MF",
+       "r": "object (acc.)"
+      },
+      {
+       "t": "anrufen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "der",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "sofort eine Lösung",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "finden würde",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "Without thinking twice, I would call the boss, who would find a solution straight away."
+    }
+   ]
+  }
+ },
+ {
+  "id": "arbeiten",
+  "t": "Ich muss arbeiten",
+  "note": "A modal verb: two verbs at the end in the Perfekt",
+  "lv": {
+   "A1": [
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "muss",
+       "s": "V1",
+       "r": "verb"
+      },
+      {
+       "t": "arbeiten",
+       "s": "V2",
+       "r": ""
+      }
+     ],
+     "en": "I have to work."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "musste",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "arbeiten",
+       "s": "V2",
+       "r": ""
+      }
+     ],
+     "en": "I had to work."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "habe",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "arbeiten müssen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I had to work."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "hatte",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "arbeiten müssen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I had had to work."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "werde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "arbeiten müssen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I will have to work."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "müsste",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "arbeiten",
+       "s": "V2",
+       "r": ""
+      }
+     ],
+     "en": "I would have to work."
+    }
+   ],
+   "A2": [
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "muss",
+       "s": "V1",
+       "r": "verb"
+      },
+      {
+       "t": "am Wochenende",
+       "s": "MF",
+       "r": "time"
+      },
+      {
+       "t": "arbeiten",
+       "s": "V2",
+       "r": ""
+      }
+     ],
+     "en": "I have to work at the weekend."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "musste",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "am Wochenende",
+       "s": "MF",
+       "r": "time"
+      },
+      {
+       "t": "arbeiten",
+       "s": "V2",
+       "r": ""
+      }
+     ],
+     "en": "I had to work at the weekend."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "habe",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "am Wochenende",
+       "s": "MF",
+       "r": "time"
+      },
+      {
+       "t": "arbeiten müssen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I had to work at the weekend."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "hatte",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "am Wochenende",
+       "s": "MF",
+       "r": "time"
+      },
+      {
+       "t": "arbeiten müssen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I had had to work at the weekend."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "werde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "am Wochenende",
+       "s": "MF",
+       "r": "time"
+      },
+      {
+       "t": "arbeiten müssen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I will have to work at the weekend."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "müsste",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "am Wochenende",
+       "s": "MF",
+       "r": "time"
+      },
+      {
+       "t": "arbeiten",
+       "s": "V2",
+       "r": ""
+      }
+     ],
+     "en": "I would have to work at the weekend."
+    }
+   ],
+   "B1": [
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "muss",
+       "s": "V1",
+       "r": "verb"
+      },
+      {
+       "t": "am Wochenende",
+       "s": "MF",
+       "r": "time"
+      },
+      {
+       "t": "arbeiten",
+       "s": "V2",
+       "r": ""
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "ein Kollege krank",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "ist",
+       "s": "NV",
+       "r": ""
+      }
+     ],
+     "en": "I have to work at the weekend because a colleague is ill."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "musste",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "am Wochenende",
+       "s": "MF",
+       "r": "time"
+      },
+      {
+       "t": "arbeiten",
+       "s": "V2",
+       "r": ""
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "ein Kollege krank",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "war",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I had to work at the weekend because a colleague was ill."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "habe",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "am Wochenende",
+       "s": "MF",
+       "r": "time"
+      },
+      {
+       "t": "arbeiten müssen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "ein Kollege krank",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "war",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I had to work at the weekend because a colleague was ill."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "hatte",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "am Wochenende",
+       "s": "MF",
+       "r": "time"
+      },
+      {
+       "t": "arbeiten müssen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "ein Kollege krank",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "war",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I had had to work at the weekend because a colleague was ill."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "werde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "am Wochenende",
+       "s": "MF",
+       "r": "time"
+      },
+      {
+       "t": "arbeiten müssen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "ein Kollege krank",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "ist",
+       "s": "NV",
+       "r": ""
+      }
+     ],
+     "en": "I will have to work at the weekend because a colleague is ill."
+    },
+    {
+     "p": [
+      {
+       "t": "Ich",
+       "s": "P1",
+       "r": "subject"
+      },
+      {
+       "t": "müsste",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "am Wochenende",
+       "s": "MF",
+       "r": "time"
+      },
+      {
+       "t": "arbeiten",
+       "s": "V2",
+       "r": ""
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "wenn",
+       "s": "K",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": "ein Kollege krank",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "wäre",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "I would have to work at the weekend if a colleague were ill."
+    }
+   ],
+   "B2": [
+    {
+     "p": [
+      {
+       "t": "Weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "wir zu wenige Leute",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "haben",
+       "s": "NV",
+       "r": ""
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "muss",
+       "s": "V1",
+       "r": "verb"
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "am Wochenende",
+       "s": "MF",
+       "r": "time"
+      },
+      {
+       "t": "arbeiten",
+       "s": "V2",
+       "r": ""
+      }
+     ],
+     "en": "Because we have too few people, I have to work at the weekend."
+    },
+    {
+     "p": [
+      {
+       "t": "Weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "wir zu wenige Leute",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "hatten",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "musste",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "am Wochenende",
+       "s": "MF",
+       "r": "time"
+      },
+      {
+       "t": "arbeiten",
+       "s": "V2",
+       "r": ""
+      }
+     ],
+     "en": "Because we had too few people, I had to work at the weekend."
+    },
+    {
+     "p": [
+      {
+       "t": "Weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "wir zu wenige Leute",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "hatten",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "habe",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "am Wochenende",
+       "s": "MF",
+       "r": "time"
+      },
+      {
+       "t": "arbeiten müssen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "Because we had too few people, I had to work at the weekend."
+    },
+    {
+     "p": [
+      {
+       "t": "Weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "wir zu wenige Leute",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "hatten",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "hatte",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "am Wochenende",
+       "s": "MF",
+       "r": "time"
+      },
+      {
+       "t": "arbeiten müssen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "Because we had too few people, I had had to work at the weekend."
+    },
+    {
+     "p": [
+      {
+       "t": "Weil",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "wir zu wenige Leute",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "haben",
+       "s": "NV",
+       "r": ""
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "werde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "am Wochenende",
+       "s": "MF",
+       "r": "time"
+      },
+      {
+       "t": "arbeiten müssen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      }
+     ],
+     "en": "Because we have too few people, I will have to work at the weekend."
+    },
+    {
+     "p": [
+      {
+       "t": "Wenn",
+       "s": "K",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": "wir zu wenige Leute",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "hätten",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "müsste",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "am Wochenende",
+       "s": "MF",
+       "r": "time"
+      },
+      {
+       "t": "arbeiten",
+       "s": "V2",
+       "r": ""
+      }
+     ],
+     "en": "If we had too few people, I would have to work at the weekend."
+    }
+   ],
+   "C1": [
+    {
+     "p": [
+      {
+       "t": "Obwohl",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "es mir nicht",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "passt",
+       "s": "NV",
+       "r": ""
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "muss",
+       "s": "V1",
+       "r": "verb"
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "am Wochenende",
+       "s": "MF",
+       "r": "time"
+      },
+      {
+       "t": "arbeiten",
+       "s": "V2",
+       "r": ""
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "um",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "das Projekt rechtzeitig",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "abzuschließen",
+       "s": "NV",
+       "r": ""
+      }
+     ],
+     "en": "Although it doesn't suit me, I have to work at the weekend to finish the project on time."
+    },
+    {
+     "p": [
+      {
+       "t": "Obwohl",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "es mir nicht",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "passte",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "musste",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "am Wochenende",
+       "s": "MF",
+       "r": "time"
+      },
+      {
+       "t": "arbeiten",
+       "s": "V2",
+       "r": ""
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "um",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "das Projekt rechtzeitig",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "abzuschließen",
+       "s": "NV",
+       "r": ""
+      }
+     ],
+     "en": "Although it didn't suit me, I had to work at the weekend to finish the project on time."
+    },
+    {
+     "p": [
+      {
+       "t": "Obwohl",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "es mir nicht",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "gepasst hat",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "habe",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "am Wochenende",
+       "s": "MF",
+       "r": "time"
+      },
+      {
+       "t": "arbeiten müssen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "um",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "das Projekt rechtzeitig",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "abzuschließen",
+       "s": "NV",
+       "r": ""
+      }
+     ],
+     "en": "Although it didn't suit me, I had to work at the weekend to finish the project on time."
+    },
+    {
+     "p": [
+      {
+       "t": "Obwohl",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "es mir nicht",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "gepasst hatte",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "hatte",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "am Wochenende",
+       "s": "MF",
+       "r": "time"
+      },
+      {
+       "t": "arbeiten müssen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "um",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "das Projekt rechtzeitig",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "abzuschließen",
+       "s": "NV",
+       "r": ""
+      }
+     ],
+     "en": "Although it hadn't suited me, I had had to work at the weekend to finish the project on time."
+    },
+    {
+     "p": [
+      {
+       "t": "Obwohl",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "es mir nicht",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "passt",
+       "s": "NV",
+       "r": ""
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "werde",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "am Wochenende",
+       "s": "MF",
+       "r": "time"
+      },
+      {
+       "t": "arbeiten müssen",
+       "s": "V2",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "um",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "das Projekt rechtzeitig",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "abzuschließen",
+       "s": "NV",
+       "r": ""
+      }
+     ],
+     "en": "Although it doesn't suit me, I will have to work at the weekend to finish the project on time."
+    },
+    {
+     "p": [
+      {
+       "t": "Auch wenn",
+       "s": "K",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": "es mir nicht",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "passen würde",
+       "s": "NV",
+       "r": "",
+       "ch": 1
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "müsste",
+       "s": "V1",
+       "r": "verb",
+       "ch": 1
+      },
+      {
+       "t": "ich",
+       "s": "MF",
+       "r": "subject"
+      },
+      {
+       "t": "am Wochenende",
+       "s": "MF",
+       "r": "time"
+      },
+      {
+       "t": "arbeiten",
+       "s": "V2",
+       "r": ""
+      },
+      {
+       "t": ",",
+       "s": "C"
+      },
+      {
+       "t": "um",
+       "s": "K",
+       "r": ""
+      },
+      {
+       "t": "das Projekt rechtzeitig",
+       "s": "NMF",
+       "r": ""
+      },
+      {
+       "t": "abzuschließen",
+       "s": "NV",
+       "r": ""
+      }
+     ],
+     "en": "Even if it didn't suit me, I would have to work at the weekend to finish the project on time."
+    }
+   ]
+  }
+ }
+]

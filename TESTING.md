@@ -81,7 +81,9 @@ account or data was used. "Real build" means the `docs/` folder served by
 
 ## Example sentence in every tense (20 December 2026)
 
-**Passed** with a stand-in AI at 390 px: one request fills six tenses, switching needs no new request, "Hide the German first", "Another sentence" renews the tenses, level change, no errors. **With a real AI: not yet tested.**
+**Passed** with a stand-in AI at 390 px: one request fills six tenses, switching needs no new request, "Hide the German first", "Another sentence" renews the tenses, level change, changed words marked against the Präsens, building pattern per tense, no errors. **With a real AI: not yet tested.**
+
+**One sentence, every tense** (Learn > Sentence building, offline): 4 sentences x 5 levels x 6 tenses, all 120 read through. **Not checked by a human teacher.**
 
 ## Code review rounds
 

@@ -943,6 +943,9 @@ details.ltwrap summary{cursor:pointer;min-height:48px;display:flex;align-items:c
 .trt{font-size:21px;line-height:1.45;margin:4px 0 8px}.trw{margin:14px 0}.trw summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}.trw table{width:100%}.trr{margin-top:16px}
 .bdmir{margin:6px 0;font-size:15px}.tnrow{display:flex;gap:8px;overflow-x:auto;margin:0 0 10px;padding:2px}.tnrow button{flex:none;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:22px;background:var(--bg);font-weight:600;white-space:nowrap}.tnrow button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 @media (min-width:700px){.tnrow{flex-wrap:wrap}}
+.tnch{background:var(--yel);color:#15171b;border-radius:4px;padding:0 4px}.tnkey{margin:0 0 10px;font-size:14px}.tnit+.tnkey{margin:14px 0 0}.tnfrom{font-weight:500}
+.tnpat{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:6px 0;font-size:14px}.tnpat span{border:1px solid var(--line);border-radius:6px;padding:2px 8px}.tnpat .tnv{border-color:var(--yel);font-weight:600}.tnpat i{font-style:normal}.tnmore{margin:0 0 4px;font-size:14px}
+.sb-ch,.tnring{outline:3px solid var(--ink);outline-offset:2px}.tnring{border-radius:6px;padding:0 6px;margin:0 4px 0 2px}.tnp .srow{gap:10px 9px;margin:8px 2px}.tnp>p{margin:0 0 10px}
 .tnit+.tnit{border-top:1px solid var(--line);margin-top:12px;padding-top:12px}.tnh{margin:0 0 4px}.tnans summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;text-decoration:underline}
 .qtab{border-collapse:collapse;margin:10px 0;font-size:15px}.qtab th,.qtab td{border:1px solid var(--line);padding:4px 10px;text-align:left}.qtab thead th{color:var(--mut,inherit);font-weight:600}
 .dlist{display:grid;gap:8px;margin:8px 0 22px}.drow{border:1px solid var(--line);border-radius:12px;padding:10px 14px;display:block;text-decoration:none;color:var(--ink)}.drow summary{cursor:pointer;min-height:32px;font-weight:600}.drow small{display:block;color:var(--mut)}
@@ -957,6 +960,7 @@ details.ltwrap summary{cursor:pointer;min-height:48px;display:flex;align-items:c
 <meta name="apple-mobile-web-app-title" content="Wortschatz">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
+<meta name="app-build" content="bd3b2c6f84">
 </head>
 <body>
 <header class="top">
@@ -1125,7 +1129,7 @@ const endOfToday = () => addDays(startOfDay(), 1) - 1;
 const whenText = t => { const d = Math.round((startOfDay(t) - startOfDay()) / DAY); return d <= 0 ? 'later today' : d === 1 ? 'tomorrow' : d < 7 ? 'on ' + new Date(t).toLocaleDateString('en-GB', { weekday: 'long' }) : 'on ' + new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }); };
 const fold = s => String(s || '').toLowerCase().replace(/ä|ae/g, 'a').replace(/ö|oe/g, 'o').replace(/ü|ue/g, 'u').replace(/ß/g, 'ss').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, ' ').trim();
 // bump when grammar.json, extras.json or dict.json change, so devices fetch the new copy instead of a cached one
-const DATA_V = '24';
+const DATA_V = '25';
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const an = L => (/^A/.test(L) ? 'an ' : 'a ') + L;
 const ALL_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -1824,6 +1828,22 @@ function rerenderCards() {
 }
 // ---------- the example sentence in every tense: one AI answer holds all of them, kept on the word as w.tex[level] = { of: the sentence, t: { tense: { de, en, note } } }
 const TENSES = [['praesens', 'Präsens', 'now, or every day'], ['praeteritum', 'Präteritum', 'past, mostly in writing'], ['perfekt', 'Perfekt', 'past, when you speak'], ['plusquam', 'Plusquamperfekt', 'before something else in the past'], ['futur', 'Futur I', 'later, or a promise'], ['konjunktiv', 'Konjunktiv II', 'would, could: polite or not real']];
+// how each tense is built in a main sentence
+const TENSE_PAT = { praesens: ['verb', '…'], praeteritum: ['past form of the verb', '…'], perfekt: ['haben / sein', '…', 'participle'], plusquam: ['hatte / war', '…', 'participle'], futur: ['werden', '…', 'infinitive'], konjunktiv: ['würde', '…', 'infinitive'] };
+const TENSE_MORE = { konjunktiv: 'Some verbs use one word instead: wäre, hätte, könnte, müsste.', perfekt: 'sein with movement from A to B or a change, else haben.' };
+const tensePat = k => `<p class="tnpat" aria-label="How it is built"><span>position 1</span>${TENSE_PAT[k].map(x => x === '…' ? '<i>…</i>' : `<span class="tnv">${x}</span>`).join('')}</p>${TENSE_MORE[k] ? `<p class="mut tnmore">${TENSE_MORE[k]}</p>` : ''}`;
+// the sentence with the words marked that are different in the other one
+function tenseMark(de, other) {
+  const isP = x => /^[^\p{L}\p{N}]+$/u.test(x); let out = '', on = false;
+  for (const x of ckDiff(other, de).b) {
+    const ch = x.op === 'ins' && !isP(x.t), glue = isP(x.t) && /^[.,;:!?)»“”"]/.test(x.t);
+    if (on && !ch) { out += '</mark>'; on = false; }
+    if (out && !glue) out += ' ';
+    if (ch && !on) { out += '<mark class="tnch">'; on = true; }
+    out += esc(x.t);
+  }
+  return out + (on ? '</mark>' : '');
+}
 let tense = ls.get('wb.tense') || '', tenseHide = !!ls.get('wb.tensehide');
 const tensesOf = (w, L) => { const ex = w.examples && w.examples[L], x = w.tex && w.tex[L]; return ex && x && x.of === ex.de && x.t ? x.t : null; };
 function normTenses(r) {
@@ -1837,12 +1857,15 @@ function tenseRowHTML() {
 function tenseHTML(w, ex, L) {
   const t = tensesOf(w, L), one = TENSES.find(x => x[0] === tense);
   if (!t) return `<p class="exde"><span lang="de">${esc(ex.de)}</span></p><p class="exen">${esc(ex.en)}</p><div style="margin-top:10px"><button class="btn" data-act="mktense">${one ? `Show it in the ${one[1]}` : 'Show it in all tenses'}</button></div>`;
+  const from = t.praesens || ex, say = x => `<button class="ib" data-act="say" data-t="${esc(x)}" aria-label="Read the sentence aloud">${ICON.spk}</button>`;
   const row = ([k, name, use]) => {
     const e = t[k]; if (!e) return `<div class="tnit"><p class="tnh"><b>${name}</b></p><p class="mut">This sentence is not used in this tense.</p></div>`;
-    const de = `<p class="exde"><span lang="de">${hlWord(e.de, w)}</span> <button class="ib" data-act="say" data-t="${esc(e.de)}" aria-label="Read the sentence aloud">${ICON.spk}</button></p>${e.note ? `<p class="mut">${esc(e.note)}</p>` : ''}${tense === 'all' ? '' : bdBoxHTML(e.de, e.en, !tenseHide && !!S.prof.explain)}`;
-    return `<div class="tnit"><p class="tnh"><b>${name}</b> <span class="mut">${use}</span></p><p class="exen">${esc(e.en)}</p>${tenseHide ? `<details class="tnans"><summary>Say it in German, then look</summary>${de}</details>` : de}</div>`;
+    const de = `<p class="exde"><span lang="de">${tenseMark(e.de, k === 'praesens' ? (t.praeteritum || t.perfekt || ex).de : from.de)}</span> ${say(e.de)}</p>${tensePat(k)}${e.note ? `<p class="mut">${esc(e.note)}</p>` : ''}${tense === 'all' ? '' : bdBoxHTML(e.de, e.en, !tenseHide && !!S.prof.explain)}`;
+    return `<div class="tnit"><p class="tnh"><b>${name}</b> <span class="mut">${use}</span></p><p class="exen">${esc(e.en)}</p>${tenseHide && k !== 'praesens' ? `<details class="tnans"><summary>Say it in German, then look</summary>${de}</details>` : de}</div>`;
   };
-  return (tense === 'all' ? TENSES : [one]).map(row).join('');
+  // one tense alone: the present stands above it, to see what moved
+  const above = tense !== 'all' && tense !== 'praesens' ? `<div class="tnit"><p class="tnh"><b>${t.praesens ? 'Präsens' : 'The sentence'}</b></p><p class="exde tnfrom"><span lang="de">${esc(from.de)}</span> ${say(from.de)}</p></div>` : '';
+  return `<p class="mut tnkey"><mark class="tnch">Marked</mark> = these words change. The rest stays the same.</p>${above}${(tense === 'all' ? TENSES : [one]).map(row).join('')}${tense === 'all' ? '<p class="mut tnkey">After weil, dass, wenn and ob, the verb from position 2 goes to the very end.</p>' : ''}`;
 }
 // the chosen tense stays in view whenever a card is drawn again
 function tenseInView() { for (const r of $$('.tnrow')) { const b = $('[aria-pressed=true]', r); if (!b) continue; const x = r.getBoundingClientRect(), y = b.getBoundingClientRect(); if (y.left < x.left || y.right > x.right) r.scrollLeft += y.left - x.left - (x.width - y.width) / 2; } }
@@ -2569,7 +2592,7 @@ function blocksHTML(items, end) {
     if (x.comma) return '<span class="scomma">,</span>';
     const sl = SLOT[x.s] || ['', 'mf'], role = ROLE_SHOW(x.r);
     const rc = ['s', 'a', 'd', 'g'].includes(roleCode(x.r)) && sl[1] !== 'v' ? ' r-' + roleCode(x.r) : '';
-    return `<span class="sb s-${sl[1]}${rc}"><small>${esc(sl[0])}</small><b lang="de">${esc(n === 0 ? capFirst(x.t) : x.t)}${n === lastReal ? esc(end || '') : ''}</b>${role ? `<em>${esc(role)}</em>` : ''}</span>`;
+    return `<span class="sb s-${sl[1]}${rc}${x.ch ? ' sb-ch' : ''}"><small>${esc(sl[0])}</small><b lang="de">${esc(n === 0 ? capFirst(x.t) : x.t)}${n === lastReal ? esc(end || '') : ''}</b>${role ? `<em>${esc(role)}</em>` : ''}</span>`;
   }).join('')}</div>`;
 }
 const itemsText = (items, end) => items.map((x, n) => x.comma ? ',' : (n === 0 ? capFirst(x.t) : x.t)).join(' ').replace(/ ,/g, ',') + (end || '');
@@ -2669,6 +2692,27 @@ Reply with only a JSON array of 6 exercises.`, { cache: false });
     sbStart(items, 'written by Claude');
   } catch (e) { if (st) { st.textContent = errMsg(e); st.classList.add('err'); } }
 }
+// one sentence in every tense and at every level (content/tenses.json, made by tools/make_tenses.py)
+const TN = Object.assign({ s: 0, lv: '', t: 'all' }, ls.get('wb.tn') || {});
+function tnPaint() {
+  const el = $('#tnx'); if (!el || !X.tenses) return;
+  const st = X.tenses[TN.s] || X.tenses[0], lv = st.lv[TN.lv] ? TN.lv : st.lv[gLv()] ? gLv() : 'A1', six = st.lv[lv];
+  const text = x => itemsText(x.p.map(p => p.s === 'C' ? { comma: true } : p), '.');
+  const row = (n, plain) => {
+    const [k, name, use] = TENSES[n], x = six[n], items = x.p.map(p => p.s === 'C' ? { comma: true } : p);
+    const de = `${blocksHTML(items, '.')}<div class="row">${spk(text(x))}</div>${TENSE_MORE[k] && !plain ? `<p class="mut tnmore">${TENSE_MORE[k]}</p>` : ''}`;
+    return `<div class="tnit"><p class="tnh"><b>${name}</b> <span class="mut">${use}</span></p><p class="exen">${esc(x.en)}</p>${tenseHide && n ? `<details class="tnans"><summary>Say it in German, then look</summary>${de}</details>` : de}</div>`;
+  };
+  const i = TENSES.findIndex(x => x[0] === TN.t);
+  el.innerHTML = `<h2 class="h2">One sentence, every tense</h2><p>The same sentence in six tenses, and longer from A1 to C1. Watch what moves.</p>
+<div class="tnrow" role="group" aria-label="Which sentence">${X.tenses.map((x, n) => `<button data-act="tns" data-k="s" data-v="${n}" aria-pressed="${x === st}" lang="de">${esc(x.t)}</button>`).join('')}</div><p class="mut">${esc(st.note)}.</p>
+<div class="seg" role="group" aria-label="Level">${Object.keys(st.lv).map(l => `<button data-act="tns" data-k="lv" data-v="${l}" aria-pressed="${l === lv}">${l}</button>`).join('')}</div>
+<div class="tnrow" role="group" aria-label="Tense" style="margin-top:10px">${[['all', 'All tenses'], ...TENSES].map(([k, l]) => `<button data-act="tns" data-k="t" data-v="${k}" aria-pressed="${k === (i < 0 ? 'all' : TN.t)}">${l}</button>`).join('')}</div>
+<p class="mut tnkey"><span class="tnring">Thick frame</span> = different from the Präsens.</p>
+${i < 0 ? TENSES.map((x, n) => row(n)).join('') : (i ? row(0, true) : '') + row(i)}
+<div class="row" style="margin-top:12px"><button class="tog" data-act="tnshide" aria-pressed="${tenseHide}"><i aria-hidden="true"></i>Hide the German first</button></div>`;
+  tenseInView();
+}
 function renderSentences() {
   const el = $('#gview');
   if (!X || !Array.isArray(X.frames)) { el.innerHTML = gFailed('Sentence building'); return; }
@@ -2677,11 +2721,12 @@ function renderSentences() {
 ${gsubNav('sentences')}
 <p class="gcan">A German sentence is a row of slots. The conjugated verb has a fixed place, and the other parts fill the slots around it. Learn the slots once and every sentence makes sense.</p>
 ${legendHTML()}
+${X.tenses ? '<section class="panel tnp" id="tnx"></section>' : ''}
 <section class="panel sbp"><h2 class="h2">Practise word order</h2><div id="sbx"></div></section>
 <h2 class="h2 frh2">The logic, step by step</h2>
 <div class="frames">${X.frames.map(frameHTML).join('')}</div></div>`;
   if (!SB.items.length) SB.lv = lv;
-  renderBuilder();
+  tnPaint(); renderBuilder();
 }
 
 // ---------- grammar: cards
@@ -4528,6 +4573,9 @@ const ACT = {
   ckchat: () => runCheck(CK.lastText || ($('#ckq') || {}).value, false, true),
   say: b => say(b.dataset.t),
   lvl: b => { S.prof.level = b.dataset.l; saveProf(); renderLive(); rerenderCards(); const card = b.closest('[data-wid]'); const w = card && getW(card.dataset.wid); if (w && w.id !== '__example' && !(w.examples && w.examples[S.prof.level])) makeExample(w); },
+  chkupd: () => checkUpdate(true),
+  tns: b => { const k = b.dataset.k, v = b.dataset.v; TN[k] = k === 's' ? Number(v) : v; ls.set('wb.tn', TN); tnPaint(); const n = $(`#tnx [data-k="${k}"][data-v="${v}"]`); if (n) n.focus({ preventScroll: true }); },
+  tnshide: () => { tenseHide = !tenseHide; ls.set('wb.tensehide', tenseHide ? 1 : ''); tnPaint(); },
   tense: b => { tense = b.dataset.v; ls.set('wb.tense', tense); const c = b.closest('[data-wid]'), w = c && getW(c.dataset.wid); rerenderCards(); if (w && tense && !tensesOf(w, S.prof.level)) makeTenses(w); },
   mktense: b => { const w = getW(b.closest('[data-wid]').dataset.wid); if (w) makeTenses(w); },
   tensehide: () => { tenseHide = !tenseHide; ls.set('wb.tensehide', tenseHide ? 1 : ''); rerenderCards(); },
@@ -5949,6 +5997,7 @@ const saSetHTML = () => {
 <p>${S.words.size} words saved in this browser on this device. ${lb ? `Last backup: ${esc(new Date(lb).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' }))}.` : 'No backup downloaded on this device yet.'}</p>
 <p>Browsers can delete this storage, for example when you clear website data or remove the app, and Safari may delete it when you have not used the website for a while. So download a backup now and then, or turn on sync. <span id="stPersist"></span></p>
 <p id="stOff">${esc(offText())}</p>
+${appBuild ? `<div class="row"><button class="btn" data-act="chkupd">Check for an update</button><span class="mut">This version: ${esc(appBuild)}</span></div>` : ''}
 <p>To bring your words over from the version inside Claude⁠: open it, Settings → Copy all my words, then press Paste my words here (or use a backup file).</p>
 <h3 id="set-widget" style="margin-top:22px">A word on your iPhone or iPad Home Screen</h3>
 <p>A widget shows your words with their sentences, has buttons for Look up, Check, Translate and Learn, and can remind you of a few words a day. It runs in the free app Scriptable.</p>
@@ -6148,6 +6197,20 @@ function fillStore() {
     el.textContent = (p === true ? 'Storage protection: on (the browser agreed not to clear it to free up space).' : p === false ? 'Storage protection: not given by this browser, so it may be cleared when the device is low on space.' : '') + (est && est.usage ? ` ${who} ${mb(est.usage)} on this device.` : '');
   });
 }
+// a new version of the app: version.txt on the site names the newest one (tools/build_site.py writes both)
+const appBuild = SA_ON ? (document.querySelector('meta[name=app-build]') || {}).content || '' : '';
+let updT = 0;
+async function checkUpdate(asked) {
+  if (!appBuild || (!asked && Date.now() - updT < 600000)) return;
+  updT = Date.now();
+  try {
+    const r = await fetch('version.txt?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) throw 0;
+    const v = (await r.text()).trim(); if (!/^[0-9a-f]{10}$/.test(v)) throw 0;
+    if (v !== appBuild) toast('A new version of the app is ready', { label: 'Update now', fn: () => { flushLocal(); location.reload(); } });
+    else if (asked) toast('You have the newest version.');
+  } catch (e) { if (asked) toast('Could not check. Are you online?'); }
+}
+if (appBuild) { setTimeout(checkUpdate, 6000); document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') checkUpdate(); }); }
 const offText = () => !('serviceWorker' in navigator) ? 'Offline copy: this browser cannot keep one, so the app needs the internet to open.' : S.offOK ? 'Offline copy: ready.' : 'Offline copy: not ready yet. Stay online for a moment.';
 // the service worker (added by tools/build_site.py) is active = the offline copy is complete; say so once per device storage
 // (the iPhone Home Screen app has its own storage, so it says so again there)

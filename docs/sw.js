@@ -1,8 +1,8 @@
-// Mein Wortschatz offline worker. Version: ee8ef46b15e7
+// Mein Wortschatz offline worker. Version: 5474001e3c89
 // The app and its data are kept on the device, so it opens and works without internet.
 // AI, GitHub and LanguageTool requests always go straight to the network.
-const V = 'mw-ee8ef46b15e7', LIB = 'mw-lib-2';
-const CORE = ["./", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png", "grammar.json?v=24", "extras.json?v=24", "dict.json?v=24"];
+const V = 'mw-5474001e3c89', LIB = 'mw-lib-2';
+const CORE = ["./", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png", "grammar.json?v=25", "extras.json?v=25", "dict.json?v=25"];
 const SCOPE = new URL(self.registration.scope);
 const isShell = u => u.origin === SCOPE.origin && (u.pathname === SCOPE.pathname || u.pathname === SCOPE.pathname + 'index.html');
 self.addEventListener('install', e => {
@@ -25,7 +25,7 @@ self.addEventListener('activate', e => {
 const LIBS = /^(cdn\.jsdelivr\.net|cdnjs\.cloudflare\.com|fonts\.googleapis\.com|fonts\.gstatic\.com)$/;
 self.addEventListener('fetch', e => {
   const r = e.request;
-  if (r.method !== 'GET') return;
+  if (r.method !== 'GET' || r.url.includes('/version.txt')) return;
   const u = new URL(r.url);
   if (u.origin === self.location.origin) {
     if (r.mode === 'navigate') {

@@ -122,7 +122,7 @@ def dump_arr(items):
 
 if '--write' in sys.argv:
     open(os.path.join(SRC, 'grammar.json'), 'w', encoding='utf-8').write(dump_arr(lessons) + '\n')
-    keys = [('frames', frames), ('practice', practice), ('cards', cards), ('terms', terms), ('rede', rede), ('cheats', cheats), ('tips', tips), ('sits', sits), ('fixes', fixes), ('reads', reads), ('talk', talk), ('learn', learn), ('quick', quick)]
+    keys = [('frames', frames), ('practice', practice), ('cards', cards), ('terms', terms), ('rede', rede), ('cheats', cheats), ('tips', tips), ('sits', sits), ('fixes', fixes), ('reads', reads), ('talk', talk), ('learn', learn), ('quick', quick), ('tenses', J('content/tenses.json'))]
     out = '{\n' + ',\n'.join('"%s": %s' % (k, dump_arr(v)) for k, v in keys) + '\n}\n'
     open(os.path.join(SRC, 'extras.json'), 'w', encoding='utf-8').write(out)
     json.load(open(os.path.join(SRC, 'extras.json'), encoding='utf-8'))

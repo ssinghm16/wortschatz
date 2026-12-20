@@ -119,7 +119,7 @@ self.addEventListener('activate', e => {
 const LIBS = /^(cdn\.jsdelivr\.net|cdnjs\.cloudflare\.com|fonts\.googleapis\.com|fonts\.gstatic\.com)$/;
 self.addEventListener('fetch', e => {
   const r = e.request;
-  if (r.method !== 'GET') return;
+  if (r.method !== 'GET' || r.url.includes('/version.txt')) return;
   const u = new URL(r.url);
   if (u.origin === self.location.origin) {
     if (r.mode === 'navigate') {
@@ -184,7 +184,10 @@ def main():
     os.makedirs(os.path.join(out, 'icons'), exist_ok=True)
     for n in ICONS:
         shutil.copyfile(os.path.join(src_icons, n), os.path.join(out, 'icons', n))
-    page = html.replace('</head>', HEAD + '</head>', 1).replace('</body>', REGISTER + '</body>', 1)
+    # the page knows its own version; version.txt holds the newest one, and the app compares the two (Settings > Check for an update)
+    build = hashlib.sha256((HEAD + REGISTER + html).encode()).hexdigest()[:10]
+    io.open(os.path.join(out, 'version.txt'), 'w', encoding='utf-8', newline='\n').write(build + '\n')
+    page = html.replace('</head>', HEAD + f'<meta name="app-build" content="{build}">\n</head>', 1).replace('</body>', REGISTER + '</body>', 1)
     io.open(os.path.join(out, 'index.html'), 'w', encoding='utf-8', newline='\n').write(page)
     for f in DATA:
         shutil.copyfile(os.path.join(ROOT, f), os.path.join(out, f))

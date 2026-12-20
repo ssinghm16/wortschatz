@@ -32,6 +32,11 @@ paid service is needed.
   (paid per use), tried in your order.
 - iPhone and iPad widgets through the free Scriptable app: see [widgets/](widgets/README.md).
 
+## Update it
+
+The app looks for a new version when you open it or come back to it, and shows **Update now**. By hand: Settings →
+**Check for an update**. Your words stay.
+
 ## Install it
 
 | Device | How |
