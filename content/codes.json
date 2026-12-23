@@ -1,0 +1,2826 @@
+[
+{
+"id": "c-te",
+"lv": "A1",
+"cat": "tense",
+"see": "-te",
+"says": "It is the past",
+"how": "er kaufte, sie machte: a verb with an extra -te is the Präteritum. You read it in reports and mails.",
+"link": "English does the same with -ed: he worked, she cooked. German: er arbeitete, sie kochte.",
+"ex": [
+{
+"de": "Die Pumpe funktionierte gestern noch.",
+"en": "The pump still worked yesterday."
+},
+{
+"de": "Wir machten eine kurze Pause.",
+"en": "We took a short break."
+}
+],
+"but": "ich arbeite and ich warte are now: the t is already in arbeiten and warten. The past is arbeitete, wartete. möchte is not the past either.",
+"end": "",
+"q": [
+{
+"see": "er kaufte (kaufen = buy)",
+"ask": "When is it?",
+"o": [
+"now",
+"the past"
+],
+"a": 1
+},
+{
+"see": "ich kaufe (kaufen = buy)",
+"ask": "When is it?",
+"o": [
+"now",
+"the past"
+],
+"a": 0
+},
+{
+"see": "Die Maschine funktionierte gut.",
+"ask": "When is it?",
+"o": [
+"now",
+"the past"
+],
+"a": 1
+},
+{
+"see": "Ich warte auf die Zeichnung. (warten = wait)",
+"ask": "When is it?",
+"o": [
+"now",
+"the past"
+],
+"a": 0,
+"x": 1
+},
+{
+"see": "Sie wohnte in Köln. (wohnen = live)",
+"ask": "When is it?",
+"o": [
+"now",
+"the past"
+],
+"a": 1
+}
+]
+},
+{
+"id": "c-ge-t",
+"lv": "A1",
+"cat": "tense",
+"see": "habe + ge-...-t",
+"says": "It is done, it is the past",
+"how": "Ich habe gemacht, er hat getestet: habe or hat plus a word with ge- and -t is the Perfekt. This is how people talk about the past.",
+"link": "English has the same two parts: I have worked, ich habe gearbeitet. German puts the second part at the end.",
+"ex": [
+{
+"de": "Ich habe das Teil schon getestet.",
+"en": "I have already tested the part."
+},
+{
+"de": "Wir haben am Samstag zusammen gekocht.",
+"en": "We cooked together on Saturday."
+}
+],
+"but": "geht and gehört also have ge- and -t. But there is no habe, so it is now: Es geht nicht. Das gehört mir.",
+"end": "",
+"q": [
+{
+"see": "Ich habe Kaffee gekocht.",
+"ask": "When is it?",
+"o": [
+"the past",
+"now"
+],
+"a": 0
+},
+{
+"see": "Ich habe Zeit.",
+"ask": "When is it?",
+"o": [
+"the past",
+"now"
+],
+"a": 1
+},
+{
+"see": "Er hat die Pumpe getestet.",
+"ask": "When is it?",
+"o": [
+"the past",
+"now"
+],
+"a": 0
+},
+{
+"see": "Das gehört mir. (gehören = belong to)",
+"ask": "When is it?",
+"o": [
+"the past",
+"now"
+],
+"a": 1,
+"x": 1
+},
+{
+"see": "Ich habe gestern viel ___. (arbeiten = work)",
+"ask": "Which word fits?",
+"o": [
+"gearbeitet",
+"arbeite"
+],
+"a": 0
+}
+]
+},
+{
+"id": "c-ge-en",
+"lv": "A1",
+"cat": "tense",
+"see": "ge-...-en",
+"says": "Past, with habe or bin",
+"how": "Ich habe geschrieben, ich bin gefahren: ge- and -en is the Perfekt too. bin is for going from A to B or for a change, habe is for the rest.",
+"link": "English has this -en too: written, broken, eaten, given. German: geschrieben, gebrochen, gegessen, gegeben.",
+"ex": [
+{
+"de": "Ich habe dir eine Mail geschrieben.",
+"en": "I have written you an email."
+},
+{
+"de": "Mia ist schon nach Hause gegangen.",
+"en": "Mia has already gone home."
+}
+],
+"but": "gehen and geben start with ge- by nature: Wir gehen = now. Also, bleiben takes bin without any movement: Ich bin geblieben.",
+"end": "",
+"q": [
+{
+"see": "Er hat den Bericht geschrieben. (schreiben = write)",
+"ask": "When is it?",
+"o": [
+"now",
+"the past"
+],
+"a": 1
+},
+{
+"see": "Wir gehen gerade in die Kantine.",
+"ask": "When is it?",
+"o": [
+"now",
+"the past"
+],
+"a": 0,
+"x": 1
+},
+{
+"see": "Ich ___ nach Hause gegangen.",
+"ask": "Which word fits?",
+"o": [
+"bin",
+"habe"
+],
+"a": 0
+},
+{
+"see": "Ich ___ einen Apfel gegessen.",
+"ask": "Which word fits?",
+"o": [
+"bin",
+"habe"
+],
+"a": 1
+},
+{
+"see": "Die Welle ist gebrochen. (Welle = shaft)",
+"ask": "What happened to the shaft?",
+"o": [
+"It broke",
+"Someone brought it"
+],
+"a": 0
+}
+]
+},
+{
+"id": "c-no-ge",
+"lv": "A2",
+"cat": "tense",
+"see": "be-, ver-, -iert",
+"says": "Past without ge-",
+"how": "Ich habe bestellt, verkauft, repariert: verbs with be-, ver-, er- or -ieren get no ge- in the Perfekt.",
+"link": "Think of a machine with one place at the front. be- or ver- already sits there, so ge- finds no place. -ieren verbs mostly come from other languages and skip it.",
+"ex": [
+{
+"de": "Ich habe die Schrauben schon bestellt.",
+"en": "I have already ordered the screws."
+},
+{
+"de": "Jonas hat mein Fahrrad repariert.",
+"en": "Jonas has repaired my bike."
+}
+],
+"but": "Look for habe or hat. Er bestellt die Teile = now. Er hat die Teile bestellt = past. The word bestellt looks the same.",
+"end": "",
+"q": [
+{
+"see": "Ich habe das Teil ___. (bestellen = order)",
+"ask": "Which word fits?",
+"o": [
+"gebestellt",
+"bestellt"
+],
+"a": 1
+},
+{
+"see": "Er hat den Drucker ___. (reparieren = repair)",
+"ask": "Which word fits?",
+"o": [
+"repariert",
+"gerepariert"
+],
+"a": 0
+},
+{
+"see": "Er bestellt die Teile.",
+"ask": "When is it?",
+"o": [
+"the past",
+"now"
+],
+"a": 1,
+"x": 1
+},
+{
+"see": "Ich habe das Auto ___. (verkaufen = sell)",
+"ask": "Which word fits?",
+"o": [
+"verkauft",
+"geverkauft"
+],
+"a": 0
+},
+{
+"see": "Was hast du gestern ___? (machen = do)",
+"ask": "Which word fits?",
+"o": [
+"macht",
+"gemacht"
+],
+"a": 1
+}
+]
+},
+{
+"id": "c-wird",
+"lv": "A2",
+"cat": "tense",
+"see": "wird ... + verb",
+"says": "It comes later",
+"how": "Der Kunde wird anrufen: wird or werde plus a normal verb at the end is the future. For simple plans people just say: Ich komme morgen.",
+"link": "It works like English will plus a verb. But do not mix it up: German ich will means I want.",
+"ex": [
+{
+"de": "Ich werde das morgen prüfen.",
+"en": "I will check that tomorrow."
+},
+{
+"de": "Das wird schon klappen.",
+"en": "That will work out."
+}
+],
+"but": "wird without a second verb is 'gets': Es wird kalt. wird with a ge- word is 'is being done': Das Teil wird geprüft.",
+"end": "",
+"q": [
+{
+"see": "Der Kunde wird anrufen. (anrufen = call)",
+"ask": "When is it?",
+"o": [
+"already done",
+"later"
+],
+"a": 1
+},
+{
+"see": "Es wird gerade dunkel. (dunkel = dark)",
+"ask": "What does wird mean here?",
+"o": [
+"gets",
+"will"
+],
+"a": 0,
+"x": 1
+},
+{
+"see": "Er wird die Datei ___. (Datei = file)",
+"ask": "It comes later. Which word fits?",
+"o": [
+"geschickt",
+"schicken"
+],
+"a": 1
+},
+{
+"see": "Das Teil wird gerade geprüft. (prüfen = check)",
+"ask": "What is going on?",
+"o": [
+"It is being checked",
+"It will check"
+],
+"a": 0,
+"x": 1
+},
+{
+"see": "Wir werden das Material ändern.",
+"ask": "When is it?",
+"o": [
+"later",
+"already done"
+],
+"a": 0
+}
+]
+},
+{
+"id": "c-wuerde",
+"lv": "A2",
+"cat": "tense",
+"see": "würde ... + verb",
+"says": "It is only an idea: would",
+"how": "Ich würde das ändern: würde plus a normal verb at the end is 'would'. Nothing has happened yet. Good for ideas and polite questions.",
+"link": "würde and would look alike and do the same job: I would change that, ich würde das ändern.",
+"ex": [
+{
+"de": "Ich würde die Wand etwas dicker machen.",
+"en": "I would make the wall a bit thicker."
+},
+{
+"de": "Ich würde gern mitkommen.",
+"en": "I would like to come along."
+}
+],
+"but": "The two dots matter. wurde without dots is the past: Das Teil wurde geändert = The part was changed.",
+"end": "",
+"q": [
+{
+"see": "Ich würde das Material ändern.",
+"ask": "Is the material changed already?",
+"o": [
+"yes",
+"no, only an idea"
+],
+"a": 1
+},
+{
+"see": "Das Material wurde geändert.",
+"ask": "Is the material changed already?",
+"o": [
+"yes",
+"no, only an idea"
+],
+"a": 0,
+"x": 1
+},
+{
+"see": "Würdest du mir kurz helfen?",
+"ask": "What is it?",
+"o": [
+"the past",
+"a polite question"
+],
+"a": 1
+},
+{
+"see": "Ich würde das nicht ___.",
+"ask": "Which word fits?",
+"o": [
+"machen",
+"gemacht"
+],
+"a": 0
+},
+{
+"see": "Ich würde gern mitkommen.",
+"ask": "What does it say?",
+"o": [
+"I came along",
+"I would like to come"
+],
+"a": 1
+}
+]
+},
+{
+"id": "c-hatte-ge",
+"lv": "A2",
+"cat": "tense",
+"see": "hatte + ge- word",
+"says": "Two steps back in time",
+"how": "Ich hatte schon gegessen: hatte or war plus a ge- word is one step before another past moment. The name is Plusquamperfekt.",
+"link": "English does it with had: I had already eaten when you called. Like an older version of a file: it was there before the last one.",
+"ex": [
+{
+"de": "Als ich ankam, war der Chef schon gegangen.",
+"en": "When I arrived, the boss had already left."
+},
+{
+"de": "Ich hatte schon gegessen, als du angerufen hast.",
+"en": "I had already eaten when you called."
+}
+],
+"but": "hatte or war alone is only one step back: Ich hatte keine Zeit. Das Teil war teuer. You need the ge- word for two steps.",
+"end": "",
+"q": [
+{
+"see": "Als ich kam, war Mia schon gegangen.",
+"ask": "What happened first?",
+"o": [
+"Mia left",
+"I came"
+],
+"a": 0
+},
+{
+"see": "Ich hatte keine Zeit.",
+"ask": "How many steps back in time?",
+"o": [
+"two",
+"one"
+],
+"a": 1,
+"x": 1
+},
+{
+"see": "Alex war müde. Er hatte viel gearbeitet.",
+"ask": "What came first?",
+"o": [
+"being tired",
+"the work"
+],
+"a": 1
+},
+{
+"see": "Ich hatte schon gekocht, als du angerufen hast.",
+"ask": "What happened first?",
+"o": [
+"I cooked",
+"you called"
+],
+"a": 0
+},
+{
+"see": "Das Meeting war kurz.",
+"ask": "How many steps back in time?",
+"o": [
+"one",
+"two"
+],
+"a": 0,
+"x": 1
+}
+]
+},
+{
+"id": "c-moechte",
+"lv": "A1",
+"cat": "tense",
+"see": "möchte",
+"says": "A wish now, not the past",
+"how": "Ich möchte einen Kaffee = I would like a coffee. It ends in -te, but it is a wish for now or later.",
+"link": "English would like has the same trick: would looks like a past word, but you order a coffee with it now.",
+"ex": [
+{
+"de": "Ich möchte kurz etwas fragen.",
+"en": "I would like to ask something quickly."
+},
+{
+"de": "Möchtest du auch ein Eis?",
+"en": "Would you like an ice cream too?"
+}
+],
+"but": "For a wish in the past, say wollte: Gestern wollte ich früher gehen. And mochte without dots is the past of mögen: liked.",
+"end": "",
+"q": [
+{
+"see": "Ich möchte etwas fragen.",
+"ask": "When is it?",
+"o": [
+"now",
+"the past"
+],
+"a": 0
+},
+{
+"see": "Gestern ___ ich früher gehen.",
+"ask": "Which word fits?",
+"o": [
+"möchte",
+"wollte"
+],
+"a": 1,
+"x": 1
+},
+{
+"see": "Möchtest du einen Kaffee?",
+"ask": "What is it?",
+"o": [
+"an offer for now",
+"a question about then"
+],
+"a": 0
+},
+{
+"see": "Ich mochte meinen alten Job.",
+"ask": "When is it?",
+"o": [
+"now",
+"the past"
+],
+"a": 1,
+"x": 1,
+"why": "mochte without dots is the past of mögen: liked."
+},
+{
+"see": "Was möchten Sie trinken?",
+"ask": "What does möchten mean here?",
+"o": [
+"did you like",
+"would you like"
+],
+"a": 1
+}
+]
+},
+{
+"id": "c-war",
+"lv": "A1",
+"cat": "tense",
+"see": "war, hatte, konnte",
+"says": "Past, in everyday talk",
+"how": "war, hatte, konnte, musste, wollte: with these words people mostly use the short Präteritum when they talk, not the Perfekt.",
+"link": "English has the same short words: was = war, had = hatte, could = konnte, had to = musste, wanted to = wollte.",
+"ex": [
+{
+"de": "Ich war gestern im Homeoffice.",
+"en": "I was working from home yesterday."
+},
+{
+"de": "Wir mussten lange warten.",
+"en": "We had to wait a long time."
+}
+],
+"but": "Two dots change the time: könnte = could, for a polite question or a maybe. hätte and wäre = would have and would be.",
+"end": "",
+"q": [
+{
+"see": "Ich war im Büro.",
+"ask": "When is it?",
+"o": [
+"now",
+"the past"
+],
+"a": 1
+},
+{
+"see": "Könnten Sie das prüfen? (prüfen = check)",
+"ask": "What is it?",
+"o": [
+"a polite request",
+"the past"
+],
+"a": 0,
+"x": 1
+},
+{
+"see": "Ich musste länger bleiben.",
+"ask": "What does musste mean?",
+"o": [
+"must",
+"had to"
+],
+"a": 1
+},
+{
+"see": "Er konnte nicht kommen.",
+"ask": "What does it say?",
+"o": [
+"He could not come",
+"He cannot come"
+],
+"a": 0
+},
+{
+"see": "Wir hatten ein Problem.",
+"ask": "When is it?",
+"o": [
+"now",
+"the past"
+],
+"a": 1
+}
+]
+},
+{
+"id": "c-today",
+"lv": "A1",
+"cat": "tense",
+"see": "-e, -st, -t",
+"says": "It is now, and who does it",
+"how": "ich komme, du kommst, er kommt: in the Präsens the ending tells you who. -e is ich, -st is du, -t is er, sie or es (and also ihr).",
+"link": "English kept only one ending: he comes. That -s does the job of the German -t: er kommt.",
+"ex": [
+{
+"de": "Ich brauche die Zeichnung.",
+"en": "I need the drawing."
+},
+{
+"de": "Alex kommt heute später.",
+"en": "Alex is coming later today."
+}
+],
+"but": "Some very common verbs have no ending for ich and er: ich kann, er kann, ich muss, er muss, ich will, er will.",
+"end": "",
+"q": [
+{
+"see": "___ komme gleich.",
+"ask": "Who?",
+"o": [
+"Ich",
+"Er"
+],
+"a": 0
+},
+{
+"see": "___ arbeitet heute zu Hause.",
+"ask": "Who?",
+"o": [
+"Ich",
+"Alex"
+],
+"a": 1
+},
+{
+"see": "___ brauchst Hilfe.",
+"ask": "Who?",
+"o": [
+"Er",
+"Du"
+],
+"a": 1
+},
+{
+"see": "Mia ___ den Kaffee. (machen = make)",
+"ask": "Which word fits?",
+"o": [
+"macht",
+"mache"
+],
+"a": 0
+},
+{
+"see": "Er ___ gut Deutsch. (können = can)",
+"ask": "Which word fits?",
+"o": [
+"kannt",
+"kann"
+],
+"a": 1,
+"x": 1
+}
+]
+},
+{
+"id": "c-ung",
+"lv": "A1",
+"cat": "gender",
+"see": "-ung",
+"says": "It is die",
+"how": "zeichnen, die Zeichnung. prüfen, die Prüfung. -ung makes a thing out of a verb, and the thing is die.",
+"link": "It works like English -ing: to draw, a drawing. zeichnen, eine Zeichnung.",
+"ex": [
+{
+"de": "Die Zeichnung ist fertig.",
+"en": "The drawing is ready."
+},
+{
+"de": "Die Wohnung ist zu teuer.",
+"en": "The flat is too expensive."
+}
+],
+"but": "In a few short words -ung is not an added ending: der Sprung (jump, crack), der Schwung (swing).",
+"end": "ung",
+"art": "die",
+"q": [
+{
+"see": "Dichtung (seal)",
+"ask": "der, die or das?",
+"o": [
+"der",
+"die",
+"das"
+],
+"a": 1
+},
+{
+"see": "Lieferung (delivery)",
+"ask": "der, die or das?",
+"o": [
+"die",
+"das",
+"der"
+],
+"a": 0
+},
+{
+"see": "Sprung (jump, crack)",
+"ask": "der, die or das?",
+"o": [
+"die",
+"das",
+"der"
+],
+"a": 2,
+"x": 1
+},
+{
+"see": "Zeichnung, Drucker, Büro",
+"ask": "Which word is die?",
+"o": [
+"Drucker",
+"Zeichnung",
+"Büro"
+],
+"a": 1
+},
+{
+"see": "Wo ist ___ Rechnung? (Rechnung = bill)",
+"ask": "Which word fits?",
+"o": [
+"die",
+"der",
+"das"
+],
+"a": 0
+}
+]
+},
+{
+"id": "c-heit",
+"lv": "A1",
+"cat": "gender",
+"see": "-heit, -keit",
+"says": "It is die",
+"how": "sicher, die Sicherheit. möglich, die Möglichkeit. -heit and -keit turn a describing word into a thing. They are always die.",
+"link": "-heit is the brother of English -hood: childhood is die Kindheit. It often means the same as -ness: sickness is die Krankheit.",
+"ex": [
+{
+"de": "Die Sicherheit ist wichtig.",
+"en": "Safety is important."
+},
+{
+"de": "Gibt es noch eine andere Möglichkeit?",
+"en": "Is there another option?"
+}
+],
+"but": "Only the end of the whole word counts. The safety shoe is der Sicherheitsschuh, because the last word is Schuh.",
+"end": "heit",
+"end2": "keit",
+"art": "die",
+"q": [
+{
+"see": "Einheit (unit)",
+"ask": "der, die or das?",
+"o": [
+"die",
+"der",
+"das"
+],
+"a": 0
+},
+{
+"see": "Geschwindigkeit (speed)",
+"ask": "der, die or das?",
+"o": [
+"das",
+"die",
+"der"
+],
+"a": 1
+},
+{
+"see": "Sicherheitsschuh (der Schuh = shoe)",
+"ask": "der, die or das?",
+"o": [
+"die",
+"das",
+"der"
+],
+"a": 2,
+"x": 1,
+"why": "The last word is Schuh, so the whole word is der."
+},
+{
+"see": "Flüssigkeit (liquid)",
+"ask": "der, die or das?",
+"o": [
+"der",
+"das",
+"die"
+],
+"a": 2
+},
+{
+"see": "Fehler, Krankheit, Problem",
+"ask": "Which word is die?",
+"o": [
+"Krankheit",
+"Fehler",
+"Problem"
+],
+"a": 0
+}
+]
+},
+{
+"id": "c-schaft",
+"lv": "A2",
+"cat": "gender",
+"see": "-schaft",
+"says": "It is die",
+"how": "der Freund, die Freundschaft. die Mannschaft. Words with -schaft are die. Often it is a group or something people share.",
+"link": "It is the English -ship: friendship is die Freundschaft, partnership is die Partnerschaft.",
+"ex": [
+{
+"de": "Unsere Mannschaft hat gewonnen.",
+"en": "Our team has won."
+},
+{
+"de": "Die Nachbarschaft ist ruhig.",
+"en": "The neighbourhood is quiet."
+}
+],
+"but": "Schaft alone is its own word and it is der: der Schaft is the shank, the long part of a screw or a tool.",
+"end": "schaft",
+"art": "die",
+"q": [
+{
+"see": "Freundschaft (friendship)",
+"ask": "der, die or das?",
+"o": [
+"der",
+"das",
+"die"
+],
+"a": 2
+},
+{
+"see": "Wirtschaft (economy)",
+"ask": "der, die or das?",
+"o": [
+"die",
+"der",
+"das"
+],
+"a": 0
+},
+{
+"see": "Schaft (shank of a screw)",
+"ask": "der, die or das?",
+"o": [
+"die",
+"der",
+"das"
+],
+"a": 1,
+"x": 1
+},
+{
+"see": "Mannschaft, Spieler, Spiel",
+"ask": "Which word is die?",
+"o": [
+"Spieler",
+"Spiel",
+"Mannschaft"
+],
+"a": 2
+},
+{
+"see": "Wie ist ___ Nachbarschaft?",
+"ask": "Which word fits?",
+"o": [
+"das",
+"die",
+"der"
+],
+"a": 1
+}
+]
+},
+{
+"id": "c-ion",
+"lv": "A1",
+"cat": "gender",
+"see": "-ion",
+"says": "It is die",
+"how": "die Version, die Position, die Produktion, die Funktion: words with -ion are die.",
+"link": "You know most of them from English: version, position, station, function. Same word, put die in front.",
+"ex": [
+{
+"de": "Ist das die neue Version?",
+"en": "Is this the new version?"
+},
+{
+"de": "Die Position der Bohrung stimmt nicht.",
+"en": "The position of the hole is not right."
+}
+],
+"but": "A few words are different: das Stadion (stadium), der Spion (spy), der Champion.",
+"end": "ion",
+"art": "die",
+"q": [
+{
+"see": "Produktion",
+"ask": "der, die or das?",
+"o": [
+"die",
+"der",
+"das"
+],
+"a": 0
+},
+{
+"see": "Station",
+"ask": "der, die or das?",
+"o": [
+"der",
+"die",
+"das"
+],
+"a": 1
+},
+{
+"see": "Stadion (stadium)",
+"ask": "der, die or das?",
+"o": [
+"die",
+"der",
+"das"
+],
+"a": 2,
+"x": 1
+},
+{
+"see": "Computer, Büro, Funktion",
+"ask": "Which word is die?",
+"o": [
+"Computer",
+"Büro",
+"Funktion"
+],
+"a": 2
+},
+{
+"see": "Ist das noch ___ alte Version?",
+"ask": "Which word fits?",
+"o": [
+"das",
+"die",
+"der"
+],
+"a": 1
+}
+]
+},
+{
+"id": "c-chen",
+"lv": "A1",
+"cat": "gender",
+"see": "-chen",
+"says": "It is small, and it is das",
+"how": "das Brot, das Brötchen. der Haken, das Häkchen. -chen makes a thing small, and small things with -chen are always das.",
+"link": "Think of CAD: you scale a model down and it becomes das. der Tisch, small: das Tischchen.",
+"ex": [
+{
+"de": "Holst du Brötchen?",
+"en": "Will you get some bread rolls?"
+},
+{
+"de": "Setz hier bitte ein Häkchen.",
+"en": "Please put a tick here."
+}
+],
+"but": "der Kuchen (cake) and der Knochen (bone) end in -chen, but they are not small forms of something.",
+"end": "chen",
+"art": "das",
+"q": [
+{
+"see": "Mädchen (girl)",
+"ask": "der, die or das?",
+"o": [
+"die",
+"das",
+"der"
+],
+"a": 1
+},
+{
+"see": "Häkchen (tick, small hook)",
+"ask": "der, die or das?",
+"o": [
+"das",
+"der",
+"die"
+],
+"a": 0
+},
+{
+"see": "Kuchen (cake)",
+"ask": "der, die or das?",
+"o": [
+"das",
+"die",
+"der"
+],
+"a": 2,
+"x": 1
+},
+{
+"see": "Tasche, Täschchen, Tisch",
+"ask": "Which word is das?",
+"o": [
+"Tasche",
+"Tisch",
+"Täschchen"
+],
+"a": 2
+},
+{
+"see": "___ Brötchen ist noch warm. (one bread roll)",
+"ask": "Which word fits?",
+"o": [
+"Der",
+"Das",
+"Die"
+],
+"a": 1
+}
+]
+},
+{
+"id": "c-er",
+"lv": "A1",
+"cat": "gender",
+"see": "-er",
+"says": "Person or tool, mostly der",
+"how": "drucken, der Drucker. fahren, der Fahrer. A person or a tool that does the job of the verb gets -er and is der.",
+"link": "English does the same: to print, the printer. to drive, the driver. to compute, the computer.",
+"ex": [
+{
+"de": "Der Drucker geht nicht.",
+"en": "The printer is not working."
+},
+{
+"de": "Ist der Rechner an?",
+"en": "Is the computer on?"
+}
+],
+"but": "Many other words end in -er too: das Fenster, die Nummer, das Wasser. Even das Messer (knife) is das. die Rechner means more than one.",
+"end": "er",
+"art": "der",
+"q": [
+{
+"see": "Fahrer (driver)",
+"ask": "der, die or das?",
+"o": [
+"das",
+"der",
+"die"
+],
+"a": 1
+},
+{
+"see": "Schalter (switch, schalten = to switch)",
+"ask": "der, die or das?",
+"o": [
+"der",
+"die",
+"das"
+],
+"a": 0
+},
+{
+"see": "Nummer (number, does no job)",
+"ask": "der, die or das?",
+"o": [
+"der",
+"das",
+"die"
+],
+"a": 2,
+"x": 1
+},
+{
+"see": "Zeichnung, Zeichner, Zeichenbrett",
+"ask": "Which word is der?",
+"o": [
+"Zeichnung",
+"Zeichner",
+"Zeichenbrett"
+],
+"a": 1
+},
+{
+"see": "Wo ist ___ Kugelschreiber? (one pen)",
+"ask": "Which word fits?",
+"o": [
+"die",
+"das",
+"der"
+],
+"a": 2
+}
+]
+},
+{
+"id": "c-e",
+"lv": "A1",
+"cat": "gender",
+"see": "-e",
+"says": "Mostly die, a weak rule",
+"how": "die Pumpe, die Schraube, die Maschine, die Tasche: most things with -e at the end are die. Use it when you must guess.",
+"link": "Imagine one box in the workshop with a big sign die on it. In it: Pumpe, Schraube, Welle, Düse, Scheibe.",
+"ex": [
+{
+"de": "Die Schraube ist zu lang.",
+"en": "The screw is too long."
+},
+{
+"de": "Wo ist meine Tasche?",
+"en": "Where is my bag?"
+}
+],
+"but": "A man with -e is der: der Kollege, der Kunde. Also der Name, der Käse, das Ende and das Auge.",
+"end": "e",
+"art": "die",
+"q": [
+{
+"see": "Düse (nozzle)",
+"ask": "der, die or das?",
+"o": [
+"das",
+"die",
+"der"
+],
+"a": 1
+},
+{
+"see": "Kollege (a man at work)",
+"ask": "der, die or das?",
+"o": [
+"die",
+"das",
+"der"
+],
+"a": 2,
+"x": 1
+},
+{
+"see": "Welle (shaft)",
+"ask": "der, die or das?",
+"o": [
+"die",
+"der",
+"das"
+],
+"a": 0
+},
+{
+"see": "Lampe (lamp)",
+"ask": "der, die or das?",
+"o": [
+"der",
+"das",
+"die"
+],
+"a": 2
+},
+{
+"see": "___ Scheibe fehlt. (one washer is missing)",
+"ask": "Which word fits?",
+"o": [
+"Der",
+"Die",
+"Das"
+],
+"a": 1
+}
+]
+},
+{
+"id": "c-last",
+"lv": "A1",
+"cat": "gender",
+"see": "Druck + Ventil",
+"says": "The last word decides",
+"how": "der Druck + das Ventil = das Druckventil. A long word takes der, die or das from its last part.",
+"link": "Think of a train. The words are the wagons, and only the last wagon carries the sign der, die or das.",
+"ex": [
+{
+"de": "Das Druckventil ist undicht.",
+"en": "The pressure valve is leaking."
+},
+{
+"de": "Die Stückliste ist fertig.",
+"en": "The parts list is ready."
+}
+],
+"but": "Do not look at the first part, it often has another article. A well-known exception: die Woche, but der Mittwoch.",
+"end": "",
+"q": [
+{
+"see": "das Blatt: Datenblatt (data sheet)",
+"ask": "der, die or das?",
+"o": [
+"der",
+"die",
+"das"
+],
+"a": 2
+},
+{
+"see": "die Pumpe + der Deckel: Pumpendeckel",
+"ask": "der, die or das?",
+"o": [
+"die",
+"der",
+"das"
+],
+"a": 1
+},
+{
+"see": "der Kaffee + die Tasse: Kaffeetasse",
+"ask": "der, die or das?",
+"o": [
+"die",
+"der",
+"das"
+],
+"a": 0
+},
+{
+"see": "die Arbeit + der Platz: Arbeitsplatz",
+"ask": "der, die or das?",
+"o": [
+"das",
+"die",
+"der"
+],
+"a": 2
+},
+{
+"see": "Mittwoch (Wednesday)",
+"ask": "der, die or das?",
+"o": [
+"die",
+"der",
+"das"
+],
+"a": 1,
+"x": 1,
+"why": "die Woche, but der Mittwoch. This one is an exception that all Germans know."
+}
+]
+},
+{
+"id": "c-pl-en",
+"lv": "A1",
+"cat": "plural",
+"see": "die ...-en, -n",
+"says": "More than one",
+"how": "die Zeichnung, die Zeichnungen. die Pumpe, die Pumpen. Most die-words get -en or -n when there are more.",
+"link": "A few English words still do this: one ox, two oxen. one child, two children. German does it with very many words.",
+"ex": [
+{
+"de": "Die Zeichnungen sind im Ordner.",
+"en": "The drawings are in the folder."
+},
+{
+"de": "Zwei Schrauben fehlen noch.",
+"en": "Two screws are still missing."
+}
+],
+"but": "Some words have -en from the start: der Bolzen (bolt), der Kolben (piston). der Bolzen is one, die Bolzen are more.",
+"end": "",
+"q": [
+{
+"see": "die Dichtungen (Dichtung = seal)",
+"ask": "One or more than one?",
+"o": [
+"one",
+"more than one"
+],
+"a": 1
+},
+{
+"see": "die Maschine",
+"ask": "One or more than one?",
+"o": [
+"one",
+"more than one"
+],
+"a": 0
+},
+{
+"see": "Der Kolben ist neu. (piston)",
+"ask": "One or more than one?",
+"o": [
+"one",
+"more than one"
+],
+"a": 0,
+"x": 1
+},
+{
+"see": "die Schrauben (Schraube = screw)",
+"ask": "One or more than one?",
+"o": [
+"one",
+"more than one"
+],
+"a": 1
+},
+{
+"see": "Ich brauche fünf ___.",
+"ask": "Which word fits?",
+"o": [
+"Pumpe",
+"Pumpen"
+],
+"a": 1
+}
+]
+},
+{
+"id": "c-pl-s",
+"lv": "A1",
+"cat": "plural",
+"see": "-s",
+"says": "More than one, modern words",
+"how": "das Team, die Teams. das PDF, die PDFs. das Auto, die Autos. Short forms and many words from other languages get -s.",
+"link": "This is the English way: one team, two teams. When a word looks English or ends in -o or -i, try -s.",
+"ex": [
+{
+"de": "Ich schicke dir gleich die PDFs.",
+"en": "I will send you the PDFs in a moment."
+},
+{
+"de": "Hast du die Fotos vom Wochenende?",
+"en": "Do you have the photos from the weekend?"
+}
+],
+"but": "Not every -s means many: das Gas, der Bus, das Glas are one. The -s is part of the word. And computers: zwei Computer, no -s.",
+"end": "",
+"q": [
+{
+"see": "die Teams",
+"ask": "One or more than one?",
+"o": [
+"more than one",
+"one"
+],
+"a": 0
+},
+{
+"see": "das Gas",
+"ask": "One or more than one?",
+"o": [
+"more than one",
+"one"
+],
+"a": 1,
+"x": 1
+},
+{
+"see": "zwei ___ (das Büro = office)",
+"ask": "Which word fits?",
+"o": [
+"Büros",
+"Büro"
+],
+"a": 0
+},
+{
+"see": "das Foto",
+"ask": "One or more than one?",
+"o": [
+"more than one",
+"one"
+],
+"a": 1
+},
+{
+"see": "drei ___ (die E-Mail)",
+"ask": "Which word fits?",
+"o": [
+"E-Mail",
+"E-Mails"
+],
+"a": 1
+}
+]
+},
+{
+"id": "c-pl-uml",
+"lv": "A1",
+"cat": "plural",
+"see": "a > ä, u > ü",
+"says": "New dots: more than one",
+"how": "der Zahn, die Zähne. das Rad, die Räder. der Stuhl, die Stühle. If a word gets new dots after die, there are more.",
+"link": "English changes the middle of the word too: foot, feet. tooth, teeth. man, men. mouse, mice.",
+"ex": [
+{
+"de": "Das Zahnrad hat 24 Zähne.",
+"en": "The gear has 24 teeth."
+},
+{
+"de": "Die Stühle sind neu.",
+"en": "The chairs are new."
+}
+],
+"but": "Some words always have dots, also for one: die Länge (length), die Tür, das Gerät. Compare with the word for one.",
+"end": "",
+"q": [
+{
+"see": "die Räder (Rad = wheel)",
+"ask": "One or more than one?",
+"o": [
+"one",
+"more than one"
+],
+"a": 1
+},
+{
+"see": "der Schlauch (hose)",
+"ask": "One or more than one?",
+"o": [
+"one",
+"more than one"
+],
+"a": 0
+},
+{
+"see": "Die Tür ist offen. (Tür = door)",
+"ask": "One or more than one?",
+"o": [
+"one",
+"more than one"
+],
+"a": 0,
+"x": 1
+},
+{
+"see": "die Schläuche (Schlauch = hose)",
+"ask": "One or more than one?",
+"o": [
+"one",
+"more than one"
+],
+"a": 1
+},
+{
+"see": "Wir brauchen vier ___.",
+"ask": "Which word fits?",
+"o": [
+"Stuhl",
+"Stühle"
+],
+"a": 1
+}
+]
+},
+{
+"id": "c-den",
+"lv": "A1",
+"cat": "case",
+"see": "den, einen",
+"says": "Akk. of a der-word",
+"how": "der Fehler, but: Ich sehe den Fehler. When somebody does something to a der-word, der becomes den and ein becomes einen.",
+"link": "English does it with he and him: he is here, I see him. Only der changes. die and das stay the same.",
+"ex": [
+{
+"de": "Ich prüfe den Druck.",
+"en": "I am checking the pressure."
+},
+{
+"de": "Ich nehme einen Kaffee.",
+"en": "I will have a coffee."
+}
+],
+"but": "den can also be Dat. for more than one, after words like mit: mit den Kollegen = with the colleagues.",
+"end": "",
+"q": [
+{
+"see": "Ich suche ___ Schlüssel. (der Schlüssel = key)",
+"ask": "One key. Which word fits?",
+"o": [
+"der",
+"den"
+],
+"a": 1
+},
+{
+"see": "Den Chef sucht Alex.",
+"ask": "Who is looking for somebody?",
+"o": [
+"Alex",
+"the boss"
+],
+"a": 0
+},
+{
+"see": "Ich öffne ___ Datei. (die Datei = file)",
+"ask": "Which word fits?",
+"o": [
+"den",
+"die"
+],
+"a": 1,
+"x": 1,
+"why": "die Datei: nothing changes for die words. Only der becomes den."
+},
+{
+"see": "Ich brauche ___ Stift. (der Stift = pen)",
+"ask": "Which word fits?",
+"o": [
+"einen",
+"ein"
+],
+"a": 0
+},
+{
+"see": "Ich esse mit den Kollegen.",
+"ask": "How many colleagues?",
+"o": [
+"one",
+"more than one"
+],
+"a": 1,
+"x": 1
+}
+]
+},
+{
+"id": "c-dem",
+"lv": "A2",
+"cat": "case",
+"see": "dem",
+"says": "Dat. of der and das",
+"how": "Ich gebe dem Chef die Liste. dem shows who gets something, or where a thing is: auf dem Tisch. im is short for in dem.",
+"link": "The -m is in English too: him, whom. German: ihm, wem, dem. Think: to him ends in -m.",
+"ex": [
+{
+"de": "Ich schicke dem Kunden das Angebot.",
+"en": "I am sending the customer the offer."
+},
+{
+"de": "Das Handy liegt auf dem Tisch.",
+"en": "The phone is on the table."
+}
+],
+"but": "For die-words the Dat. is der: Ich helfe der Kollegin. So der is not always a der-word.",
+"end": "",
+"q": [
+{
+"see": "Ich gebe ___ Chef die Liste. (der Chef)",
+"ask": "The boss gets it. Which word fits?",
+"o": [
+"den",
+"dem"
+],
+"a": 1
+},
+{
+"see": "Dem Kunden schickt Alex die Zeichnung.",
+"ask": "Who gets the drawing?",
+"o": [
+"the customer",
+"Alex"
+],
+"a": 0
+},
+{
+"see": "im Büro",
+"ask": "What is im short for?",
+"o": [
+"in das",
+"in dem"
+],
+"a": 1
+},
+{
+"see": "Ich helfe der Kollegin.",
+"ask": "What is the word in the dictionary?",
+"o": [
+"die Kollegin",
+"der Kollegin"
+],
+"a": 0,
+"x": 1
+},
+{
+"see": "Das Teil liegt auf ___ Tisch. (der Tisch)",
+"ask": "It is there now. Which word fits?",
+"o": [
+"dem",
+"der"
+],
+"a": 0
+}
+]
+},
+{
+"id": "c-dat-n",
+"lv": "A2",
+"cat": "case",
+"see": "mit den ...-n",
+"says": "Dat., more than one",
+"how": "die Teile, but: mit den Teilen. After mit, von, bei, zu, seit the word for many gets an extra -n, if it has none yet.",
+"link": "Think of a bolt and a nut with the same thread: den ends in -n, so the next word ends in -n too. den Teilen, den Kindern.",
+"ex": [
+{
+"de": "Was machen wir mit den alten Teilen?",
+"en": "What do we do with the old parts?"
+},
+{
+"de": "Ich war mit Freunden im Kino.",
+"en": "I was at the cinema with friends."
+}
+],
+"but": "Words with -s for many get no -n: mit den Autos, mit den PDFs, von den Teams.",
+"end": "",
+"q": [
+{
+"see": "mit den ___ (die Teile = parts)",
+"ask": "Which word fits?",
+"o": [
+"Teile",
+"Teilen"
+],
+"a": 1
+},
+{
+"see": "seit zwei ___ (die Jahre = years)",
+"ask": "Which word fits?",
+"o": [
+"Jahren",
+"Jahre"
+],
+"a": 0
+},
+{
+"see": "von den ___ (die Kinder = children)",
+"ask": "Which word fits?",
+"o": [
+"Kinder",
+"Kindern"
+],
+"a": 1
+},
+{
+"see": "mit den ___ (die Autos = cars)",
+"ask": "Which word fits?",
+"o": [
+"Autos",
+"Autosn"
+],
+"a": 0,
+"x": 1
+},
+{
+"see": "mit den ___ (die Rohre = pipes)",
+"ask": "Which word fits?",
+"o": [
+"Rohren",
+"Rohre"
+],
+"a": 0
+}
+]
+},
+{
+"id": "c-mir",
+"lv": "A1",
+"cat": "case",
+"see": "mir, mich",
+"says": "mir = to me, mich = me",
+"how": "Gib mir die Datei = give it to me: Dat. Er sieht mich = he sees me: Akk. The same with dir and dich.",
+"link": "Test it in English: can you say 'to me'? Show it to me: Zeig mir das. He sees me, not 'to me': mich.",
+"ex": [
+{
+"de": "Kannst du mir die Datei schicken?",
+"en": "Can you send me the file?"
+},
+{
+"de": "Verstehst du mich?",
+"en": "Do you understand me?"
+}
+],
+"but": "helfen breaks the test. English says help me, German says: Hilf mir! Kannst du mir helfen?",
+"end": "",
+"q": [
+{
+"see": "Zeig ___ bitte die Zeichnung. (show it to me)",
+"ask": "Which word fits?",
+"o": [
+"mich",
+"mir"
+],
+"a": 1
+},
+{
+"see": "Der Chef sucht ___. (He is looking for me.)",
+"ask": "Which word fits?",
+"o": [
+"mich",
+"mir"
+],
+"a": 0
+},
+{
+"see": "Ich gebe ___ den Schlüssel. (I give it to you.)",
+"ask": "Which word fits?",
+"o": [
+"dich",
+"dir"
+],
+"a": 1
+},
+{
+"see": "Kannst du ___ helfen?",
+"ask": "Which word fits?",
+"o": [
+"mir",
+"mich"
+],
+"a": 0,
+"x": 1
+},
+{
+"see": "Siehst du ___? (Do you see me?)",
+"ask": "Which word fits?",
+"o": [
+"mir",
+"mich"
+],
+"a": 1
+}
+]
+},
+{
+"id": "c-mit",
+"lv": "A2",
+"cat": "case",
+"see": "mit, bei, von, zu",
+"says": "After these always Dat.",
+"how": "der and das become dem, die becomes der: mit dem Chef, bei der Arbeit. Short forms: beim, vom, zum, zur.",
+"link": "It is a fixed pair, like a bolt and the right wrench. mit and Dat. always go together, nothing else fits.",
+"ex": [
+{
+"de": "Ich spreche morgen mit dem Lieferanten.",
+"en": "I will talk to the supplier tomorrow."
+},
+{
+"de": "Ich fahre mit der Bahn zur Arbeit.",
+"en": "I go to work by train."
+}
+],
+"but": "für, ohne and durch are a different group. They always take Akk.: für den Chef, ohne den Schlüssel.",
+"end": "",
+"q": [
+{
+"see": "mit ___ Auto (das Auto)",
+"ask": "Which word fits?",
+"o": [
+"das",
+"dem"
+],
+"a": 1
+},
+{
+"see": "von ___ Chefin (die Chefin, one woman)",
+"ask": "Which word fits?",
+"o": [
+"der",
+"die"
+],
+"a": 0
+},
+{
+"see": "Ich fahre zum Kunden.",
+"ask": "What is zum short for?",
+"o": [
+"zu den",
+"zu dem"
+],
+"a": 1
+},
+{
+"see": "Das ist für ___ Chef. (der Chef)",
+"ask": "Which word fits?",
+"o": [
+"den",
+"dem"
+],
+"a": 0,
+"x": 1
+},
+{
+"see": "bei ___ Arbeit (die Arbeit = work)",
+"ask": "Which word fits?",
+"o": [
+"die",
+"der"
+],
+"a": 1
+}
+]
+},
+{
+"id": "c-un",
+"lv": "A2",
+"cat": "meaning",
+"see": "un-, zer-, ver-",
+"says": "not / to pieces / wrong, away",
+"how": "unklar = not clear. zerlegen = take to pieces. sich verlaufen = lose the way. ver- is weaker: it often means wrong, away or changed.",
+"link": "un- is the same in English: unclear, unsafe. For zer- think of a part that falls into pieces.",
+"ex": [
+{
+"de": "Die Pumpe ist undicht.",
+"en": "The pump is leaking."
+},
+{
+"de": "Ich habe mich vertippt.",
+"en": "I made a typing mistake."
+}
+],
+"but": "ver- does not always help: verstehen (understand) and verkaufen (sell) have nothing wrong in them.",
+"end": "",
+"q": [
+{
+"see": "undicht (dicht = tight)",
+"ask": "What does it mean?",
+"o": [
+"very tight",
+"not tight"
+],
+"a": 1
+},
+{
+"see": "die Pumpe zerlegen",
+"ask": "What do you do with the pump?",
+"o": [
+"take it apart",
+"put it together"
+],
+"a": 0
+},
+{
+"see": "Ich habe mich verlaufen. (laufen = walk)",
+"ask": "What happened?",
+"o": [
+"I walked fast",
+"I lost the way"
+],
+"a": 1
+},
+{
+"see": "verstehen (stehen = stand)",
+"ask": "What does it mean?",
+"o": [
+"to understand",
+"to stand wrong"
+],
+"a": 0,
+"x": 1
+},
+{
+"see": "unsicher (sicher = sure, safe)",
+"ask": "What does it mean?",
+"o": [
+"not sure",
+"very sure"
+],
+"a": 0
+}
+]
+},
+{
+"id": "c-bar",
+"lv": "A2",
+"cat": "meaning",
+"see": "-bar",
+"says": "It can be done",
+"how": "austauschen = replace, austauschbar = can be replaced. lesen = read, lesbar = can be read. Verb plus -bar.",
+"link": "It is the English -able: readable is lesbar, washable is waschbar, doable is machbar.",
+"ex": [
+{
+"de": "Ist das Teil noch lieferbar?",
+"en": "Is the part still available?"
+},
+{
+"de": "Das ist machbar.",
+"en": "That is doable."
+}
+],
+"but": "bar alone is something else: 6 bar is a pressure, and bar zahlen means pay cash. wunderbar just means wonderful.",
+"end": "",
+"q": [
+{
+"see": "austauschbar (austauschen = replace)",
+"ask": "What does it mean?",
+"o": [
+"was replaced",
+"can be replaced"
+],
+"a": 1
+},
+{
+"see": "nicht lesbar (lesen = read)",
+"ask": "What does it mean?",
+"o": [
+"cannot be read",
+"nobody wants to read"
+],
+"a": 0
+},
+{
+"see": "Der Druck ist 6 bar. (Druck = pressure)",
+"ask": "What is bar here?",
+"o": [
+"can be pressed",
+"a unit of pressure"
+],
+"a": 1,
+"x": 1
+},
+{
+"see": "essbar (essen = eat)",
+"ask": "What does it mean?",
+"o": [
+"you can eat it",
+"you ate it"
+],
+"a": 0
+},
+{
+"see": "lösbar (lösen = solve)",
+"ask": "What does it mean?",
+"o": [
+"is solved already",
+"can be solved"
+],
+"a": 1
+}
+]
+},
+{
+"id": "c-los",
+"lv": "A2",
+"cat": "meaning",
+"see": "-los",
+"says": "Without it",
+"how": "die Kosten, kostenlos = without costs, free. der Draht, drahtlos = without wire. The thing in front is not there.",
+"link": "It is the English -less: drahtlos is wireless, schlaflos is sleepless.",
+"ex": [
+{
+"de": "Der Versand ist kostenlos.",
+"en": "Shipping is free."
+},
+{
+"de": "Das Rohr ist nahtlos.",
+"en": "The pipe is seamless."
+}
+],
+"but": "los alone is a different word: Was ist los? = What is the matter? Los geht's! = Let's go!",
+"end": "",
+"q": [
+{
+"see": "kostenlos (Kosten = costs)",
+"ask": "What does it mean?",
+"o": [
+"free",
+"expensive"
+],
+"a": 0
+},
+{
+"see": "nahtlos (Naht = seam)",
+"ask": "What does it mean?",
+"o": [
+"with a strong seam",
+"without a seam"
+],
+"a": 1
+},
+{
+"see": "arbeitslos (Arbeit = work)",
+"ask": "What does it mean?",
+"o": [
+"without a job",
+"with a lot of work"
+],
+"a": 0
+},
+{
+"see": "Was ist los?",
+"ask": "What does it mean?",
+"o": [
+"What is missing?",
+"What is the matter?"
+],
+"a": 1,
+"x": 1
+},
+{
+"see": "sinnlos (Sinn = sense)",
+"ask": "What does it mean?",
+"o": [
+"makes no sense",
+"makes sense"
+],
+"a": 0
+}
+]
+},
+{
+"id": "c-back",
+"lv": "A1",
+"cat": "meaning",
+"see": "Stück|liste",
+"says": "Read long words from the back",
+"how": "The last part says what it is, the parts before say which kind. Stückliste: a Liste, a list of parts.",
+"link": "English does it too, with gaps: a coffee machine is a machine. German only takes the gaps away.",
+"ex": [
+{
+"de": "Hast du das Datenblatt?",
+"en": "Do you have the data sheet?"
+},
+{
+"de": "Die Kaffeemaschine ist kaputt.",
+"en": "The coffee machine is broken."
+}
+],
+"but": "Some words have a meaning of their own: Handschuh is Hand + Schuh, but it is a glove, not a shoe.",
+"end": "",
+"q": [
+{
+"see": "Wandstärke (Wand = wall, Stärke = thickness)",
+"ask": "What is it?",
+"o": [
+"a wall",
+"a thickness"
+],
+"a": 1
+},
+{
+"see": "Pumpengehäuse (Gehäuse = housing)",
+"ask": "What is it?",
+"o": [
+"a housing",
+"a pump"
+],
+"a": 0
+},
+{
+"see": "Handschuh (Hand + Schuh)",
+"ask": "What is it?",
+"o": [
+"a shoe",
+"a glove"
+],
+"a": 1,
+"x": 1
+},
+{
+"see": "Apfelkuchen (Apfel = apple, Kuchen = cake)",
+"ask": "What is it?",
+"o": [
+"an apple",
+"a cake"
+],
+"a": 1
+},
+{
+"see": "Kuchengabel (Kuchen = cake, Gabel = fork)",
+"ask": "What is it?",
+"o": [
+"a fork",
+"a cake"
+],
+"a": 0
+}
+]
+},
+{
+"id": "c-twins",
+"lv": "A1",
+"cat": "meaning",
+"see": "z = t, t = d",
+"says": "Hidden English words",
+"how": "Swap one sound: z is often t (zehn, ten), t is d (Tür, door), f or pf is p (Schiff, ship), ch is k (machen, make).",
+"link": "English and German are sisters. Many words were once the same, then German changed some sounds.",
+"ex": [
+{
+"de": "Das Loch ist zehn Millimeter tief.",
+"en": "The hole is ten millimetres deep."
+},
+{
+"de": "Machst du mir einen Kaffee?",
+"en": "Will you make me a coffee?"
+}
+],
+"but": "Some words look like twins and are not: bekommen = get, not become. Gift = poison, not a present.",
+"end": "",
+"q": [
+{
+"see": "tief (t is d, f is p)",
+"ask": "Guess the English word.",
+"o": [
+"thief",
+"deep"
+],
+"a": 1
+},
+{
+"see": "das Herz (z is t)",
+"ask": "Guess the English word.",
+"o": [
+"heart",
+"hers"
+],
+"a": 0
+},
+{
+"see": "brechen (ch is k)",
+"ask": "Guess the English word.",
+"o": [
+"to bring",
+"to break"
+],
+"a": 1
+},
+{
+"see": "bekommen",
+"ask": "What does it mean?",
+"o": [
+"to become",
+"to get"
+],
+"a": 1,
+"x": 1
+},
+{
+"see": "die Pfanne (pf is p)",
+"ask": "Guess the English word.",
+"o": [
+"pan",
+"fan"
+],
+"a": 0
+}
+]
+},
+{
+"id": "c-prefix",
+"lv": "A2",
+"cat": "meaning",
+"see": "ein, aus, ab, an",
+"says": "in, out, off, on",
+"how": "einbauen = put in. ausbauen = take out. abschneiden = cut off. anmachen = switch on. The small word gives the direction.",
+"link": "English puts the small word after the verb: get in, get out, cut off, turn on. The German basic form has it in front: einsteigen, abschneiden.",
+"ex": [
+{
+"de": "Wir müssen die alte Dichtung ausbauen.",
+"en": "We have to take out the old seal."
+},
+{
+"de": "Kannst du das Licht anmachen?",
+"en": "Can you turn on the light?"
+}
+],
+"but": "Sometimes the sum does not work: anfangen is an + fangen (catch), but it means begin. Learn those as one word.",
+"end": "",
+"q": [
+{
+"see": "abschneiden (schneiden = cut)",
+"ask": "What does it mean?",
+"o": [
+"cut in",
+"cut off"
+],
+"a": 1
+},
+{
+"see": "die Pumpe ausbauen (bauen = build)",
+"ask": "What do you do with the pump?",
+"o": [
+"take it out",
+"put it in"
+],
+"a": 0
+},
+{
+"see": "Hier steigen wir aus. (steigen = step)",
+"ask": "What do we do?",
+"o": [
+"get in",
+"get out"
+],
+"a": 1
+},
+{
+"see": "anfangen (fangen = catch)",
+"ask": "What does it mean?",
+"o": [
+"to begin",
+"to catch"
+],
+"a": 0,
+"x": 1,
+"why": "anfangen is an + fangen (catch), but together it means begin."
+},
+{
+"see": "den Filter einbauen (bauen = build)",
+"ask": "What do you do with the filter?",
+"o": [
+"take it out",
+"put it in"
+],
+"a": 1
+}
+]
+},
+{
+"id": "c-split",
+"lv": "A1",
+"cat": "verb",
+"see": "... an. / ... aus.",
+"says": "The verb has two halves",
+"how": "Ich rufe dich an. The small word at the very end belongs to the verb: anrufen. Read to the end, then you know the verb.",
+"link": "English does it too: turn the machine off. turn and off belong together, with the machine in the middle.",
+"ex": [
+{
+"de": "Ich schaue mir das gleich an.",
+"en": "I will have a look at it in a moment."
+},
+{
+"de": "Das Meeting fällt heute aus.",
+"en": "The meeting is cancelled today."
+}
+],
+"but": "After kann, muss, will and so on, the two halves are together again at the end: Ich muss dich anrufen.",
+"end": "",
+"q": [
+{
+"see": "Ich rufe dich morgen an.",
+"ask": "What is the verb?",
+"o": [
+"rufen",
+"anrufen"
+],
+"a": 1
+},
+{
+"see": "Machst du bitte das Fenster zu?",
+"ask": "What is the verb?",
+"o": [
+"zumachen",
+"machen"
+],
+"a": 0
+},
+{
+"see": "Der Zug kommt um acht ___. (ankommen)",
+"ask": "Which word fits?",
+"o": [
+"kommen",
+"an"
+],
+"a": 1
+},
+{
+"see": "Ich muss dich morgen ___. (anrufen)",
+"ask": "Which word fits?",
+"o": [
+"anrufen",
+"an"
+],
+"a": 0,
+"x": 1
+},
+{
+"see": "Ich komme am Samstag gern mit.",
+"ask": "What is the verb?",
+"o": [
+"mitkommen",
+"kommen"
+],
+"a": 0
+}
+]
+},
+{
+"id": "c-ieren",
+"lv": "A1",
+"cat": "verb",
+"see": "-ieren",
+"says": "A verb you can often guess",
+"how": "reparieren, importieren, telefonieren, montieren: most of these verbs came from other languages. The front part often looks like English.",
+"link": "Cut off -ieren and read the front: import, repar, organis. English import, repair, organise. Say ie like a long ee.",
+"ex": [
+{
+"de": "Wer montiert die Pumpe?",
+"en": "Who is assembling the pump?"
+},
+{
+"de": "Das funktioniert leider nicht.",
+"en": "Unfortunately that does not work."
+}
+],
+"but": "Two traps: kontrollieren mostly means check, not control. And verlieren (lose) is an old German verb, no help from English.",
+"end": "",
+"q": [
+{
+"see": "reparieren",
+"ask": "What does it mean?",
+"o": [
+"to prepare",
+"to repair"
+],
+"a": 1
+},
+{
+"see": "Er telefoniert gerade.",
+"ask": "What is he doing?",
+"o": [
+"He is on the phone",
+"He is watching TV"
+],
+"a": 0
+},
+{
+"see": "Kannst du die Maße kontrollieren? (Maße = sizes)",
+"ask": "What should you do with them?",
+"o": [
+"change them",
+"check them"
+],
+"a": 1,
+"x": 1
+},
+{
+"see": "die Daten importieren",
+"ask": "What does it mean?",
+"o": [
+"to import",
+"to delete"
+],
+"a": 0
+},
+{
+"see": "verlieren",
+"ask": "What does it mean?",
+"o": [
+"to vary",
+"to lose"
+],
+"a": 1,
+"x": 1,
+"why": "verlieren (lose) is an old German verb, so English does not help."
+}
+]
+},
+{
+"id": "c-st",
+"lv": "A1",
+"cat": "verb",
+"see": "-st",
+"says": "It is du",
+"how": "hast, kannst, warst, wolltest: -st at the end of the verb means du, now and in the past. You know who is meant before you hear du.",
+"link": "Older English had it as well: thou hast, thou canst. That is du hast, du kannst.",
+"ex": [
+{
+"de": "Hast du kurz Zeit?",
+"en": "Do you have a moment?"
+},
+{
+"de": "Wo warst du gestern?",
+"en": "Where were you yesterday?"
+}
+],
+"but": "ist also ends in -st, but it is er, sie or es: Wo ist er? For du it is bist. Also es passt, er liest: the s is already in passen and lesen.",
+"end": "",
+"q": [
+{
+"see": "Kannst ___ mir helfen?",
+"ask": "Who?",
+"o": [
+"ihr",
+"du"
+],
+"a": 1
+},
+{
+"see": "Wo ist ___?",
+"ask": "Who?",
+"o": [
+"du",
+"er"
+],
+"a": 1,
+"x": 1
+},
+{
+"see": "Wolltest ___ nicht mitkommen?",
+"ask": "Who?",
+"o": [
+"du",
+"er"
+],
+"a": 0
+},
+{
+"see": "___ hast recht.",
+"ask": "Who?",
+"o": [
+"Ich",
+"Du"
+],
+"a": 1
+},
+{
+"see": "Was machst ___ am Wochenende?",
+"ask": "Who?",
+"o": [
+"du",
+"wir"
+],
+"a": 0
+}
+]
+},
+{
+"id": "c-weil",
+"lv": "A2",
+"cat": "verb",
+"see": "weil, dass ...",
+"says": "The verb goes to the end",
+"how": "Ich bleibe hier, weil ich noch arbeite. After weil and dass the verb waits until the end of its part.",
+"link": "Think of brackets in a formula: weil opens the bracket, the verb closes it. Everything else goes between them.",
+"ex": [
+{
+"de": "Wir nehmen Edelstahl, weil das Wasser salzig ist.",
+"en": "We use stainless steel because the water is salty."
+},
+{
+"de": "Schön, dass du da bist!",
+"en": "Nice that you are here!"
+}
+],
+"but": "denn also means because, but the verb stays in its normal place: Ich gehe, denn ich bin müde. In fast talk you also hear that after weil. Do not write it.",
+"end": "",
+"q": [
+{
+"see": "Ich bleibe zu Hause, weil ich ...",
+"ask": "How does it end?",
+"o": [
+"bin krank",
+"krank bin"
+],
+"a": 1
+},
+{
+"see": "Ich glaube, dass der Druck ...",
+"ask": "How does it end?",
+"o": [
+"zu hoch ist",
+"ist zu hoch"
+],
+"a": 0
+},
+{
+"see": "Ich gehe nach Hause, denn ich ...",
+"ask": "How does it end?",
+"o": [
+"müde bin",
+"bin müde"
+],
+"a": 1,
+"x": 1
+},
+{
+"see": "Ich komme später, weil der Zug ...",
+"ask": "How does it end?",
+"o": [
+"Verspätung hat",
+"hat Verspätung"
+],
+"a": 0
+},
+{
+"see": "Alex sagt, dass er ...",
+"ask": "How does it end?",
+"o": [
+"hat keine Zeit",
+"keine Zeit hat"
+],
+"a": 1
+}
+]
+},
+{
+"id": "c-mal",
+"lv": "A1",
+"cat": "sound",
+"see": "mal",
+"says": "It makes it softer",
+"how": "Zeig mal! Kannst du mal kommen? With mal a request sounds relaxed and small. You do not translate it.",
+"link": "It works like 'just' or 'quickly' in English: Can you just have a look? Kannst du mal schauen?",
+"ex": [
+{
+"de": "Kannst du mal kurz schauen?",
+"en": "Can you have a quick look?"
+},
+{
+"de": "Warte mal, ich komme mit!",
+"en": "Wait a moment, I am coming too!"
+}
+],
+"but": "With a number, mal means times: 3 mal 4 ist 12. Ich war zweimal da = I was there two times.",
+"end": "",
+"q": [
+{
+"see": "Schau mal!",
+"ask": "What does mal do?",
+"o": [
+"It means one time",
+"It sounds softer"
+],
+"a": 1
+},
+{
+"see": "You ask a friend to show you something.",
+"ask": "Which sounds more relaxed?",
+"o": [
+"Zeig mal!",
+"Zeig!"
+],
+"a": 0
+},
+{
+"see": "3 mal 4 ist 12.",
+"ask": "What does mal mean here?",
+"o": [
+"please",
+"times"
+],
+"a": 1,
+"x": 1
+},
+{
+"see": "Kannst du ___ kurz kommen?",
+"ask": "Which word makes it softer?",
+"o": [
+"mal",
+"sofort"
+],
+"a": 0
+},
+{
+"see": "Ich war zweimal in Berlin.",
+"ask": "What does zweimal mean?",
+"o": [
+"two times",
+"two people"
+],
+"a": 0,
+"x": 1
+}
+]
+},
+{
+"id": "c-doch",
+"lv": "A2",
+"cat": "sound",
+"see": "Doch!",
+"says": "Yes, against a 'not'",
+"how": "Kommst du nicht? – Doch! Somebody says or asks something with nicht or kein, and you say the opposite is true.",
+"link": "English needs more words: 'You are not coming?' 'Yes, I am!' In German one word is enough: Doch!",
+"ex": [
+{
+"de": "Hast du keine Zeit? – Doch, klar!",
+"en": "Don't you have time? Yes, of course I do!"
+},
+{
+"de": "Das geht nicht. – Doch, schau mal!",
+"en": "That does not work. Yes, it does, look!"
+}
+],
+"but": "In the middle of a sentence doch does another job. Komm doch mit! is a friendly invitation, not an answer.",
+"end": "",
+"q": [
+{
+"see": "Kommst du nicht mit? – ___! (You are coming.)",
+"ask": "Which word fits?",
+"o": [
+"Ja",
+"Doch"
+],
+"a": 1
+},
+{
+"see": "Ist die Datei nicht da? – Doch!",
+"ask": "Is the file there?",
+"o": [
+"yes",
+"no"
+],
+"a": 0
+},
+{
+"see": "Hast du Zeit? – ___! (You have time.)",
+"ask": "Which word fits?",
+"o": [
+"Doch",
+"Ja"
+],
+"a": 1,
+"x": 1,
+"why": "There is no nicht in the question, so a normal Ja is right."
+},
+{
+"see": "Setz dich doch!",
+"ask": "What is it?",
+"o": [
+"a friendly invitation",
+"an answer: yes"
+],
+"a": 0,
+"x": 1
+},
+{
+"see": "Das passt nicht! – Doch!",
+"ask": "What does the second person say?",
+"o": [
+"It does not fit",
+"It fits"
+],
+"a": 1
+}
+]
+},
+{
+"id": "c-ja",
+"lv": "A2",
+"cat": "sound",
+"see": "ja, halt (inside)",
+"says": "we both know / it is so",
+"how": "Du kennst ja den Chef: ja = you know that already. Das ist halt so: halt = that is how it is, we cannot change it.",
+"link": "ja is like 'as you know' and halt is like 'just' in English: It is just like that. Das ist halt so.",
+"ex": [
+{
+"de": "Du kennst ja die alte Pumpe.",
+"en": "You already know the old pump."
+},
+{
+"de": "Dann gehen wir halt morgen.",
+"en": "Then we will just go tomorrow."
+}
+],
+"but": "At the start, Ja is a normal yes. Halt! alone means stop. And ja can show surprise: Das ist ja toll!",
+"end": "",
+"q": [
+{
+"see": "Edelstahl ist halt teuer. (Edelstahl = stainless steel)",
+"ask": "What does halt say?",
+"o": [
+"stop buying it",
+"that is how it is"
+],
+"a": 1
+},
+{
+"see": "Du weißt ja, wo der Drucker steht.",
+"ask": "Is it new for the other person?",
+"o": [
+"no, you both know it",
+"yes, it is news"
+],
+"a": 0
+},
+{
+"see": "Halt! Nicht anfassen!",
+"ask": "What does Halt mean here?",
+"o": [
+"that is how it is",
+"stop"
+],
+"a": 1,
+"x": 1,
+"why": "Halt! alone means stop."
+},
+{
+"see": "Ja, ich komme mit.",
+"ask": "What does Ja mean here?",
+"o": [
+"yes",
+"as you know"
+],
+"a": 0,
+"x": 1
+},
+{
+"see": "Der Bus kommt nicht. Dann laufen wir halt.",
+"ask": "How does it sound?",
+"o": [
+"very angry",
+"we accept it"
+],
+"a": 1
+}
+]
+},
+{
+"id": "c-short",
+"lv": "A1",
+"cat": "sound",
+"see": "hab, nix, was, 'ne",
+"says": "Short forms you hear",
+"how": "hab = habe, nix = nichts (nothing), was = etwas (something), 'ne = eine, 'n = ein or einen. People say this all day.",
+"link": "English does the same: want to becomes wanna, going to becomes gonna. You hear it, but not in a report.",
+"ex": [
+{
+"de": "Ich hab nix gehört.",
+"en": "I didn't hear anything."
+},
+{
+"de": "Hast du mal 'ne Minute?",
+"en": "Do you have a minute?"
+}
+],
+"but": "At the start of a question was is still 'what': Was ist das? And do not write nix or 'ne in a work mail.",
+"end": "",
+"q": [
+{
+"see": "Ich hab nix gesagt.",
+"ask": "What does nix mean?",
+"o": [
+"something",
+"nothing"
+],
+"a": 1
+},
+{
+"see": "Hast du 'ne Minute?",
+"ask": "What is 'ne short for?",
+"o": [
+"eine",
+"keine"
+],
+"a": 0
+},
+{
+"see": "Ich muss dir was zeigen.",
+"ask": "What does was mean here?",
+"o": [
+"what",
+"something"
+],
+"a": 1
+},
+{
+"see": "Was ist das?",
+"ask": "What does Was mean here?",
+"o": [
+"what",
+"something"
+],
+"a": 0,
+"x": 1
+},
+{
+"see": "Ich hab Hunger.",
+"ask": "What is hab short for?",
+"o": [
+"haben",
+"habe"
+],
+"a": 1
+}
+]
+}
+]

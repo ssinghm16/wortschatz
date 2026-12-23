@@ -1,8 +1,8 @@
-// Mein Wortschatz offline worker. Version: cb3f1b9e4b32
+// Mein Wortschatz offline worker. Version: 9a660867dac7
 // The app and its data are kept on the device, so it opens and works without internet.
 // AI, GitHub and LanguageTool requests always go straight to the network.
-const V = 'mw-cb3f1b9e4b32', LIB = 'mw-lib-2';
-const CORE = ["./", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png", "grammar.json?v=26", "extras.json?v=26", "dict.json?v=26"];
+const V = 'mw-9a660867dac7', LIB = 'mw-lib-2';
+const CORE = ["./", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon-maskable-512.png", "icons/apple-touch-icon.png", "icons/favicon-32.png", "grammar.json?v=27", "extras.json?v=27", "dict.json?v=27"];
 const SCOPE = new URL(self.registration.scope);
 const isShell = u => u.origin === SCOPE.origin && (u.pathname === SCOPE.pathname || u.pathname === SCOPE.pathname + 'index.html');
 self.addEventListener('install', e => {

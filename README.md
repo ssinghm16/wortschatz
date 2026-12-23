@@ -9,6 +9,12 @@ paid service is needed.
 - Look up words: article, plural, forms, separable verbs, example sentences. A built-in
   dictionary of about 22,600 words works offline, about 13,900 of them with example sentences
   (*More sentences with this word*); you can also type in your own words.
+- **Learn 3, then test them:** a word, a sentence and a quick code to look at first, then questions about
+  exactly these three. What you miss comes back; what you know fills your collection. No streaks.
+- **Quick codes:** 40 small signs that tell you something at once (*-ung* is die, *ge-...-t* is the past).
+- **Sie or du:** 42 situations, each said to a boss, a colleague and a friend.
+- **Build a sentence** by swiping its parts (office, CAD, pumps, friends): 1,241 reviewed sentences, 2,611 with endings.
+- **Tip of the day**, picked from your own mistakes: guess, see why, use it somewhere else.
 - **Learn today:** a five-minute session made from your words, a trick ("-ung is always die"), what to
   say when something happens, a mistake to fix, a one-minute read and a sentence to write.
 - **Spoken German:** 137 things people really say (*Nee. Passt schon. Ich bin gleich da.*), each with the
@@ -52,7 +58,7 @@ browsers get a simpler colour scheme.
 
 - **With a friend:** they open the web app. It starts empty and keeps its own words; nothing is shared between copies.
 - **With a teacher:** `teacher.html` (published at `/lehrer/`) needs no install and no account. It turns a typed list, a PDF with text or a Word file into a link that adds the words, and it shows a learner's report when the learner sends one. Everything travels inside the link; nothing is stored on a server.
-- Sentence patterns, topics and "when do I say it" notes come from `content/build.json`, `content/packs.json` and `content/use.json` (`tools/make_build.py`, then `tools/merge_content.py --write`).
+- Sentence patterns, topics, quick codes, Sie-or-du situations, tips and "when do I say it" notes come from `content/build.json`, `packs.json`, `codes.json`, `ways.json`, `moves.json` and `use.json` (`tools/make_build.py`, then `tools/merge_content.py --write`).
 
 ## Your data
 

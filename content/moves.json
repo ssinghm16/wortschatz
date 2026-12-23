@@ -1,0 +1,1729 @@
+[
+{
+"id": "m01",
+"lv": "A1",
+"w": "o",
+"k": [
+"polite",
+"natural"
+],
+"hook": "Your manager looks at your screen and says: 'Zeig mal.' So short! Is he angry?",
+"o": [
+"No, it is friendly",
+"Yes, a bit",
+"He wants to see it only once"
+],
+"a": 0,
+"tell": "mal makes a request soft and easy. Here it does not mean 'once'. 'Zeig!' alone would sound hard.",
+"link": "Think of a rubber seal between two metal parts. mal makes the contact soft.",
+"ex": {
+"de": "Zeig mal die neue Zeichnung.",
+"en": "Let me see the new drawing."
+},
+"also": {
+"de": "Probier mal die Pizza!",
+"en": "Try the pizza!"
+},
+"ch": "Only the verb and the thing are new: zeig became probier. mal stays right after the verb.",
+"mind": "With Sie it is: Zeigen Sie mal. The verb gets -en, and Sie stands before mal.",
+"do": "Say 'Schau mal!' once today when you show somebody something."
+},
+{
+"id": "m02",
+"lv": "A1",
+"w": "f",
+"k": [
+"word",
+"talk"
+],
+"hook": "You pay 9 euros with a 10 euro note and say: 'Stimmt so.' What happens?",
+"o": [
+"You get 1 euro back",
+"They check the price again",
+"They keep the 1 euro"
+],
+"a": 2,
+"tell": "Stimmt so means: it is right like this, keep the rest. stimmt means 'is correct'.",
+"link": "Think of a checked drawing: the number is right, nobody has to change it.",
+"ex": {
+"de": "Zehn Euro, stimmt so.",
+"en": "Ten euros, keep the change."
+},
+"also": {
+"de": "Das Maß stimmt so.",
+"en": "The dimension is right like this."
+},
+"ch": "At work you say what is right: das Maß. The words stimmt so stay.",
+"mind": "More than one: Die Maße stimmen. If there is a mistake: Das Maß stimmt nicht.",
+"do": "Look at one number on your screen. Check it and say: 'Stimmt.'"
+},
+{
+"id": "m03",
+"lv": "A1",
+"w": "o",
+"k": [
+"order"
+],
+"hook": "'Ich mache heute die Zeichnung.' Now start with heute. What comes next?",
+"o": [
+"Heute ich mache ...",
+"Heute mache ich ..."
+],
+"a": 1,
+"tell": "In a normal sentence the verb sits in place 2. If heute takes place 1, ich moves behind the verb.",
+"link": "The verb is like a bolt in hole number 2. The other parts can move around it.",
+"ex": {
+"de": "Heute mache ich die Zeichnung fertig.",
+"en": "Today I'll finish the drawing."
+},
+"also": {
+"de": "Am Samstag gehe ich ins Kino.",
+"en": "On Saturday I'm going to the cinema."
+},
+"ch": "Place 1 has two words now: Am Samstag. They count as one part, so the verb still comes next.",
+"mind": "und and aber do not count as place 1: Aber heute habe ich keine Zeit.",
+"do": "Say one plan for today. Start with 'Heute' and put the verb next."
+},
+{
+"id": "m04",
+"lv": "A1",
+"w": "a",
+"k": [
+"word"
+],
+"hook": "A friend says: 'Ich will nach Hause.' What does will mean here?",
+"o": [
+"He will go home later",
+"He wants to go home"
+],
+"a": 1,
+"tell": "will comes from wollen and means 'want'. It looks like English 'will', but it does not show the future.",
+"link": "Think of 'free will' in English: there, too, will is about what you want.",
+"ex": {
+"de": "Ich will heute nicht kochen.",
+"en": "I don't want to cook today."
+},
+"also": {
+"de": "Ich will das wirklich verstehen.",
+"en": "I really want to understand this."
+},
+"ch": "There is a new verb at the end: kochen became verstehen. Ich will stays.",
+"mind": "To ask for something, will sounds hard. Take möchte: Ich möchte einen Kaffee.",
+"do": "Say one true wish today: 'Ich will ... lernen.'"
+},
+{
+"id": "m05",
+"lv": "A1",
+"w": "o",
+"k": [
+"ask",
+"why",
+"tech"
+],
+"hook": "Two questions to your manager. Which one asks about the part, and not about him?",
+"o": [
+"Warum ist die Wand so dick?",
+"Warum machst du die Wand so dick?"
+],
+"a": 0,
+"tell": "Ask about the part and you sound curious. Warum machst du ...? can sound as if the person did something wrong.",
+"link": "Point at the part on the screen, not at the person. so is the same 'so' as in 'so thick'.",
+"ex": {
+"de": "Warum ist die Wand so dick?",
+"en": "Why is the wall so thick?"
+},
+"also": {
+"de": "Warum ist der Zug heute so voll?",
+"en": "Why is the train so full today?"
+},
+"ch": "There is a new thing and a new word after so. The frame Warum ist ... so ...? stays.",
+"mind": "If you ask about more than one thing, ist becomes sind: Warum sind die Löcher so groß?",
+"do": "Look at one part today and ask, even quietly: 'Warum ist das so ...?'"
+},
+{
+"id": "m06",
+"lv": "A1",
+"w": "f",
+"k": [
+"polite"
+],
+"hook": "In a café you say: 'Ich will einen Kaffee.' The grammar is fine. So what is the problem?",
+"o": [
+"It sounds a bit rude",
+"It means 'I had a coffee'",
+"einen is only for food"
+],
+"a": 0,
+"tell": "Ich will sounds like a child who wants it now. Ich hätte gern is the friendly way to order.",
+"link": "English has the same two steps: 'I want' and 'I would like'.",
+"ex": {
+"de": "Ich hätte gern einen Kaffee.",
+"en": "I'd like a coffee."
+},
+"also": {
+"de": "Ich hätte gern einen Termin am Montag.",
+"en": "I'd like an appointment on Monday."
+},
+"ch": "The thing is new: Kaffee became Termin, and a day comes after it. Both are der words, so einen stays.",
+"mind": "The thing is in the Akk.: der gives einen, die gives eine, das gives ein. Ich hätte gern eine Cola.",
+"do": "Order your next drink with 'Ich hätte gern ...', or practise it once at home."
+},
+{
+"id": "m07",
+"lv": "A1",
+"w": "o",
+"k": [
+"art",
+"word",
+"tech"
+],
+"hook": "der Druck, das Ventil. Put them together: is it der, die or das Druckventil?",
+"o": [
+"der",
+"die",
+"das"
+],
+"a": 2,
+"tell": "The last word decides. A Druckventil is a kind of Ventil, so it is das. The front part only explains.",
+"link": "A pressure valve is a valve, not a pressure. Look at the end of the word first.",
+"ex": {
+"de": "Das Druckventil ist kaputt.",
+"en": "The pressure valve is broken."
+},
+"also": {
+"de": "Die Haustür ist offen.",
+"en": "The front door is open."
+},
+"ch": "Now the last word is Tür: die Tür, so die Haustür. das Haus does not count.",
+"mind": "The plural comes from the last word, too: die Tür, die Türen, so die Haustüren.",
+"do": "Find one long word today. Look at its last part and say der, die or das."
+},
+{
+"id": "m08",
+"lv": "A1",
+"w": "f",
+"k": [
+"natural",
+"talk"
+],
+"hook": "Mia asks: 'Kommst du nicht mit?' But you do want to come. What do you say?",
+"o": [
+"Ja!",
+"Nein!",
+"Doch!"
+],
+"a": 2,
+"tell": "After a question with nicht or kein, doch means 'yes, I do'. With ja, people are not sure what you mean.",
+"link": "Like minus times minus in maths: the question has a no in it, and doch turns it into a plus.",
+"ex": {
+"de": "Kommst du nicht mit? – Doch, klar!",
+"en": "Aren't you coming? – Yes, of course I am!"
+},
+"also": {
+"de": "Ist die Zeichnung noch nicht fertig? – Doch, seit gestern.",
+"en": "Isn't the drawing ready yet? – Yes, it has been ready since yesterday."
+},
+"ch": "The question is new, but it also has nicht in it. So the answer starts with doch again.",
+"mind": "No nicht and no kein in the question? Then a normal ja is right: Kommst du mit? – Ja!",
+"do": "Ask yourself 'Lernst du heute kein Deutsch?' and answer aloud: 'Doch!'"
+},
+{
+"id": "m09",
+"lv": "A1",
+"w": "o",
+"k": [
+"word",
+"tech"
+],
+"hook": "zu can mean 'to' or 'closed'. What does it mean in 'Die Welle ist zu lang'?",
+"o": [
+"The shaft is too long",
+"The shaft is closed",
+"The shaft is very long"
+],
+"a": 0,
+"tell": "zu before a word like lang means 'too': more than it should be. sehr lang only means 'very long'.",
+"link": "English has 'to' and 'too'. German writes zu for both.",
+"ex": {
+"de": "Die Welle ist zu lang.",
+"en": "The shaft is too long."
+},
+"also": {
+"de": "Die Musik ist zu laut.",
+"en": "The music is too loud."
+},
+"ch": "There is a new thing and a new word after zu. ist zu stays.",
+"mind": "With a number, the number stands before zu: Die Welle ist zwei Millimeter zu lang.",
+"do": "Find one thing that is too much today: zu laut, zu kalt, zu teuer. Say it aloud."
+},
+{
+"id": "m10",
+"lv": "A1",
+"w": "a",
+"k": [
+"polite",
+"ask"
+],
+"hook": "You did not hear what somebody said. Which one can sound rude?",
+"o": [
+"Wie bitte?",
+"Was?",
+"Noch mal, bitte."
+],
+"a": 1,
+"tell": "Was? is short and hard. Good friends say it, but to others it can sound rude. Wie bitte? is always fine.",
+"link": "English has the same pair: 'What?' and 'Sorry?'",
+"ex": {
+"de": "Wie bitte? Ich habe dich nicht gehört.",
+"en": "Sorry? I didn't hear you."
+},
+"also": {
+"de": "Wie bitte? Welche Datei meinst du?",
+"en": "Sorry? Which file do you mean?"
+},
+"ch": "Now a question follows. It tells the other person exactly which part you missed.",
+"mind": "With Sie, the verb ends in -en: Welche Datei meinen Sie?",
+"do": "Say 'Wie bitte?' three times aloud. Your voice goes up at the end."
+},
+{
+"id": "m11",
+"lv": "A1",
+"w": "o",
+"k": [
+"past",
+"form"
+],
+"hook": "schicken becomes geschickt. So what does kaufen become?",
+"o": [
+"gekaufen",
+"gekauft",
+"kaufent"
+],
+"a": 1,
+"tell": "Cut off -en, put ge- in front and -t at the end. With ich habe it tells what you did. This is the Perfekt.",
+"link": "Like a clamp: ge- on the left, -t on the right, and the verb sits between them.",
+"ex": {
+"de": "Ich habe die Datei geschickt.",
+"en": "I sent the file."
+},
+"also": {
+"de": "Ich habe ein neues Handy gekauft.",
+"en": "I bought a new phone."
+},
+"ch": "schick became kauf. ge- and -t stayed, and the word is still at the end.",
+"mind": "Some common verbs end in -en here and can change inside: gesehen, gegessen, geschrieben.",
+"do": "Tonight, say one thing you did today: 'Ich habe ... gemacht.'"
+},
+{
+"id": "m12",
+"lv": "A1",
+"w": "f",
+"k": [
+"word",
+"talk"
+],
+"hook": "Alex says: 'Wir treffen uns um halb acht.' When should you be there?",
+"o": [
+"At 8:30",
+"At 7:30",
+"At 8:00"
+],
+"a": 1,
+"tell": "halb acht is half of the way to 8, so it is 7:30. German looks at the hour that is coming.",
+"link": "Think of a tank for the hour from 7 to 8. At halb acht it is half full.",
+"ex": {
+"de": "Wir treffen uns um halb acht.",
+"en": "We're meeting at half past seven."
+},
+"also": {
+"de": "Die Besprechung ist um halb zehn.",
+"en": "The meeting is at half past nine."
+},
+"ch": "The hour is new: zehn. You still go back half an hour, so it is 9:30.",
+"mind": "Not sure? Say neun Uhr dreißig. It is always clear, and it is normal at work.",
+"do": "Say 2:30 and 5:30 aloud: halb drei, halb sechs."
+},
+{
+"id": "m13",
+"lv": "A1",
+"w": "o",
+"k": [
+"natural",
+"talk"
+],
+"hook": "You show your model. Your manager only says: 'Passt.' Is that good or bad?",
+"o": [
+"Bad, he wants a change",
+"He needs more time",
+"Good, it is fine"
+],
+"a": 2,
+"tell": "passen means 'to fit'. Passt! is a short way to say: OK, good like this.",
+"link": "Think of a shaft that fits into its hole. No problem, done: passt.",
+"ex": {
+"de": "Passt das so? – Ja, passt.",
+"en": "Is it okay like this? – Yes, it's fine."
+},
+"also": {
+"de": "Samstag passt mir gut.",
+"en": "Saturday works well for me."
+},
+"ch": "Now a day fits you. Say who it is good for: mir.",
+"mind": "The person is in the Dat.: mir, dir, Ihnen. Passt Ihnen Montag?",
+"do": "When something is okay today, say 'Passt!' and not 'OK'."
+},
+{
+"id": "m14",
+"lv": "A1",
+"w": "f",
+"k": [
+"case",
+"natural"
+],
+"hook": "You stand at the bus stop and feel cold. What do Germans say?",
+"o": [
+"Ich bin kalt.",
+"Ich habe kalt.",
+"Mir ist kalt."
+],
+"a": 2,
+"tell": "German says 'To me it is cold'. Ich bin kalt sounds as if your body or your heart is cold.",
+"link": "Think of a sensor: the cold is outside and comes to you. So take mir, 'to me'.",
+"ex": {
+"de": "Mir ist kalt. Gehen wir rein?",
+"en": "I'm cold. Shall we go inside?"
+},
+"also": {
+"de": "Mir ist warm. Kann ich das Fenster aufmachen?",
+"en": "I'm warm. Can I open the window?"
+},
+"ch": "kalt became warm. Mir ist stays.",
+"mind": "To ask a friend, change mir to dir: Ist dir kalt? But 'I am hungry' is with ich: Ich habe Hunger.",
+"do": "Feel the room now and say it: 'Mir ist warm' or 'Mir ist kalt'."
+},
+{
+"id": "m15",
+"lv": "A1",
+"w": "o",
+"k": [
+"word",
+"form"
+],
+"hook": "One of these three is wrong. Can you find it?",
+"o": [
+"Ich habe keine Zeit.",
+"Das stimmt nicht.",
+"Ich habe nicht Auto."
+],
+"a": 2,
+"tell": "Before a thing without der, die, das, use kein: keine Zeit, kein Auto. For most other things, use nicht.",
+"link": "English has it too: 'no time', 'no problem'. kein is this 'no'.",
+"ex": {
+"de": "Ich habe heute keine Zeit.",
+"en": "I have no time today."
+},
+"also": {
+"de": "Ich habe kein Auto.",
+"en": "I don't have a car."
+},
+"ch": "die Zeit gives keine, das Auto gives kein.",
+"mind": "kein is just ein with a k in front, so it changes like ein: einen Stift gives keinen Stift.",
+"do": "Say one thing you do not have right now: 'Ich habe kein/keine/keinen ...'"
+},
+{
+"id": "m16",
+"lv": "A1",
+"w": "a",
+"k": [
+"word",
+"tech"
+],
+"hook": "You hear 'fünfundzwanzig'. Which number do you write down?",
+"o": [
+"52",
+"205",
+"25"
+],
+"a": 2,
+"tell": "German says the small number first: five and twenty. It works like this for 21, 48 or 99.",
+"link": "English does it from 13 to 19: in 'sixteen' you hear the six first, then the ten.",
+"ex": {
+"de": "Das kostet fünfundzwanzig Euro.",
+"en": "That costs twenty-five euros."
+},
+"also": {
+"de": "Die Schraube ist achtundzwanzig Millimeter lang.",
+"en": "The screw is twenty-eight millimetres long."
+},
+"ch": "In the number, only the first part is new: fünf became acht. undzwanzig stays.",
+"mind": "With a hundred, the hundred comes first: 125 is hundertfünfundzwanzig.",
+"do": "Read three numbers between 21 and 99 aloud, for example from a drawing."
+},
+{
+"id": "m17",
+"lv": "A1",
+"w": "o",
+"k": [
+"order",
+"form"
+],
+"hook": "'Kann ich die Datei ...?' One word is missing at the end. Which one?",
+"o": [
+"haben",
+"habe",
+"hat"
+],
+"a": 0,
+"tell": "After kann, muss, soll or will, the second verb waits at the end in its basic form: haben.",
+"link": "Like a bracket: kann opens it, haben closes it. All the rest sits inside.",
+"ex": {
+"de": "Kann ich die Datei haben?",
+"en": "Can I have the file?"
+},
+"also": {
+"de": "Kann ich mal das Salz haben?",
+"en": "Can I have the salt?"
+},
+"ch": "The thing is new: die Datei became das Salz. haben still closes the sentence.",
+"mind": "A der word becomes den: Kann ich den Schlüssel haben? More polite: Könnte ich ...?",
+"do": "Ask for one thing today with 'Kann ich ... haben?'"
+},
+{
+"id": "m18",
+"lv": "A1",
+"w": "f",
+"k": [
+"talk",
+"natural"
+],
+"hook": "A friend sees you, smiles and only says: 'Na?' What does it mean?",
+"o": [
+"'Hi, how are you?'",
+"'No, thanks.'",
+"'What do you want?'"
+],
+"a": 0,
+"tell": "Na? is a full greeting between people who know each other. You can answer: Na? Or: Gut, und dir?",
+"link": "Like 'Hey, how is it going?', but in two letters.",
+"ex": {
+"de": "Na, alles klar?",
+"en": "Hey, everything okay?"
+},
+"also": {
+"de": "Na, schon Feierabend?",
+"en": "So, done for today already?"
+},
+"ch": "Only the question after Na is new. This one is for a colleague who is leaving.",
+"mind": "Do not say it to customers or strangers. There, use Hallo or Guten Tag.",
+"do": "Greet a friend or a nice colleague with 'Na, alles klar?' today."
+},
+{
+"id": "m19",
+"lv": "A1",
+"w": "o",
+"k": [
+"tech",
+"word"
+],
+"hook": "A pump has no legs. So why does your colleague say: 'Die Pumpe läuft'?",
+"o": [
+"The pump is leaking",
+"The pump fell down",
+"The pump is running"
+],
+"a": 2,
+"tell": "laufen means 'to run' or 'to walk'. Machines, programs and projects can run, too.",
+"link": "English has the same picture: a motor runs, a program runs.",
+"ex": {
+"de": "Die Pumpe läuft wieder.",
+"en": "The pump is running again."
+},
+"also": {
+"de": "Wie läuft's mit der neuen Wohnung?",
+"en": "How are things going with the new flat?"
+},
+"ch": "Now a thing in your life runs, not a machine. The 's is short for es.",
+"mind": "The a changes with du and er: ich laufe, du läufst, er läuft. For a stop: Die Pumpe läuft nicht.",
+"do": "Look at one machine or program that is on and say: 'Das läuft.'"
+},
+{
+"id": "m20",
+"lv": "A1",
+"w": "f",
+"k": [
+"word"
+],
+"hook": "Jonas says: 'Ich bekomme einen Hund.' Is he turning into a dog?",
+"o": [
+"Yes, poor Jonas",
+"No, he is getting a dog",
+"No, he is walking a dog"
+],
+"a": 1,
+"tell": "bekommen means 'to get'. It only looks like 'become'. 'To become' is werden.",
+"link": "Picture two open hands: something comes to you. That is bekommen.",
+"ex": {
+"de": "Ich bekomme einen Hund.",
+"en": "I'm getting a dog."
+},
+"also": {
+"de": "Ich bekomme jeden Tag viele Mails.",
+"en": "I get a lot of emails every day."
+},
+"ch": "einen Hund became viele Mails. It is more than one now, so there is no einen.",
+"mind": "In the Perfekt it has no ge-: Ich habe deine Mail bekommen.",
+"do": "Name one thing you get today: 'Ich bekomme heute ...'"
+},
+{
+"id": "m21",
+"lv": "A1",
+"w": "o",
+"k": [
+"talk",
+"case"
+],
+"hook": "Friday. A colleague says: 'Schönes Wochenende!' Which answer is right?",
+"o": [
+"Danke, dir auch!",
+"Danke, du auch!"
+],
+"a": 0,
+"tell": "The wish goes to a person, so you need dir, 'to you'. It is short for: Ich wünsche dir das auch.",
+"link": "Like the address on a letter: the wish goes to somebody. The address is dir.",
+"ex": {
+"de": "Schönes Wochenende! – Danke, dir auch!",
+"en": "Have a nice weekend! – Thanks, you too!"
+},
+"also": {
+"de": "Guten Appetit! – Danke, dir auch!",
+"en": "Enjoy your meal! – Thanks, you too!"
+},
+"ch": "Only the wish is new. The answer stays the same.",
+"mind": "With Sie: Danke, Ihnen auch! To two or more friends: Danke, euch auch!",
+"do": "Wish somebody a nice evening today: 'Schönen Feierabend!'"
+},
+{
+"id": "m22",
+"lv": "A1",
+"w": "o",
+"k": [
+"case",
+"art"
+],
+"hook": "'Der Motor ist neu. Ich teste den Motor.' Why did der become den?",
+"o": [
+"There are two motors now",
+"Something is done to the motor",
+"den is used for machines"
+],
+"a": 1,
+"tell": "If somebody does something to a der word, der often becomes den. That is the Akk. die and das do not change.",
+"link": "It is like 'he' and 'him': he is new, I see him. der is new, I test den.",
+"ex": {
+"de": "Ich teste den Motor.",
+"en": "I'm testing the motor."
+},
+"also": {
+"de": "Ich nehme den Salat.",
+"en": "I'll have the salad."
+},
+"ch": "There is a new verb and a new thing. der Salat is a der word, too, so it is den again.",
+"mind": "ein changes in the same way: Das ist ein Salat. But: Ich nehme einen Salat.",
+"do": "Say what you see or take now, with a der word: 'Ich nehme den Stift.'"
+},
+{
+"id": "m23",
+"lv": "A1",
+"w": "f",
+"k": [
+"order",
+"word"
+],
+"hook": "'Ich rufe dich an.' Why is there a small an, all alone at the end?",
+"o": [
+"It means 'at you'",
+"It belongs to the verb rufe",
+"It makes it polite"
+],
+"a": 1,
+"tell": "The verb is anrufen, 'to call by phone'. In a normal sentence, an comes off and goes to the end.",
+"link": "Like 'pick up' in English: I pick you up. The small word goes to the end, too.",
+"ex": {
+"de": "Ich rufe dich heute Abend an.",
+"en": "I'll call you tonight."
+},
+"also": {
+"de": "Ich mache den Computer aus.",
+"en": "I'm turning off the computer."
+},
+"ch": "The verb is new: ausmachen, 'to turn off'. Now aus goes to the end.",
+"mind": "After kann or muss, the verb stays in one piece at the end: Ich muss dich anrufen.",
+"do": "When you turn off a light today, say: 'Ich mache das Licht aus.'"
+},
+{
+"id": "m24",
+"lv": "A1",
+"w": "o",
+"k": [
+"tech",
+"word"
+],
+"hook": "'Die Welle ist aus Stahl.' Is the shaft off, or is it something else?",
+"o": [
+"The shaft is switched off",
+"The shaft is made of steel",
+"The shaft is without steel"
+],
+"a": 1,
+"tell": "aus plus a material tells what a thing is made of. The material has no der, die or das here.",
+"link": "aus is like 'out of': the part came out of a piece of steel.",
+"ex": {
+"de": "Die Welle ist aus Stahl.",
+"en": "The shaft is made of steel."
+},
+"also": {
+"de": "Der Tisch ist aus Holz.",
+"en": "The table is made of wood."
+},
+"ch": "New thing, new material. ist aus stays.",
+"mind": "To ask, say: Aus welchem Material ist das? Or shorter: Woraus ist das?",
+"do": "Touch two things near you and say it: 'Das ist aus Holz, das ist aus Plastik.'"
+},
+{
+"id": "m25",
+"lv": "A1",
+"w": "a",
+"k": [
+"form",
+"tech"
+],
+"hook": "Something costs 5 €. How do you say the price?",
+"o": [
+"fünf Euros",
+"fünf Euro"
+],
+"a": 1,
+"tell": "After a number, Euro stays the same. Meter, Liter, Grad, Bar and Prozent stay the same, too.",
+"link": "On a drawing you write 1 mm and 10 mm. The unit never changes, and spoken German does the same.",
+"ex": {
+"de": "Das macht fünf Euro.",
+"en": "That's five euros."
+},
+"also": {
+"de": "Der Druck liegt bei zehn Bar.",
+"en": "The pressure is at ten bar."
+},
+"ch": "New number and new unit. The unit still gets no ending.",
+"mind": "Time words do change: eine Stunde, zwei Stunden, ein Tag, drei Tage.",
+"do": "Read one price and one dimension aloud today."
+},
+{
+"id": "m26",
+"lv": "A1",
+"w": "o",
+"k": [
+"word",
+"natural"
+],
+"hook": "'I am working on the drawing.' How does German show that it is right now?",
+"o": [
+"Ich bin arbeiten an ...",
+"Ich arbeite gerade an ...",
+"Ich arbeiten jetzt an ..."
+],
+"a": 1,
+"tell": "German has no form like English -ing here. Take the normal verb and add gerade, 'right now'.",
+"link": "gerade is like the green lamp on a machine: it is running at this moment.",
+"ex": {
+"de": "Ich arbeite gerade an der Zeichnung.",
+"en": "I'm working on the drawing right now."
+},
+"also": {
+"de": "Ich koche gerade. Ich rufe dich später an.",
+"en": "I'm cooking right now. I'll call you later."
+},
+"ch": "The verb is new: arbeite became koche. gerade stays behind it.",
+"mind": "gerade also means 'straight': Die Linie ist nicht gerade. The rest of the sentence shows which one it is.",
+"do": "Stop once today and say what you are doing: 'Ich ... gerade.'"
+},
+{
+"id": "m27",
+"lv": "A1",
+"w": "f",
+"k": [
+"natural",
+"talk"
+],
+"hook": "Mia says: 'Ich koche gern.' What do you learn about her?",
+"o": [
+"She likes cooking",
+"She cooks every day",
+"She cooks very well"
+],
+"a": 0,
+"tell": "gern behind the verb says that you like doing it. You need no extra verb for 'like'.",
+"link": "gern is like a small heart that you stick on the verb.",
+"ex": {
+"de": "Ich koche gern mit Freunden.",
+"en": "I like cooking with friends."
+},
+"also": {
+"de": "Ich arbeite gern mit SolidWorks.",
+"en": "I like working with SolidWorks."
+},
+"ch": "The verb and the last words are new. gern stays behind the verb.",
+"mind": "If you like a thing or a person, say mag: Ich mag Kaffee. But Ich hätte gern einen Kaffee means: I'd like one now.",
+"do": "Say one thing you like doing: 'Ich ... gern.' Then ask a friend: 'Und du?'"
+},
+{
+"id": "m28",
+"lv": "A1",
+"w": "o",
+"k": [
+"tech",
+"word"
+],
+"hook": "durch means 'through', fließen means 'to flow'. So what is the Durchfluss of a pump?",
+"o": [
+"The flow rate",
+"A hole in the pump",
+"The colour of the water"
+],
+"a": 0,
+"tell": "The Durchfluss is how much flows through in a certain time, for example 20 Liter pro Minute.",
+"link": "through and durch are old relatives: English th is often German d, as in think and denken.",
+"ex": {
+"de": "Der Durchfluss ist zu niedrig.",
+"en": "The flow rate is too low."
+},
+"also": {
+"de": "Darf ich mal bitte durch?",
+"en": "Can I get through, please?"
+},
+"ch": "Now durch stands alone at the end. gehen is left out, and everybody still understands you.",
+"mind": "With water, light or people, durch means 'through'. In maths it means 'divided by'. After it comes the Akk.: durch den Filter.",
+"do": "Say 'Der Durchfluss ist zu niedrig' and picture water in a thin pipe."
+},
+{
+"id": "m29",
+"lv": "A1",
+"w": "a",
+"k": [
+"order"
+],
+"hook": "'Ich komme heute.' Now you cannot come. Where do you put nicht?",
+"o": [
+"Ich nicht komme heute.",
+"Ich komme heute nicht."
+],
+"a": 1,
+"tell": "In a normal sentence, nicht never stands between ich and the verb. If the whole thing does not happen, nicht often goes to the end.",
+"link": "In English 'not' comes early: I am not coming. In German you often wait for it until the end.",
+"ex": {
+"de": "Ich komme heute nicht.",
+"en": "I'm not coming today."
+},
+"also": {
+"de": "Das Programm funktioniert nicht.",
+"en": "The program doesn't work."
+},
+"ch": "There is a new thing and a new verb. nicht is still the last word.",
+"mind": "Before a word like richtig or müde, nicht stands in front: Das ist nicht richtig.",
+"do": "Say one thing that does not work today: '... funktioniert nicht.'"
+},
+{
+"id": "m30",
+"lv": "A1",
+"w": "o",
+"k": [
+"ask",
+"polite"
+],
+"hook": "You want to offer help to a colleague. Which question is right?",
+"o": [
+"Will ich dir helfen?",
+"Muss ich dir helfen?",
+"Soll ich dir helfen?"
+],
+"a": 2,
+"tell": "Soll ich ...? is an offer. Muss ich ...? asks if you have to, so it sounds as if you do not want to.",
+"link": "soll and English 'shall' are old relatives: Shall I help you?",
+"ex": {
+"de": "Soll ich die Zeichnung ausdrucken?",
+"en": "Shall I print the drawing?"
+},
+"also": {
+"de": "Soll ich was mitbringen?",
+"en": "Shall I bring something?"
+},
+"ch": "The verb at the end is new: mitbringen. was is the short spoken form of etwas.",
+"mind": "For you and others together: Sollen wir ...? The answer is Ja, gern or Nein, danke.",
+"do": "Offer one small thing today: 'Soll ich dir einen Kaffee mitbringen?'"
+},
+{
+"id": "m31",
+"lv": "A1",
+"w": "f",
+"k": [
+"word",
+"case"
+],
+"hook": "'Ich gehe zu Hause.' People understand you, but one word is wrong. Which one?",
+"o": [
+"Hause: it must be Haus",
+"gehe: it must be bin gehen",
+"zu: it must be nach"
+],
+"a": 2,
+"tell": "nach Hause is the way, zu Hause is the place. You go nach Hause, and then you are zu Hause.",
+"link": "nach Hause is the road, zu Hause is the sofa.",
+"ex": {
+"de": "Ich gehe jetzt nach Hause.",
+"en": "I'm going home now."
+},
+"also": {
+"de": "Ich arbeite heute zu Hause.",
+"en": "I'm working at home today."
+},
+"ch": "You do not move now, you are there. So nach became zu.",
+"mind": "Always ask: is it the way or the place? Ich fahre nach Hause, but ich bin zu Hause.",
+"do": "Say 'Ich gehe jetzt nach Hause' when you leave, and 'Ich bin zu Hause' at your door."
+},
+{
+"id": "m32",
+"lv": "A1",
+"w": "o",
+"k": [
+"tech",
+"word"
+],
+"hook": "On the drawing you see 3,5. How do you read it aloud?",
+"o": [
+"drei Punkt fünf",
+"drei Komma fünf",
+"dreiundfünfzig"
+],
+"a": 1,
+"tell": "German writes a comma where English writes a point. So you say the word Komma.",
+"link": "Same place, other sign: 'three point five' is drei Komma fünf.",
+"ex": {
+"de": "Die Wand ist drei Komma fünf Millimeter dick.",
+"en": "The wall is three point five millimetres thick."
+},
+"also": {
+"de": "Es sind nur zwei Komma fünf Kilometer.",
+"en": "It's only two point five kilometres."
+},
+"ch": "New number, new unit. Komma stays in the middle.",
+"mind": "Prices are different: 3,50 € is drei Euro fünfzig, without Komma.",
+"do": "Find one number with a comma in it today and read it aloud."
+},
+{
+"id": "m33",
+"lv": "A1",
+"w": "f",
+"k": [
+"ask",
+"talk"
+],
+"hook": "'Wollen wir was essen gehen?' What does your friend want?",
+"o": [
+"To know if you ate",
+"To go and eat with you",
+"To cook for you"
+],
+"a": 1,
+"tell": "Wollen wir ...? is an easy way to share an idea: 'Shall we ...?' You can use it for almost any plan.",
+"link": "Picture an open hand: here is my idea, do you want to come along?",
+"ex": {
+"de": "Wollen wir was essen gehen?",
+"en": "Shall we go and eat something?"
+},
+"also": {
+"de": "Wollen wir kurz telefonieren?",
+"en": "Shall we have a quick call?"
+},
+"ch": "The end is new: telefonieren. The word kurz says that it will not take long.",
+"mind": "There is no du or Sie in it, so the sentence is the same for friends, managers and customers.",
+"do": "Suggest one small thing today: 'Wollen wir einen Kaffee trinken?'"
+},
+{
+"id": "m34",
+"lv": "A1",
+"w": "a",
+"k": [
+"past"
+],
+"hook": "Two short words help you a lot when you talk about yesterday. Which two?",
+"o": [
+"war and hatte",
+"bin and habe",
+"wird and kann"
+],
+"a": 0,
+"tell": "war means 'was', hatte means 'had'. This is the Präteritum, but people use these two all the time when they speak.",
+"link": "They look like English: war and 'was', hatte and 'had'.",
+"ex": {
+"de": "Gestern war ich müde und hatte Kopfschmerzen.",
+"en": "Yesterday I was tired and had a headache."
+},
+"also": {
+"de": "Heute war viel los, ich hatte keine Zeit.",
+"en": "It was busy today, I had no time."
+},
+"ch": "It is a new story, now about work. The same two words carry it: war and hatte.",
+"mind": "With du, add -st: du warst, du hattest. With wir, add -en or -n: wir waren, wir hatten.",
+"do": "Say how your day was: 'Heute war es ...'"
+},
+{
+"id": "m35",
+"lv": "A1",
+"w": "o",
+"k": [
+"word"
+],
+"hook": "'Ich brauche die Zeichnung bis Freitag.' When do you have to be ready?",
+"o": [
+"On Friday at the latest",
+"After Friday",
+"Only on Friday, not before"
+],
+"a": 0,
+"tell": "bis means 'until' and also 'by'. With a deadline, it names the last possible day.",
+"link": "Think of a hard stop on a machine axis: you can stop earlier, but you cannot go past it.",
+"ex": {
+"de": "Ich brauche die Zeichnung bis Freitag.",
+"en": "I need the drawing by Friday."
+},
+"also": {
+"de": "Ich bleibe bis Sonntag in Hamburg.",
+"en": "I'm staying in Hamburg until Sunday."
+},
+"ch": "With bleiben, it means 'until'. In German nothing changes: bis and the day.",
+"mind": "Bis Freitag! alone is a goodbye: See you on Friday! To ask, say: Bis wann brauchst du das?",
+"do": "Ask one colleague today: 'Bis wann brauchst du das?'"
+},
+{
+"id": "m36",
+"lv": "A1",
+"w": "o",
+"k": [
+"natural",
+"art"
+],
+"hook": "'Wo ist der Drucker?' 'Der ist im Flur.' Who or what is Der in the answer?",
+"o": [
+"A man in the hall",
+"The hall",
+"The printer"
+],
+"a": 2,
+"tell": "When people speak, der, die or das alone can mean 'it' or 'that one'. It points back to the thing.",
+"link": "Like in a parts list: first the full name, then only the short number.",
+"ex": {
+"de": "Wo ist der Drucker? – Der ist im Flur.",
+"en": "Where is the printer? – It's in the hall."
+},
+"also": {
+"de": "Kennst du die Serie? – Ja, die ist super.",
+"en": "Do you know the series? – Yes, it's great."
+},
+"ch": "die Serie is a die word, so the short word is die.",
+"mind": "For people, use er or sie. Der and die can sound rude, most of all if the person is in the room.",
+"do": "Point at a thing you know well and say: 'Der/Die/Das ist neu.'"
+},
+{
+"id": "m37",
+"lv": "A1",
+"w": "f",
+"k": [
+"natural",
+"word"
+],
+"hook": "Friday evening. Mia says: 'Ich bin total fertig.' What is she telling you?",
+"o": [
+"Her work is all done",
+"She is ready to go out",
+"She is very tired"
+],
+"a": 2,
+"tell": "fertig means 'finished' or 'ready'. But if a person is total fertig, he or she is very tired.",
+"link": "Think of a phone with an empty battery: it is finished for today.",
+"ex": {
+"de": "Ich bin total fertig, ich gehe ins Bett.",
+"en": "I'm so tired, I'm going to bed."
+},
+"also": {
+"de": "Ich bin mit der Zeichnung fertig.",
+"en": "I've finished the drawing."
+},
+"ch": "total is gone, and mit plus the work is new. Now the work is finished, not you.",
+"mind": "After mit comes the Dat.: die Zeichnung, but mit der Zeichnung. das Modell, but mit dem Modell.",
+"do": "When you finish something today, say: 'Fertig!'"
+},
+{
+"id": "m38",
+"lv": "A1",
+"w": "o",
+"k": [
+"natural",
+"talk"
+],
+"hook": "You show your work. Your manager says: 'Nicht schlecht!' What does he really mean?",
+"o": [
+"This is quite good",
+"This is not good enough",
+"This is bad"
+],
+"a": 0,
+"tell": "Not bad means good. Said with a smile, it is real praise. So you can be happy.",
+"link": "English has the same thing: 'Not bad!'",
+"ex": {
+"de": "Nicht schlecht, das sieht gut aus!",
+"en": "Not bad, that looks good!"
+},
+"also": {
+"de": "Der Film war nicht schlecht.",
+"en": "The film wasn't bad."
+},
+"ch": "Now you talk about a film in the past, so there is war. The meaning is 'quite good'.",
+"mind": "If aber comes next, listen well: Nicht schlecht, aber die Wand ist zu dünn.",
+"do": "Say 'Nicht schlecht!' when somebody shows you something good today."
+},
+{
+"id": "m39",
+"lv": "A1",
+"w": "o",
+"k": [
+"word"
+],
+"hook": "Your manager says: 'Das musst du nicht machen.' Are you allowed to do it?",
+"o": [
+"Yes, but you do not have to",
+"No, it is not allowed"
+],
+"a": 0,
+"tell": "muss nicht means 'do not have to'. It looks like 'must not', but nothing is forbidden.",
+"link": "muss nicht: the switch is free, you choose. darf nicht: the switch is locked.",
+"ex": {
+"de": "Das musst du heute nicht machen.",
+"en": "You don't have to do that today."
+},
+"also": {
+"de": "Du musst nichts mitbringen.",
+"en": "You don't have to bring anything."
+},
+"ch": "nicht became nichts, 'nothing'. You are still free to bring something.",
+"mind": "If something is really forbidden, it is darf nicht: Hier darf man nicht rauchen.",
+"do": "Say one thing you do not have to do today: 'Heute muss ich nicht ...'"
+},
+{
+"id": "m40",
+"lv": "A1",
+"w": "a",
+"k": [
+"order"
+],
+"hook": "English: 'I am going to Cologne tomorrow.' What comes first in German after the verb?",
+"o": [
+"The place, then the time",
+"The time, then the place"
+],
+"a": 1,
+"tell": "After the verb, German normally says the time first and then the place: morgen nach Köln.",
+"link": "Like a meeting in your calendar: first the time, then the room.",
+"ex": {
+"de": "Ich fahre morgen nach Köln.",
+"en": "I'm going to Cologne tomorrow."
+},
+"also": {
+"de": "Ich gehe um zehn in die Werkstatt.",
+"en": "I'm going to the workshop at ten."
+},
+"ch": "New time, new place. The order stays: first um zehn, then in die Werkstatt.",
+"mind": "You can also start with the time. Then the verb comes next: Morgen fahre ich nach Köln.",
+"do": "Say where you go next, with the time first: 'Ich gehe um ... in/zu ...'"
+},
+{
+"id": "m41",
+"lv": "A2",
+"w": "o",
+"k": [
+"order",
+"why"
+],
+"hook": "'Die Wand ist dick, weil der Druck hoch ist.' Why does ist run to the end?",
+"o": [
+"ist always comes last",
+"weil sends it there",
+"Because the sentence is long"
+],
+"a": 1,
+"tell": "weil gives a reason and sends the verb to the end. dass, wenn and ob send the verb there, too.",
+"link": "weil is like a spring: it pushes the verb to the far end.",
+"ex": {
+"de": "Die Wand ist dick, weil der Druck hoch ist.",
+"en": "The wall is thick because the pressure is high."
+},
+"also": {
+"de": "Ich komme später, weil ich noch einkaufen muss.",
+"en": "I'm coming later because I still have to go shopping."
+},
+"ch": "There are two verbs now: einkaufen muss. The one that belongs to ich, muss, comes last.",
+"mind": "When people speak, you also hear weil with normal order. When you write, keep the verb at the end.",
+"do": "Give one reason today: 'Ich ..., weil ich ... muss.'"
+},
+{
+"id": "m42",
+"lv": "A2",
+"w": "f",
+"k": [
+"past",
+"form"
+],
+"hook": "Ich habe gegessen, but ich bin gefahren. Why bin and not habe?",
+"o": [
+"You went from A to B",
+"It was a long time ago",
+"It happened on a weekend"
+],
+"a": 0,
+"tell": "Verbs for going from A to B take sein in the Perfekt: ich bin gefahren, gegangen, gekommen, geflogen.",
+"link": "Think of your dot on a map. If the dot moves to a new place, take bin.",
+"ex": {
+"de": "Am Samstag bin ich nach Hamburg gefahren.",
+"en": "On Saturday I went to Hamburg."
+},
+"also": {
+"de": "Ich bin heute zu spät gekommen.",
+"en": "I was late today."
+},
+"ch": "The verb is new: gekommen. You moved again, from home to work, so bin stays.",
+"mind": "A common exception: bleiben takes sein, too, but you do not move. Ich bin zu Hause geblieben.",
+"do": "Say how you got to work today: 'Ich bin mit dem Auto gefahren' or 'mit der Bahn'."
+},
+{
+"id": "m43",
+"lv": "A2",
+"w": "o",
+"k": [
+"polite",
+"talk"
+],
+"hook": "Your manager says: 'Wir können uns gern duzen.' What changes now?",
+"o": [
+"You must say Sie from now on",
+"You can say du from now on",
+"You should speak more quietly"
+],
+"a": 1,
+"tell": "duzen means 'to say du'. At work, the boss or the older person usually offers it. Answer with Gern!",
+"link": "Like the step from a last name to a first name in English.",
+"ex": {
+"de": "Wir können uns gern duzen. – Gern, ich bin Jonas.",
+"en": "We can say du to each other. – Sure, I'm Jonas."
+},
+"also": {
+"de": "Wollen wir du sagen? – Klar, ich bin Mia.",
+"en": "Shall we say du? – Sure, I'm Mia."
+},
+"ch": "Now you ask, for example a new neighbour. du sagen means the same as duzen.",
+"mind": "From then on, the verb changes too: Haben Sie kurz Zeit? becomes Hast du kurz Zeit?",
+"do": "Think of three people at work. Is it du or Sie with each of them?"
+},
+{
+"id": "m44",
+"lv": "A2",
+"w": "o",
+"k": [
+"why",
+"order"
+],
+"hook": "'The pressure is high, ... the wall is thick.' Which word means 'that is why'?",
+"o": [
+"obwohl",
+"trotzdem",
+"deshalb"
+],
+"a": 2,
+"tell": "deshalb brings the result. The verb comes right after it: deshalb ist die Wand so dick.",
+"link": "Think of a flow chart: deshalb is the arrow from the cause to the result.",
+"ex": {
+"de": "Der Druck ist hoch, deshalb ist die Wand so dick.",
+"en": "The pressure is high, that's why the wall is so thick."
+},
+"also": {
+"de": "Ich bin müde, deshalb bleibe ich heute zu Hause.",
+"en": "I'm tired, so I'm staying at home today."
+},
+"ch": "New cause and new result. The verb is still the next word after deshalb.",
+"mind": "Do not mix it with weil. After weil the verb is last: weil ich müde bin.",
+"do": "Say one result today: 'Ich habe Hunger, deshalb ...'"
+},
+{
+"id": "m45",
+"lv": "A2",
+"w": "a",
+"k": [
+"word",
+"past"
+],
+"hook": "'Ich wohne seit zwei Jahren hier.' Does this person still live here?",
+"o": [
+"Yes, still today",
+"No, that is over"
+],
+"a": 0,
+"tell": "seit: it started in the past and is still true. So German takes the Präsens: ich wohne.",
+"link": "Like a machine that was switched on two years ago and is still running.",
+"ex": {
+"de": "Ich wohne seit zwei Jahren hier.",
+"en": "I have lived here for two years."
+},
+"also": {
+"de": "Ich arbeite seit März in der Konstruktion.",
+"en": "I have worked in the design department since March."
+},
+"ch": "zwei Jahren tells how long, März tells when it started. seit works for both.",
+"mind": "After seit comes the Dat.: seit einem Jahr, seit einer Woche, seit zwei Jahren with -n.",
+"do": "Say it about yourself: 'Ich lerne seit ... Deutsch.'"
+},
+{
+"id": "m46",
+"lv": "A2",
+"w": "o",
+"k": [
+"order",
+"natural"
+],
+"hook": "Sentences with dass are hard. Can you leave dass out in 'Ich glaube, dass ...'?",
+"o": [
+"No, never",
+"Only in a letter",
+"Yes, that is normal"
+],
+"a": 2,
+"tell": "After ich glaube, ich denke or ich finde you can drop dass. Then the verb stays in place 2.",
+"link": "English does the same: 'I think that it is too high' or just 'I think it is too high'.",
+"ex": {
+"de": "Ich glaube, der Druck ist zu hoch.",
+"en": "I think the pressure is too high."
+},
+"also": {
+"de": "Ich glaube, der Laden hat schon zu.",
+"en": "I think the shop is already closed."
+},
+"ch": "A new sentence follows the comma. It is a normal one, so hat stands in place 2.",
+"mind": "If you do use dass, the verb goes to the end: Ich glaube, dass der Druck zu hoch ist.",
+"do": "Say one opinion today: 'Ich glaube, das ist ...'"
+},
+{
+"id": "m47",
+"lv": "A2",
+"w": "f",
+"k": [
+"polite",
+"form"
+],
+"hook": "'Das ist super' and 'Das wäre super'. What does wäre tell you?",
+"o": [
+"It was super yesterday",
+"It is not real yet, just an idea",
+"It is more than super"
+],
+"a": 1,
+"tell": "wäre means 'would be'. You talk about an idea, not a fact. It also sounds soft and polite.",
+"link": "See the two dots on the ä as a small thought cloud: it is only an idea.",
+"ex": {
+"de": "Grillen am Samstag? Das wäre super!",
+"en": "A barbecue on Saturday? That would be great!"
+},
+"also": {
+"de": "Wäre Dienstag okay für dich?",
+"en": "Would Tuesday be okay for you?"
+},
+"ch": "wäre goes to the front, because now it is a question.",
+"mind": "With Sie: Wäre Dienstag okay für Sie? With more than one: Wären zwei Wochen okay?",
+"do": "Suggest a time to somebody today: 'Wäre ... okay für dich?'"
+},
+{
+"id": "m48",
+"lv": "A2",
+"w": "o",
+"k": [
+"why",
+"tech",
+"case"
+],
+"hook": "The pump is loud. Somebody asks: 'Woran liegt das?' What does he want to know?",
+"o": [
+"Where the pump stands",
+"Who built the pump",
+"What the reason is"
+],
+"a": 2,
+"tell": "Das liegt an ... means 'the reason is ...'. liegen is 'to lie', but here it points to the cause.",
+"link": "Follow a cable from the problem to its other end. There lies the reason.",
+"ex": {
+"de": "Das liegt an der Dichtung.",
+"en": "It's because of the seal."
+},
+"also": {
+"de": "Das liegt am Wetter.",
+"en": "It's because of the weather."
+},
+"ch": "die Dichtung gives an der, das Wetter gives am. am is short for an dem.",
+"mind": "After an you need the Dat. here: am Motor, an der Pumpe, an den Schrauben.",
+"do": "When something does not work today, ask: 'Woran liegt das?'"
+},
+{
+"id": "m49",
+"lv": "A2",
+"w": "a",
+"k": [
+"word"
+],
+"hook": "'I know Mia' and 'I know the answer'. German has two verbs. Which one is for Mia?",
+"o": [
+"wissen",
+"kennen",
+"können"
+],
+"a": 1,
+"tell": "kennen: a person, a place or a thing that you have met or seen before. wissen: a fact in your head.",
+"link": "kennen is a face you have seen. wissen is a line in a data sheet.",
+"ex": {
+"de": "Ich kenne Mia, aber ich weiß nicht, wo sie wohnt.",
+"en": "I know Mia, but I don't know where she lives."
+},
+"also": {
+"de": "Ich kenne das Programm, aber ich weiß nicht, wie das geht.",
+"en": "I know the program, but I don't know how to do that."
+},
+"ch": "Mia became das Programm. kenne still goes with the thing, weiß with the fact.",
+"mind": "wissen is special: ich weiß, er weiß. There is no -e and no -t at the end.",
+"do": "Say one 'Ich kenne ...' and one 'Ich weiß nicht, ...' about your day."
+},
+{
+"id": "m50",
+"lv": "A2",
+"w": "o",
+"k": [
+"polite",
+"ask",
+"tech"
+],
+"hook": "You have an idea for a change. Which one sounds the softest?",
+"o": [
+"Mach die Wand dünner!",
+"Die Wand muss dünner sein.",
+"Könnte man die Wand dünner machen?"
+],
+"a": 2,
+"tell": "Könnte is 'could'. man means 'people in general'. You ask if it is possible and tell nobody what to do.",
+"link": "man is like an empty name field on a drawing: somebody does it, but nobody is named.",
+"ex": {
+"de": "Könnte man die Wand dünner machen?",
+"en": "Could we make the wall thinner?"
+},
+"also": {
+"de": "Könnte man das Fenster aufmachen?",
+"en": "Could we open the window?"
+},
+"ch": "The thing and the last verb are new. Könnte man stays.",
+"mind": "If you really mean one person, say it directly: Könntest du das Fenster aufmachen?",
+"do": "Look at one part or one thing at home: 'Könnte man das ... machen?'"
+},
+{
+"id": "m51",
+"lv": "A2",
+"w": "f",
+"k": [
+"natural",
+"ask"
+],
+"hook": "'Was machst du eigentlich am Wochenende?' What does eigentlich do here?",
+"o": [
+"It asks for the exact plan",
+"It shows that he is angry",
+"It makes the question relaxed"
+],
+"a": 2,
+"tell": "In a question, eigentlich means: I just thought of it. The question sounds friendly and curious.",
+"link": "Like 'by the way' in English.",
+"ex": {
+"de": "Was machst du eigentlich am Wochenende?",
+"en": "What are you doing at the weekend, by the way?"
+},
+"also": {
+"de": "Warum ist die Welle eigentlich so lang?",
+"en": "Why is the shaft so long, actually?"
+},
+"ch": "It is a work question now. eigentlich still stands in the middle: after du, after die Welle.",
+"mind": "In a normal sentence, an aber often follows: Eigentlich gern, aber heute habe ich keine Zeit.",
+"do": "Put eigentlich into one question today: 'Wie lange ... eigentlich ...?'"
+},
+{
+"id": "m52",
+"lv": "A2",
+"w": "o",
+"k": [
+"case"
+],
+"hook": "Ich gehe in die Kantine. Ich bin in der Kantine. Why die first and then der?",
+"o": [
+"Kantine can be die or der",
+"First you go there, then you are there",
+"One of them is a mistake"
+],
+"a": 1,
+"tell": "Going into a place: in with the Akk., in die. Being in it: in with the Dat., in der.",
+"link": "On a floor plan: an arrow into the room is Akk., a dot in the room is Dat.",
+"ex": {
+"de": "Ich gehe jetzt in die Kantine.",
+"en": "I'm going to the canteen now."
+},
+"also": {
+"de": "Wir sind gerade in der Stadt.",
+"en": "We're in town right now."
+},
+"ch": "sind means you are already there. No arrow, so die became der.",
+"mind": "For der and das words: in den Keller, ins Kino to go there. im Keller, im Kino to be there.",
+"do": "Say it twice today: 'Ich gehe in die Küche.' Then: 'Ich bin in der Küche.'"
+},
+{
+"id": "m53",
+"lv": "A2",
+"w": "a",
+"k": [
+"word",
+"form"
+],
+"hook": "'Beim Kochen höre ich Musik.' What does this person do?",
+"o": [
+"Cook first, then hear music",
+"Both at the same time",
+"Listen to a cook who sings"
+],
+"a": 1,
+"tell": "beim plus a verb with a big letter means 'while doing it': beim Kochen, beim Essen, beim Lernen.",
+"link": "English says 'while cooking'. German takes beim, and the verb gets a big letter.",
+"ex": {
+"de": "Beim Kochen höre ich Musik.",
+"en": "While cooking, I listen to music."
+},
+"also": {
+"de": "Beim Testen war die Pumpe sehr laut.",
+"en": "During testing, the pump was very loud."
+},
+"ch": "kochen became testen. Both times the next word is the verb: höre, war.",
+"mind": "beim is short for bei dem. The verb is now a das word, so write it big: das Kochen.",
+"do": "Say what you do at the same time as something else: 'Beim Essen ... ich ...'"
+},
+{
+"id": "m54",
+"lv": "A2",
+"w": "o",
+"k": [
+"why",
+"order",
+"tech"
+],
+"hook": "'Wir brauchen eine Dichtung, damit nichts ausläuft.' What does damit mean?",
+"o": [
+"because",
+"although",
+"so that"
+],
+"a": 2,
+"tell": "damit tells the goal, the thing you want to reach. The verb goes to the end: damit nichts ausläuft.",
+"link": "weil looks back to the reason. damit looks forward to the goal.",
+"ex": {
+"de": "Wir brauchen eine Dichtung, damit nichts ausläuft.",
+"en": "We need a seal so that nothing leaks out."
+},
+"also": {
+"de": "Ich schreibe es auf, damit ich es nicht vergesse.",
+"en": "I'm writing it down so that I don't forget it."
+},
+"ch": "The goal is about ich now, so the verb is vergesse. It still comes last.",
+"mind": "At the start, damit can mean 'with it'. Then the verb comes next: Damit kann ich arbeiten.",
+"do": "Say why you do one thing today: 'Ich ..., damit ich ...'"
+},
+{
+"id": "m55",
+"lv": "A2",
+"w": "o",
+"k": [
+"order",
+"tech"
+],
+"hook": "'Wenn der Druck zu hoch ist, öffnet sich das Ventil.' Verb, comma, verb. A mistake?",
+"o": [
+"Yes, there is one verb too many",
+"Yes, the comma is wrong",
+"No, this is the rule"
+],
+"a": 2,
+"tell": "The whole wenn part counts as place 1. So the main verb comes right after the comma, in place 2.",
+"link": "Think of two flanges with a seal between them: verb, comma, verb.",
+"ex": {
+"de": "Wenn der Druck zu hoch ist, öffnet sich das Ventil.",
+"en": "When the pressure is too high, the valve opens."
+},
+"also": {
+"de": "Wenn ich Zeit habe, komme ich mit.",
+"en": "If I have time, I'll come along."
+},
+"ch": "The verbs are new, but they still meet at the comma: habe, komme.",
+"mind": "You can turn it around. Then nothing meets at the comma: Ich komme mit, wenn ich Zeit habe.",
+"do": "Finish this sentence for yourself today: 'Wenn ich Feierabend habe, ...'"
+},
+{
+"id": "m56",
+"lv": "A2",
+"w": "f",
+"k": [
+"natural",
+"word"
+],
+"hook": "Jonas says: 'Der Film war ganz gut.' How much did he like it?",
+"o": [
+"Very much, it was perfect",
+"It was okay, but not super",
+"Not at all"
+],
+"a": 1,
+"tell": "ganz can mean 'completely'. But ganz gut, said in a normal voice, is less than gut: 'okay, quite nice'.",
+"link": "Like a part that passes the test, but not with the best result.",
+"ex": {
+"de": "Der Film war ganz gut.",
+"en": "The film was quite good."
+},
+"also": {
+"de": "Das Modell ist ganz gut, aber die Wand ist zu dünn.",
+"en": "The model is quite good, but the wall is too thin."
+},
+"ch": "The model is the new thing, and an aber follows. The important message comes after aber.",
+"mind": "With words like neu or leer, ganz does mean 'completely': Die Pumpe ist ganz neu.",
+"do": "Say your opinion about your lunch today: super, gut or ganz gut?"
+},
+{
+"id": "m57",
+"lv": "A2",
+"w": "o",
+"k": [
+"ask",
+"order"
+],
+"hook": "'Wo ist die Datei?' Now start with 'Weißt du, ...'. What moves?",
+"o": [
+"ist goes to the end",
+"wo goes to the end",
+"Nothing moves"
+],
+"a": 0,
+"tell": "The question is now a part of a longer sentence. So the verb goes to the end: wo die Datei ist.",
+"link": "English moves it, too: 'Where is the file?' but 'Do you know where the file is?'",
+"ex": {
+"de": "Weißt du, wo die Datei ist?",
+"en": "Do you know where the file is?"
+},
+"also": {
+"de": "Weißt du, wann der Film anfängt?",
+"en": "Do you know when the film starts?"
+},
+"ch": "wo became wann. The verb anfangen stays in one piece, because it is at the end.",
+"mind": "No question word like wo or wann? Then take ob: Weißt du, ob die Datei fertig ist?",
+"do": "Ask one question today that starts with 'Weißt du, wo ...?'"
+},
+{
+"id": "m58",
+"lv": "A2",
+"w": "o",
+"k": [
+"tech",
+"form"
+],
+"hook": "'Das Teil wird geschweißt.' Who welds it?",
+"o": [
+"The part itself",
+"The sentence does not say",
+"The manager"
+],
+"a": 1,
+"tell": "wird plus a word like geschweißt means: this is done to the part. Only the work matters, not the person.",
+"link": "Like a work step in a production plan: welding, painting, testing. There is no name in it.",
+"ex": {
+"de": "Das Teil wird geschweißt.",
+"en": "The part gets welded."
+},
+"also": {
+"de": "Das Essen wird gleich gebracht.",
+"en": "The food will be brought in a minute."
+},
+"ch": "The thing and the ge- word are new. wird stays, and the ge- word stays at the end.",
+"mind": "With more than one thing, wird becomes werden: Die Teile werden geschweißt.",
+"do": "Take one part and say what is done to it: 'Das wird geschraubt', 'Das wird geklebt'."
+},
+{
+"id": "m59",
+"lv": "A2",
+"w": "o",
+"k": [
+"ask",
+"tech",
+"why"
+],
+"hook": "You ask: 'Wofür ist das Loch?' Answer: 'Zum Entlüften.' Luft is air. So why the hole?",
+"o": [
+"To let the air out",
+"To make the part light",
+"To hold a screw"
+],
+"a": 0,
+"tell": "zum plus a verb with a big letter says what a thing is for: zum Entlüften, zum Bohren, zum Messen.",
+"link": "Like the label on a tool box: for drilling, for cutting, for measuring.",
+"ex": {
+"de": "Das Loch ist zum Entlüften da.",
+"en": "The hole is there to let the air out."
+},
+"also": {
+"de": "Hast du was zum Schreiben?",
+"en": "Do you have something to write with?"
+},
+"ch": "The verb is new: schreiben. Now zum follows was, 'something'.",
+"mind": "If it is for a thing and not for doing something, take für: Das Loch ist für die Schraube.",
+"do": "Pick up one thing and say what it is for: 'Das ist zum ...'"
+},
+{
+"id": "m60",
+"lv": "A2",
+"w": "o",
+"k": [
+"tech",
+"why",
+"form"
+],
+"hook": "'Je höher der Druck, desto dicker die Wand.' What do je and desto do?",
+"o": [
+"They mean 'either' and 'or'",
+"They mean 'the more, the more'",
+"They mean 'first' and 'then'"
+],
+"a": 1,
+"tell": "They link two things that change together: the higher the pressure, the thicker the wall.",
+"link": "Picture a line in a diagram: one value goes up, and the other one goes up with it.",
+"ex": {
+"de": "Je höher der Druck, desto dicker die Wand.",
+"en": "The higher the pressure, the thicker the wall."
+},
+"also": {
+"de": "Je länger ich hier bin, desto mehr verstehe ich.",
+"en": "The longer I'm here, the more I understand."
+},
+"ch": "Now each half has a verb: bin at the end, and verstehe right after desto mehr.",
+"mind": "Both sides need the compared form: dicker, länger. Some are special: hoch, höher and viel, mehr.",
+"do": "Say the short one that everybody uses: 'Je mehr, desto besser.'"
+}
+]

@@ -117,6 +117,19 @@ for c in rede:
         p.pop('core', None)
         if p['de'] in core.get(c['id'], []): p['core'] = 1
 
+# office and friends: the same thing said to three people (ways), quick codes (codes), the tip of the day (moves)
+ways, codes, moves = (J('content/%s.json' % k) for k in ('ways', 'codes', 'moves'))
+for kind in (ways, codes, moves):
+    if len({x['id'] for x in kind}) != len(kind): problems.append('double id near ' + kind[0]['id'])
+# how often an ending really means this article, counted in dict.json (words of one's own, not the ending alone)
+nouns = [w for w in J('dict.json')['words'] if w[1] == 'n' and w[2] in ('der', 'die', 'das', 'm', 'f', 'n')]
+for c in codes:
+    c.pop('hit', None)
+    if c.get('end') and c.get('art'):
+        g = {'der': 'm', 'die': 'f', 'das': 'n'}
+        L = [w for w in nouns if any(e and w[0].lower().endswith(e) and len(w[0]) > len(e) + 1 for e in (c['end'], c.get('end2')))]
+        if len(L) >= 20: c['hit'] = [sum(1 for w in L if w[2] in (c['art'], g[c['art']])), len(L)]; print('code', c['id'], c['hit'])
+
 def dump_arr(items):
     return '[\n' + ',\n'.join(json.dumps(x, ensure_ascii=False, separators=(',', ':')) for x in items) + '\n]'
 
@@ -125,7 +138,7 @@ if '--write' in sys.argv:
     keys = [('frames', frames), ('practice', practice), ('cards', cards), ('terms', terms), ('rede', rede), ('cheats', cheats), ('tips', tips), ('sits', sits), ('fixes', fixes), ('reads', reads), ('talk', talk), ('learn', learn), ('quick', quick), ('tenses', J('content/tenses.json'))]
     # sentence kit (tools/make_build.py), topic packs, and when to say a word
     one = lambda f: json.dumps(J('content/%s.json' % f), ensure_ascii=False, separators=(',', ':'))
-    out = '{\n' + ',\n'.join(['"%s": %s' % (k, dump_arr(v)) for k, v in keys] + ['"%s": %s' % (k, one(k)) for k in ('build', 'packs', 'use')]) + '\n}\n'
+    out = '{\n' + ',\n'.join(['"%s": %s' % (k, dump_arr(v)) for k, v in keys] + ['"%s": %s' % (k, one(k)) for k in ('build', 'packs', 'use')] + ['"%s": %s' % (k, dump_arr(v)) for k, v in (('ways', ways), ('codes', codes), ('moves', moves))]) + '\n}\n'
     open(os.path.join(SRC, 'extras.json'), 'w', encoding='utf-8').write(out)
     json.load(open(os.path.join(SRC, 'extras.json'), encoding='utf-8'))
     json.load(open(os.path.join(SRC, 'grammar.json'), encoding='utf-8'))

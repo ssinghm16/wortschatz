@@ -1,0 +1,1052 @@
+[
+{
+"id": "w-why",
+"lv": "A2",
+"w": "o",
+"sit": "You want to know why a part is like this",
+"s": {
+"de": "Darf ich fragen, warum die Wand hier so dick ist?",
+"en": "May I ask why the wall is so thick here?"
+},
+"k": {
+"de": "Warum ist die Wand hier eigentlich so dick?",
+"en": "Why is the wall so thick here, actually?"
+},
+"c": {
+"de": "Warum ist das Ding so dick?",
+"en": "Why is this thing so thick?"
+},
+"ch": "After Darf ich fragen, warum ... the verb ist goes to the end. In a direct question it comes right after warum.",
+"nat": "eigentlich makes a why-question sound curious, not like blame.",
+"also": {
+"de": "Warum machen wir das eigentlich jeden Montag?",
+"en": "Why do we do that every Monday, actually?",
+"ch": "ist becomes machen wir. warum and eigentlich stay."
+}
+},
+{
+"id": "w-file",
+"lv": "A1",
+"w": "o",
+"sit": "You need a drawing from somebody",
+"s": {
+"de": "Könnten Sie mir bitte die Zeichnung schicken?",
+"en": "Could you send me the drawing, please?"
+},
+"k": {
+"de": "Kannst du mir die Zeichnung schicken?",
+"en": "Can you send me the drawing?"
+},
+"c": {
+"de": "Schickst du mir mal die Zeichnung?",
+"en": "Will you send me the drawing?"
+},
+"ch": "Könnten Sie becomes Kannst du. With friends schicken itself goes to the front: Schickst du ...?",
+"nat": "mir comes early, right after Sie or du: Kannst du mir ... Then comes the thing you want.",
+"also": {
+"de": "Kannst du mir den Link schicken?",
+"en": "Can you send me the link?",
+"ch": "der Link becomes den Link, because it is the thing you send (Akk.)."
+}
+},
+{
+"id": "w-ready",
+"lv": "A1",
+"w": "o",
+"sit": "Your drawing is ready",
+"s": {
+"de": "Die Zeichnung ist jetzt fertig. Ich schicke sie Ihnen gleich.",
+"en": "The drawing is ready now. I'll send it to you in a moment."
+},
+"k": {
+"de": "Die Zeichnung ist fertig. Ich schick sie dir gleich.",
+"en": "The drawing is ready. I'll send it to you in a moment."
+},
+"c": {
+"de": "So, fertig! Schick ich dir gleich.",
+"en": "There, done! I'll send it to you in a moment."
+},
+"ch": "Ihnen becomes dir. Both mean 'to you' (Dat.). sie is the drawing, because it is die Zeichnung.",
+"nat": "When Germans speak, the -e of ich schicke often falls away: ich schick.",
+"also": {
+"de": "Das Modell ist fertig. Ich schick es dir gleich.",
+"en": "The model is ready. I'll send it to you in a moment.",
+"ch": "das Modell is a das word, so sie becomes es."
+}
+},
+{
+"id": "w-moretime",
+"lv": "A1",
+"w": "o",
+"sit": "You need more time",
+"s": {
+"de": "Ich brauche leider noch etwas mehr Zeit. Ist Freitag auch in Ordnung?",
+"en": "Unfortunately I need a little more time. Is Friday all right too?"
+},
+"k": {
+"de": "Ich brauche noch ein bisschen. Geht Freitag auch?",
+"en": "I need a bit longer. Does Friday work too?"
+},
+"c": {
+"de": "Dauert noch. Freitag, okay?",
+"en": "It'll take a bit longer. Friday, okay?"
+},
+"ch": "etwas mehr Zeit gets shorter: ein bisschen. Ist ... in Ordnung? becomes Geht ...?",
+"nat": "Say a new day at once: Geht Freitag auch? Then the other person can plan.",
+"also": {
+"de": "Ich brauche noch zehn Minuten.",
+"en": "I need another ten minutes.",
+"ch": "After Ich brauche noch you can put any time: zehn Minuten, einen Tag, eine Woche."
+}
+},
+{
+"id": "w-disagree",
+"lv": "A2",
+"w": "o",
+"sit": "You do not agree",
+"s": {
+"de": "Das sehe ich etwas anders. Darf ich kurz erklären, warum?",
+"en": "I see that a little differently. May I briefly explain why?"
+},
+"k": {
+"de": "Ich seh das ein bisschen anders.",
+"en": "I see that a bit differently."
+},
+"c": {
+"de": "Nee, glaub ich nicht.",
+"en": "Nah, I don't think so."
+},
+"ch": "Das is first in the formal one, so the verb comes before ich: Das sehe ich. With ich first: Ich seh das.",
+"nat": "etwas or ein bisschen makes your 'no' soft. It is still clear that you do not agree.",
+"also": {
+"de": "Ich würde das ein bisschen anders machen.",
+"en": "I'd do that a bit differently.",
+"ch": "seh becomes würde, and a second verb comes at the end: machen."
+}
+},
+{
+"id": "w-feedback",
+"lv": "A2",
+"w": "o",
+"sit": "You want feedback on your drawing",
+"s": {
+"de": "Könnten Sie sich die Zeichnung bitte kurz ansehen? Ich hätte gern Ihre Meinung.",
+"en": "Could you take a quick look at the drawing, please? I'd like your opinion."
+},
+"k": {
+"de": "Kannst du mal kurz drüberschauen?",
+"en": "Can you have a quick look over it?"
+},
+"c": {
+"de": "Guck mal, passt das so?",
+"en": "Look, is it okay like this?"
+},
+"ch": "sich etwas ansehen is the careful verb. drüberschauen ('look over it') and gucken are everyday words.",
+"nat": "Passt das so? is a very common way to ask 'Is it okay like this?'. You can use it at work too.",
+"also": {
+"de": "Kannst du mal kurz über meine Mail schauen?",
+"en": "Can you have a quick look over my email?",
+"ch": "drüber means 'over it'. When you name the thing, say über: über meine Mail."
+}
+},
+{
+"id": "w-late",
+"lv": "A1",
+"w": "o",
+"sit": "You will be late",
+"s": {
+"de": "Entschuldigen Sie bitte, ich verspäte mich um etwa zehn Minuten.",
+"en": "I'm sorry, I'll be about ten minutes late."
+},
+"k": {
+"de": "Sorry, ich komme zehn Minuten später.",
+"en": "Sorry, I'll be ten minutes late."
+},
+"c": {
+"de": "Bin in zehn Minuten da, sorry!",
+"en": "I'll be there in ten minutes, sorry!"
+},
+"ch": "ich verspäte mich is the careful verb. To a colleague you just say ich komme später.",
+"nat": "In a chat message Germans often leave out ich: Bin gleich da. Komme später.",
+"also": {
+"de": "Mein Zug kommt zehn Minuten später.",
+"en": "My train is ten minutes late.",
+"ch": "ich komme becomes mein Zug kommt: the ending -e becomes -t."
+}
+},
+{
+"id": "w-dayoff",
+"lv": "A2",
+"w": "o",
+"sit": "You want a day off",
+"s": {
+"de": "Ich würde am Freitag gern Urlaub nehmen. Wäre das möglich?",
+"en": "I'd like to take Friday off. Would that be possible?"
+},
+"k": {
+"de": "Kann ich am Freitag freinehmen?",
+"en": "Can I take Friday off?"
+},
+"c": {
+"de": "Freitag nehm ich frei!",
+"en": "I'm taking Friday off!"
+},
+"ch": "After kann the verb is one word at the end: freinehmen. Without kann it splits: Ich nehm ... frei.",
+"nat": "Ich habe frei means 'I do not work that day'. You hear it all the time: Ich habe morgen frei.",
+"also": {
+"de": "Kann ich am Freitag früher gehen?",
+"en": "Can I leave earlier on Friday?",
+"ch": "Only the end is new: früher gehen in place of freinehmen."
+}
+},
+{
+"id": "w-dontknow",
+"lv": "A1",
+"w": "o",
+"sit": "You do not know the answer",
+"s": {
+"de": "Das weiß ich leider nicht. Ich kläre das und melde mich bei Ihnen.",
+"en": "Unfortunately I don't know. I'll find out and get back to you."
+},
+"k": {
+"de": "Weiß ich gerade nicht. Ich frag mal nach.",
+"en": "I don't know right now. I'll ask."
+},
+"c": {
+"de": "Keine Ahnung!",
+"en": "No idea!"
+},
+"ch": "klären ('to find out') is an office word. To a colleague say nachfragen. It splits: Ich frag nach.",
+"nat": "Keine Ahnung is fine with friends. To a customer it can sound as if you do not care.",
+"also": {
+"de": "Weiß ich noch nicht. Ich guck mal nach.",
+"en": "I don't know yet. I'll have a look.",
+"ch": "gerade becomes noch. nachfragen is to ask, nachgucken is to look it up. nach goes to the end."
+}
+},
+{
+"id": "w-mistake",
+"lv": "A2",
+"w": "o",
+"sit": "You made a mistake",
+"s": {
+"de": "Mir ist leider ein Fehler passiert. In der Stückliste fehlt ein Teil.",
+"en": "I'm afraid I made a mistake. A part is missing from the parts list."
+},
+"k": {
+"de": "Ich hab einen Fehler gemacht. In der Stückliste fehlt ein Teil.",
+"en": "I made a mistake. A part is missing from the parts list."
+},
+"c": {
+"de": "Oh Mann, ich hab Mist gebaut.",
+"en": "Oh man, I messed up."
+},
+"ch": "Mir ist ein Fehler passiert: it 'happened to me' (Dat.). Ich hab einen Fehler gemacht: I did it.",
+"nat": "Say the mistake first, then what you do now: Ich korrigiere das sofort.",
+"also": {
+"de": "Ich hab einen Termin vergessen.",
+"en": "I forgot an appointment.",
+"ch": "Fehler becomes Termin. Both are der words, so einen stays (Akk.)."
+}
+},
+{
+"id": "w-meaning",
+"lv": "A1",
+"w": "o",
+"sit": "You do not know a technical word",
+"s": {
+"de": "Können Sie mir bitte erklären, was Förderhöhe bedeutet?",
+"en": "Can you please explain to me what Förderhöhe means?"
+},
+"k": {
+"de": "Was heißt Förderhöhe genau?",
+"en": "What does Förderhöhe mean exactly?"
+},
+"c": {
+"de": "Förderhöhe? Was ist das denn?",
+"en": "Förderhöhe? What's that?"
+},
+"ch": "After erklären, was ... the verb bedeutet goes to the end. In the short question heißt comes second.",
+"nat": "denn has no meaning of its own here. It makes your question sound interested and friendly.",
+"also": {
+"de": "Was heißt das auf Englisch?",
+"en": "What does that mean in English?",
+"ch": "das stands for the word. Add auf Englisch and you ask for the English word."
+}
+},
+{
+"id": "w-slower",
+"lv": "A1",
+"w": "o",
+"sit": "Somebody speaks too fast",
+"s": {
+"de": "Könnten Sie bitte etwas langsamer sprechen? Ich lerne noch Deutsch.",
+"en": "Could you speak a little more slowly, please? I'm still learning German."
+},
+"k": {
+"de": "Kannst du ein bisschen langsamer reden?",
+"en": "Can you talk a bit more slowly?"
+},
+"c": {
+"de": "Langsam, langsam! Ich komm nicht mit.",
+"en": "Slow down! I can't keep up."
+},
+"ch": "sprechen becomes reden, the everyday word for 'to talk'. etwas becomes ein bisschen.",
+"nat": "Ich komm nicht mit means 'You are too fast for me'. The verb is mitkommen, so mit goes to the end.",
+"also": {
+"de": "Kannst du ein bisschen lauter reden?",
+"en": "Can you talk a bit louder?",
+"ch": "Only one word is new. The -er in langsamer and lauter means 'more'."
+}
+},
+{
+"id": "w-kitchen",
+"lv": "A1",
+"w": "o",
+"sit": "Small talk in the kitchen on Monday",
+"s": {
+"de": "Guten Morgen! Hatten Sie ein schönes Wochenende?",
+"en": "Good morning! Did you have a nice weekend?"
+},
+"k": {
+"de": "Morgen! Und, wie war dein Wochenende?",
+"en": "Morning! So, how was your weekend?"
+},
+"c": {
+"de": "Na, schönes Wochenende gehabt?",
+"en": "Hey, had a nice weekend?"
+},
+"ch": "Hatten Sie ...? becomes Wie war dein ...? Friends leave out hast du and only say gehabt at the end.",
+"nat": "Und, at the start shows interest, like 'so' in English. Make a tiny pause after it.",
+"also": {
+"de": "Und, wie war dein Urlaub?",
+"en": "So, how was your holiday?",
+"ch": "das Wochenende becomes der Urlaub. dein is the same for both."
+}
+},
+{
+"id": "w-endtalk",
+"lv": "A1",
+"w": "o",
+"sit": "You want to end a talk",
+"s": {
+"de": "Ich muss jetzt leider weiter. Vielen Dank für das Gespräch!",
+"en": "I'm afraid I have to go now. Thank you for the talk!"
+},
+"k": {
+"de": "Du, ich muss weitermachen. Bis später!",
+"en": "Hey, I have to get back to work. See you later!"
+},
+"c": {
+"de": "Ich muss los. Mach's gut!",
+"en": "I have to go. Take care!"
+},
+"ch": "Ich muss weiter and Ich muss los need no word for 'go'. German leaves it out, because it is clear.",
+"nat": "So, with a small pause after it often tells people that a talk ends now: So, ich muss weiter.",
+"also": {
+"de": "Ich muss zum Zug.",
+"en": "I have to get to my train.",
+"ch": "After Ich muss you can put a place: zum Zug, zum Arzt, nach Hause."
+}
+},
+{
+"id": "w-thanks",
+"lv": "A1",
+"w": "o",
+"sit": "Somebody helped you",
+"s": {
+"de": "Vielen Dank für Ihre Hilfe!",
+"en": "Thank you very much for your help!"
+},
+"k": {
+"de": "Danke für deine Hilfe!",
+"en": "Thanks for your help!"
+},
+"c": {
+"de": "Super, danke dir!",
+"en": "Great, thanks!"
+},
+"ch": "Ihre becomes deine. Both end in -e, because it is die Hilfe.",
+"nat": "Add one word and it sounds warmer: Danke dir! Or in the office: Danke Ihnen!",
+"also": {
+"de": "Danke für deine Geduld!",
+"en": "Thanks for your patience!",
+"ch": "die Geduld is a die word too, so deine stays the same."
+}
+},
+{
+"id": "w-deadline",
+"lv": "A1",
+"w": "o",
+"sit": "You ask about a deadline",
+"s": {
+"de": "Bis wann brauchen Sie die Zeichnung?",
+"en": "By when do you need the drawing?"
+},
+"k": {
+"de": "Bis wann brauchst du das?",
+"en": "By when do you need it?"
+},
+"c": {
+"de": "Wann brauchst du's?",
+"en": "When do you need it?"
+},
+"ch": "brauchen Sie becomes brauchst du. With friends you hear es ('it') in a very short form: 's.",
+"nat": "Bis wann asks for the last possible day or time. Wann alone is less exact.",
+"also": {
+"de": "Bis wann bist du heute im Büro?",
+"en": "Until when are you in the office today?",
+"ch": "Here bis wann means 'until when': you ask when somebody leaves."
+}
+},
+{
+"id": "w-dimension",
+"lv": "A2",
+"w": "o",
+"sit": "A dimension is wrong",
+"s": {
+"de": "Ich glaube, dieses Maß stimmt nicht. Könnten Sie das bitte prüfen?",
+"en": "I think this dimension isn't right. Could you check it, please?"
+},
+"k": {
+"de": "Das Maß hier stimmt nicht, oder?",
+"en": "This dimension isn't right, is it?"
+},
+"c": {
+"de": "Das kann nicht stimmen. Viel zu lang!",
+"en": "That can't be right. Much too long!"
+},
+"ch": "dieses Maß becomes das Maß hier. After kann the verb is stimmen and stands at the end.",
+"nat": "Ich glaube or a small oder? at the end makes it soft. You talk about the number, not the person.",
+"also": {
+"de": "Die Uhrzeit stimmt nicht, oder?",
+"en": "The time isn't right, is it?",
+"ch": "stimmt nicht works for numbers, times, names and bills. Only the first words change."
+}
+},
+{
+"id": "w-material",
+"lv": "A1",
+"w": "o",
+"sit": "You ask which material",
+"s": {
+"de": "Welches Material empfehlen Sie für die Welle?",
+"en": "Which material do you recommend for the shaft?"
+},
+"k": {
+"de": "Welches Material nehmen wir für die Welle?",
+"en": "Which material are we using for the shaft?"
+},
+"c": {
+"de": "Was nehmen wir da, Stahl?",
+"en": "What do we use there, steel?"
+},
+"ch": "empfehlen Sie becomes nehmen wir. nehmen is the everyday word when you choose something.",
+"nat": "Say your guess with the question: Stahl? Then the other person only has to say yes or no.",
+"also": {
+"de": "Welche Schraube nehmen wir hier?",
+"en": "Which screw are we using here?",
+"ch": "das Material: welches. die Schraube: welche. The ending follows the article."
+}
+},
+{
+"id": "w-flow",
+"lv": "A2",
+"w": "o",
+"sit": "You ask whether the flow rate is right",
+"s": {
+"de": "Könnten Sie bitte prüfen, ob der Durchfluss stimmt?",
+"en": "Could you please check whether the flow rate is right?"
+},
+"k": {
+"de": "Stimmt der Durchfluss so?",
+"en": "Is the flow rate right like this?"
+},
+"c": {
+"de": "Passt das mit dem Durchfluss?",
+"en": "Is the flow rate okay?"
+},
+"ch": "After ob the verb stimmt goes to the end. In the short question it comes first: Stimmt ...?",
+"nat": "Put the verb first and you have a question. German needs no extra word like 'do' or 'does'.",
+"also": {
+"de": "Stimmt die Adresse so?",
+"en": "Is the address right like this?",
+"ch": "der Durchfluss becomes die Adresse. The verb stays stimmt, because it is one thing."
+}
+},
+{
+"id": "w-propose",
+"lv": "A2",
+"w": "o",
+"sit": "You have an idea for a change",
+"s": {
+"de": "Ich hätte einen Vorschlag: Wir könnten die Wand etwas dünner machen.",
+"en": "I have a suggestion: we could make the wall a little thinner."
+},
+"k": {
+"de": "Wir könnten die Wand doch dünner machen, oder?",
+"en": "We could make the wall thinner, couldn't we?"
+},
+"c": {
+"de": "Mach die Wand doch einfach dünner!",
+"en": "Just make the wall thinner!"
+},
+"ch": "Wir könnten is careful: it is only an idea. Mach ...! is direct and fine with friends.",
+"nat": "doch einfach makes a tip sound easy and friendly: Frag doch einfach!",
+"also": {
+"de": "Wir könnten doch später essen, oder?",
+"en": "We could eat later, couldn't we?",
+"ch": "The frame stays: Wir könnten doch ... and the verb at the end. Only the plan is new."
+}
+},
+{
+"id": "w-understood",
+"lv": "A2",
+"w": "o",
+"sit": "You check that you understood",
+"s": {
+"de": "Habe ich Sie richtig verstanden: Die Dichtung kommt nach innen?",
+"en": "Did I understand you correctly: the seal goes on the inside?"
+},
+"k": {
+"de": "Hab ich das richtig verstanden: Die Dichtung kommt nach innen?",
+"en": "Did I get that right: the seal goes on the inside?"
+},
+"c": {
+"de": "Also Dichtung nach innen, ja?",
+"en": "So the seal goes inside, right?"
+},
+"ch": "Habe ich Sie ... is about the person. Hab ich das ... is about the thing you heard.",
+"nat": "Also at the start means 'so', not 'also'. It is good when you repeat something in your own words.",
+"also": {
+"de": "Hab ich das richtig gehört: Du ziehst um?",
+"en": "Did I hear that right: you're moving?",
+"ch": "verstanden becomes gehört. The start stays the same."
+}
+},
+{
+"id": "w-licence",
+"lv": "A1",
+"w": "o",
+"sit": "Your PC or licence does not work",
+"s": {
+"de": "Könnten Sie mir bitte helfen? Meine SolidWorks-Lizenz funktioniert nicht.",
+"en": "Could you help me, please? My SolidWorks licence isn't working."
+},
+"k": {
+"de": "Kannst du mir kurz helfen? Meine Lizenz geht nicht.",
+"en": "Can you help me for a moment? My licence isn't working."
+},
+"c": {
+"de": "Hilfe, mein Rechner spinnt!",
+"en": "Help, my computer is going crazy!"
+},
+"ch": "funktioniert becomes geht, the everyday word for 'works'. mir stays, because helfen takes Dat.",
+"nat": "Say spinnt for a PC or a phone that acts strangely. About a person it is rude.",
+"also": {
+"de": "Kannst du mir kurz helfen? Der Schrank ist so schwer.",
+"en": "Can you help me for a moment? The cupboard is so heavy.",
+"ch": "The question stays the same. Then you say your problem in one short sentence."
+}
+},
+{
+"id": "w-lunch",
+"lv": "A1",
+"w": "o",
+"sit": "It is time for lunch",
+"s": {
+"de": "Möchten Sie mit uns zu Mittag essen?",
+"en": "Would you like to have lunch with us?"
+},
+"k": {
+"de": "Kommst du mit zum Essen?",
+"en": "Are you coming along for lunch?"
+},
+"c": {
+"de": "Ich hab Hunger. Gehen wir was essen?",
+"en": "I'm hungry. Shall we get something to eat?"
+},
+"ch": "Möchten Sie ... essen? becomes Kommst du mit? The verb is mitkommen, and it splits: kommst ... mit.",
+"nat": "In many firms people say Mahlzeit! around noon. It is a greeting. Just say Mahlzeit! back.",
+"also": {
+"de": "Kommst du mit zum Sport?",
+"en": "Are you coming along to do sports?",
+"ch": "zum stays, because it is das Essen and der Sport. With a die word it is zur."
+}
+},
+{
+"id": "w-home",
+"lv": "A1",
+"w": "o",
+"sit": "You finish work and go home",
+"s": {
+"de": "Ich mache jetzt Feierabend. Ich wünsche Ihnen einen schönen Abend!",
+"en": "I'm finishing work now. I wish you a nice evening!"
+},
+"k": {
+"de": "Ich mach Feierabend. Bis morgen!",
+"en": "I'm finishing work. See you tomorrow!"
+},
+"c": {
+"de": "So, ich bin dann mal weg. Ciao!",
+"en": "Right, I'm off then. Bye!"
+},
+"ch": "mache becomes mach. The long wish Ich wünsche Ihnen ... becomes a short Bis morgen!",
+"nat": "weg means 'away'. Ich bin weg is a quick way to say 'I am leaving'.",
+"also": {
+"de": "Ich mach jetzt Pause. Bis gleich!",
+"en": "I'm taking a break now. See you in a bit!",
+"ch": "Feierabend becomes Pause. Both go with machen and need no article."
+}
+},
+{
+"id": "w-sick",
+"lv": "A1",
+"w": "o",
+"sit": "You are ill and call the office",
+"s": {
+"de": "Guten Morgen, ich bin leider krank und kann heute nicht kommen.",
+"en": "Good morning, I'm afraid I'm ill and can't come in today."
+},
+"k": {
+"de": "Morgen! Ich bin krank und bleib heute zu Hause.",
+"en": "Morning! I'm ill and staying at home today."
+},
+"c": {
+"de": "Mir geht's echt nicht gut. Ich bleib im Bett.",
+"en": "I really don't feel well. I'm staying in bed."
+},
+"ch": "kann needs a second verb at the end: kommen. bleib needs no second verb.",
+"nat": "krank is enough. You do not have to tell the office which illness you have.",
+"also": {
+"de": "Ich bin müde und geh heute früher.",
+"en": "I'm tired and I'm leaving earlier today.",
+"ch": "The frame stays: Ich bin ... und ... krank becomes müde, ich bleib becomes ich geh."
+}
+},
+{
+"id": "w-meeting",
+"lv": "A2",
+"w": "o",
+"sit": "You cannot come to a meeting",
+"s": {
+"de": "Am Dienstag kann ich leider nicht. Passt Ihnen auch Donnerstag?",
+"en": "Unfortunately I can't on Tuesday. Does Thursday suit you too?"
+},
+"k": {
+"de": "Dienstag kann ich nicht. Passt dir Donnerstag?",
+"en": "I can't on Tuesday. Does Thursday suit you?"
+},
+"c": {
+"de": "Dienstag ist blöd. Donnerstag?",
+"en": "Tuesday is bad. Thursday?"
+},
+"ch": "Ihnen becomes dir (Dat.). In quick talk people often leave out am before the day.",
+"nat": "And when you can come, one short sentence is enough: Ja, das passt mir.",
+"also": {
+"de": "Um zwei kann ich nicht. Passt dir drei Uhr?",
+"en": "I can't at two. Does three o'clock suit you?",
+"ch": "The day becomes a time. Say um zwei kann ich nicht, but after Passt dir you need no um."
+}
+},
+{
+"id": "w-sorry",
+"lv": "A1",
+"w": "o",
+"sit": "You say sorry",
+"s": {
+"de": "Entschuldigen Sie bitte, das war mein Fehler.",
+"en": "Please excuse me, that was my mistake."
+},
+"k": {
+"de": "Tut mir leid, das war mein Fehler.",
+"en": "I'm sorry, that was my mistake."
+},
+"c": {
+"de": "Ups, sorry, mein Fehler!",
+"en": "Oops, sorry, my mistake!"
+},
+"ch": "Entschuldigen Sie asks the other person to excuse you. Tut mir leid says that you feel sorry.",
+"nat": "Tut mir leid is short for Es tut mir leid. Germans often leave out the es.",
+"also": {
+"de": "Tut mir leid, das war keine Absicht.",
+"en": "I'm sorry, I didn't do it on purpose.",
+"ch": "mein Fehler becomes keine Absicht ('not on purpose'). keine, because it is die Absicht."
+}
+},
+{
+"id": "w-datasheet",
+"lv": "A2",
+"w": "o",
+"sit": "You need a data sheet from a supplier",
+"s": {
+"de": "Guten Tag, ich bräuchte bitte das Datenblatt zu dieser Pumpe.",
+"en": "Hello, I need the data sheet for this pump, please."
+},
+"k": {
+"de": "Hast du das Datenblatt zu der Pumpe?",
+"en": "Do you have the data sheet for the pump?"
+},
+"c": {
+"de": "Wo ist denn das Datenblatt?",
+"en": "So where's the data sheet?"
+},
+"ch": "To a supplier you say what you need: Ich bräuchte ... A colleague gets a direct question: Hast du ...?",
+"nat": "Ich bräuchte is softer than Ich brauche. The ä makes it a polite wish, like 'I would need'.",
+"also": {
+"de": "Hast du die Zeichnung zu dem Motor?",
+"en": "Do you have the drawing for the motor?",
+"ch": "After zu comes Dat.: die Pumpe, zu der Pumpe. der Motor, zu dem Motor."
+}
+},
+{
+"id": "w-nothear",
+"lv": "A1",
+"w": "f",
+"sit": "It is loud and you did not hear",
+"s": {
+"de": "Entschuldigung, ich habe Sie nicht verstanden.",
+"en": "Sorry, I didn't understand you."
+},
+"k": {
+"de": "Sorry, was hast du gesagt?",
+"en": "Sorry, what did you say?"
+},
+"c": {
+"de": "Hä? Was?",
+"en": "Huh? What?"
+},
+"ch": "ich habe Sie nicht verstanden is a full sentence. To a friend you just ask: was hast du gesagt?",
+"nat": "Hä? is normal between friends. To a stranger say Wie bitte?",
+"also": {
+"de": "Sorry, was hast du bestellt?",
+"en": "Sorry, what did you order?",
+"ch": "gesagt becomes bestellt. bestellen gets no ge- in the Perfekt."
+}
+},
+{
+"id": "w-coffee",
+"lv": "A1",
+"w": "f",
+"sit": "You want a coffee with somebody",
+"s": {
+"de": "Hätten Sie Lust auf einen Kaffee?",
+"en": "Would you like to have a coffee?"
+},
+"k": {
+"de": "Hast du Lust auf einen Kaffee?",
+"en": "Do you feel like a coffee?"
+},
+"c": {
+"de": "Bock auf 'nen Kaffee?",
+"en": "Want a coffee?"
+},
+"ch": "Hätten Sie becomes Hast du. Friends leave out hast du, and einen gets short: 'nen.",
+"nat": "Bock is slang for Lust. Keep it for friends, not for customers.",
+"also": {
+"de": "Hast du Lust auf Kino?",
+"en": "Do you feel like going to the cinema?",
+"ch": "After Lust auf comes what you want. Kino needs no article here."
+}
+},
+{
+"id": "w-cancel",
+"lv": "A1",
+"w": "f",
+"sit": "You have to cancel a plan",
+"s": {
+"de": "Ich muss unseren Termin morgen leider absagen.",
+"en": "Unfortunately I have to cancel our appointment tomorrow."
+},
+"k": {
+"de": "Ich muss für morgen leider absagen.",
+"en": "Unfortunately I have to cancel for tomorrow."
+},
+"c": {
+"de": "Du, ich schaff's morgen nicht.",
+"en": "Hey, I can't make it tomorrow."
+},
+"ch": "After muss the second verb absagen stands at the end. Ich schaff's nicht needs no second verb.",
+"nat": "Du, at the start is like 'hey'. It means: I have to tell you something.",
+"also": {
+"de": "Ich muss morgen leider arbeiten.",
+"en": "Unfortunately I have to work tomorrow.",
+"ch": "absagen becomes arbeiten. The second verb stays at the end."
+}
+},
+{
+"id": "w-drink",
+"lv": "A1",
+"w": "f",
+"sit": "You want something to drink",
+"s": {
+"de": "Ich hätte gern ein Wasser, bitte.",
+"en": "I'd like a water, please."
+},
+"k": {
+"de": "Für mich ein Wasser, bitte.",
+"en": "A water for me, please."
+},
+"c": {
+"de": "Bringst du mir 'n Wasser mit?",
+"en": "Can you bring me a water?"
+},
+"ch": "Ich hätte gern is for the waiter. To a friend who goes to the bar, say: Bringst du mir ... mit?",
+"nat": "Do not say Ich will ein Wasser. It sounds hard. Ich hätte gern is always polite.",
+"also": {
+"de": "Für mich einen Kaffee, bitte.",
+"en": "A coffee for me, please.",
+"ch": "das Wasser: ein Wasser. der Kaffee: einen Kaffee, because you want it (Akk.)."
+}
+},
+{
+"id": "w-howareyou",
+"lv": "A1",
+"w": "f",
+"sit": "You meet somebody and say hello",
+"s": {
+"de": "Guten Tag, wie geht es Ihnen?",
+"en": "Hello, how are you?"
+},
+"k": {
+"de": "Hi, wie geht's dir?",
+"en": "Hi, how are you?"
+},
+"c": {
+"de": "Na, alles klar?",
+"en": "Hey, all good?"
+},
+"ch": "Ihnen becomes dir (Dat.). geht es gets short: geht's.",
+"nat": "Between friends Na? alone can be a full greeting. You can just say Na? back.",
+"also": {
+"de": "Wie geht's deiner Familie?",
+"en": "How is your family?",
+"ch": "dir becomes deiner Familie. After geht's comes Dat., so die Familie gets -er: deiner."
+}
+},
+{
+"id": "w-full",
+"lv": "A1",
+"w": "f",
+"sit": "You cannot eat any more",
+"s": {
+"de": "Vielen Dank, es war sehr lecker, aber ich bin satt.",
+"en": "Thank you very much, it was delicious, but I'm full."
+},
+"k": {
+"de": "Danke, ich bin satt.",
+"en": "Thanks, I'm full."
+},
+"c": {
+"de": "Puh, ich kann nicht mehr!",
+"en": "Phew, I can't eat any more!"
+},
+"ch": "satt means 'full' after food. Friends say ich kann nicht mehr and leave out essen.",
+"nat": "Do not say Ich bin voll. For many people it means 'I am drunk'.",
+"also": {
+"de": "Danke, ich bin schon fertig.",
+"en": "Thanks, I'm already finished.",
+"ch": "satt becomes schon fertig. The frame stays: Danke, ich bin ..."
+}
+},
+{
+"id": "w-invite",
+"lv": "A1",
+"w": "f",
+"sit": "You want to pay for the other person",
+"s": {
+"de": "Darf ich Sie einladen?",
+"en": "May I treat you?"
+},
+"k": {
+"de": "Ich lade dich ein.",
+"en": "It's my treat."
+},
+"c": {
+"de": "Geht auf mich!",
+"en": "It's on me!"
+},
+"ch": "Sie becomes dich (Akk.). After darf it is one word: einladen. Without darf it splits: Ich lade dich ein.",
+"nat": "In a café einladen means that you pay. Geht auf mich! means the same.",
+"also": {
+"de": "Ich lade dich zu meinem Geburtstag ein.",
+"en": "I'm inviting you to my birthday.",
+"ch": "Now it is a real invitation. zu says to what, and ein still stands at the very end."
+}
+},
+{
+"id": "w-like",
+"lv": "A1",
+"w": "f",
+"sit": "You like somebody's flat",
+"s": {
+"de": "Ihre Wohnung gefällt mir sehr gut.",
+"en": "I like your flat very much."
+},
+"k": {
+"de": "Deine Wohnung ist echt schön.",
+"en": "Your flat is really nice."
+},
+"c": {
+"de": "Wow, coole Bude!",
+"en": "Wow, cool place!"
+},
+"ch": "gefällt mir is like 'it pleases me' (Dat.). ist schön is easier. Bude is slang for a flat.",
+"nat": "echt means 'really'. With friends you hear it more than sehr.",
+"also": {
+"de": "Dein Fahrrad ist echt schön.",
+"en": "Your bike is really nice.",
+"ch": "die Wohnung: deine. das Fahrrad: dein, with no ending."
+}
+},
+{
+"id": "w-borrow",
+"lv": "A1",
+"w": "f",
+"sit": "You need a tool from a neighbour",
+"s": {
+"de": "Könnten Sie mir vielleicht einen Hammer leihen?",
+"en": "Could you maybe lend me a hammer?"
+},
+"k": {
+"de": "Kannst du mir einen Hammer leihen?",
+"en": "Can you lend me a hammer?"
+},
+"c": {
+"de": "Hast du mal 'nen Hammer?",
+"en": "Got a hammer I can use?"
+},
+"ch": "After könnten or kannst the verb leihen stands at the end. Hast du ...? needs only one verb.",
+"nat": "vielleicht means 'maybe'. In a request it leaves room for a 'no', so it sounds very polite.",
+"also": {
+"de": "Kannst du mir dein Ladekabel leihen?",
+"en": "Can you lend me your charging cable?",
+"ch": "der Hammer: einen. das Ladekabel: dein, with no ending."
+}
+},
+{
+"id": "w-maybe",
+"lv": "A2",
+"w": "f",
+"sit": "You cannot say yes or no yet",
+"s": {
+"de": "Ich weiß es leider noch nicht. Ich sage Ihnen morgen Bescheid.",
+"en": "I'm afraid I don't know yet. I'll let you know tomorrow."
+},
+"k": {
+"de": "Ich weiß noch nicht. Ich sag dir morgen Bescheid.",
+"en": "I don't know yet. I'll let you know tomorrow."
+},
+"c": {
+"de": "Mal gucken. Ich meld mich!",
+"en": "We'll see. I'll get back to you!"
+},
+"ch": "Ihnen becomes dir. Bescheid sagen means 'to let somebody know' and takes Dat.",
+"nat": "Mal gucken or mal schauen means 'we will see'. It is not a yes and not a no.",
+"also": {
+"de": "Sag mir bitte Bescheid, wenn du da bist.",
+"en": "Please let me know when you're there.",
+"ch": "Ich sag dir becomes Sag mir: now the other person tells you."
+}
+},
+{
+"id": "w-bring",
+"lv": "A1",
+"w": "f",
+"sit": "You go to the shop and ask the others",
+"s": {
+"de": "Darf ich Ihnen etwas mitbringen?",
+"en": "May I bring you something?"
+},
+"k": {
+"de": "Soll ich dir was mitbringen?",
+"en": "Shall I bring you something?"
+},
+"c": {
+"de": "Willst du auch was?",
+"en": "Do you want something too?"
+},
+"ch": "Darf ich Ihnen becomes Soll ich dir. etwas becomes was.",
+"nat": "was is the short form of etwas. People say it all day: Willst du was essen?",
+"also": {
+"de": "Soll ich dir was zeigen?",
+"en": "Shall I show you something?",
+"ch": "mitbringen becomes zeigen. dir and was stay in the same place."
+}
+},
+{
+"id": "w-quiet",
+"lv": "A1",
+"w": "f",
+"sit": "The music is too loud",
+"s": {
+"de": "Könnten Sie die Musik bitte etwas leiser machen?",
+"en": "Could you turn the music down a little, please?"
+},
+"k": {
+"de": "Kannst du die Musik ein bisschen leiser machen?",
+"en": "Can you turn the music down a bit?"
+},
+"c": {
+"de": "Mach mal leiser, bitte!",
+"en": "Turn it down, please!"
+},
+"ch": "After könnten or kannst the verb machen stands at the end. In the short order it comes first: Mach!",
+"nat": "Give a short reason and it sounds friendly: Ich muss morgen früh raus. ('I have to get up early.')",
+"also": {
+"de": "Kannst du das Licht ein bisschen heller machen?",
+"en": "Can you make the light a bit brighter?",
+"ch": "leiser becomes heller. heller machen means 'to make brighter', kürzer machen 'to make shorter'."
+}
+},
+{
+"id": "w-congrats",
+"lv": "A1",
+"w": "f",
+"sit": "Somebody tells you good news",
+"s": {
+"de": "Herzlichen Glückwunsch! Das freut mich für Sie.",
+"en": "Congratulations! I'm happy for you."
+},
+"k": {
+"de": "Glückwunsch! Das freut mich für dich.",
+"en": "Congratulations! I'm happy for you."
+},
+"c": {
+"de": "Mega! Glückwunsch!",
+"en": "Awesome! Congrats!"
+},
+"ch": "für Sie becomes für dich, because für takes Akk. Friends leave out the second sentence.",
+"nat": "mega and super are easy words for good news. With friends one word is enough.",
+"also": {
+"de": "Das tut mir leid für dich.",
+"en": "I'm sorry for you.",
+"ch": "Now the news is bad: freut mich becomes tut mir leid. für dich stays."
+}
+},
+{
+"id": "w-welcome",
+"lv": "A1",
+"w": "f",
+"sit": "Somebody says thank you to you",
+"s": {
+"de": "Gern geschehen!",
+"en": "You're welcome!"
+},
+"k": {
+"de": "Gern, kein Problem!",
+"en": "Sure, no problem!"
+},
+"c": {
+"de": "Klar, kein Ding!",
+"en": "Sure, no big deal!"
+},
+"ch": "The polite Gern geschehen gets shorter: Gern. Friends say kein Ding, which means 'no big thing'.",
+"nat": "Do not answer with Willkommen. That word is only for guests who arrive.",
+"also": {
+"de": "Klar, kein Problem, ich warte.",
+"en": "Sure, no problem, I'll wait.",
+"ch": "Here kein Problem is not the answer to a thank you. It says yes to a request."
+}
+}
+]

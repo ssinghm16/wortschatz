@@ -4326,5 +4326,895 @@
 }
 ],
 "tip": "German uses the present with seit: 'Ich bin seit zwei Jahren hier.' If people switch to English, say 'Lieber auf Deutsch, bitte!'"
+},
+{
+"id": "p-cad",
+"de": "CAD und Zeichnungen",
+"en": "CAD and drawings",
+"lv": "A2",
+"when": [],
+"place": "work",
+"intro": "You talk about your model and your drawing: what is missing, what you changed, where the file is.",
+"words": [
+{
+"de": "die Zeichnung",
+"en": "drawing",
+"pl": "die Zeichnungen"
+},
+{
+"de": "das Modell",
+"en": "model",
+"pl": "die Modelle"
+},
+{
+"de": "die Baugruppe",
+"en": "assembly (parts put together)",
+"pl": "die Baugruppen"
+},
+{
+"de": "die Bohrung",
+"en": "hole, bore",
+"pl": "die Bohrungen"
+},
+{
+"de": "das Maß",
+"en": "dimension",
+"pl": "die Maße"
+},
+{
+"de": "die Ansicht",
+"en": "view",
+"pl": "die Ansichten"
+},
+{
+"de": "die Stückliste",
+"en": "parts list",
+"pl": "die Stücklisten"
+},
+{
+"de": "speichern",
+"en": "to save",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Ich arbeite gerade an der Zeichnung.",
+"en": "I'm working on the drawing right now.",
+"who": "a",
+"use": "When somebody asks what you are doing."
+},
+{
+"de": "In der Zeichnung fehlt noch ein Maß.",
+"en": "A dimension is still missing from the drawing.",
+"who": "a",
+"use": "When you check a drawing and see a gap."
+},
+{
+"de": "Welche Version ist die aktuelle?",
+"en": "Which version is the current one?",
+"who": "a",
+"use": "When there are two files and you are not sure."
+},
+{
+"de": "Wo hast du die Datei gespeichert?",
+"en": "Where did you save the file?",
+"who": "f",
+"use": "To a colleague, when you cannot find a file."
+},
+{
+"de": "Können Sie mir bitte eine STEP-Datei schicken?",
+"en": "Can you send me a STEP file, please?",
+"who": "s",
+"use": "To a supplier, when you need the 3D model."
+},
+{
+"de": "Ich habe den Durchmesser geändert.",
+"en": "I've changed the diameter.",
+"who": "a",
+"use": "Tell the others what is new in your model."
+},
+{
+"de": "SolidWorks ist schon wieder abgestürzt.",
+"en": "SolidWorks has crashed again.",
+"who": "a",
+"use": "When the program suddenly closes."
+},
+{
+"de": "Die Bohrung sitzt an der falschen Stelle.",
+"en": "The hole is in the wrong place.",
+"who": "a",
+"use": "When the position in the drawing is not right."
+}
+],
+"start": [
+{
+"de": "Ich muss noch ... ändern.",
+"en": "I still have to change ...",
+"fill": [
+"ein Maß",
+"den Radius",
+"die Ansicht"
+],
+"fillEn": [
+"a dimension",
+"the radius",
+"the view"
+]
+},
+{
+"de": "In der Stückliste fehlt ...",
+"en": "... is missing from the parts list.",
+"fill": [
+"eine Schraube",
+"ein Teil",
+"die Dichtung"
+],
+"fillEn": [
+"A screw",
+"A part",
+"The seal"
+]
+},
+{
+"de": "Kannst du mir ... zeigen?",
+"en": "Can you show me ...?",
+"fill": [
+"das Modell",
+"den Schnitt",
+"die Baugruppe"
+],
+"fillEn": [
+"the model",
+"the section view",
+"the assembly"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Bist du mit der Zeichnung fertig?",
+"en": "Are you finished with the drawing?"
+},
+{
+"w": "B",
+"de": "Fast. Es fehlen noch zwei Maße.",
+"en": "Almost. Two dimensions are still missing."
+},
+{
+"w": "A",
+"de": "Welche denn?",
+"en": "Which ones?"
+},
+{
+"w": "B",
+"de": "Der Durchmesser und die Tiefe von der Bohrung.",
+"en": "The diameter and the depth of the hole."
+},
+{
+"w": "A",
+"de": "Alles klar. Und die Stückliste?",
+"en": "All right. And the parts list?"
+},
+{
+"w": "B",
+"de": "Die ist schon fertig. Ich schick dir gleich alles.",
+"en": "That's already done. I'll send you everything in a moment."
+}
+],
+"tip": "'Es fehlt noch ...' works for everything that is missing: Es fehlt noch ein Maß. For two or more things say 'Es fehlen noch ...': Es fehlen noch zwei Maße."
+},
+{
+"id": "p-pumpe",
+"de": "Pumpen und Durchfluss",
+"en": "Pumps and flow rate",
+"lv": "A2",
+"when": [],
+"place": "work",
+"intro": "You talk about a pump: how much water it moves, how strong it is and where it leaks.",
+"words": [
+{
+"de": "die Pumpe",
+"en": "pump",
+"pl": "die Pumpen"
+},
+{
+"de": "der Durchfluss",
+"en": "flow rate",
+"pl": ""
+},
+{
+"de": "die Förderhöhe",
+"en": "head (how high the pump can lift)",
+"pl": "die Förderhöhen"
+},
+{
+"de": "der Druck",
+"en": "pressure",
+"pl": ""
+},
+{
+"de": "die Dichtung",
+"en": "seal",
+"pl": "die Dichtungen"
+},
+{
+"de": "die Welle",
+"en": "shaft (also: wave)",
+"pl": "die Wellen"
+},
+{
+"de": "das Laufrad",
+"en": "impeller",
+"pl": "die Laufräder"
+},
+{
+"de": "undicht",
+"en": "leaking, not tight",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Die Pumpe ist undicht.",
+"en": "The pump is leaking.",
+"who": "a",
+"use": "When water comes out where it should not."
+},
+{
+"de": "Wie hoch ist der Durchfluss?",
+"en": "What is the flow rate?",
+"who": "a",
+"use": "Ask for the number. German says 'how high'."
+},
+{
+"de": "Der Druck ist zu niedrig.",
+"en": "The pressure is too low.",
+"who": "a",
+"use": "When the gauge shows too little."
+},
+{
+"de": "Wir müssen die Dichtung wechseln.",
+"en": "We have to change the seal.",
+"who": "a",
+"use": "When the seal is old or broken."
+},
+{
+"de": "Welche Förderhöhe brauchen Sie?",
+"en": "What head do you need?",
+"who": "s",
+"use": "To a customer who wants a pump."
+},
+{
+"de": "Wie viel Leistung hat der Motor?",
+"en": "How much power does the motor have?",
+"who": "a",
+"use": "When you need the number in kilowatts."
+},
+{
+"de": "Kannst du mal den Druck messen?",
+"en": "Can you measure the pressure?",
+"who": "f",
+"use": "To a colleague at the test bench."
+},
+{
+"de": "Das Laufrad dreht sich nicht.",
+"en": "The impeller isn't turning.",
+"who": "a",
+"use": "When the pump is on but nothing moves."
+}
+],
+"start": [
+{
+"de": "Der Druck ist ...",
+"en": "The pressure is ...",
+"fill": [
+"zu hoch",
+"zu niedrig",
+"in Ordnung"
+],
+"fillEn": [
+"too high",
+"too low",
+"okay"
+]
+},
+{
+"de": "Die Pumpe schafft ...",
+"en": "The pump can do ...",
+"fill": [
+"zehn Liter pro Minute",
+"fünf Bar",
+"mehr Durchfluss"
+],
+"fillEn": [
+"ten litres per minute",
+"five bar",
+"more flow"
+]
+},
+{
+"de": "Wir müssen ... prüfen.",
+"en": "We have to check ...",
+"fill": [
+"die Welle",
+"den Durchfluss",
+"das Laufrad"
+],
+"fillEn": [
+"the shaft",
+"the flow rate",
+"the impeller"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Der Durchfluss ist zu niedrig.",
+"en": "The flow rate is too low."
+},
+{
+"w": "B",
+"de": "Wie viel haben wir denn?",
+"en": "How much do we have?"
+},
+{
+"w": "A",
+"de": "Nur acht Liter pro Minute. Wir brauchen zwölf.",
+"en": "Only eight litres per minute. We need twelve."
+},
+{
+"w": "B",
+"de": "Und der Druck?",
+"en": "And the pressure?"
+},
+{
+"w": "A",
+"de": "Auch zu niedrig. Und hier unten tropft es.",
+"en": "Too low as well. And it's dripping down here."
+},
+{
+"w": "B",
+"de": "Dann ist bestimmt die Dichtung kaputt.",
+"en": "Then the seal is probably broken."
+}
+],
+"tip": "Think of a garden hose. Durchfluss is how much water comes out. Druck is how hard the water pushes. Förderhöhe is how high the pump can lift the water."
+},
+{
+"id": "p-warum",
+"de": "Warum ist das Teil so?",
+"en": "Why is the part like this?",
+"lv": "A2",
+"when": [],
+"place": "work",
+"intro": "You ask your manager why a part is made this way, and you understand the short answer.",
+"words": [
+{
+"de": "der Grund",
+"en": "reason",
+"pl": "die Gründe"
+},
+{
+"de": "die Wandstärke",
+"en": "wall thickness",
+"pl": "die Wandstärken"
+},
+{
+"de": "die Toleranz",
+"en": "tolerance",
+"pl": "die Toleranzen"
+},
+{
+"de": "das Material",
+"en": "material",
+"pl": "die Materialien"
+},
+{
+"de": "die Kosten",
+"en": "costs (always plural)",
+"pl": ""
+},
+{
+"de": "die Montage",
+"en": "assembly (putting parts together)",
+"pl": ""
+},
+{
+"de": "stabil",
+"en": "strong, stable",
+"pl": ""
+},
+{
+"de": "deshalb",
+"en": "that's why",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Was ist der Grund dafür?",
+"en": "What's the reason for that?",
+"who": "a",
+"use": "A short and polite 'why'."
+},
+{
+"de": "Warum ist die Toleranz hier so eng?",
+"en": "Why is the tolerance so tight here?",
+"who": "a",
+"use": "When a number in the drawing looks very exact."
+},
+{
+"de": "Geht das auch aus Kunststoff?",
+"en": "Can it be made of plastic too?",
+"who": "a",
+"use": "When you want to know if another material is possible."
+},
+{
+"de": "Was passiert, wenn die Wand dünner ist?",
+"en": "What happens if the wall is thinner?",
+"who": "a",
+"use": "A good question to understand the reason."
+},
+{
+"de": "Hat das mit den Kosten zu tun?",
+"en": "Does that have to do with the costs?",
+"who": "a",
+"use": "When you guess the reason and want a yes or no."
+},
+{
+"de": "Ach so, wegen der Montage!",
+"en": "Oh I see, because of the assembly!",
+"who": "a",
+"use": "Say it when you understand the reason."
+},
+{
+"de": "Können Sie mir das an der Zeichnung zeigen?",
+"en": "Can you show me that on the drawing?",
+"who": "s",
+"use": "To a manager you call Sie. A picture helps more than words."
+},
+{
+"de": "Worauf muss ich hier achten?",
+"en": "What do I have to watch out for here?",
+"who": "a",
+"use": "Before you start to change a part."
+}
+],
+"start": [
+{
+"de": "Warum ist ... so dick?",
+"en": "Why is ... so thick?",
+"fill": [
+"die Wand",
+"der Deckel",
+"die Platte"
+],
+"fillEn": [
+"the wall",
+"the cover",
+"the plate"
+]
+},
+{
+"de": "Das ist wegen ...",
+"en": "That's because of ...",
+"fill": [
+"der Montage",
+"der Kosten",
+"der Toleranz"
+],
+"fillEn": [
+"the assembly",
+"the costs",
+"the tolerance"
+]
+},
+{
+"de": "Können wir ... ändern?",
+"en": "Can we change ...?",
+"fill": [
+"das Material",
+"die Wandstärke",
+"die Form"
+],
+"fillEn": [
+"the material",
+"the wall thickness",
+"the shape"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Warum nehmen wir hier Edelstahl? Normaler Stahl ist doch billiger.",
+"en": "Why do we use stainless steel here? Normal steel is cheaper, isn't it?"
+},
+{
+"w": "B",
+"de": "Stimmt. Aber normaler Stahl rostet.",
+"en": "True. But normal steel rusts."
+},
+{
+"w": "A",
+"de": "Ach so, weil da Wasser durchläuft?",
+"en": "Oh I see, because water runs through there?"
+},
+{
+"w": "B",
+"de": "Genau. Und da sind zehn Bar drauf.",
+"en": "Exactly. And there are ten bar of pressure on it."
+},
+{
+"w": "A",
+"de": "Ist die Wand deshalb so dick?",
+"en": "Is that why the wall is so thick?"
+},
+{
+"w": "B",
+"de": "Ja, sonst hält das Teil nicht.",
+"en": "Yes, otherwise the part won't hold."
+}
+],
+"tip": "Listen for three small words. After 'weil' and 'wegen' you hear the reason. After 'deshalb' you hear the result."
+},
+{
+"id": "p-kollegen",
+"de": "In der Kaffeeküche",
+"en": "Kitchen talk with colleagues",
+"lv": "A1",
+"when": [],
+"place": "work",
+"intro": "You meet a colleague at the coffee machine and talk for one minute about small things.",
+"words": [
+{
+"de": "die Kaffeemaschine",
+"en": "coffee machine",
+"pl": "die Kaffeemaschinen"
+},
+{
+"de": "die Tasse",
+"en": "cup, mug",
+"pl": "die Tassen"
+},
+{
+"de": "die Milch",
+"en": "milk",
+"pl": ""
+},
+{
+"de": "der Kuchen",
+"en": "cake",
+"pl": "die Kuchen"
+},
+{
+"de": "der Kollege",
+"en": "colleague (a woman: die Kollegin)",
+"pl": "die Kollegen"
+},
+{
+"de": "die Pause",
+"en": "break",
+"pl": "die Pausen"
+},
+{
+"de": "müde",
+"en": "tired",
+"pl": ""
+},
+{
+"de": "lecker",
+"en": "tasty",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Morgen! Gut geschlafen?",
+"en": "Morning! Did you sleep well?",
+"who": "f",
+"use": "A friendly first question in the morning."
+},
+{
+"de": "Ist noch Kaffee da?",
+"en": "Is there any coffee left?",
+"who": "a",
+"use": "When you come into the kitchen."
+},
+{
+"de": "Die Milch ist alle.",
+"en": "The milk is all gone.",
+"who": "a",
+"use": "Here 'alle' means 'finished'. Tell the next person."
+},
+{
+"de": "Ich brauche erst mal einen Kaffee.",
+"en": "I need a coffee first.",
+"who": "a",
+"use": "When you arrive and are still tired."
+},
+{
+"de": "Bist du mit dem Rad da?",
+"en": "Did you come by bike?",
+"who": "f",
+"use": "Easy small talk about the way to work."
+},
+{
+"de": "Wie läuft's mit deinem Projekt?",
+"en": "How's your project going?",
+"who": "f",
+"use": "When you want to talk a little about work."
+},
+{
+"de": "Es gibt Kuchen, bedient euch!",
+"en": "There's cake, help yourselves!",
+"who": "a",
+"use": "To the whole team, when you bring something."
+},
+{
+"de": "Haben Sie es weit nach Hause?",
+"en": "Do you have a long way home?",
+"who": "s",
+"use": "Safe small talk with somebody you call Sie."
+}
+],
+"start": [
+{
+"de": "Ich trinke meinen Kaffee ...",
+"en": "I drink my coffee ...",
+"fill": [
+"schwarz",
+"mit Milch",
+"ohne Zucker"
+],
+"fillEn": [
+"black",
+"with milk",
+"without sugar"
+]
+},
+{
+"de": "Hast du schon ...?",
+"en": "Have you ... yet?",
+"fill": [
+"Kaffee gemacht",
+"gegessen",
+"Pause gemacht"
+],
+"fillEn": [
+"made coffee",
+"eaten",
+"had a break"
+]
+},
+{
+"de": "... ist leider alle.",
+"en": "Unfortunately ... is all gone.",
+"fill": [
+"Der Kaffee",
+"Der Zucker",
+"Der Kuchen"
+],
+"fillEn": [
+"the coffee",
+"the sugar",
+"the cake"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Morgen! Auch einen Kaffee?",
+"en": "Morning! Coffee for you too?"
+},
+{
+"w": "B",
+"de": "Ja, gern. Ich bin noch so müde.",
+"en": "Yes, please. I'm still so tired."
+},
+{
+"w": "A",
+"de": "Hast du schlecht geschlafen?",
+"en": "Did you sleep badly?"
+},
+{
+"w": "B",
+"de": "Nein, ich habe zu lange Fußball geguckt.",
+"en": "No, I watched football for too long."
+},
+{
+"w": "A",
+"de": "Ach ja! Und wer hat gewonnen?",
+"en": "Oh right! And who won?"
+},
+{
+"w": "B",
+"de": "Keine Ahnung. Ich bin vorher eingeschlafen!",
+"en": "No idea. I fell asleep before the end!"
+}
+],
+"tip": "'alle' has two meanings. 'Alle sind da' means everybody is here. 'Die Milch ist alle' means there is no milk left. So for food and drinks, think 'empty'."
+},
+{
+"id": "p-feierabend",
+"de": "Feierabend mit Freunden",
+"en": "After work with friends",
+"lv": "A1",
+"when": [],
+"place": "friends",
+"intro": "Work is over. You meet your friends, order something and talk about your day.",
+"words": [
+{
+"de": "die Kneipe",
+"en": "pub",
+"pl": "die Kneipen"
+},
+{
+"de": "das Getränk",
+"en": "drink",
+"pl": "die Getränke"
+},
+{
+"de": "der Durst",
+"en": "thirst",
+"pl": ""
+},
+{
+"de": "das Kino",
+"en": "cinema",
+"pl": "die Kinos"
+},
+{
+"de": "das Spiel",
+"en": "game, match",
+"pl": "die Spiele"
+},
+{
+"de": "bestellen",
+"en": "to order",
+"pl": ""
+},
+{
+"de": "sich treffen",
+"en": "to meet up",
+"pl": ""
+},
+{
+"de": "gemütlich",
+"en": "cosy",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Endlich Feierabend!",
+"en": "Work is finally over!",
+"who": "a",
+"use": "When you leave the office or meet your friends."
+},
+{
+"de": "Wo treffen wir uns?",
+"en": "Where shall we meet?",
+"who": "a",
+"use": "In a chat, when the time is clear but not the place."
+},
+{
+"de": "Ich bin total kaputt heute.",
+"en": "I'm totally worn out today.",
+"who": "a",
+"use": "About a person, 'kaputt' means very tired."
+},
+{
+"de": "Ich komme direkt von der Arbeit.",
+"en": "I'm coming straight from work.",
+"who": "a",
+"use": "When you have your work bag or work clothes with you."
+},
+{
+"de": "Was trinkst du?",
+"en": "What are you drinking?",
+"who": "f",
+"use": "When you go to the bar or before you order."
+},
+{
+"de": "Wer holt die nächste Runde?",
+"en": "Who's getting the next round?",
+"who": "a",
+"use": "When all the glasses are empty."
+},
+{
+"de": "Heute mal kein Wort über die Arbeit!",
+"en": "Not a word about work today!",
+"who": "a",
+"use": "When everybody still talks about the office."
+},
+{
+"de": "Ich muss morgen früh raus.",
+"en": "I have to get up early tomorrow.",
+"who": "a",
+"use": "A good reason to go home. Nobody will be angry."
+}
+],
+"start": [
+{
+"de": "Ich hätte Lust auf ...",
+"en": "I feel like ...",
+"fill": [
+"Pizza",
+"einen Burger",
+"einen Film"
+],
+"fillEn": [
+"pizza",
+"a burger",
+"a film"
+]
+},
+{
+"de": "Wollen wir heute ...?",
+"en": "Shall we ... today?",
+"fill": [
+"kochen",
+"ins Kino gehen",
+"Fußball gucken"
+],
+"fillEn": [
+"cook",
+"go to the cinema",
+"watch football"
+]
+},
+{
+"de": "Treffen wir uns ...?",
+"en": "Shall we meet ...?",
+"fill": [
+"um sieben",
+"am Bahnhof",
+"bei mir"
+],
+"fillEn": [
+"at seven",
+"at the station",
+"at my place"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Hey, hast du schon Feierabend?",
+"en": "Hey, are you done with work yet?"
+},
+{
+"w": "B",
+"de": "Ja, gerade eben. Was macht ihr?",
+"en": "Yes, just now. What are you all doing?"
+},
+{
+"w": "A",
+"de": "Wir sitzen in der Kneipe am Bahnhof. Komm vorbei!",
+"en": "We're sitting in the pub at the station. Come over!"
+},
+{
+"w": "B",
+"de": "Gute Idee! Habt ihr noch Platz?",
+"en": "Good idea! Do you still have room?"
+},
+{
+"w": "A",
+"de": "Na klar. Soll ich dir schon was bestellen?",
+"en": "Of course. Shall I order something for you already?"
+},
+{
+"w": "B",
+"de": "Ja, eine Cola, bitte. Ich bin in zehn Minuten da!",
+"en": "Yes, a Coke, please. I'll be there in ten minutes!"
+}
+],
+"tip": "'Komm vorbei!' is what friends say for 'come over'. In a normal sentence 'vorbei' goes to the end: Ich komme um acht vorbei."
 }
 ]

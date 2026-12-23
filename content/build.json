@@ -1,4 +1,15 @@
 {
+"moves": {
+"k": "After the comma nothing jumps: who, then the verb.",
+"v": "{k} took seat 1. The verb keeps seat 2, so ich moves behind it.",
+"i": "Two verbs now: one early, and {v} waits at the end.",
+"p": "The past: {a} comes early, {v} waits at the end.",
+"z": "After the comma: {v} at the very end.",
+"x": "{k} pushes the verb to the very end.",
+"e": "wenn pushes the verb to the very end.",
+"d": "{k} pushes the verb to the very end.",
+"w": "{k} took seat 1. The verb keeps seat 2, then comes the person or thing."
+},
 "ideas": [
 {
 "id": "kaffee",
@@ -17,7 +28,8 @@
 "p": "had a coffee",
 "c": "a",
 "rE": "a coffee",
-"vE": "drink"
+"vE": "drink",
+"w": "of"
 },
 {
 "id": "deutsch",
@@ -36,7 +48,8 @@
 "p": "studied German",
 "c": "a",
 "rE": "German",
-"vE": "study"
+"vE": "study",
+"w": "of"
 },
 {
 "id": "arbeiten",
@@ -55,7 +68,8 @@
 "p": "worked",
 "c": "",
 "rE": "",
-"vE": "work"
+"vE": "work",
+"w": "o"
 },
 {
 "id": "hause",
@@ -74,7 +88,8 @@
 "p": "stayed at home",
 "c": "",
 "rE": "at home",
-"vE": "stay"
+"vE": "stay",
+"w": "f"
 },
 {
 "id": "nachhause",
@@ -93,7 +108,8 @@
 "p": "went home",
 "c": "",
 "rE": "to home",
-"vE": "go"
+"vE": "go",
+"w": "of"
 },
 {
 "id": "essen",
@@ -113,6 +129,7 @@
 "c": "a",
 "rE": "something",
 "vE": "eat",
+"w": "of",
 "n": "eat anything"
 },
 {
@@ -132,7 +149,8 @@
 "p": "cooked something nice",
 "c": "a",
 "rE": "something tasty",
-"vE": "cook"
+"vE": "cook",
+"w": "f"
 },
 {
 "id": "film",
@@ -151,7 +169,8 @@
 "p": "watched a film",
 "c": "a",
 "rE": "a film",
-"vE": "watch"
+"vE": "watch",
+"w": "f"
 },
 {
 "id": "fussball",
@@ -170,7 +189,8 @@
 "p": "played football",
 "c": "a",
 "rE": "football",
-"vE": "play"
+"vE": "play",
+"w": "f"
 },
 {
 "id": "pause",
@@ -189,7 +209,8 @@
 "p": "took a break",
 "c": "a",
 "rE": "a break",
-"vE": "make"
+"vE": "make",
+"w": "of"
 },
 {
 "id": "sport",
@@ -209,6 +230,7 @@
 "c": "a",
 "rE": "sport",
 "vE": "make",
+"w": "f",
 "n": "do any sport"
 },
 {
@@ -228,7 +250,8 @@
 "p": "went shopping",
 "c": "",
 "rE": "",
-"vE": "shop"
+"vE": "shop",
+"w": "f"
 },
 {
 "id": "familie",
@@ -247,7 +270,8 @@
 "p": "called my family",
 "c": "a",
 "rE": "my family",
-"vE": "call"
+"vE": "call",
+"w": "f"
 },
 {
 "id": "frueh",
@@ -266,7 +290,8 @@
 "p": "got up early",
 "c": "",
 "rE": "early",
-"vE": "get up"
+"vE": "get up",
+"w": "f"
 },
 {
 "id": "freunde",
@@ -285,7 +310,8 @@
 "p": "met friends",
 "c": "a",
 "rE": "friends",
-"vE": "meet"
+"vE": "meet",
+"w": "f"
 },
 {
 "id": "berlin",
@@ -304,7 +330,8 @@
 "p": "went to Berlin",
 "c": "",
 "rE": "to Berlin",
-"vE": "travel"
+"vE": "travel",
+"w": "f"
 },
 {
 "id": "spazieren",
@@ -323,7 +350,8 @@
 "p": "went for a walk",
 "c": "",
 "rE": "",
-"vE": "walk"
+"vE": "walk",
+"w": "f"
 },
 {
 "id": "mail",
@@ -342,7 +370,8 @@
 "p": "wrote an email",
 "c": "a",
 "rE": "an email",
-"vE": "write"
+"vE": "write",
+"w": "o"
 },
 {
 "id": "kollegen",
@@ -361,7 +390,8 @@
 "p": "asked my colleague",
 "c": "a",
 "rE": "my colleague",
-"vE": "ask"
+"vE": "ask",
+"w": "o"
 },
 {
 "id": "wohnung",
@@ -380,7 +410,8 @@
 "p": "tidied the flat",
 "c": "a",
 "rE": "the flat",
-"vE": "tidy up"
+"vE": "tidy up",
+"w": "f"
 },
 {
 "id": "termin",
@@ -399,7 +430,8 @@
 "p": "made an appointment",
 "c": "a",
 "rE": "an appointment",
-"vE": "make"
+"vE": "make",
+"w": "o"
 },
 {
 "id": "geschenk",
@@ -418,7 +450,8 @@
 "p": "bought a present",
 "c": "a",
 "rE": "a present",
-"vE": "buy"
+"vE": "buy",
+"w": "f"
 },
 {
 "id": "ausruhen",
@@ -438,6 +471,7 @@
 "c": "a",
 "rE": "myself",
 "vE": "rest",
+"w": "f",
 "n": "get any rest"
 },
 {
@@ -457,7 +491,8 @@
 "p": "worked on a project",
 "c": "d",
 "rE": "on a project",
-"vE": "work"
+"vE": "work",
+"w": "o"
 },
 {
 "id": "zeichnung",
@@ -476,7 +511,8 @@
 "p": "changed the drawing",
 "c": "a",
 "rE": "the drawing",
-"vE": "change"
+"vE": "change",
+"w": "ot"
 },
 {
 "id": "maschine",
@@ -495,7 +531,8 @@
 "p": "checked the machine",
 "c": "a",
 "rE": "the machine",
-"vE": "check"
+"vE": "check",
+"w": "ot"
 },
 {
 "id": "markt",
@@ -514,7 +551,8 @@
 "p": "went to the Christmas market",
 "c": "",
 "rE": "to the Christmas market",
-"vE": "go"
+"vE": "go",
+"w": "f"
 },
 {
 "id": "karte",
@@ -533,7 +571,8 @@
 "p": "paid by card",
 "c": "",
 "rE": "with card",
-"vE": "pay"
+"vE": "pay",
+"w": "f"
 },
 {
 "id": "parken",
@@ -552,7 +591,8 @@
 "p": "parked",
 "c": "",
 "rE": "",
-"vE": "park"
+"vE": "park",
+"w": "of"
 },
 {
 "id": "fenster",
@@ -571,7 +611,8 @@
 "p": "closed the window",
 "c": "a",
 "rE": "the window",
-"vE": "close"
+"vE": "close",
+"w": "of"
 },
 {
 "id": "toilette",
@@ -590,7 +631,8 @@
 "p": "went to the toilet",
 "c": "",
 "rE": "quickly to the toilet",
-"vE": "go"
+"vE": "go",
+"w": "of"
 },
 {
 "id": "frage",
@@ -609,7 +651,8 @@
 "p": "asked something",
 "c": "a",
 "rE": "something",
-"vE": "ask"
+"vE": "ask",
+"w": "of"
 },
 {
 "id": "helfen",
@@ -628,7 +671,8 @@
 "p": "helped me",
 "c": "d",
 "rE": "me",
-"vE": "help"
+"vE": "help",
+"w": "of"
 },
 {
 "id": "langsamer",
@@ -647,7 +691,8 @@
 "p": "spoke more slowly",
 "c": "",
 "rE": "a bit slower",
-"vE": "speak"
+"vE": "speak",
+"w": "of"
 },
 {
 "id": "erklaeren",
@@ -666,7 +711,8 @@
 "p": "explained that again",
 "c": "d",
 "rE": "me that again",
-"vE": "explain"
+"vE": "explain",
+"w": "o"
 },
 {
 "id": "zeigen",
@@ -685,7 +731,8 @@
 "p": "showed me that",
 "c": "d",
 "rE": "me that quickly",
-"vE": "show"
+"vE": "show",
+"w": "of"
 },
 {
 "id": "warten",
@@ -704,7 +751,8 @@
 "p": "waited a moment",
 "c": "a",
 "rE": "a moment",
-"vE": "wait"
+"vE": "wait",
+"w": "of"
 },
 {
 "id": "datei",
@@ -723,7 +771,8 @@
 "p": "sent me the file",
 "c": "d",
 "rE": "me the file",
-"vE": "send"
+"vE": "send",
+"w": "o"
 },
 {
 "id": "salz",
@@ -742,7 +791,882 @@
 "p": "passed me the salt",
 "c": "d",
 "rE": "me the salt",
-"vE": "give"
+"vE": "give",
+"w": "f"
+},
+{
+"id": "speichern",
+"g": "m",
+"lv": "A1",
+"r": "die Datei",
+"inf": "speichern",
+"zu": "zu speichern",
+"ich": "speichere",
+"sep": "",
+"aux": "habe",
+"pp": "gespeichert",
+"ppx": "gespeichern",
+"b": "save the file",
+"i": "saving the file",
+"p": "saved the file",
+"c": "a",
+"rE": "the file",
+"vE": "save",
+"w": "o"
+},
+{
+"id": "chef",
+"g": "m",
+"lv": "A1",
+"r": "meinen Chef",
+"inf": "fragen",
+"zu": "zu fragen",
+"ich": "frage",
+"sep": "",
+"aux": "habe",
+"pp": "gefragt",
+"ppx": "gefragen",
+"b": "ask my manager",
+"i": "asking my manager",
+"p": "asked my manager",
+"c": "a",
+"rE": "my boss",
+"vE": "ask",
+"w": "o"
+},
+{
+"id": "drucken",
+"g": "m",
+"lv": "A1",
+"r": "die Zeichnung",
+"inf": "ausdrucken",
+"zu": "auszudrucken",
+"ich": "drucke",
+"sep": "aus",
+"aux": "habe",
+"pp": "ausgedruckt",
+"ppx": "geausdruckt",
+"b": "print the drawing",
+"i": "printing the drawing",
+"p": "printed the drawing",
+"c": "a",
+"rE": "the drawing",
+"vE": "print out",
+"w": "ot"
+},
+{
+"id": "messen",
+"g": "m",
+"lv": "A1",
+"r": "das Teil",
+"inf": "messen",
+"zu": "zu messen",
+"ich": "messe",
+"sep": "",
+"aux": "habe",
+"pp": "gemessen",
+"ppx": "gemesst",
+"b": "measure the part",
+"i": "measuring the part",
+"p": "measured the part",
+"c": "a",
+"rE": "the part",
+"vE": "measure",
+"w": "ot"
+},
+{
+"id": "pumpe",
+"g": "m",
+"lv": "A1",
+"r": "die Pumpe",
+"inf": "testen",
+"zu": "zu testen",
+"ich": "teste",
+"sep": "",
+"aux": "habe",
+"pp": "getestet",
+"ppx": "getesten",
+"b": "test the pump",
+"i": "testing the pump",
+"p": "tested the pump",
+"c": "a",
+"rE": "the pump",
+"vE": "test",
+"w": "ot"
+},
+{
+"id": "teile",
+"g": "m",
+"lv": "A2",
+"r": "neue Teile",
+"inf": "bestellen",
+"zu": "zu bestellen",
+"ich": "bestelle",
+"sep": "",
+"aux": "habe",
+"pp": "bestellt",
+"ppx": "gebestellt",
+"b": "order new parts",
+"i": "ordering new parts",
+"p": "ordered new parts",
+"c": "a",
+"rE": "new parts",
+"vE": "order",
+"w": "ot"
+},
+{
+"id": "baugruppe",
+"g": "m",
+"lv": "A2",
+"r": "die Baugruppe",
+"inf": "öffnen",
+"zu": "zu öffnen",
+"ich": "öffne",
+"sep": "",
+"aux": "habe",
+"pp": "geöffnet",
+"ppx": "geöffnen",
+"b": "open the assembly",
+"i": "opening the assembly",
+"p": "opened the assembly",
+"c": "a",
+"rE": "the assembly",
+"vE": "open",
+"w": "ot"
+},
+{
+"id": "stueckliste",
+"g": "m",
+"lv": "A2",
+"r": "die Stückliste",
+"inf": "prüfen",
+"zu": "zu prüfen",
+"ich": "prüfe",
+"sep": "",
+"aux": "habe",
+"pp": "geprüft",
+"ppx": "geprüfen",
+"b": "check the parts list",
+"i": "checking the parts list",
+"p": "checked the parts list",
+"c": "a",
+"rE": "the parts list",
+"vE": "check",
+"w": "ot"
+},
+{
+"id": "durchfluss",
+"g": "m",
+"lv": "A2",
+"r": "den Durchfluss",
+"inf": "berechnen",
+"zu": "zu berechnen",
+"ich": "berechne",
+"sep": "",
+"aux": "habe",
+"pp": "berechnet",
+"ppx": "geberechnet",
+"b": "calculate the flow rate",
+"i": "calculating the flow rate",
+"p": "calculated the flow rate",
+"c": "a",
+"rE": "the flow rate",
+"vE": "calculate",
+"w": "ot"
+},
+{
+"id": "bohrung",
+"g": "m",
+"lv": "A2",
+"r": "eine Bohrung",
+"inf": "einfügen",
+"zu": "einzufügen",
+"ich": "füge",
+"sep": "ein",
+"aux": "habe",
+"pp": "eingefügt",
+"ppx": "geeinfügt",
+"b": "add a hole",
+"i": "adding a hole",
+"p": "added a hole",
+"c": "a",
+"rE": "a hole",
+"vE": "insert",
+"w": "ot"
+},
+{
+"id": "simulation",
+"g": "m",
+"lv": "A2",
+"r": "eine Simulation",
+"inf": "starten",
+"zu": "zu starten",
+"ich": "starte",
+"sep": "",
+"aux": "habe",
+"pp": "gestartet",
+"ppx": "gestarten",
+"b": "start a simulation",
+"i": "starting a simulation",
+"p": "started a simulation",
+"c": "a",
+"rE": "a simulation",
+"vE": "start",
+"w": "ot"
+},
+{
+"id": "problem",
+"g": "mt",
+"lv": "A2",
+"r": "das Problem",
+"inf": "lösen",
+"zu": "zu lösen",
+"ich": "löse",
+"sep": "",
+"aux": "habe",
+"pp": "gelöst",
+"ppx": "gelösen",
+"b": "solve the problem",
+"i": "solving the problem",
+"p": "solved the problem",
+"c": "a",
+"rE": "the problem",
+"vE": "solve",
+"w": "o"
+},
+{
+"id": "zusammen",
+"g": "t",
+"lv": "A2",
+"r": "das zusammen",
+"inf": "anschauen",
+"zu": "anzuschauen",
+"ich": "schaue",
+"sep": "an",
+"aux": "habe",
+"pp": "angeschaut",
+"ppx": "geanschaut",
+"b": "look at it together",
+"i": "looking at it together",
+"p": "looked at it together",
+"c": "a",
+"rE": "that together",
+"vE": "look at",
+"w": "o"
+},
+{
+"id": "mittag",
+"g": "t",
+"lv": "A1",
+"r": "zusammen Mittag",
+"inf": "essen",
+"zu": "zu essen",
+"ich": "esse",
+"sep": "",
+"aux": "habe",
+"pp": "gegessen",
+"ppx": "geesst",
+"b": "have lunch together",
+"i": "having lunch together",
+"p": "had lunch together",
+"c": "",
+"rE": "together lunch",
+"vE": "eat",
+"w": "o"
+},
+{
+"id": "masse",
+"g": "f",
+"lv": "A2",
+"r": "mir die Maße",
+"inf": "geben",
+"zu": "zu geben",
+"ich": "gebe",
+"sep": "",
+"aux": "habe",
+"pp": "gegeben",
+"ppx": "gegebt",
+"b": "give me the dimensions",
+"i": "giving me the dimensions",
+"p": "gave me the dimensions",
+"c": "d",
+"rE": "me the dimensions",
+"vE": "give",
+"w": "ot"
+},
+{
+"id": "grund",
+"g": "f",
+"lv": "A2",
+"r": "mir den Grund",
+"inf": "erklären",
+"zu": "zu erklären",
+"ich": "erkläre",
+"sep": "",
+"aux": "habe",
+"pp": "erklärt",
+"ppx": "geerklärt",
+"b": "explain the reason to me",
+"i": "explaining the reason to me",
+"p": "explained the reason to me",
+"c": "d",
+"rE": "me the reason",
+"vE": "explain",
+"w": "o"
+},
+{
+"id": "ansehen",
+"g": "f",
+"lv": "A2",
+"r": "die Zeichnung kurz",
+"inf": "ansehen",
+"zu": "anzusehen",
+"ich": "sehe",
+"sep": "an",
+"aux": "habe",
+"pp": "angesehen",
+"ppx": "geansehen",
+"b": "have a quick look at the drawing",
+"i": "having a quick look at the drawing",
+"p": "had a quick look at the drawing",
+"c": "a",
+"rE": "the drawing quickly",
+"vE": "look at",
+"w": "ot"
+},
+{
+"id": "modell",
+"g": "f",
+"lv": "A2",
+"r": "mir das im Modell",
+"inf": "zeigen",
+"zu": "zu zeigen",
+"ich": "zeige",
+"sep": "",
+"aux": "habe",
+"pp": "gezeigt",
+"ppx": "gezeigen",
+"b": "show me that in the model",
+"i": "showing me that in the model",
+"p": "showed me that in the model",
+"c": "d",
+"rE": "me that in the model",
+"vE": "show",
+"w": "ot"
+},
+{
+"id": "toleranz",
+"g": "f",
+"lv": "A2",
+"r": "die Toleranz",
+"inf": "prüfen",
+"zu": "zu prüfen",
+"ich": "prüfe",
+"sep": "",
+"aux": "habe",
+"pp": "geprüft",
+"ppx": "geprüfen",
+"b": "check the tolerance",
+"i": "checking the tolerance",
+"p": "checked the tolerance",
+"c": "a",
+"rE": "the tolerance",
+"vE": "check",
+"w": "ot"
+},
+{
+"id": "foto",
+"g": "p",
+"lv": "A1",
+"r": "ein Foto",
+"inf": "machen",
+"zu": "zu machen",
+"ich": "mache",
+"sep": "",
+"aux": "habe",
+"pp": "gemacht",
+"ppx": "gemachen",
+"b": "take a photo",
+"i": "taking a photo",
+"p": "took a photo",
+"c": "a",
+"rE": "a photo",
+"vE": "make",
+"w": "of"
+},
+{
+"id": "pizza",
+"g": "mt",
+"lv": "A1",
+"r": "eine Pizza",
+"inf": "essen",
+"zu": "zu essen",
+"ich": "esse",
+"sep": "",
+"aux": "habe",
+"pp": "gegessen",
+"ppx": "geesst",
+"b": "have a pizza",
+"i": "having a pizza",
+"p": "had a pizza",
+"c": "a",
+"rE": "a pizza",
+"vE": "eat",
+"w": "f"
+},
+{
+"id": "kino",
+"g": "mt",
+"lv": "A1",
+"r": "ins Kino",
+"inf": "gehen",
+"zu": "zu gehen",
+"ich": "gehe",
+"sep": "",
+"aux": "bin",
+"pp": "gegangen",
+"ppx": "gegeht",
+"b": "go to the cinema",
+"i": "going to the cinema",
+"p": "went to the cinema",
+"c": "",
+"rE": "to the cinema",
+"vE": "go",
+"w": "f"
+},
+{
+"id": "musik",
+"g": "mt",
+"lv": "A1",
+"r": "Musik",
+"inf": "hören",
+"zu": "zu hören",
+"ich": "höre",
+"sep": "",
+"aux": "habe",
+"pp": "gehört",
+"ppx": "gehören",
+"b": "listen to music",
+"i": "listening to music",
+"p": "listened to music",
+"c": "a",
+"rE": "music",
+"vE": "hear",
+"w": "f"
+},
+{
+"h": "has the flow rate been too low",
+"id": "c-niedrig",
+"g": "c",
+"w": "ot",
+"lv": "A2",
+"s": "der Durchfluss",
+"v": "ist",
+"r": "zu niedrig",
+"l": "",
+"c1": "the flow rate is too low",
+"q": "is the flow rate too low",
+"sE": "the flow rate",
+"vE": "is",
+"rE": "too low",
+"lE": "",
+"c": ""
+},
+{
+"h": "has the pressure been too high",
+"id": "c-druck",
+"g": "c",
+"w": "ot",
+"lv": "A2",
+"s": "der Druck",
+"v": "ist",
+"r": "zu hoch",
+"l": "",
+"c1": "the pressure is too high",
+"q": "is the pressure too high",
+"sE": "the pressure",
+"vE": "is",
+"rE": "too high",
+"lE": "",
+"c": ""
+},
+{
+"h": "has the pump not been running",
+"id": "c-laeuft",
+"g": "c",
+"w": "ot",
+"lv": "A1",
+"s": "die Pumpe",
+"v": "läuft",
+"r": "nicht",
+"l": "",
+"c1": "the pump isn't running",
+"q": "isn't the pump running",
+"sE": "the pump",
+"vE": "runs",
+"rE": "not",
+"lE": "",
+"c": ""
+},
+{
+"h": "has the pump been leaking",
+"id": "c-undicht",
+"g": "c",
+"w": "ot",
+"lv": "A2",
+"s": "die Pumpe",
+"v": "ist",
+"r": "undicht",
+"l": "",
+"c1": "the pump is leaking",
+"q": "is the pump leaking",
+"sE": "the pump",
+"vE": "is",
+"rE": "leaky",
+"lE": "",
+"c": ""
+},
+{
+"h": "",
+"id": "c-dick",
+"g": "c",
+"w": "ot",
+"lv": "A1",
+"s": "das Teil",
+"v": "ist",
+"r": "so dick",
+"l": "",
+"c1": "the part is so thick",
+"q": "is the part so thick",
+"sE": "the part",
+"vE": "is",
+"rE": "so thick",
+"lE": "",
+"c": ""
+},
+{
+"h": "",
+"id": "c-klein",
+"g": "c",
+"w": "ot",
+"lv": "A2",
+"s": "die Toleranz",
+"v": "ist",
+"r": "so klein",
+"l": "",
+"c1": "the tolerance is so small",
+"q": "is the tolerance so small",
+"sE": "the tolerance",
+"vE": "is",
+"rE": "so small",
+"lE": "",
+"c": ""
+},
+{
+"h": "",
+"id": "c-mass",
+"g": "c",
+"w": "ot",
+"lv": "A2",
+"s": "das Maß",
+"v": "stimmt",
+"r": "nicht",
+"l": "",
+"c1": "the dimension is wrong",
+"q": "is the dimension wrong",
+"sE": "the dimension",
+"vE": "is right",
+"rE": "not",
+"lE": "",
+"c": ""
+},
+{
+"h": "have we been using stainless steel here",
+"id": "c-edelstahl",
+"g": "c",
+"w": "ot",
+"lv": "A2",
+"s": "wir",
+"v": "nehmen",
+"r": "hier Edelstahl",
+"l": "",
+"c1": "we use stainless steel here",
+"q": "do we use stainless steel here",
+"sE": "we",
+"vE": "take",
+"rE": "stainless steel here",
+"lE": "",
+"c": "a"
+},
+{
+"h": "",
+"id": "c-aendern",
+"g": "c",
+"w": "ot",
+"lv": "A2",
+"s": "wir",
+"v": "müssen",
+"r": "das Teil",
+"l": "ändern",
+"c1": "we have to change the part",
+"q": "do we have to change the part",
+"sE": "we",
+"vE": "must",
+"rE": "the part",
+"lE": "change",
+"c": "a"
+},
+{
+"h": "",
+"id": "c-schraube",
+"g": "c",
+"w": "ot",
+"lv": "A1",
+"s": "die Schraube",
+"v": "passt",
+"r": "nicht",
+"l": "",
+"c1": "the screw doesn't fit",
+"q": "doesn't the screw fit",
+"sE": "the screw",
+"vE": "fits",
+"rE": "not",
+"lE": "",
+"c": ""
+},
+{
+"h": "has the file had an error",
+"id": "c-fehler",
+"g": "c",
+"w": "o",
+"lv": "A1",
+"s": "die Datei",
+"v": "hat",
+"r": "einen Fehler",
+"l": "",
+"c1": "the file has an error",
+"q": "does the file have an error",
+"sE": "the file",
+"vE": "has",
+"rE": "an error",
+"lE": "",
+"c": "a"
+},
+{
+"h": "has the material been so expensive",
+"id": "c-teuer",
+"g": "c",
+"w": "ot",
+"lv": "A2",
+"s": "das Material",
+"v": "ist",
+"r": "so teuer",
+"l": "",
+"c1": "the material is so expensive",
+"q": "is the material so expensive",
+"sE": "the material",
+"vE": "is",
+"rE": "so expensive",
+"lE": "",
+"c": ""
+},
+{
+"h": "",
+"id": "c-fertig",
+"g": "c",
+"w": "o",
+"lv": "A1",
+"s": "die Zeichnung",
+"v": "ist",
+"r": "noch nicht fertig",
+"l": "",
+"c1": "the drawing isn't ready yet",
+"q": "isn't the drawing ready yet",
+"sE": "the drawing",
+"vE": "is",
+"rE": "not ready yet",
+"lE": "",
+"c": ""
+},
+{
+"h": "",
+"id": "c-kunde",
+"g": "c",
+"w": "o",
+"lv": "A2",
+"s": "der Kunde",
+"v": "braucht",
+"r": "das Teil morgen",
+"l": "",
+"c1": "the customer needs the part tomorrow",
+"q": "does the customer need the part tomorrow",
+"sE": "the customer",
+"vE": "needs",
+"rE": "the part tomorrow",
+"lE": "",
+"c": "a"
+},
+{
+"h": "",
+"id": "c-dauert",
+"g": "c",
+"w": "o",
+"lv": "A2",
+"s": "die Besprechung",
+"v": "dauert",
+"r": "so lange",
+"l": "",
+"c1": "the meeting takes so long",
+"q": "does the meeting take so long",
+"sE": "the meeting",
+"vE": "lasts",
+"rE": "so long",
+"lE": "",
+"c": ""
+},
+{
+"h": "",
+"id": "c-alex",
+"g": "c",
+"w": "f",
+"lv": "A1",
+"s": "Alex",
+"v": "kommt",
+"r": "heute nicht",
+"l": "",
+"c1": "Alex isn't coming today",
+"q": "isn't Alex coming today",
+"sE": "Alex",
+"vE": "comes",
+"rE": "not today",
+"lE": "",
+"c": ""
+},
+{
+"h": "",
+"id": "c-zug",
+"g": "c",
+"w": "f",
+"lv": "A1",
+"s": "der Zug",
+"v": "kommt",
+"r": "nicht",
+"l": "",
+"c1": "the train isn't coming",
+"q": "isn't the train coming",
+"sE": "the train",
+"vE": "comes",
+"rE": "not",
+"lE": "",
+"c": ""
+},
+{
+"h": "",
+"id": "c-essenteuer",
+"g": "c",
+"w": "f",
+"lv": "A1",
+"s": "das Essen",
+"v": "ist",
+"r": "hier so teuer",
+"l": "",
+"c1": "the food is so expensive here",
+"q": "is the food so expensive here",
+"sE": "the food",
+"vE": "is",
+"rE": "here so expensive",
+"lE": "",
+"c": ""
+},
+{
+"h": "",
+"id": "c-schmeckt",
+"g": "c",
+"w": "f",
+"lv": "A1",
+"s": "der Kaffee",
+"v": "schmeckt",
+"r": "heute so gut",
+"l": "",
+"c1": "the coffee tastes so good today",
+"q": "does the coffee taste so good today",
+"sE": "the coffee",
+"vE": "tastes",
+"rE": "so good today",
+"lE": "",
+"c": ""
+},
+{
+"h": "",
+"id": "c-laden",
+"g": "c",
+"w": "f",
+"lv": "A2",
+"s": "der Laden",
+"v": "hat",
+"r": "heute zu",
+"l": "",
+"c1": "the shop is closed today",
+"q": "is the shop closed today",
+"sE": "the shop",
+"vE": "has",
+"rE": "closed today",
+"lE": "",
+"c": ""
+},
+{
+"h": "",
+"id": "c-regnet",
+"g": "c",
+"w": "f",
+"lv": "A1",
+"s": "es",
+"v": "regnet",
+"r": "schon wieder",
+"l": "",
+"c1": "it's raining again",
+"q": "is it raining again",
+"sE": "it",
+"vE": "rains",
+"rE": "already again",
+"lE": "",
+"c": ""
+},
+{
+"h": "",
+"id": "c-wartenwir",
+"g": "c",
+"w": "f",
+"lv": "A2",
+"s": "wir",
+"v": "müssen",
+"r": "so lange",
+"l": "warten",
+"c1": "we have to wait so long",
+"q": "do we have to wait so long",
+"sE": "we",
+"vE": "must",
+"rE": "so long",
+"lE": "wait",
+"c": ""
+},
+{
+"h": "",
+"id": "c-morgen",
+"g": "c",
+"w": "f",
+"lv": "A2",
+"s": "wir",
+"v": "können",
+"r": "morgen nicht",
+"l": "kommen",
+"c1": "we can't come tomorrow",
+"q": "can't we come tomorrow",
+"sE": "we",
+"vE": "can",
+"rE": "not tomorrow",
+"lE": "come",
+"c": ""
 }
 ],
 "starts": [
@@ -762,8 +1686,13 @@
 "spaeter",
 "so"
 ],
-"not": [],
-"lit": "I would-like"
+"not": [
+"speichern",
+"baugruppe",
+"drucken"
+],
+"lit": "I would-like",
+"w": "of"
 },
 {
 "id": "muss",
@@ -782,9 +1711,13 @@
 ],
 "not": [
 "ausruhen",
-"frueh"
+"frueh",
+"pizza",
+"kino",
+"musik"
 ],
-"lit": "I must still"
+"lit": "I must still",
+"w": "of"
 },
 {
 "id": "heutemuss",
@@ -798,14 +1731,16 @@
 "en": "I have to {b} today",
 "ends": [
 "kurz",
-"unddu",
-"leider"
+"unddu"
 ],
 "not": [
 "kaffee",
-"markt"
+"markt",
+"speichern",
+"baugruppe"
 ],
-"lit": "Today must I"
+"lit": "Today must I",
+"w": "of"
 },
 {
 "id": "morgenwill",
@@ -822,8 +1757,12 @@
 "geht",
 "so"
 ],
-"not": [],
-"lit": "Tomorrow want I"
+"not": [
+"speichern",
+"baugruppe"
+],
+"lit": "Tomorrow want I",
+"w": "of"
 },
 {
 "id": "wollenwir",
@@ -840,7 +1779,8 @@
 "kurz"
 ],
 "not": [],
-"lit": "Want we"
+"lit": "Want we",
+"w": "of"
 },
 {
 "id": "lassuns",
@@ -858,7 +1798,8 @@
 "so"
 ],
 "not": [],
-"lit": "Let us"
+"lit": "Let us",
+"w": "of"
 },
 {
 "id": "wirkoennen",
@@ -877,7 +1818,8 @@
 "spaeter"
 ],
 "not": [],
-"lit": "We can"
+"lit": "We can",
+"w": "of"
 },
 {
 "id": "kannich",
@@ -895,7 +1837,8 @@
 "not": [
 "nachhause"
 ],
-"lit": "Can I here"
+"lit": "Can I here",
+"w": "of"
 },
 {
 "id": "darfich",
@@ -914,7 +1857,37 @@
 "parken",
 "termin"
 ],
-"lit": "May I"
+"lit": "May I",
+"w": "of"
+},
+{
+"id": "sollich",
+"s": "i",
+"g": "m",
+"lv": "A1",
+"who": "a",
+"de": "*Soll* ich",
+"last": "",
+"m": "?",
+"en": "Should I {b}",
+"ends": [],
+"not": [
+"deutsch",
+"arbeiten",
+"film",
+"fussball",
+"freunde",
+"kino",
+"pizza",
+"musik",
+"essen",
+"sport",
+"kaffee",
+"frueh",
+"projekt"
+],
+"lit": "Should I",
+"w": "of"
 },
 {
 "id": "kannstdu",
@@ -931,7 +1904,8 @@
 "zeit"
 ],
 "not": [],
-"lit": "Can you"
+"lit": "Can you",
+"w": "of"
 },
 {
 "id": "koenntensie",
@@ -948,7 +1922,8 @@
 "zeits"
 ],
 "not": [],
-"lit": "Could you (formal)"
+"lit": "Could you (formal)",
+"w": "o"
 },
 {
 "id": "gern",
@@ -967,9 +1942,13 @@
 ],
 "not": [
 "arbeiten",
-"ausruhen"
+"ausruhen",
+"speichern",
+"baugruppe",
+"chef"
 ],
-"lit": "I would gladly"
+"lit": "I would gladly",
+"w": "of"
 },
 {
 "id": "wollte",
@@ -985,8 +1964,12 @@
 "unddu",
 "ehrlich"
 ],
-"not": [],
-"lit": "Actually wanted I"
+"not": [
+"speichern",
+"baugruppe"
+],
+"lit": "Actually wanted I",
+"w": "of"
 },
 {
 "id": "heute",
@@ -1004,9 +1987,12 @@
 "so"
 ],
 "not": [
-"essen"
+"essen",
+"speichern",
+"baugruppe"
 ],
-"lit": "Today"
+"lit": "Today",
+"w": "of"
 },
 {
 "id": "wochenende",
@@ -1025,9 +2011,22 @@
 ],
 "not": [
 "essen",
-"nachhause"
+"nachhause",
+"speichern",
+"drucken",
+"messen",
+"pumpe",
+"baugruppe",
+"stueckliste",
+"durchfluss",
+"bohrung",
+"simulation",
+"problem",
+"chef",
+"teile"
 ],
-"lit": "At-the weekend"
+"lit": "At-the weekend",
+"w": "f"
 },
 {
 "id": "danach",
@@ -1038,7 +2037,7 @@
 "de": "Danach",
 "last": "",
 "m": ".",
-"en": "After that I'm {i}",
+"en": "After that I'll {b}",
 "ends": [
 "unddu",
 "glaub"
@@ -1046,7 +2045,8 @@
 "not": [
 "frueh"
 ],
-"lit": "After that"
+"lit": "After that",
+"w": "of"
 },
 {
 "id": "jedentag",
@@ -1070,9 +2070,23 @@
 "wohnung",
 "hause",
 "essen",
-"nachhause"
+"nachhause",
+"drucken",
+"messen",
+"baugruppe",
+"durchfluss",
+"bohrung",
+"simulation",
+"problem",
+"teile",
+"stueckliste",
+"kino",
+"pizza",
+"chef",
+"speichern"
 ],
-"lit": "Every day"
+"lit": "Every day",
+"w": "of"
 },
 {
 "id": "vielleicht",
@@ -1089,8 +2103,13 @@
 "so",
 "kurz"
 ],
-"not": [],
-"lit": "Maybe"
+"not": [
+"speichern",
+"baugruppe",
+"problem"
+],
+"lit": "Maybe",
+"w": "of"
 },
 {
 "id": "normal",
@@ -1111,9 +2130,24 @@
 "berlin",
 "termin",
 "zeichnung",
-"essen"
+"essen",
+"speichern",
+"drucken",
+"messen",
+"pumpe",
+"baugruppe",
+"durchfluss",
+"bohrung",
+"simulation",
+"problem",
+"teile",
+"chef",
+"pizza",
+"kino",
+"musik"
 ],
-"lit": "Normally"
+"lit": "Normally",
+"w": "of"
 },
 {
 "id": "deshalb",
@@ -1127,7 +2161,8 @@
 "en": "That's why I'm {i}",
 "ends": [],
 "not": [],
-"lit": "That's why"
+"lit": "That's why",
+"w": "of"
 },
 {
 "id": "glaube",
@@ -1145,9 +2180,13 @@
 ],
 "not": [
 "arbeiten",
-"projekt"
+"projekt",
+"speichern",
+"baugruppe",
+"problem"
 ],
-"lit": "I think,"
+"lit": "I think,",
+"w": "of"
 },
 {
 "id": "gestern",
@@ -1165,7 +2204,8 @@
 "not": [
 "essen"
 ],
-"lit": "Yesterday"
+"lit": "Yesterday",
+"w": "of"
 },
 {
 "id": "morgens",
@@ -1182,9 +2222,12 @@
 ],
 "not": [
 "markt",
-"film"
+"film",
+"kino",
+"pizza"
 ],
-"lit": "Today morning"
+"lit": "Today morning",
+"w": "of"
 },
 {
 "id": "wochenendep",
@@ -1201,9 +2244,22 @@
 ],
 "not": [
 "essen",
-"nachhause"
+"nachhause",
+"speichern",
+"drucken",
+"messen",
+"pumpe",
+"baugruppe",
+"stueckliste",
+"durchfluss",
+"bohrung",
+"simulation",
+"problem",
+"chef",
+"teile"
 ],
-"lit": "At-the weekend"
+"lit": "At-the weekend",
+"w": "f"
 },
 {
 "id": "letztewoche",
@@ -1221,9 +2277,14 @@
 "not": [
 "frueh",
 "essen",
-"nachhause"
+"nachhause",
+"speichern",
+"drucken",
+"baugruppe",
+"musik"
 ],
-"lit": "Last week"
+"lit": "Last week",
+"w": "of"
 },
 {
 "id": "keinezeit",
@@ -1235,15 +2296,15 @@
 "last": "",
 "m": ".",
 "en": "I don't have time to {n}",
-"ends": [
-"ehrlich",
-"leider"
-],
+"ends": [],
 "not": [
 "frueh",
-"hause"
+"hause",
+"speichern",
+"baugruppe"
 ],
-"lit": "I have no time,"
+"lit": "I have no time,",
+"w": "of"
 },
 {
 "id": "hastdulust",
@@ -1259,8 +2320,12 @@
 "so",
 "kurz"
 ],
-"not": [],
-"lit": "Have you desire,"
+"not": [
+"problem",
+"zusammen"
+],
+"lit": "Have you desire,",
+"w": "f"
 },
 {
 "id": "vor",
@@ -1277,9 +2342,15 @@
 ],
 "not": [
 "kaffee",
-"essen"
+"essen",
+"speichern",
+"baugruppe",
+"drucken",
+"musik",
+"pizza"
 ],
-"lit": "I have before-me,"
+"lit": "I have before-me,",
+"w": "of"
 },
 {
 "id": "vergessen",
@@ -1291,9 +2362,7 @@
 "last": "",
 "m": ".",
 "en": "I forgot to {b}",
-"ends": [
-"leider"
-],
+"ends": [],
 "not": [
 "projekt",
 "freunde",
@@ -1309,9 +2378,16 @@
 "deutsch",
 "arbeiten",
 "sport",
-"markt"
+"markt",
+"simulation",
+"problem",
+"pizza",
+"kino",
+"musik",
+"baugruppe"
 ],
-"lit": "I have forgotten,"
+"lit": "I have forgotten,",
+"w": "of"
 },
 {
 "id": "weil",
@@ -1323,10 +2399,7 @@
 "last": "muss",
 "m": ".",
 "en": "I can't come because I have to {b}",
-"ends": [
-"leider",
-"ehrlich"
-],
+"ends": [],
 "not": [
 "kaffee",
 "film",
@@ -1336,9 +2409,18 @@
 "pause",
 "geschenk",
 "spazieren",
-"freunde"
+"freunde",
+"pizza",
+"kino",
+"musik",
+"speichern",
+"baugruppe",
+"drucken",
+"chef",
+"bohrung"
 ],
-"lit": "I can not come, because I"
+"lit": "I can not come, because I",
+"w": "of"
 },
 {
 "id": "dass",
@@ -1350,15 +2432,17 @@
 "last": "muss",
 "m": ".",
 "en": "I think that I have to {b}",
-"ends": [
-"leider"
-],
+"ends": [],
 "not": [
 "kaffee",
 "film",
-"pause"
+"pause",
+"pizza",
+"kino",
+"musik"
 ],
-"lit": "I think, that I"
+"lit": "I think, that I",
+"w": "of"
 },
 {
 "id": "bescheid",
@@ -1373,8 +2457,13 @@
 "ends": [
 "okay"
 ],
-"not": [],
-"lit": "Tell me word, if you"
+"not": [
+"problem",
+"zusammen",
+"mittag"
+],
+"lit": "Tell me word, if you",
+"w": "f"
 },
 {
 "id": "obsoll",
@@ -1388,7 +2477,8 @@
 "en": "I don't know whether I should {b}",
 "ends": [],
 "not": [],
-"lit": "I know not, whether I"
+"lit": "I know not, whether I",
+"w": "of"
 },
 {
 "id": "wissensie",
@@ -1404,9 +2494,333 @@
 "not": [
 "nachhause",
 "toilette",
-"frage"
+"frage",
+"essen"
 ],
-"lit": "Know you, whether one here"
+"lit": "Know you, whether one here",
+"w": "o"
+},
+{
+"id": "warum",
+"s": "w",
+"g": "c",
+"lv": "A1",
+"who": "a",
+"de": "Warum",
+"last": "",
+"m": "?",
+"en": "Why {q}",
+"ends": [],
+"not": [],
+"lit": "Why",
+"w": "of"
+},
+{
+"id": "seitwann",
+"s": "w",
+"g": "c",
+"lv": "A2",
+"who": "a",
+"de": "Seit wann",
+"last": "",
+"m": "?",
+"en": "How long {h}",
+"ends": [],
+"not": [
+"c-dick",
+"c-klein",
+"c-mass",
+"c-aendern",
+"c-schraube",
+"c-fertig",
+"c-kunde",
+"c-dauert",
+"c-alex",
+"c-zug",
+"c-essenteuer",
+"c-schmeckt",
+"c-laden",
+"c-regnet",
+"c-wartenwir",
+"c-morgen"
+],
+"lit": "Since when",
+"w": "of"
+},
+{
+"id": "vielc",
+"s": "w",
+"g": "c",
+"lv": "A1",
+"who": "a",
+"de": "Vielleicht",
+"last": "",
+"m": ".",
+"en": "Maybe {c}",
+"ends": [],
+"not": [
+"c-dick",
+"c-klein",
+"c-edelstahl",
+"c-teuer",
+"c-dauert",
+"c-essenteuer",
+"c-schmeckt",
+"c-wartenwir"
+],
+"lit": "Maybe",
+"w": "of"
+},
+{
+"id": "leiderc",
+"s": "w",
+"g": "c",
+"lv": "A1",
+"who": "a",
+"de": "Leider",
+"last": "",
+"m": ".",
+"en": "Unfortunately {c}",
+"ends": [],
+"not": [
+"c-dick",
+"c-klein",
+"c-edelstahl",
+"c-teuer",
+"c-kunde",
+"c-dauert",
+"c-essenteuer",
+"c-schmeckt",
+"c-wartenwir"
+],
+"lit": "Unfortunately",
+"w": "of"
+},
+{
+"id": "deshalbc",
+"s": "w",
+"g": "c",
+"lv": "A2",
+"who": "a",
+"de": "Deshalb",
+"last": "",
+"m": ".",
+"en": "That's why {c}",
+"ends": [],
+"not": [
+"c-fertig",
+"c-regnet"
+],
+"lit": "That's why",
+"w": "of"
+},
+{
+"id": "glaubec",
+"s": "k",
+"g": "c",
+"lv": "A1",
+"who": "a",
+"de": "Ich *glaube*,",
+"last": "",
+"m": ".",
+"en": "I think {c}",
+"ends": [],
+"not": [
+"c-dick",
+"c-klein",
+"c-teuer",
+"c-dauert",
+"c-essenteuer",
+"c-schmeckt",
+"c-wartenwir"
+],
+"lit": "I think,",
+"w": "of"
+},
+{
+"id": "problem",
+"s": "d",
+"g": "c",
+"lv": "A2",
+"who": "a",
+"de": "Das Problem *ist*, dass",
+"last": "",
+"m": ".",
+"en": "The problem is that {c}",
+"ends": [],
+"not": [
+"c-schmeckt"
+],
+"lit": "The problem is, that",
+"w": "of"
+},
+{
+"id": "warumsie",
+"s": "d",
+"g": "c",
+"lv": "A2",
+"who": "s",
+"de": "*Können* Sie mir erklären, warum",
+"last": "",
+"m": "?",
+"en": "Can you explain to me why {c}",
+"ends": [],
+"not": [
+"c-schmeckt",
+"c-regnet"
+],
+"lit": "Can you me explain, why",
+"w": "o"
+},
+{
+"id": "warumdu",
+"s": "d",
+"g": "c",
+"lv": "A2",
+"who": "f",
+"de": "*Kannst* du mir erklären, warum",
+"last": "",
+"m": "?",
+"en": "Can you explain to me why {c}",
+"ends": [],
+"not": [
+"c-schmeckt",
+"c-regnet"
+],
+"lit": "Can you me explain, why",
+"w": "of"
+},
+{
+"id": "verstehe",
+"s": "d",
+"g": "c",
+"lv": "A2",
+"who": "a",
+"de": "Ich *verstehe* nicht, warum",
+"last": "",
+"m": ".",
+"en": "I don't understand why {c}",
+"ends": [],
+"not": [],
+"lit": "I understand not, why",
+"w": "of"
+},
+{
+"id": "obsie",
+"s": "d",
+"g": "c",
+"lv": "A2",
+"who": "s",
+"de": "*Wissen* Sie, ob",
+"last": "",
+"m": "?",
+"en": "Do you know if {c}",
+"ends": [],
+"not": [
+"c-laeuft",
+"c-dick",
+"c-klein",
+"c-mass",
+"c-schraube",
+"c-teuer",
+"c-fertig",
+"c-dauert",
+"c-alex",
+"c-zug",
+"c-essenteuer",
+"c-schmeckt",
+"c-wartenwir",
+"c-morgen"
+],
+"lit": "Know you, whether",
+"w": "o"
+},
+{
+"id": "obdu",
+"s": "d",
+"g": "c",
+"lv": "A2",
+"who": "f",
+"de": "*Weißt* du, ob",
+"last": "",
+"m": "?",
+"en": "Do you know if {c}",
+"ends": [],
+"not": [
+"c-laeuft",
+"c-dick",
+"c-klein",
+"c-mass",
+"c-schraube",
+"c-teuer",
+"c-fertig",
+"c-dauert",
+"c-alex",
+"c-zug",
+"c-essenteuer",
+"c-schmeckt",
+"c-wartenwir",
+"c-morgen"
+],
+"lit": "Know you, whether",
+"w": "of"
+},
+{
+"id": "chefsagt",
+"s": "d",
+"g": "c",
+"lv": "A2",
+"who": "a",
+"de": "Mein Chef *sagt*, dass",
+"last": "",
+"m": ".",
+"en": "My manager says that {c}",
+"ends": [],
+"not": [
+"c-dick",
+"c-klein",
+"c-teuer",
+"c-dauert",
+"c-essenteuer",
+"c-schmeckt",
+"c-regnet",
+"c-wartenwir"
+],
+"lit": "My boss says, that",
+"w": "o"
+},
+{
+"id": "schade",
+"s": "d",
+"g": "c",
+"lv": "A2",
+"who": "a",
+"de": "Schade, dass",
+"last": "",
+"m": ".",
+"en": "It's a pity that {c}",
+"ends": [],
+"not": [
+"c-niedrig",
+"c-druck",
+"c-laeuft",
+"c-undicht",
+"c-dick",
+"c-klein",
+"c-mass",
+"c-edelstahl",
+"c-aendern",
+"c-schraube",
+"c-fehler",
+"c-teuer",
+"c-kunde",
+"c-dauert",
+"c-zug",
+"c-schmeckt",
+"c-wartenwir"
+],
+"lit": "Pity, that",
+"w": "f"
 },
 {
 "id": "schreibe",
@@ -1438,9 +2852,24 @@
 "kochen",
 "fussball",
 "kollegen",
-"hause"
+"hause",
+"speichern",
+"drucken",
+"messen",
+"pumpe",
+"baugruppe",
+"stueckliste",
+"durchfluss",
+"bohrung",
+"simulation",
+"chef",
+"pizza",
+"kino",
+"musik",
+"problem"
 ],
-"lit": "I write you, when I"
+"lit": "I write you, when I",
+"w": "of"
 }
 ],
 "ends": [
@@ -1449,7 +2878,11 @@
 "de": ", und du",
 "en": ", what about you",
 "m": "?",
-"not": []
+"not": [
+"speichern",
+"baugruppe",
+"problem"
+]
 },
 {
 "id": "oder",
@@ -1477,7 +2910,10 @@
 "de": ", wenn das geht",
 "en": ", if that's possible",
 "m": "",
-"not": []
+"not": [
+"chef",
+"problem"
+]
 },
 {
 "id": "bitte",
@@ -1495,7 +2931,8 @@
 "salz",
 "langsamer",
 "warten",
-"fenster"
+"fenster",
+"masse"
 ]
 },
 {
@@ -1507,7 +2944,8 @@
 "salz",
 "langsamer",
 "warten",
-"fenster"
+"fenster",
+"masse"
 ]
 },
 {
@@ -1546,7 +2984,29 @@
 "zeigen",
 "warten",
 "datei",
-"salz"
+"salz",
+"speichern",
+"chef",
+"drucken",
+"messen",
+"pumpe",
+"teile",
+"baugruppe",
+"stueckliste",
+"durchfluss",
+"bohrung",
+"simulation",
+"problem",
+"zusammen",
+"mittag",
+"masse",
+"grund",
+"ansehen",
+"modell",
+"toleranz",
+"foto",
+"pizza",
+"kino"
 ]
 },
 {
@@ -1564,21 +3024,64 @@
 "de": " oder so",
 "en": " or something",
 "m": "",
-"not": []
+"not": [
+"speichern",
+"drucken",
+"messen",
+"pumpe",
+"baugruppe",
+"stueckliste",
+"durchfluss",
+"bohrung",
+"simulation",
+"problem",
+"chef",
+"teile",
+"zusammen",
+"mail",
+"zeichnung",
+"maschine",
+"projekt",
+"termin",
+"kollegen",
+"familie"
+]
 },
 {
 "id": "ehrlich",
 "de": ", ehrlich gesagt",
 "en": ", to be honest",
 "m": "",
-"not": []
+"not": [
+"speichern",
+"chef",
+"drucken",
+"messen",
+"pumpe",
+"teile",
+"baugruppe",
+"stueckliste",
+"durchfluss",
+"bohrung",
+"simulation",
+"problem",
+"foto",
+"zeichnung",
+"maschine",
+"mail",
+"datei"
+]
 },
 {
 "id": "leider",
 "de": ", leider",
 "en": ", unfortunately",
 "m": "",
-"not": []
+"not": [
+"pizza",
+"kino",
+"musik"
+]
 }
 ],
 "shapes": {
@@ -1658,6 +3161,28 @@
 "weil, dass, wenn and ob send the verb to the end.",
 "Because the sentence has a comma, the verb is dropped.",
 "Because it is about the future."
+],
+"d": [
+"dass, ob, warum in the middle: verb LAST",
+"After dass, ob or warum in the middle of a sentence, the verb goes to the very end.",
+"Picture a train: dass, ob and warum are the engine, the verb is the last wagon.",
+"English keeps the order: \"why the part is so thick\". German says \"why the part so thick is\".",
+"",
+"Why is \"{v}\" the very last word?",
+"dass, ob and warum in the middle send the verb to the end.",
+"Because it is a question.",
+"Because short words go last."
+],
+"w": [
+"Warum + VERB + the thing",
+"The first word is warum, leider or vielleicht. The verb takes seat 2, and the person or thing comes after it.",
+"Seat 2 is reserved for the verb. Whoever sits on seat 1, the verb does not move.",
+"English does it in questions: \"Why is the part so thick?\" German does it after leider and vielleicht too.",
+"",
+"Why does the verb come before the person or thing?",
+"Another word took the first place, and the verb always stays second.",
+"Because the sentence is polite.",
+"Because the verb is short."
 ]
 },
 "bank": [
