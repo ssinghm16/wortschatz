@@ -123,7 +123,9 @@ def dump_arr(items):
 if '--write' in sys.argv:
     open(os.path.join(SRC, 'grammar.json'), 'w', encoding='utf-8').write(dump_arr(lessons) + '\n')
     keys = [('frames', frames), ('practice', practice), ('cards', cards), ('terms', terms), ('rede', rede), ('cheats', cheats), ('tips', tips), ('sits', sits), ('fixes', fixes), ('reads', reads), ('talk', talk), ('learn', learn), ('quick', quick), ('tenses', J('content/tenses.json'))]
-    out = '{\n' + ',\n'.join('"%s": %s' % (k, dump_arr(v)) for k, v in keys) + '\n}\n'
+    # sentence kit (tools/make_build.py), topic packs, and when to say a word
+    one = lambda f: json.dumps(J('content/%s.json' % f), ensure_ascii=False, separators=(',', ':'))
+    out = '{\n' + ',\n'.join(['"%s": %s' % (k, dump_arr(v)) for k, v in keys] + ['"%s": %s' % (k, one(k)) for k in ('build', 'packs', 'use')]) + '\n}\n'
     open(os.path.join(SRC, 'extras.json'), 'w', encoding='utf-8').write(out)
     json.load(open(os.path.join(SRC, 'extras.json'), encoding='utf-8'))
     json.load(open(os.path.join(SRC, 'grammar.json'), encoding='utf-8'))

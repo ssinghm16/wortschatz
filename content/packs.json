@@ -1,0 +1,4330 @@
+[
+{
+"id": "p-weihnachten",
+"de": "Weihnachten",
+"en": "Christmas",
+"lv": "A1",
+"when": [
+[
+12,
+1,
+12,
+26
+]
+],
+"place": "",
+"intro": "In December everyone asks about your Christmas plans and wishes you happy holidays.",
+"words": [
+{
+"de": "das Geschenk",
+"en": "present",
+"pl": "die Geschenke"
+},
+{
+"de": "der Weihnachtsbaum",
+"en": "Christmas tree",
+"pl": "die Weihnachtsbäume"
+},
+{
+"de": "der Weihnachtsmarkt",
+"en": "Christmas market",
+"pl": "die Weihnachtsmärkte"
+},
+{
+"de": "der Heiligabend",
+"en": "Christmas Eve",
+"pl": ""
+},
+{
+"de": "der Feiertag",
+"en": "public holiday",
+"pl": "die Feiertage"
+},
+{
+"de": "der Glühwein",
+"en": "mulled wine",
+"pl": ""
+},
+{
+"de": "das Plätzchen",
+"en": "Christmas cookie",
+"pl": "die Plätzchen"
+},
+{
+"de": "schenken",
+"en": "to give as a present",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Frohe Weihnachten!",
+"en": "Merry Christmas!",
+"who": "a",
+"use": "To anyone, from about 20 December."
+},
+{
+"de": "Schöne Feiertage!",
+"en": "Happy holidays!",
+"who": "a",
+"use": "When you leave work or a shop before Christmas."
+},
+{
+"de": "Danke, dir auch!",
+"en": "Thanks, you too!",
+"who": "f",
+"use": "Answer to any good wish from a friend."
+},
+{
+"de": "Danke, Ihnen auch!",
+"en": "Thank you, you too!",
+"who": "s",
+"use": "Answer to any good wish in a shop or from your boss."
+},
+{
+"de": "Was machst du an Weihnachten?",
+"en": "What are you doing for Christmas?",
+"who": "f",
+"use": "Ask friends and colleagues in December."
+},
+{
+"de": "Ich bleibe dieses Jahr hier.",
+"en": "I'm staying here this year.",
+"who": "a",
+"use": "When someone asks if you are going away."
+},
+{
+"de": "Kommst du mit auf den Weihnachtsmarkt?",
+"en": "Do you want to come to the Christmas market?",
+"who": "f",
+"use": "Invite someone, for example after work."
+},
+{
+"de": "Das ist für dich!",
+"en": "This is for you!",
+"who": "f",
+"use": "When you hand over a present."
+}
+],
+"start": [
+{
+"de": "Was machst du an ...?",
+"en": "What are you doing ...?",
+"fill": [
+"Weihnachten",
+"Heiligabend",
+"den Feiertagen"
+],
+"fillEn": [
+"for Christmas",
+"on Christmas Eve",
+"over the holidays"
+]
+},
+{
+"de": "An Weihnachten fahre ich ...",
+"en": "At Christmas I'm going ...",
+"fill": [
+"nach Hause",
+"zu Freunden",
+"in die Berge"
+],
+"fillEn": [
+"home",
+"to see friends",
+"to the mountains"
+]
+},
+{
+"de": "Ich schenke ihr ...",
+"en": "I'm giving her ...",
+"fill": [
+"ein Buch",
+"einen Schal",
+"einen Gutschein"
+],
+"fillEn": [
+"a book",
+"a scarf",
+"a gift card"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Was machst du an Weihnachten?",
+"en": "What are you doing for Christmas?"
+},
+{
+"w": "B",
+"de": "Ich bleibe hier. Und du?",
+"en": "I'm staying here. How about you?"
+},
+{
+"w": "A",
+"de": "Ich fahre zu meinen Eltern.",
+"en": "I'm going to my parents' place."
+},
+{
+"w": "B",
+"de": "Schön! Wann fährst du?",
+"en": "Nice! When are you leaving?"
+},
+{
+"w": "A",
+"de": "Morgen früh. Frohe Weihnachten!",
+"en": "Tomorrow morning. Merry Christmas!"
+},
+{
+"w": "B",
+"de": "Danke, dir auch!",
+"en": "Thanks, you too!"
+}
+],
+"tip": "Presents are opened on the evening of 24 December. Shops close early that day and stay shut on the 25th and 26th."
+},
+{
+"id": "p-silvester",
+"de": "Silvester und Neujahr",
+"en": "New Year's Eve and New Year",
+"lv": "A1",
+"when": [
+[
+12,
+20,
+1,
+15
+]
+],
+"place": "",
+"intro": "People celebrate with friends, watch fireworks at midnight and send good wishes well into January.",
+"words": [
+{
+"de": "das Feuerwerk",
+"en": "fireworks",
+"pl": "die Feuerwerke"
+},
+{
+"de": "der Böller",
+"en": "firecracker",
+"pl": "die Böller"
+},
+{
+"de": "der Sekt",
+"en": "sparkling wine",
+"pl": ""
+},
+{
+"de": "die Mitternacht",
+"en": "midnight",
+"pl": ""
+},
+{
+"de": "das neue Jahr",
+"en": "the new year",
+"pl": ""
+},
+{
+"de": "der Vorsatz",
+"en": "resolution",
+"pl": "die Vorsätze"
+},
+{
+"de": "anstoßen",
+"en": "to clink glasses",
+"pl": ""
+},
+{
+"de": "wünschen",
+"en": "to wish",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Guten Rutsch!",
+"en": "Have a good New Year!",
+"who": "a",
+"use": "Last chat before New Year, from about 20 December."
+},
+{
+"de": "Frohes neues Jahr!",
+"en": "Happy New Year!",
+"who": "a",
+"use": "From midnight on, and the first time you meet in January."
+},
+{
+"de": "Frohes Neues!",
+"en": "Happy New Year!",
+"who": "a",
+"use": "The short, relaxed version in early January."
+},
+{
+"de": "Danke, gleichfalls!",
+"en": "Thanks, same to you!",
+"who": "a",
+"use": "Answer to any good wish. Works with du and Sie."
+},
+{
+"de": "Was machst du an Silvester?",
+"en": "What are you doing on New Year's Eve?",
+"who": "f",
+"use": "Ask friends and colleagues in late December."
+},
+{
+"de": "Prost Neujahr!",
+"en": "Cheers, Happy New Year!",
+"who": "a",
+"use": "When you clink glasses at midnight."
+},
+{
+"de": "Bist du gut reingekommen?",
+"en": "Did you have a good start to the year?",
+"who": "f",
+"use": "First chat with a colleague in January."
+},
+{
+"de": "Alles Gute fürs neue Jahr!",
+"en": "All the best for the new year!",
+"who": "a",
+"use": "At the end of a chat, a message or a card."
+}
+],
+"start": [
+{
+"de": "Silvester feiere ich ...",
+"en": "I'm celebrating New Year's Eve ...",
+"fill": [
+"zu Hause",
+"mit Freunden",
+"mit Kollegen"
+],
+"fillEn": [
+"at home",
+"with friends",
+"with colleagues"
+]
+},
+{
+"de": "Im neuen Jahr möchte ich ...",
+"en": "In the new year I'd like to ...",
+"fill": [
+"mehr Sport machen",
+"besser Deutsch sprechen",
+"mehr schlafen"
+],
+"fillEn": [
+"exercise more",
+"speak better German",
+"sleep more"
+]
+},
+{
+"de": "Um Mitternacht sind wir ...",
+"en": "At midnight we'll be ...",
+"fill": [
+"draußen",
+"auf dem Balkon",
+"in der Stadt"
+],
+"fillEn": [
+"outside",
+"on the balcony",
+"in town"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Was machst du an Silvester?",
+"en": "What are you doing on New Year's Eve?"
+},
+{
+"w": "B",
+"de": "Ich feiere mit Freunden. Und du?",
+"en": "I'm celebrating with friends. And you?"
+},
+{
+"w": "A",
+"de": "Ich bleibe zu Hause.",
+"en": "I'm staying at home."
+},
+{
+"w": "B",
+"de": "Komm doch zu uns!",
+"en": "Why don't you come to our place?"
+},
+{
+"w": "A",
+"de": "Oh, gern! Was soll ich mitbringen?",
+"en": "Oh, I'd love to! What should I bring?"
+},
+{
+"w": "B",
+"de": "Eine Flasche Sekt, bitte.",
+"en": "A bottle of sparkling wine, please."
+}
+],
+"tip": "'Guten Rutsch' is only for before midnight. As soon as it is January, say 'Frohes neues Jahr' or just 'Frohes Neues'."
+},
+{
+"id": "p-winter",
+"de": "Winter und Kälte",
+"en": "Winter and cold weather",
+"lv": "A1",
+"when": [
+[
+1,
+5,
+2,
+28
+]
+],
+"place": "",
+"intro": "Cold, snow and icy pavements are the easiest small talk topic in January and February.",
+"words": [
+{
+"de": "der Schnee",
+"en": "snow",
+"pl": ""
+},
+{
+"de": "die Jacke",
+"en": "jacket",
+"pl": "die Jacken"
+},
+{
+"de": "der Schal",
+"en": "scarf",
+"pl": "die Schals"
+},
+{
+"de": "die Mütze",
+"en": "woolly hat",
+"pl": "die Mützen"
+},
+{
+"de": "der Handschuh",
+"en": "glove",
+"pl": "die Handschuhe"
+},
+{
+"de": "die Heizung",
+"en": "heating",
+"pl": "die Heizungen"
+},
+{
+"de": "frieren",
+"en": "to be cold, to freeze",
+"pl": ""
+},
+{
+"de": "glatt",
+"en": "slippery, icy",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Mir ist kalt.",
+"en": "I'm cold.",
+"who": "a",
+"use": "When you feel cold, inside or outside."
+},
+{
+"de": "Ganz schön kalt heute!",
+"en": "Pretty cold today!",
+"who": "a",
+"use": "Small talk outside, in the lift, at the door."
+},
+{
+"de": "Guck mal, es schneit!",
+"en": "Look, it's snowing!",
+"who": "f",
+"use": "When you see snow through the window."
+},
+{
+"de": "Vorsicht, es ist glatt!",
+"en": "Careful, it's slippery!",
+"who": "a",
+"use": "Warn someone about ice on the ground."
+},
+{
+"de": "Zieh dich warm an!",
+"en": "Wrap up warm!",
+"who": "f",
+"use": "Before someone goes out into the cold."
+},
+{
+"de": "Können wir die Heizung anmachen?",
+"en": "Can we turn the heating on?",
+"who": "a",
+"use": "In a cold room at work or at home."
+},
+{
+"de": "Machst du bitte das Fenster zu?",
+"en": "Could you close the window, please?",
+"who": "f",
+"use": "When cold air comes in."
+},
+{
+"de": "Komm gut nach Hause!",
+"en": "Get home safely!",
+"who": "f",
+"use": "Goodbye when it is dark, late or icy."
+}
+],
+"start": [
+{
+"de": "Mir ist ...",
+"en": "I'm ...",
+"fill": [
+"kalt",
+"warm",
+"zu heiß"
+],
+"fillEn": [
+"cold",
+"warm",
+"too hot"
+]
+},
+{
+"de": "Heute ist es ...",
+"en": "Today it's ...",
+"fill": [
+"sehr kalt",
+"richtig windig",
+"total glatt"
+],
+"fillEn": [
+"very cold",
+"really windy",
+"really slippery"
+]
+},
+{
+"de": "Ich brauche ...",
+"en": "I need ...",
+"fill": [
+"eine warme Jacke",
+"neue Handschuhe",
+"einen heißen Tee"
+],
+"fillEn": [
+"a warm jacket",
+"new gloves",
+"a hot tea"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Ganz schön kalt heute!",
+"en": "Pretty cold today!"
+},
+{
+"w": "B",
+"de": "Ja, minus fünf Grad.",
+"en": "Yes, minus five degrees."
+},
+{
+"w": "A",
+"de": "Hast du keine Handschuhe?",
+"en": "Don't you have any gloves?"
+},
+{
+"w": "B",
+"de": "Doch, aber die sind im Auto.",
+"en": "I do, but they're in the car."
+},
+{
+"w": "A",
+"de": "Vorsicht, hier ist es glatt!",
+"en": "Careful, it's slippery here!"
+},
+{
+"w": "B",
+"de": "Danke! Komm gut nach Hause!",
+"en": "Thanks! Get home safely!"
+}
+],
+"tip": "Say 'Mir ist kalt', not 'Ich bin kalt'. The second one sounds as if your body or your character is cold."
+},
+{
+"id": "p-karneval",
+"de": "Karneval",
+"en": "Carnival",
+"lv": "A1",
+"when": [
+[
+2,
+1,
+3,
+5
+]
+],
+"place": "",
+"intro": "In February many people, mostly along the Rhine, wear costumes, watch parades and party in the street.",
+"words": [
+{
+"de": "der Karneval",
+"en": "carnival",
+"pl": ""
+},
+{
+"de": "das Kostüm",
+"en": "costume",
+"pl": "die Kostüme"
+},
+{
+"de": "der Umzug",
+"en": "parade (also: moving house)",
+"pl": "die Umzüge"
+},
+{
+"de": "der Rosenmontag",
+"en": "Carnival Monday",
+"pl": ""
+},
+{
+"de": "das Bonbon",
+"en": "sweet, candy",
+"pl": "die Bonbons"
+},
+{
+"de": "die Kneipe",
+"en": "pub",
+"pl": "die Kneipen"
+},
+{
+"de": "die Stimmung",
+"en": "mood, atmosphere",
+"pl": ""
+},
+{
+"de": "sich verkleiden",
+"en": "to dress up",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Feierst du Karneval?",
+"en": "Do you celebrate carnival?",
+"who": "f",
+"use": "Good small talk with colleagues in February."
+},
+{
+"de": "Als was gehst du?",
+"en": "What are you going as?",
+"who": "f",
+"use": "Ask about someone's costume."
+},
+{
+"de": "Ich gehe als Pirat.",
+"en": "I'm going as a pirate.",
+"who": "a",
+"use": "The answer. No article before the costume."
+},
+{
+"de": "Cooles Kostüm!",
+"en": "Cool costume!",
+"who": "a",
+"use": "Praise a costume, also to strangers."
+},
+{
+"de": "Alaaf!",
+"en": "Alaaf! (carnival cheer)",
+"who": "a",
+"use": "You shout this in Cologne. Never say Helau there."
+},
+{
+"de": "Helau!",
+"en": "Helau! (carnival cheer)",
+"who": "a",
+"use": "You shout this in Düsseldorf and Mainz."
+},
+{
+"de": "Die Stimmung ist super!",
+"en": "The atmosphere is great!",
+"who": "a",
+"use": "At the parade, in the pub, at any party."
+},
+{
+"de": "Karneval ist nicht so meins.",
+"en": "Carnival isn't really my thing.",
+"who": "a",
+"use": "Friendly way to say you do not like it."
+}
+],
+"start": [
+{
+"de": "Ich gehe als ...",
+"en": "I'm going as ...",
+"fill": [
+"Pirat",
+"Clown",
+"Katze"
+],
+"fillEn": [
+"a pirate",
+"a clown",
+"a cat"
+]
+},
+{
+"de": "An Karneval bin ich ...",
+"en": "During carnival I'll be ...",
+"fill": [
+"in Köln",
+"im Büro",
+"zu Hause"
+],
+"fillEn": [
+"in Cologne",
+"at the office",
+"at home"
+]
+},
+{
+"de": "Kommst du mit ...?",
+"en": "Are you coming along ...?",
+"fill": [
+"zum Umzug",
+"in die Kneipe",
+"nach Köln"
+],
+"fillEn": [
+"to the parade",
+"to the pub",
+"to Cologne"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Feierst du Karneval?",
+"en": "Do you celebrate carnival?"
+},
+{
+"w": "B",
+"de": "Klar! Am Montag gehe ich zum Umzug.",
+"en": "Of course! I'm going to the parade on Monday."
+},
+{
+"w": "A",
+"de": "Als was gehst du?",
+"en": "What are you going as?"
+},
+{
+"w": "B",
+"de": "Als Pirat. Kommst du mit?",
+"en": "As a pirate. Are you coming along?"
+},
+{
+"w": "A",
+"de": "Gern, aber ich habe kein Kostüm.",
+"en": "I'd love to, but I don't have a costume."
+},
+{
+"w": "B",
+"de": "Kein Problem, ein Hut reicht!",
+"en": "No problem, a hat is enough!"
+}
+],
+"tip": "In the Rhineland many offices are closed or half empty on Carnival Monday. In the south people say Fasching or Fastnacht."
+},
+{
+"id": "p-ostern",
+"de": "Ostern und Frühling",
+"en": "Easter and spring",
+"lv": "A1",
+"when": [
+[
+3,
+1,
+4,
+30
+]
+],
+"place": "",
+"intro": "Easter means a long weekend, and everyone is happy about the first warm days.",
+"words": [
+{
+"de": "das Ei",
+"en": "egg",
+"pl": "die Eier"
+},
+{
+"de": "der Osterhase",
+"en": "Easter bunny",
+"pl": "die Osterhasen"
+},
+{
+"de": "der Frühling",
+"en": "spring",
+"pl": ""
+},
+{
+"de": "die Sonne",
+"en": "sun",
+"pl": ""
+},
+{
+"de": "die Blume",
+"en": "flower",
+"pl": "die Blumen"
+},
+{
+"de": "das lange Wochenende",
+"en": "long weekend",
+"pl": "die langen Wochenenden"
+},
+{
+"de": "verstecken",
+"en": "to hide",
+"pl": ""
+},
+{
+"de": "spazieren gehen",
+"en": "to go for a walk",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Frohe Ostern!",
+"en": "Happy Easter!",
+"who": "a",
+"use": "To anyone, a few days before and during Easter."
+},
+{
+"de": "Schöne Ostertage!",
+"en": "Have a nice Easter break!",
+"who": "a",
+"use": "When you leave work before the long weekend."
+},
+{
+"de": "Bist du über Ostern weg?",
+"en": "Are you away over Easter?",
+"who": "f",
+"use": "Ask if someone is travelling."
+},
+{
+"de": "Endlich Frühling!",
+"en": "Spring at last!",
+"who": "a",
+"use": "On the first warm, sunny day."
+},
+{
+"de": "Das Wetter ist so schön!",
+"en": "The weather is so nice!",
+"who": "a",
+"use": "Easy way to start a chat outside."
+},
+{
+"de": "Gehen wir spazieren?",
+"en": "Shall we go for a walk?",
+"who": "f",
+"use": "Typical plan for a sunny Sunday."
+},
+{
+"de": "Wollen wir draußen sitzen?",
+"en": "Shall we sit outside?",
+"who": "f",
+"use": "At a café or for lunch with colleagues."
+},
+{
+"de": "Und, hast du Eier gefunden?",
+"en": "So, did you find any eggs?",
+"who": "f",
+"use": "A little joke to colleagues after Easter."
+}
+],
+"start": [
+{
+"de": "Über Ostern fahre ich ...",
+"en": "Over Easter I'm going ...",
+"fill": [
+"nach Hause",
+"ans Meer",
+"zu meiner Familie"
+],
+"fillEn": [
+"home",
+"to the seaside",
+"to see my family"
+]
+},
+{
+"de": "Am Sonntag gehen wir ...",
+"en": "On Sunday we're going ...",
+"fill": [
+"spazieren",
+"wandern",
+"essen"
+],
+"fillEn": [
+"for a walk",
+"hiking",
+"out to eat"
+]
+},
+{
+"de": "Endlich ist es ...",
+"en": "At last it's ...",
+"fill": [
+"warm",
+"sonnig",
+"Frühling"
+],
+"fillEn": [
+"warm",
+"sunny",
+"spring"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Endlich Frühling! Wollen wir draußen sitzen?",
+"en": "Spring at last! Shall we sit outside?"
+},
+{
+"w": "B",
+"de": "Gern, das Wetter ist so schön!",
+"en": "I'd love to, the weather is so nice!"
+},
+{
+"w": "A",
+"de": "Bist du über Ostern weg?",
+"en": "Are you away over Easter?"
+},
+{
+"w": "B",
+"de": "Ja, ich fahre ans Meer. Und du?",
+"en": "Yes, I'm going to the seaside. And you?"
+},
+{
+"w": "A",
+"de": "Ich bleibe hier. Frohe Ostern!",
+"en": "I'm staying here. Happy Easter!"
+},
+{
+"w": "B",
+"de": "Danke, dir auch!",
+"en": "Thanks, you too!"
+}
+],
+"tip": "Shops are closed on Good Friday (Karfreitag), Easter Sunday and Easter Monday. Buy your food on Thursday or Saturday."
+},
+{
+"id": "p-sommer",
+"de": "Sommer und Grillen",
+"en": "Summer and barbecue",
+"lv": "A1",
+"when": [
+[
+5,
+1,
+8,
+31
+]
+],
+"place": "",
+"intro": "On hot days people meet at the lake, eat ice cream and invite each other to a barbecue.",
+"words": [
+{
+"de": "der See",
+"en": "lake",
+"pl": "die Seen"
+},
+{
+"de": "der Grill",
+"en": "barbecue, grill",
+"pl": "die Grills"
+},
+{
+"de": "das Eis",
+"en": "ice cream",
+"pl": ""
+},
+{
+"de": "das Freibad",
+"en": "outdoor pool",
+"pl": "die Freibäder"
+},
+{
+"de": "die Sonnencreme",
+"en": "sun cream",
+"pl": "die Sonnencremes"
+},
+{
+"de": "der Ventilator",
+"en": "fan",
+"pl": "die Ventilatoren"
+},
+{
+"de": "grillen",
+"en": "to have a barbecue",
+"pl": ""
+},
+{
+"de": "schwitzen",
+"en": "to sweat",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Ist das heiß heute!",
+"en": "It's so hot today!",
+"who": "a",
+"use": "Small talk on a very hot day."
+},
+{
+"de": "Wollen wir grillen?",
+"en": "Shall we have a barbecue?",
+"who": "f",
+"use": "Suggest a plan for a warm evening."
+},
+{
+"de": "Gehen wir an den See?",
+"en": "Shall we go to the lake?",
+"who": "f",
+"use": "Plan for after work or the weekend."
+},
+{
+"de": "Was soll ich mitbringen?",
+"en": "What should I bring?",
+"who": "a",
+"use": "Always ask this when someone invites you."
+},
+{
+"de": "Ich bringe Getränke mit.",
+"en": "I'll bring drinks.",
+"who": "a",
+"use": "Offer something when you are invited."
+},
+{
+"de": "Ich esse kein Fleisch.",
+"en": "I don't eat meat.",
+"who": "a",
+"use": "Tell the host before the barbecue."
+},
+{
+"de": "Möchtest du noch was trinken?",
+"en": "Would you like another drink?",
+"who": "f",
+"use": "When a guest's glass is empty."
+},
+{
+"de": "Kann ich das Fenster aufmachen?",
+"en": "Can I open the window?",
+"who": "a",
+"use": "In a hot office or meeting room."
+}
+],
+"start": [
+{
+"de": "Ich bringe ... mit.",
+"en": "I'll bring ...",
+"fill": [
+"einen Salat",
+"Getränke",
+"Brot"
+],
+"fillEn": [
+"a salad",
+"drinks",
+"bread"
+]
+},
+{
+"de": "Am Samstag gehen wir ...",
+"en": "On Saturday we're going ...",
+"fill": [
+"an den See",
+"ins Freibad",
+"Eis essen"
+],
+"fillEn": [
+"to the lake",
+"to the outdoor pool",
+"for ice cream"
+]
+},
+{
+"de": "Hast du Lust auf ...?",
+"en": "Do you feel like ...?",
+"fill": [
+"ein Eis",
+"ein kaltes Bier",
+"Pommes"
+],
+"fillEn": [
+"an ice cream",
+"a cold beer",
+"some fries"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Ist das heiß heute!",
+"en": "It's so hot today!"
+},
+{
+"w": "B",
+"de": "Ja! Gehen wir an den See?",
+"en": "Yes! Shall we go to the lake?"
+},
+{
+"w": "A",
+"de": "Gern. Wollen wir da grillen?",
+"en": "I'd love to. Shall we have a barbecue there?"
+},
+{
+"w": "B",
+"de": "Gute Idee. Was soll ich mitbringen?",
+"en": "Good idea. What should I bring?"
+},
+{
+"w": "A",
+"de": "Getränke. Ich mache einen Salat.",
+"en": "Drinks. I'll make a salad."
+},
+{
+"w": "B",
+"de": "Super, bis später!",
+"en": "Great, see you later!"
+}
+],
+"tip": "At a private barbecue guests often bring their own meat and a salad to share. Ask 'Was soll ich mitbringen?'"
+},
+{
+"id": "p-urlaub",
+"de": "Urlaub",
+"en": "Holiday plans",
+"lv": "A2",
+"when": [
+[
+6,
+15,
+9,
+10
+]
+],
+"place": "",
+"intro": "In summer colleagues talk about where they are going and how their holiday was.",
+"words": [
+{
+"de": "der Urlaub",
+"en": "holiday, time off work",
+"pl": "die Urlaube"
+},
+{
+"de": "die Reise",
+"en": "trip, journey",
+"pl": "die Reisen"
+},
+{
+"de": "der Flug",
+"en": "flight",
+"pl": "die Flüge"
+},
+{
+"de": "der Strand",
+"en": "beach",
+"pl": "die Strände"
+},
+{
+"de": "das Meer",
+"en": "sea",
+"pl": "die Meere"
+},
+{
+"de": "der Koffer",
+"en": "suitcase",
+"pl": "die Koffer"
+},
+{
+"de": "buchen",
+"en": "to book",
+"pl": ""
+},
+{
+"de": "sich erholen",
+"en": "to rest and recover",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Fährst du dieses Jahr in Urlaub?",
+"en": "Are you going on holiday this year?",
+"who": "f",
+"use": "Ask colleagues and friends from June on."
+},
+{
+"de": "Wie war dein Urlaub?",
+"en": "How was your holiday?",
+"who": "f",
+"use": "First question when a colleague is back."
+},
+{
+"de": "Wie war Ihr Urlaub?",
+"en": "How was your holiday?",
+"who": "s",
+"use": "The same question to your boss or a customer."
+},
+{
+"de": "Es war super, aber zu kurz.",
+"en": "It was great, but too short.",
+"who": "a",
+"use": "The classic answer when you are back."
+},
+{
+"de": "Schönen Urlaub!",
+"en": "Have a nice holiday!",
+"who": "a",
+"use": "On someone's last day before the holiday."
+},
+{
+"de": "Erhol dich gut!",
+"en": "Have a good rest!",
+"who": "f",
+"use": "To a colleague who is off from tomorrow."
+},
+{
+"de": "Ich habe noch nichts gebucht.",
+"en": "I haven't booked anything yet.",
+"who": "a",
+"use": "When you have no plan yet."
+},
+{
+"de": "Ab Montag habe ich zwei Wochen Urlaub.",
+"en": "I'm off for two weeks from Monday.",
+"who": "a",
+"use": "Tell your team when you will be away."
+}
+],
+"start": [
+{
+"de": "Im Sommer fliege ich ...",
+"en": "In summer I'm flying ...",
+"fill": [
+"nach Spanien",
+"in die Türkei",
+"nach Hause"
+],
+"fillEn": [
+"to Spain",
+"to Turkey",
+"home"
+]
+},
+{
+"de": "Wir waren ...",
+"en": "We were ...",
+"fill": [
+"am Meer",
+"in den Bergen",
+"in Italien"
+],
+"fillEn": [
+"at the seaside",
+"in the mountains",
+"in Italy"
+]
+},
+{
+"de": "Ich habe ab ... Urlaub.",
+"en": "I'm off work from ...",
+"fill": [
+"morgen",
+"Montag",
+"nächster Woche"
+],
+"fillEn": [
+"tomorrow",
+"Monday",
+"next week"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Hey, wieder da! Wie war dein Urlaub?",
+"en": "Hey, you're back! How was your holiday?"
+},
+{
+"w": "B",
+"de": "Super, aber zu kurz. Wir waren am Meer.",
+"en": "Great, but too short. We were at the seaside."
+},
+{
+"w": "A",
+"de": "Schön! Und wie war das Wetter?",
+"en": "Nice! And how was the weather?"
+},
+{
+"w": "B",
+"de": "Jeden Tag Sonne. Wann hast du Urlaub?",
+"en": "Sun every day. When are you off?"
+},
+{
+"w": "A",
+"de": "Ab Montag. Ich habe noch nichts gebucht.",
+"en": "From Monday. I haven't booked anything yet."
+},
+{
+"w": "B",
+"de": "Macht nichts. Erhol dich gut!",
+"en": "Never mind. Have a good rest!"
+}
+],
+"tip": "'Ich habe Urlaub' means you are off work, even if you stay at home. 'Ferien' is the word for school holidays."
+},
+{
+"id": "p-herbst",
+"de": "Herbst",
+"en": "Autumn",
+"lv": "A1",
+"when": [
+[
+9,
+1,
+11,
+30
+]
+],
+"place": "",
+"intro": "It rains, it gets dark early, and people look forward to the Oktoberfest and the Christmas markets.",
+"words": [
+{
+"de": "der Herbst",
+"en": "autumn",
+"pl": ""
+},
+{
+"de": "der Regen",
+"en": "rain",
+"pl": ""
+},
+{
+"de": "der Schirm",
+"en": "umbrella",
+"pl": "die Schirme"
+},
+{
+"de": "das Blatt",
+"en": "leaf (also: sheet of paper)",
+"pl": "die Blätter"
+},
+{
+"de": "der Nebel",
+"en": "fog",
+"pl": ""
+},
+{
+"de": "der Pulli",
+"en": "jumper, sweater",
+"pl": "die Pullis"
+},
+{
+"de": "regnen",
+"en": "to rain",
+"pl": ""
+},
+{
+"de": "dunkel",
+"en": "dark",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "So ein Mistwetter!",
+"en": "What awful weather!",
+"who": "a",
+"use": "Complain together about rain. Relaxed, not rude."
+},
+{
+"de": "Es regnet schon wieder.",
+"en": "It's raining again.",
+"who": "a",
+"use": "Small talk at the window or the bus stop."
+},
+{
+"de": "Hast du einen Schirm dabei?",
+"en": "Do you have an umbrella with you?",
+"who": "f",
+"use": "Before you go outside together."
+},
+{
+"de": "Es wird so früh dunkel.",
+"en": "It gets dark so early.",
+"who": "a",
+"use": "Small talk when you leave work from October."
+},
+{
+"de": "Mach dir einen gemütlichen Abend!",
+"en": "Have a nice cosy evening!",
+"who": "f",
+"use": "Goodbye to someone who is going home."
+},
+{
+"de": "Warst du schon auf dem Oktoberfest?",
+"en": "Have you been to the Oktoberfest yet?",
+"who": "f",
+"use": "Small talk in September and early October."
+},
+{
+"de": "Wann macht der Weihnachtsmarkt auf?",
+"en": "When does the Christmas market open?",
+"who": "a",
+"use": "Ask in November, everyone is waiting for it."
+},
+{
+"de": "Ich freue mich schon!",
+"en": "I'm looking forward to it!",
+"who": "a",
+"use": "When a plan is fixed or something nice is coming."
+}
+],
+"start": [
+{
+"de": "Ich freue mich auf ...",
+"en": "I'm looking forward to ...",
+"fill": [
+"das Wochenende",
+"den Weihnachtsmarkt",
+"einen heißen Tee"
+],
+"fillEn": [
+"the weekend",
+"the Christmas market",
+"a hot tea"
+]
+},
+{
+"de": "Morgen soll es ...",
+"en": "Tomorrow it's supposed to ...",
+"fill": [
+"regnen",
+"kalt werden",
+"schön werden"
+],
+"fillEn": [
+"rain",
+"get cold",
+"be nice"
+]
+},
+{
+"de": "Bei dem Wetter bleibe ich ...",
+"en": "In this weather I'm staying ...",
+"fill": [
+"zu Hause",
+"im Bett",
+"auf dem Sofa"
+],
+"fillEn": [
+"at home",
+"in bed",
+"on the sofa"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "So ein Mistwetter! Es regnet schon wieder.",
+"en": "What awful weather! It's raining again."
+},
+{
+"w": "B",
+"de": "Ja, und es wird so früh dunkel.",
+"en": "Yes, and it gets dark so early."
+},
+{
+"w": "A",
+"de": "Wann macht der Weihnachtsmarkt auf?",
+"en": "When does the Christmas market open?"
+},
+{
+"w": "B",
+"de": "Ende November, glaube ich.",
+"en": "At the end of November, I think."
+},
+{
+"w": "A",
+"de": "Super! Gehen wir zusammen hin?",
+"en": "Great! Shall we go together?"
+},
+{
+"w": "B",
+"de": "Gern! Ich freue mich schon.",
+"en": "I'd love to! I'm looking forward to it."
+}
+],
+"tip": "The Oktoberfest starts in September, not October. Most Christmas markets open in the last week of November."
+},
+{
+"id": "p-wochenende",
+"de": "Wochenende",
+"en": "Weekend small talk",
+"lv": "A1",
+"when": [],
+"place": "friends",
+"intro": "On Friday people ask about your plans, and on Monday they ask how your weekend was.",
+"words": [
+{
+"de": "das Wochenende",
+"en": "weekend",
+"pl": "die Wochenenden"
+},
+{
+"de": "der Samstag",
+"en": "Saturday",
+"pl": "die Samstage"
+},
+{
+"de": "der Sonntag",
+"en": "Sunday",
+"pl": "die Sonntage"
+},
+{
+"de": "der Ausflug",
+"en": "day trip",
+"pl": "die Ausflüge"
+},
+{
+"de": "ausschlafen",
+"en": "to sleep in",
+"pl": ""
+},
+{
+"de": "aufräumen",
+"en": "to tidy up",
+"pl": ""
+},
+{
+"de": "sich ausruhen",
+"en": "to rest",
+"pl": ""
+},
+{
+"de": "nichts Besonderes",
+"en": "nothing special",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Schönes Wochenende!",
+"en": "Have a nice weekend!",
+"who": "a",
+"use": "On Friday when you leave work or a shop."
+},
+{
+"de": "Was machst du am Wochenende?",
+"en": "What are you doing at the weekend?",
+"who": "f",
+"use": "Ask on Thursday or Friday."
+},
+{
+"de": "Nichts Besonderes. Und du?",
+"en": "Nothing special. And you?",
+"who": "f",
+"use": "Easy answer when you have no big plans."
+},
+{
+"de": "Wie war dein Wochenende?",
+"en": "How was your weekend?",
+"who": "f",
+"use": "Monday morning, to colleagues and friends."
+},
+{
+"de": "Schön, aber zu kurz!",
+"en": "Nice, but too short!",
+"who": "a",
+"use": "Safe and friendly answer on Monday."
+},
+{
+"de": "Ich war nur zu Hause.",
+"en": "I just stayed at home.",
+"who": "a",
+"use": "Answer when you did nothing big."
+},
+{
+"de": "Wir waren wandern.",
+"en": "We went hiking.",
+"who": "a",
+"use": "Say what you did: waren plus the activity."
+},
+{
+"de": "Ich habe endlich mal ausgeschlafen.",
+"en": "I finally got to sleep in.",
+"who": "a",
+"use": "When you had a quiet, lazy weekend."
+}
+],
+"start": [
+{
+"de": "Am Samstag war ich ...",
+"en": "On Saturday I was ...",
+"fill": [
+"im Kino",
+"bei Freunden",
+"einkaufen"
+],
+"fillEn": [
+"at the cinema",
+"at some friends' place",
+"out shopping"
+]
+},
+{
+"de": "Am Wochenende will ich ...",
+"en": "At the weekend I want to ...",
+"fill": [
+"ausschlafen",
+"Freunde treffen",
+"die Wohnung putzen"
+],
+"fillEn": [
+"sleep in",
+"meet friends",
+"clean the flat"
+]
+},
+{
+"de": "Wie war ...?",
+"en": "How was ...?",
+"fill": [
+"dein Wochenende",
+"der Film",
+"die Party"
+],
+"fillEn": [
+"your weekend",
+"the film",
+"the party"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Na, wie war dein Wochenende?",
+"en": "So, how was your weekend?"
+},
+{
+"w": "B",
+"de": "Schön! Wir waren wandern. Und deins?",
+"en": "Nice! We went hiking. And yours?"
+},
+{
+"w": "A",
+"de": "Ich war nur zu Hause.",
+"en": "I just stayed at home."
+},
+{
+"w": "B",
+"de": "Das muss auch mal sein!",
+"en": "You need that sometimes too!"
+},
+{
+"w": "A",
+"de": "Ja, ich habe endlich mal ausgeschlafen.",
+"en": "Yes, I finally got to sleep in."
+},
+{
+"w": "B",
+"de": "Sehr gut! Kaffee?",
+"en": "Very good! Coffee?"
+}
+],
+"tip": "To talk about the past, start with 'Ich war' plus a place or activity: Ich war im Kino. Ich war einkaufen. That is enough."
+},
+{
+"id": "p-buero",
+"de": "Im Büro",
+"en": "Small talk at work",
+"lv": "A1",
+"when": [],
+"place": "work",
+"intro": "Short friendly sentences at the coffee machine, at lunch and when you go home.",
+"words": [
+{
+"de": "der Kollege",
+"en": "colleague (man)",
+"pl": "die Kollegen"
+},
+{
+"de": "die Kollegin",
+"en": "colleague (woman)",
+"pl": "die Kolleginnen"
+},
+{
+"de": "die Pause",
+"en": "break",
+"pl": "die Pausen"
+},
+{
+"de": "die Kantine",
+"en": "canteen",
+"pl": "die Kantinen"
+},
+{
+"de": "der Feierabend",
+"en": "end of the working day",
+"pl": ""
+},
+{
+"de": "das Büro",
+"en": "office",
+"pl": "die Büros"
+},
+{
+"de": "mitkommen",
+"en": "to come along",
+"pl": ""
+},
+{
+"de": "stressig",
+"en": "stressful",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Na, alles gut bei dir?",
+"en": "Hey, everything OK with you?",
+"who": "f",
+"use": "Quick hello when you meet a colleague."
+},
+{
+"de": "Willst du auch einen Kaffee?",
+"en": "Do you want a coffee too?",
+"who": "f",
+"use": "When you go to the coffee machine."
+},
+{
+"de": "Kommst du mit in die Kantine?",
+"en": "Are you coming to the canteen?",
+"who": "f",
+"use": "Ask a colleague just before lunch."
+},
+{
+"de": "Mahlzeit!",
+"en": "Enjoy your lunch!",
+"who": "a",
+"use": "Hello to colleagues at lunchtime. Answer: Mahlzeit!"
+},
+{
+"de": "Viel los heute?",
+"en": "Busy today?",
+"who": "a",
+"use": "Ask how the day is going."
+},
+{
+"de": "Ich mache jetzt Feierabend.",
+"en": "I'm finishing for the day now.",
+"who": "a",
+"use": "Tell your team that you are leaving."
+},
+{
+"de": "Schönen Feierabend!",
+"en": "Have a nice evening!",
+"who": "a",
+"use": "When you or a colleague goes home."
+},
+{
+"de": "Bis morgen!",
+"en": "See you tomorrow!",
+"who": "a",
+"use": "Goodbye when you both work the next day."
+}
+],
+"start": [
+{
+"de": "Ich hole mir ...",
+"en": "I'm going to get ...",
+"fill": [
+"einen Kaffee",
+"ein Wasser",
+"was zu essen"
+],
+"fillEn": [
+"a coffee",
+"a water",
+"something to eat"
+]
+},
+{
+"de": "Bei mir ist es heute ...",
+"en": "My day today is ...",
+"fill": [
+"stressig",
+"ruhig",
+"ganz entspannt"
+],
+"fillEn": [
+"stressful",
+"quiet",
+"pretty relaxed"
+]
+},
+{
+"de": "Gehen wir ...?",
+"en": "Shall we go ...?",
+"fill": [
+"in die Kantine",
+"kurz raus",
+"was essen"
+],
+"fillEn": [
+"to the canteen",
+"outside for a bit",
+"and eat something"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Morgen! Na, alles gut bei dir?",
+"en": "Morning! Everything OK with you?"
+},
+{
+"w": "B",
+"de": "Ja, danke. Viel los heute?",
+"en": "Yes, thanks. Busy today?"
+},
+{
+"w": "A",
+"de": "Geht so. Willst du auch einen Kaffee?",
+"en": "So-so. Do you want a coffee too?"
+},
+{
+"w": "B",
+"de": "Gern, ich komme mit.",
+"en": "Yes please, I'll come with you."
+},
+{
+"w": "A",
+"de": "Wie lange bist du heute da?",
+"en": "How long are you here today?"
+},
+{
+"w": "B",
+"de": "Bis vier, dann mache ich Feierabend.",
+"en": "Until four, then I'm done for the day."
+}
+],
+"tip": "Say 'Schönen Feierabend' to anyone who leaves, even at 3 pm. It means: enjoy your free time after work."
+},
+{
+"id": "p-meeting",
+"de": "In der Besprechung",
+"en": "In a meeting",
+"lv": "A2",
+"when": [],
+"place": "work",
+"intro": "You can ask, say you did not understand and give a short opinion with very simple sentences.",
+"words": [
+{
+"de": "die Besprechung",
+"en": "meeting",
+"pl": "die Besprechungen"
+},
+{
+"de": "die Frage",
+"en": "question",
+"pl": "die Fragen"
+},
+{
+"de": "die Meinung",
+"en": "opinion",
+"pl": "die Meinungen"
+},
+{
+"de": "das Thema",
+"en": "topic",
+"pl": "die Themen"
+},
+{
+"de": "der Vorschlag",
+"en": "suggestion",
+"pl": "die Vorschläge"
+},
+{
+"de": "verstehen",
+"en": "to understand",
+"pl": ""
+},
+{
+"de": "klären",
+"en": "to sort out, to clear up",
+"pl": ""
+},
+{
+"de": "einverstanden",
+"en": "agreed, in agreement",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Kurze Frage: Was heißt das genau?",
+"en": "Quick question: what does that mean exactly?",
+"who": "a",
+"use": "When a word or an idea is not clear."
+},
+{
+"de": "Das habe ich nicht verstanden.",
+"en": "I didn't understand that.",
+"who": "a",
+"use": "Right after someone spoke too fast. Totally normal."
+},
+{
+"de": "Kannst du das noch mal sagen?",
+"en": "Can you say that again?",
+"who": "f",
+"use": "To a colleague you call du."
+},
+{
+"de": "Können Sie bitte etwas langsamer sprechen?",
+"en": "Could you speak a bit more slowly, please?",
+"who": "s",
+"use": "To a customer or someone you call Sie."
+},
+{
+"de": "Darf ich kurz was sagen?",
+"en": "Can I just say something?",
+"who": "a",
+"use": "When others talk and you want a turn."
+},
+{
+"de": "Das sehe ich auch so.",
+"en": "I see it the same way.",
+"who": "a",
+"use": "Agree with the person who just spoke."
+},
+{
+"de": "Da bin ich mir nicht sicher.",
+"en": "I'm not sure about that.",
+"who": "a",
+"use": "Polite way to disagree or say maybe."
+},
+{
+"de": "Ich habe einen Vorschlag.",
+"en": "I have a suggestion.",
+"who": "a",
+"use": "Say this first, then your idea."
+}
+],
+"start": [
+{
+"de": "Ich finde, wir brauchen ...",
+"en": "I think we need ...",
+"fill": [
+"mehr Zeit",
+"einen neuen Termin",
+"eine andere Lösung"
+],
+"fillEn": [
+"more time",
+"a new date",
+"a different solution"
+]
+},
+{
+"de": "Ich habe eine Frage zu ...",
+"en": "I have a question about ...",
+"fill": [
+"Punkt zwei",
+"diesem Thema",
+"der Zeichnung"
+],
+"fillEn": [
+"point two",
+"this topic",
+"the drawing"
+]
+},
+{
+"de": "Können wir das ... klären?",
+"en": "Can we sort this out ...?",
+"fill": [
+"heute noch",
+"nächste Woche",
+"nach der Pause"
+],
+"fillEn": [
+"today",
+"next week",
+"after the break"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Wir ändern das Teil bis Freitag.",
+"en": "We're changing the part by Friday."
+},
+{
+"w": "B",
+"de": "Kurze Frage: Was ändern wir genau?",
+"en": "Quick question: what exactly are we changing?"
+},
+{
+"w": "A",
+"de": "Nur die Länge. Zwei Millimeter mehr.",
+"en": "Just the length. Two millimetres more."
+},
+{
+"w": "B",
+"de": "Okay. Ich finde, wir brauchen mehr Zeit.",
+"en": "OK. I think we need more time."
+},
+{
+"w": "A",
+"de": "Passt Montag besser?",
+"en": "Is Monday better?"
+},
+{
+"w": "B",
+"de": "Ja, Montag passt.",
+"en": "Yes, Monday works."
+}
+],
+"tip": "Say 'Ich finde', make a small pause, then add a normal sentence: Ich finde, das ist gut. The easiest way to give an opinion."
+},
+{
+"id": "p-hilfe",
+"de": "Um Hilfe bitten",
+"en": "Asking for help",
+"lv": "A1",
+"when": [],
+"place": "work",
+"intro": "Colleagues are happy to help if you ask for a short moment first.",
+"words": [
+{
+"de": "die Hilfe",
+"en": "help",
+"pl": ""
+},
+{
+"de": "das Problem",
+"en": "problem",
+"pl": "die Probleme"
+},
+{
+"de": "der Fehler",
+"en": "mistake, error",
+"pl": "die Fehler"
+},
+{
+"de": "die Lösung",
+"en": "solution",
+"pl": "die Lösungen"
+},
+{
+"de": "helfen",
+"en": "to help",
+"pl": ""
+},
+{
+"de": "erklären",
+"en": "to explain",
+"pl": ""
+},
+{
+"de": "zeigen",
+"en": "to show",
+"pl": ""
+},
+{
+"de": "nicht weiterkommen",
+"en": "to be stuck",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Hast du kurz Zeit?",
+"en": "Do you have a minute?",
+"who": "f",
+"use": "Always start with this, then ask your question."
+},
+{
+"de": "Haben Sie einen Moment Zeit?",
+"en": "Do you have a moment?",
+"who": "s",
+"use": "The same, to people you call Sie."
+},
+{
+"de": "Kannst du mir kurz helfen?",
+"en": "Can you help me for a second?",
+"who": "f",
+"use": "For any small problem at work."
+},
+{
+"de": "Ich komme hier nicht weiter.",
+"en": "I'm stuck here.",
+"who": "a",
+"use": "When you tried and it does not work."
+},
+{
+"de": "Kannst du mir das mal zeigen?",
+"en": "Can you show me?",
+"who": "f",
+"use": "When words are not enough."
+},
+{
+"de": "Was mache ich falsch?",
+"en": "What am I doing wrong?",
+"who": "a",
+"use": "When you show your screen or your work."
+},
+{
+"de": "Ach so, jetzt verstehe ich's!",
+"en": "Oh, now I get it!",
+"who": "a",
+"use": "When the explanation has worked."
+},
+{
+"de": "Danke, das hat mir echt geholfen!",
+"en": "Thanks, that really helped me!",
+"who": "a",
+"use": "At the end. People like to hear it."
+}
+],
+"start": [
+{
+"de": "Kannst du mir ...?",
+"en": "Can you ...?",
+"fill": [
+"kurz helfen",
+"das erklären",
+"die Datei schicken"
+],
+"fillEn": [
+"help me for a second",
+"explain this to me",
+"send me the file"
+]
+},
+{
+"de": "Ich habe ein Problem mit ...",
+"en": "I have a problem with ...",
+"fill": [
+"dem Computer",
+"der Datei",
+"meinem Passwort"
+],
+"fillEn": [
+"the computer",
+"the file",
+"my password"
+]
+},
+{
+"de": "Weißt du, wie ...?",
+"en": "Do you know how ...?",
+"fill": [
+"das funktioniert",
+"man das macht",
+"man das speichert"
+],
+"fillEn": [
+"this works",
+"to do this",
+"to save this"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Hast du kurz Zeit?",
+"en": "Do you have a minute?"
+},
+{
+"w": "B",
+"de": "Klar, was gibt's?",
+"en": "Sure, what's up?"
+},
+{
+"w": "A",
+"de": "Ich komme hier nicht weiter.",
+"en": "I'm stuck here."
+},
+{
+"w": "B",
+"de": "Zeig mal. Ah, hier fehlt was.",
+"en": "Let me see. Ah, something is missing here."
+},
+{
+"w": "A",
+"de": "Ach so, jetzt verstehe ich's! Danke!",
+"en": "Oh, now I get it! Thanks!"
+},
+{
+"w": "B",
+"de": "Kein Problem, frag einfach.",
+"en": "No problem, just ask."
+}
+],
+"tip": "Little words make a request friendly: kurz, mal, bitte. Compare 'Hilf mir!' (an order) with 'Kannst du mir mal kurz helfen?'"
+},
+{
+"id": "p-technik",
+"de": "Technik-Probleme",
+"en": "Machine and part problems",
+"lv": "A2",
+"when": [],
+"place": "work",
+"intro": "Something does not run or does not fit, and you explain it in simple words.",
+"words": [
+{
+"de": "die Maschine",
+"en": "machine",
+"pl": "die Maschinen"
+},
+{
+"de": "das Teil",
+"en": "part",
+"pl": "die Teile"
+},
+{
+"de": "die Schraube",
+"en": "screw, bolt",
+"pl": "die Schrauben"
+},
+{
+"de": "das Werkzeug",
+"en": "tool",
+"pl": "die Werkzeuge"
+},
+{
+"de": "das Kabel",
+"en": "cable",
+"pl": "die Kabel"
+},
+{
+"de": "das Ersatzteil",
+"en": "spare part",
+"pl": "die Ersatzteile"
+},
+{
+"de": "prüfen",
+"en": "to check, to test",
+"pl": ""
+},
+{
+"de": "kaputt",
+"en": "broken",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Die Maschine läuft nicht.",
+"en": "The machine isn't running.",
+"who": "a",
+"use": "It has stopped or does not start."
+},
+{
+"de": "Das Teil passt nicht.",
+"en": "The part doesn't fit.",
+"who": "a",
+"use": "The size or shape is wrong."
+},
+{
+"de": "Da stimmt was nicht.",
+"en": "Something's not right there.",
+"who": "a",
+"use": "When it looks or sounds wrong and you are not sure why."
+},
+{
+"de": "Die macht komische Geräusche.",
+"en": "It's making strange noises.",
+"who": "a",
+"use": "About a machine (die Maschine)."
+},
+{
+"de": "Hast du schon mal neu gestartet?",
+"en": "Have you tried restarting it?",
+"who": "f",
+"use": "First question for any computer or machine."
+},
+{
+"de": "Ich schaue mir das mal an.",
+"en": "I'll take a look at it.",
+"who": "a",
+"use": "When someone tells you about a problem."
+},
+{
+"de": "Wir brauchen ein Ersatzteil.",
+"en": "We need a spare part.",
+"who": "a",
+"use": "When you cannot repair the old one."
+},
+{
+"de": "Jetzt geht's wieder!",
+"en": "It's working again now!",
+"who": "a",
+"use": "Tell everyone when it is fixed."
+}
+],
+"start": [
+{
+"de": "Das Teil ist ...",
+"en": "The part is ...",
+"fill": [
+"kaputt",
+"zu lang",
+"zu klein"
+],
+"fillEn": [
+"broken",
+"too long",
+"too small"
+]
+},
+{
+"de": "... geht nicht.",
+"en": "... isn't working.",
+"fill": [
+"Der Drucker",
+"Das Programm",
+"Die Maschine"
+],
+"fillEn": [
+"The printer",
+"The program",
+"The machine"
+]
+},
+{
+"de": "Können Sie bitte ... prüfen?",
+"en": "Could you please check ...?",
+"fill": [
+"das Teil",
+"die Maße",
+"den Motor"
+],
+"fillEn": [
+"the part",
+"the dimensions",
+"the motor"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Die Maschine läuft nicht.",
+"en": "The machine isn't running."
+},
+{
+"w": "B",
+"de": "Seit wann?",
+"en": "Since when?"
+},
+{
+"w": "A",
+"de": "Seit heute Morgen. Sie macht komische Geräusche.",
+"en": "Since this morning. It's making strange noises."
+},
+{
+"w": "B",
+"de": "Okay, ich schaue mir das mal an.",
+"en": "OK, I'll take a look at it."
+},
+{
+"w": "A",
+"de": "Und? Was war's?",
+"en": "So? What was it?"
+},
+{
+"w": "B",
+"de": "Nur eine lockere Schraube. Jetzt geht's wieder!",
+"en": "Just a loose screw. It's working again now!"
+}
+],
+"tip": "'Geht nicht' works for almost anything broken: Der Drucker geht nicht. Das Licht geht nicht. No technical verb needed."
+},
+{
+"id": "p-telefon",
+"de": "Am Telefon",
+"en": "On the phone",
+"lv": "A2",
+"when": [],
+"place": "work",
+"intro": "Phone calls follow a fixed pattern, so a few ready sentences are enough.",
+"words": [
+{
+"de": "der Anruf",
+"en": "phone call",
+"pl": "die Anrufe"
+},
+{
+"de": "die Nummer",
+"en": "number",
+"pl": "die Nummern"
+},
+{
+"de": "die Nachricht",
+"en": "message",
+"pl": "die Nachrichten"
+},
+{
+"de": "die Verbindung",
+"en": "connection",
+"pl": "die Verbindungen"
+},
+{
+"de": "anrufen",
+"en": "to call",
+"pl": ""
+},
+{
+"de": "zurückrufen",
+"en": "to call back",
+"pl": ""
+},
+{
+"de": "erreichen",
+"en": "to reach",
+"pl": ""
+},
+{
+"de": "auflegen",
+"en": "to hang up",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Hallo, hier ist Alex.",
+"en": "Hello, this is Alex.",
+"who": "a",
+"use": "Start of a call. Use your own name."
+},
+{
+"de": "Kann ich bitte mit Frau Weber sprechen?",
+"en": "Can I speak to Ms Weber, please?",
+"who": "s",
+"use": "When someone else picks up."
+},
+{
+"de": "Einen Moment, bitte.",
+"en": "One moment, please.",
+"who": "a",
+"use": "When you need time to look or find someone."
+},
+{
+"de": "Ich höre Sie ganz schlecht.",
+"en": "I can hardly hear you.",
+"who": "s",
+"use": "When the connection is bad."
+},
+{
+"de": "Können Sie das bitte wiederholen?",
+"en": "Could you repeat that, please?",
+"who": "s",
+"use": "For names, numbers and fast speakers."
+},
+{
+"de": "Können Sie mich bitte zurückrufen?",
+"en": "Could you call me back, please?",
+"who": "s",
+"use": "When the person is busy, or on voicemail."
+},
+{
+"de": "Ich rufe später noch mal an.",
+"en": "I'll call again later.",
+"who": "a",
+"use": "When the person is not there."
+},
+{
+"de": "Vielen Dank. Auf Wiederhören!",
+"en": "Thank you very much. Goodbye!",
+"who": "s",
+"use": "Polite end of a call. Only on the phone."
+}
+],
+"start": [
+{
+"de": "Ich rufe an wegen ...",
+"en": "I'm calling about ...",
+"fill": [
+"der Rechnung",
+"des Termins",
+"einer Frage"
+],
+"fillEn": [
+"the invoice",
+"the appointment",
+"a question"
+]
+},
+{
+"de": "Ist ... da?",
+"en": "Is ... there?",
+"fill": [
+"Frau Weber",
+"Herr Klein",
+"jemand vom Service"
+],
+"fillEn": [
+"Ms Weber",
+"Mr Klein",
+"someone from customer service"
+]
+},
+{
+"de": "Er ist ... nicht da.",
+"en": "He's not here ...",
+"fill": [
+"heute",
+"im Moment",
+"bis Montag"
+],
+"fillEn": [
+"today",
+"at the moment",
+"until Monday"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Guten Tag, hier ist Klein. Ist Frau Weber da?",
+"en": "Hello, this is Klein. Is Ms Weber there?"
+},
+{
+"w": "B",
+"de": "Nein, sie ist heute leider nicht da.",
+"en": "No, I'm afraid she's not in today."
+},
+{
+"w": "A",
+"de": "Wann kann ich sie erreichen?",
+"en": "When can I reach her?"
+},
+{
+"w": "B",
+"de": "Morgen ab neun Uhr.",
+"en": "Tomorrow from nine o'clock."
+},
+{
+"w": "A",
+"de": "Gut, dann rufe ich morgen noch mal an.",
+"en": "Good, I'll call again tomorrow then."
+},
+{
+"w": "B",
+"de": "Alles klar. Auf Wiederhören!",
+"en": "All right. Goodbye!"
+}
+],
+"tip": "Many Germans answer the phone with just their surname, like 'Weber'. It is not rude. Say hello and then your own name."
+},
+{
+"id": "p-krank",
+"de": "Krank sein",
+"en": "Being sick",
+"lv": "A1",
+"when": [],
+"place": "doctor",
+"intro": "You tell work that you are sick and explain at the doctor's what is wrong.",
+"words": [
+{
+"de": "der Arzt",
+"en": "doctor (man)",
+"pl": "die Ärzte"
+},
+{
+"de": "die Ärztin",
+"en": "doctor (woman)",
+"pl": "die Ärztinnen"
+},
+{
+"de": "das Fieber",
+"en": "fever, temperature",
+"pl": ""
+},
+{
+"de": "der Husten",
+"en": "cough",
+"pl": ""
+},
+{
+"de": "die Kopfschmerzen",
+"en": "headache",
+"pl": ""
+},
+{
+"de": "die Krankmeldung",
+"en": "sick note",
+"pl": "die Krankmeldungen"
+},
+{
+"de": "das Rezept",
+"en": "prescription (also: recipe)",
+"pl": "die Rezepte"
+},
+{
+"de": "wehtun",
+"en": "to hurt",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Ich bin krank und komme heute nicht.",
+"en": "I'm sick and I'm not coming in today.",
+"who": "a",
+"use": "Call or write to your boss in the morning."
+},
+{
+"de": "Mir geht's nicht gut.",
+"en": "I'm not feeling well.",
+"who": "a",
+"use": "When you feel sick at work or anywhere."
+},
+{
+"de": "Ich hätte gern einen Termin.",
+"en": "I'd like an appointment, please.",
+"who": "a",
+"use": "When you call the doctor's office."
+},
+{
+"de": "Ich habe Fieber und Husten.",
+"en": "I have a temperature and a cough.",
+"who": "a",
+"use": "Answer to: Was fehlt Ihnen?"
+},
+{
+"de": "Hier tut es weh.",
+"en": "It hurts here.",
+"who": "a",
+"use": "Point to the place. No body word needed."
+},
+{
+"de": "Seit gestern Abend.",
+"en": "Since last night.",
+"who": "a",
+"use": "Answer to: Seit wann haben Sie das?"
+},
+{
+"de": "Ich brauche eine Krankmeldung.",
+"en": "I need a sick note.",
+"who": "a",
+"use": "Ask the doctor when you cannot work."
+},
+{
+"de": "Gute Besserung!",
+"en": "Get well soon!",
+"who": "a",
+"use": "To anyone who is sick."
+}
+],
+"start": [
+{
+"de": "Ich habe ...",
+"en": "I have ...",
+"fill": [
+"Kopfschmerzen",
+"Fieber",
+"eine Erkältung"
+],
+"fillEn": [
+"a headache",
+"a temperature",
+"a cold"
+]
+},
+{
+"de": "Mir tut ... weh.",
+"en": "My ... hurts.",
+"fill": [
+"der Rücken",
+"der Hals",
+"der Bauch"
+],
+"fillEn": [
+"back",
+"throat",
+"stomach"
+]
+},
+{
+"de": "Ich bin bis ... krankgeschrieben.",
+"en": "I'm signed off sick until ...",
+"fill": [
+"morgen",
+"Freitag",
+"nächste Woche"
+],
+"fillEn": [
+"tomorrow",
+"Friday",
+"next week"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Guten Morgen! Was fehlt Ihnen?",
+"en": "Good morning! What seems to be the problem?"
+},
+{
+"w": "B",
+"de": "Ich habe Fieber und Husten.",
+"en": "I have a temperature and a cough."
+},
+{
+"w": "A",
+"de": "Seit wann haben Sie das?",
+"en": "How long have you had that?"
+},
+{
+"w": "B",
+"de": "Seit gestern Abend.",
+"en": "Since last night."
+},
+{
+"w": "A",
+"de": "Ich schreibe Sie bis Freitag krank.",
+"en": "I'll sign you off until Friday."
+},
+{
+"w": "B",
+"de": "Danke. Auf Wiedersehen!",
+"en": "Thank you. Goodbye!"
+}
+],
+"tip": "Tell work before your day starts. If you are sick for more than three days you need a sick note, in some firms earlier."
+},
+{
+"id": "p-baecker",
+"de": "Beim Bäcker und an der Kasse",
+"en": "Bakery and checkout",
+"lv": "A1",
+"when": [],
+"place": "shop",
+"intro": "It goes fast, and the staff always ask the same two or three questions.",
+"words": [
+{
+"de": "das Brötchen",
+"en": "bread roll",
+"pl": "die Brötchen"
+},
+{
+"de": "das Brot",
+"en": "bread, loaf",
+"pl": "die Brote"
+},
+{
+"de": "die Brezel",
+"en": "pretzel",
+"pl": "die Brezeln"
+},
+{
+"de": "die Tüte",
+"en": "bag",
+"pl": "die Tüten"
+},
+{
+"de": "die Kasse",
+"en": "checkout, till",
+"pl": "die Kassen"
+},
+{
+"de": "der Bon",
+"en": "receipt",
+"pl": "die Bons"
+},
+{
+"de": "das Kleingeld",
+"en": "small change",
+"pl": ""
+},
+{
+"de": "bar",
+"en": "in cash",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Ich hätte gern zwei Brötchen.",
+"en": "I'd like two rolls, please.",
+"who": "a",
+"use": "Your order. Works in every shop."
+},
+{
+"de": "Das ist alles, danke.",
+"en": "That's all, thanks.",
+"who": "a",
+"use": "Answer to: Sonst noch was?"
+},
+{
+"de": "Zum Mitnehmen, bitte.",
+"en": "To go, please.",
+"who": "a",
+"use": "Answer to: Zum Hieressen oder zum Mitnehmen?"
+},
+{
+"de": "Kann ich mit Karte zahlen?",
+"en": "Can I pay by card?",
+"who": "a",
+"use": "Ask first in small shops and bakeries."
+},
+{
+"de": "Mit Karte, bitte.",
+"en": "By card, please.",
+"who": "a",
+"use": "At the checkout, when they tell you the price."
+},
+{
+"de": "Den Bon brauche ich nicht.",
+"en": "I don't need the receipt.",
+"who": "a",
+"use": "Answer to: Möchten Sie den Bon?"
+},
+{
+"de": "Entschuldigung, wo finde ich Eier?",
+"en": "Excuse me, where can I find eggs?",
+"who": "a",
+"use": "To staff in the supermarket."
+},
+{
+"de": "Danke, schönen Tag noch!",
+"en": "Thanks, have a nice day!",
+"who": "a",
+"use": "Say it when you leave."
+}
+],
+"start": [
+{
+"de": "Ich hätte gern ...",
+"en": "I'd like ...",
+"fill": [
+"ein Brot",
+"zwei Brezeln",
+"einen Kaffee"
+],
+"fillEn": [
+"a loaf of bread",
+"two pretzels",
+"a coffee"
+]
+},
+{
+"de": "Haben Sie auch ...?",
+"en": "Do you also have ...?",
+"fill": [
+"Vollkornbrot",
+"Hafermilch",
+"etwas ohne Fleisch"
+],
+"fillEn": [
+"wholegrain bread",
+"oat milk",
+"something without meat"
+]
+},
+{
+"de": "Wo finde ich ...?",
+"en": "Where can I find ...?",
+"fill": [
+"die Eier",
+"den Reis",
+"das Mehl"
+],
+"fillEn": [
+"the eggs",
+"the rice",
+"the flour"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Guten Morgen! Was darf's sein?",
+"en": "Good morning! What can I get you?"
+},
+{
+"w": "B",
+"de": "Ich hätte gern zwei Brötchen.",
+"en": "I'd like two rolls, please."
+},
+{
+"w": "A",
+"de": "Sonst noch was?",
+"en": "Anything else?"
+},
+{
+"w": "B",
+"de": "Einen Kaffee zum Mitnehmen, bitte.",
+"en": "A coffee to go, please."
+},
+{
+"w": "A",
+"de": "Das macht vier Euro zwanzig.",
+"en": "That's four euros twenty."
+},
+{
+"w": "B",
+"de": "Mit Karte, bitte. Danke, schönen Tag noch!",
+"en": "By card, please. Thanks, have a nice day!"
+}
+],
+"tip": "Say 'Ich hätte gern', not 'Ich will'. Some bakeries take cash only, so keep a few coins with you."
+},
+{
+"id": "p-restaurant",
+"de": "Im Café und Restaurant",
+"en": "Café and restaurant",
+"lv": "A1",
+"when": [],
+"place": "shop",
+"intro": "You get a table, order, ask about the food and pay at the table.",
+"words": [
+{
+"de": "die Speisekarte",
+"en": "menu",
+"pl": "die Speisekarten"
+},
+{
+"de": "der Tisch",
+"en": "table",
+"pl": "die Tische"
+},
+{
+"de": "das Getränk",
+"en": "drink",
+"pl": "die Getränke"
+},
+{
+"de": "das Essen",
+"en": "food, meal",
+"pl": ""
+},
+{
+"de": "die Rechnung",
+"en": "bill",
+"pl": "die Rechnungen"
+},
+{
+"de": "das Trinkgeld",
+"en": "tip",
+"pl": "die Trinkgelder"
+},
+{
+"de": "bestellen",
+"en": "to order",
+"pl": ""
+},
+{
+"de": "lecker",
+"en": "tasty",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Einen Tisch für zwei, bitte.",
+"en": "A table for two, please.",
+"who": "a",
+"use": "When you come in without a booking."
+},
+{
+"de": "Ist hier noch frei?",
+"en": "Is this seat free?",
+"who": "a",
+"use": "Before you sit down at a table with others."
+},
+{
+"de": "Ich nehme die Suppe.",
+"en": "I'll have the soup.",
+"who": "a",
+"use": "Your order. Ich nehme plus the dish."
+},
+{
+"de": "Guten Appetit!",
+"en": "Enjoy your meal!",
+"who": "a",
+"use": "Before you start eating together."
+},
+{
+"de": "Das war sehr lecker!",
+"en": "That was delicious!",
+"who": "a",
+"use": "Answer to: Hat es Ihnen geschmeckt?"
+},
+{
+"de": "Wir möchten bitte zahlen.",
+"en": "We'd like to pay, please.",
+"who": "a",
+"use": "The bill does not come until you ask."
+},
+{
+"de": "Getrennt, bitte.",
+"en": "Separately, please.",
+"who": "a",
+"use": "Answer to: Zusammen oder getrennt?"
+},
+{
+"de": "Stimmt so.",
+"en": "Keep the change.",
+"who": "a",
+"use": "When you give cash and the rest is the tip."
+}
+],
+"start": [
+{
+"de": "Für mich ..., bitte.",
+"en": "For me ..., please.",
+"fill": [
+"ein Wasser",
+"eine Pizza",
+"den Salat"
+],
+"fillEn": [
+"a water",
+"a pizza",
+"the salad"
+]
+},
+{
+"de": "Ist das ...?",
+"en": "Is that ...?",
+"fill": [
+"scharf",
+"mit Fleisch",
+"vegetarisch"
+],
+"fillEn": [
+"spicy",
+"with meat",
+"vegetarian"
+]
+},
+{
+"de": "Kann ich das ... haben?",
+"en": "Can I have that ...?",
+"fill": [
+"ohne Zwiebeln",
+"mit Reis",
+"zum Mitnehmen"
+],
+"fillEn": [
+"without onions",
+"with rice",
+"to go"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Guten Abend! Haben Sie reserviert?",
+"en": "Good evening! Do you have a reservation?"
+},
+{
+"w": "B",
+"de": "Nein. Einen Tisch für zwei, bitte.",
+"en": "No. A table for two, please."
+},
+{
+"w": "A",
+"de": "Gern. Was möchten Sie trinken?",
+"en": "Of course. What would you like to drink?"
+},
+{
+"w": "B",
+"de": "Für mich ein Wasser, bitte.",
+"en": "A water for me, please."
+},
+{
+"w": "A",
+"de": "Und zum Essen?",
+"en": "And to eat?"
+},
+{
+"w": "B",
+"de": "Ich nehme die Suppe. Ist die scharf?",
+"en": "I'll have the soup. Is it spicy?"
+}
+],
+"tip": "Tip about 5 to 10 percent. Say the full amount while you pay: the bill is 18 euros, you say 'Zwanzig, bitte'."
+},
+{
+"id": "p-kleidung",
+"de": "Kleidung kaufen",
+"en": "Buying clothes",
+"lv": "A1",
+"when": [],
+"place": "shop",
+"intro": "You ask for a size, try things on, and sometimes bring something back.",
+"words": [
+{
+"de": "die Hose",
+"en": "trousers",
+"pl": "die Hosen"
+},
+{
+"de": "das Hemd",
+"en": "shirt",
+"pl": "die Hemden"
+},
+{
+"de": "der Schuh",
+"en": "shoe",
+"pl": "die Schuhe"
+},
+{
+"de": "die Größe",
+"en": "size",
+"pl": "die Größen"
+},
+{
+"de": "die Umkleide",
+"en": "changing room",
+"pl": "die Umkleiden"
+},
+{
+"de": "das Angebot",
+"en": "special offer",
+"pl": "die Angebote"
+},
+{
+"de": "anprobieren",
+"en": "to try on",
+"pl": ""
+},
+{
+"de": "umtauschen",
+"en": "to exchange",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Ich schaue nur, danke.",
+"en": "I'm just looking, thanks.",
+"who": "a",
+"use": "Answer to: Kann ich Ihnen helfen?"
+},
+{
+"de": "Haben Sie das auch in M?",
+"en": "Do you have this in a medium?",
+"who": "s",
+"use": "When your size is not there."
+},
+{
+"de": "Kann ich das anprobieren?",
+"en": "Can I try this on?",
+"who": "a",
+"use": "Before you go to the changing room."
+},
+{
+"de": "Wo sind die Umkleiden?",
+"en": "Where are the changing rooms?",
+"who": "a",
+"use": "To anyone who works there."
+},
+{
+"de": "Das ist mir zu klein.",
+"en": "It's too small for me.",
+"who": "a",
+"use": "When you come out of the changing room."
+},
+{
+"de": "Das steht dir gut!",
+"en": "That looks good on you!",
+"who": "f",
+"use": "Tell a friend that it suits them."
+},
+{
+"de": "Ich möchte das umtauschen.",
+"en": "I'd like to exchange this.",
+"who": "a",
+"use": "You want another size or colour."
+},
+{
+"de": "Ich möchte das zurückgeben.",
+"en": "I'd like to return this.",
+"who": "a",
+"use": "You want your money back. Bring the receipt."
+}
+],
+"start": [
+{
+"de": "Ich suche ...",
+"en": "I'm looking for ...",
+"fill": [
+"eine Jacke",
+"ein blaues Hemd",
+"warme Schuhe"
+],
+"fillEn": [
+"a jacket",
+"a blue shirt",
+"warm shoes"
+]
+},
+{
+"de": "Haben Sie das auch in ...?",
+"en": "Do you also have this in ...?",
+"fill": [
+"Größe 42",
+"Schwarz",
+"Blau"
+],
+"fillEn": [
+"size 42",
+"black",
+"blue"
+]
+},
+{
+"de": "Das ist mir zu ...",
+"en": "For me it's too ...",
+"fill": [
+"groß",
+"eng",
+"teuer"
+],
+"fillEn": [
+"big",
+"tight",
+"expensive"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Hallo, kann ich Ihnen helfen?",
+"en": "Hello, can I help you?"
+},
+{
+"w": "B",
+"de": "Ja, ich suche eine Jacke.",
+"en": "Yes, I'm looking for a jacket."
+},
+{
+"w": "A",
+"de": "Welche Größe haben Sie?",
+"en": "What size are you?"
+},
+{
+"w": "B",
+"de": "M. Kann ich die hier anprobieren?",
+"en": "Medium. Can I try this one on?"
+},
+{
+"w": "A",
+"de": "Klar, die Umkleiden sind da hinten.",
+"en": "Sure, the changing rooms are back there."
+},
+{
+"w": "B",
+"de": "Super, die passt. Ich nehme sie!",
+"en": "Great, it fits. I'll take it!"
+}
+],
+"tip": "Shops do not have to take back clothes that are fine. Ask before you pay: 'Kann ich das umtauschen?' And keep the receipt."
+},
+{
+"id": "p-bahn",
+"de": "Bahn und Weg",
+"en": "Trains and asking the way",
+"lv": "A1",
+"when": [],
+"place": "travel",
+"intro": "Trains are often late or change platform, so people ask each other all the time.",
+"words": [
+{
+"de": "der Zug",
+"en": "train",
+"pl": "die Züge"
+},
+{
+"de": "der Bahnhof",
+"en": "train station",
+"pl": "die Bahnhöfe"
+},
+{
+"de": "das Gleis",
+"en": "platform, track",
+"pl": "die Gleise"
+},
+{
+"de": "die Fahrkarte",
+"en": "ticket",
+"pl": "die Fahrkarten"
+},
+{
+"de": "die Verspätung",
+"en": "delay",
+"pl": "die Verspätungen"
+},
+{
+"de": "die Haltestelle",
+"en": "stop (bus, tram)",
+"pl": "die Haltestellen"
+},
+{
+"de": "umsteigen",
+"en": "to change trains",
+"pl": ""
+},
+{
+"de": "aussteigen",
+"en": "to get off",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Fährt der Zug nach Köln?",
+"en": "Does this train go to Cologne?",
+"who": "a",
+"use": "Check with someone before you get on."
+},
+{
+"de": "Wo ist Gleis drei, bitte?",
+"en": "Where is platform three, please?",
+"who": "a",
+"use": "To staff or other people at the station."
+},
+{
+"de": "Muss ich umsteigen?",
+"en": "Do I have to change?",
+"who": "a",
+"use": "When you buy a ticket or ask about a train."
+},
+{
+"de": "Der Zug hat Verspätung.",
+"en": "The train is delayed.",
+"who": "a",
+"use": "Tell friends or work why you are late."
+},
+{
+"de": "Ist der Platz noch frei?",
+"en": "Is this seat free?",
+"who": "a",
+"use": "Before you sit down next to someone."
+},
+{
+"de": "Darf ich mal kurz durch?",
+"en": "Can I just get past?",
+"who": "a",
+"use": "In a full train or bus."
+},
+{
+"de": "Wie komme ich zum Bahnhof?",
+"en": "How do I get to the station?",
+"who": "a",
+"use": "Say Entschuldigung first, then this."
+},
+{
+"de": "Ich bin gleich da!",
+"en": "I'm nearly there!",
+"who": "a",
+"use": "Message when you are a few minutes away."
+}
+],
+"start": [
+{
+"de": "Wie komme ich ...?",
+"en": "How do I get ...?",
+"fill": [
+"zum Bahnhof",
+"zur Haltestelle",
+"in die Stadt"
+],
+"fillEn": [
+"to the station",
+"to the stop",
+"into town"
+]
+},
+{
+"de": "Ich komme ... später.",
+"en": "I'll be ... late.",
+"fill": [
+"zehn Minuten",
+"eine Stunde",
+"etwas"
+],
+"fillEn": [
+"ten minutes",
+"an hour",
+"a little"
+]
+},
+{
+"de": "Wann fährt der nächste Zug ...?",
+"en": "When is the next train ...?",
+"fill": [
+"nach Berlin",
+"zum Flughafen",
+"in die Stadt"
+],
+"fillEn": [
+"to Berlin",
+"to the airport",
+"into town"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Entschuldigung, fährt der Zug nach Köln?",
+"en": "Excuse me, does this train go to Cologne?"
+},
+{
+"w": "B",
+"de": "Ja, aber er hat Verspätung.",
+"en": "Yes, but it's delayed."
+},
+{
+"w": "A",
+"de": "Oh nein. Wie viel?",
+"en": "Oh no. How much?"
+},
+{
+"w": "B",
+"de": "Zwanzig Minuten.",
+"en": "Twenty minutes."
+},
+{
+"w": "A",
+"de": "Muss ich umsteigen?",
+"en": "Do I have to change?"
+},
+{
+"w": "B",
+"de": "Nein, der fährt direkt.",
+"en": "No, it goes direct."
+}
+],
+"tip": "Listen for 'heute von Gleis' in the announcement. It means your train leaves from a different platform today."
+},
+{
+"id": "p-wohnung",
+"de": "Wohnung und Nachbarn",
+"en": "Flat and neighbours",
+"lv": "A2",
+"when": [],
+"place": "home",
+"intro": "Something is broken, or you talk to a neighbour about noise, bins or a parcel.",
+"words": [
+{
+"de": "die Miete",
+"en": "rent",
+"pl": "die Mieten"
+},
+{
+"de": "der Vermieter",
+"en": "landlord",
+"pl": "die Vermieter"
+},
+{
+"de": "der Hausmeister",
+"en": "caretaker",
+"pl": "die Hausmeister"
+},
+{
+"de": "der Nachbar",
+"en": "neighbour (man)",
+"pl": "die Nachbarn"
+},
+{
+"de": "der Schlüssel",
+"en": "key",
+"pl": "die Schlüssel"
+},
+{
+"de": "der Müll",
+"en": "rubbish",
+"pl": ""
+},
+{
+"de": "reparieren",
+"en": "to repair",
+"pl": ""
+},
+{
+"de": "laut",
+"en": "loud, noisy",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Hallo, ich bin neu im Haus.",
+"en": "Hi, I'm new in the building.",
+"who": "a",
+"use": "When you meet a neighbour for the first time."
+},
+{
+"de": "Die Heizung geht nicht.",
+"en": "The heating isn't working.",
+"who": "a",
+"use": "Tell the landlord or the caretaker."
+},
+{
+"de": "Das Wasser läuft nicht ab.",
+"en": "The water isn't draining.",
+"who": "a",
+"use": "The sink or shower is blocked."
+},
+{
+"de": "Wann kann jemand vorbeikommen?",
+"en": "When can someone come round?",
+"who": "a",
+"use": "After you explain what is broken."
+},
+{
+"de": "Haben Sie ein Paket für mich?",
+"en": "Do you have a parcel for me?",
+"who": "s",
+"use": "When a neighbour took your delivery."
+},
+{
+"de": "Könnten Sie bitte etwas leiser sein?",
+"en": "Could you be a bit quieter, please?",
+"who": "s",
+"use": "At a neighbour's door, with a smile."
+},
+{
+"de": "Wo kommt der Müll hin?",
+"en": "Where does the rubbish go?",
+"who": "a",
+"use": "Ask where the bins are or which one to use."
+},
+{
+"de": "Ich habe mich ausgesperrt.",
+"en": "I've locked myself out.",
+"who": "a",
+"use": "Your key is inside and you are outside."
+}
+],
+"start": [
+{
+"de": "... ist kaputt.",
+"en": "... is broken.",
+"fill": [
+"Die Heizung",
+"Das Licht",
+"Die Klingel"
+],
+"fillEn": [
+"The heating",
+"The light",
+"The doorbell"
+]
+},
+{
+"de": "Ich suche eine Wohnung ...",
+"en": "I'm looking for a flat ...",
+"fill": [
+"mit Balkon",
+"in der Stadt",
+"für zwei Personen"
+],
+"fillEn": [
+"with a balcony",
+"in town",
+"for two people"
+]
+},
+{
+"de": "Können Sie bitte ... kommen?",
+"en": "Could you please come ...?",
+"fill": [
+"heute noch",
+"morgen früh",
+"am Freitag"
+],
+"fillEn": [
+"today",
+"tomorrow morning",
+"on Friday"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Hallo, bei mir geht die Heizung nicht.",
+"en": "Hello, the heating isn't working in my flat."
+},
+{
+"w": "B",
+"de": "Oh. Seit wann?",
+"en": "Oh. Since when?"
+},
+{
+"w": "A",
+"de": "Seit gestern Abend. Es ist richtig kalt.",
+"en": "Since last night. It's really cold."
+},
+{
+"w": "B",
+"de": "Ich komme heute um vier vorbei.",
+"en": "I'll come round at four today."
+},
+{
+"w": "A",
+"de": "Super, da bin ich zu Hause.",
+"en": "Great, I'll be at home then."
+},
+{
+"w": "B",
+"de": "Gut, bis später!",
+"en": "Good, see you later!"
+}
+],
+"tip": "Quiet time (Ruhezeit) is usually 10 pm to 6 or 7 am, and all day on Sunday. No drilling and no loud music then."
+},
+{
+"id": "p-amt",
+"de": "Auf dem Amt",
+"en": "At the public office",
+"lv": "A2",
+"when": [],
+"place": "office",
+"intro": "You need an appointment, your documents and a form, and it is fine to ask for help.",
+"words": [
+{
+"de": "das Formular",
+"en": "form",
+"pl": "die Formulare"
+},
+{
+"de": "der Termin",
+"en": "appointment",
+"pl": "die Termine"
+},
+{
+"de": "der Ausweis",
+"en": "ID card",
+"pl": "die Ausweise"
+},
+{
+"de": "der Antrag",
+"en": "application",
+"pl": "die Anträge"
+},
+{
+"de": "die Unterlagen",
+"en": "documents, papers",
+"pl": ""
+},
+{
+"de": "die Unterschrift",
+"en": "signature",
+"pl": "die Unterschriften"
+},
+{
+"de": "ausfüllen",
+"en": "to fill in",
+"pl": ""
+},
+{
+"de": "unterschreiben",
+"en": "to sign",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Ich habe einen Termin um zehn.",
+"en": "I have an appointment at ten.",
+"who": "a",
+"use": "At the front desk when you arrive."
+},
+{
+"de": "Ich möchte mich anmelden.",
+"en": "I'd like to register my address.",
+"who": "a",
+"use": "At the Bürgeramt after you move."
+},
+{
+"de": "Welche Unterlagen brauche ich?",
+"en": "Which documents do I need?",
+"who": "a",
+"use": "Ask before your appointment, by phone or email."
+},
+{
+"de": "Können Sie mir beim Ausfüllen helfen?",
+"en": "Could you help me fill this in?",
+"who": "s",
+"use": "When you do not understand the form."
+},
+{
+"de": "Was bedeutet das hier?",
+"en": "What does this mean?",
+"who": "a",
+"use": "Point to the word on the paper."
+},
+{
+"de": "Wo muss ich unterschreiben?",
+"en": "Where do I have to sign?",
+"who": "a",
+"use": "When the form is filled in."
+},
+{
+"de": "Mein Deutsch ist noch nicht so gut.",
+"en": "My German isn't that good yet.",
+"who": "a",
+"use": "Say it early, then people speak more slowly."
+},
+{
+"de": "Können Sie mir das bitte aufschreiben?",
+"en": "Could you write that down for me, please?",
+"who": "s",
+"use": "For names, dates and long office words."
+}
+],
+"start": [
+{
+"de": "Ich brauche ...",
+"en": "I need ...",
+"fill": [
+"einen Termin",
+"ein Formular",
+"eine Bestätigung"
+],
+"fillEn": [
+"an appointment",
+"a form",
+"a confirmation"
+]
+},
+{
+"de": "Muss ich ... mitbringen?",
+"en": "Do I have to bring ...?",
+"fill": [
+"meinen Ausweis",
+"ein Foto",
+"den Mietvertrag"
+],
+"fillEn": [
+"my ID",
+"a photo",
+"the rental contract"
+]
+},
+{
+"de": "Bis wann brauchen Sie ...?",
+"en": "By when do you need ...?",
+"fill": [
+"das Formular",
+"die Unterlagen",
+"meine Unterschrift"
+],
+"fillEn": [
+"the form",
+"the documents",
+"my signature"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Guten Tag, ich habe einen Termin um zehn.",
+"en": "Hello, I have an appointment at ten."
+},
+{
+"w": "B",
+"de": "Guten Tag. Haben Sie Ihren Ausweis dabei?",
+"en": "Hello. Do you have your ID with you?"
+},
+{
+"w": "A",
+"de": "Ja, hier bitte. Brauchen Sie noch etwas?",
+"en": "Yes, here you are. Do you need anything else?"
+},
+{
+"w": "B",
+"de": "Nur noch dieses Formular.",
+"en": "Just this form."
+},
+{
+"w": "A",
+"de": "Okay. Wo muss ich unterschreiben?",
+"en": "OK. Where do I have to sign?"
+},
+{
+"w": "B",
+"de": "Hier unten, bitte.",
+"en": "Down here, please."
+}
+],
+"tip": "No free appointment online? Look again early in the morning. Cancelled slots often appear then."
+},
+{
+"id": "p-freunde",
+"de": "Freunde treffen",
+"en": "Making plans with friends",
+"lv": "A1",
+"when": [],
+"place": "friends",
+"intro": "You suggest something, find a day that works, and cancel politely if you have to.",
+"words": [
+{
+"de": "die Einladung",
+"en": "invitation",
+"pl": "die Einladungen"
+},
+{
+"de": "die Idee",
+"en": "idea",
+"pl": "die Ideen"
+},
+{
+"de": "der Abend",
+"en": "evening",
+"pl": "die Abende"
+},
+{
+"de": "sich treffen",
+"en": "to meet up",
+"pl": ""
+},
+{
+"de": "einladen",
+"en": "to invite",
+"pl": ""
+},
+{
+"de": "absagen",
+"en": "to cancel",
+"pl": ""
+},
+{
+"de": "verschieben",
+"en": "to move to another day",
+"pl": ""
+},
+{
+"de": "Lust haben",
+"en": "to feel like it",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Hast du heute Abend Zeit?",
+"en": "Are you free tonight?",
+"who": "f",
+"use": "Ask this first, then suggest your plan."
+},
+{
+"de": "Wollen wir was trinken gehen?",
+"en": "Shall we go for a drink?",
+"who": "f",
+"use": "Relaxed plan, also with colleagues after work."
+},
+{
+"de": "Klar, gern!",
+"en": "Sure, I'd love to!",
+"who": "a",
+"use": "A happy yes to any invitation."
+},
+{
+"de": "Heute geht's leider nicht.",
+"en": "Today doesn't work, sorry.",
+"who": "a",
+"use": "A friendly no. You need no reason."
+},
+{
+"de": "Passt dir Samstag?",
+"en": "Does Saturday work for you?",
+"who": "f",
+"use": "Offer another day."
+},
+{
+"de": "Ich muss leider absagen.",
+"en": "I'm afraid I have to cancel.",
+"who": "a",
+"use": "Message when you cannot come any more."
+},
+{
+"de": "Sorry, ich komme etwas später!",
+"en": "Sorry, I'll be a bit late!",
+"who": "f",
+"use": "Send it before the time you agreed on."
+},
+{
+"de": "Dann bis Samstag!",
+"en": "See you on Saturday then!",
+"who": "a",
+"use": "End the chat when the plan is fixed."
+}
+],
+"start": [
+{
+"de": "Wollen wir ...?",
+"en": "Shall we ...?",
+"fill": [
+"ins Kino gehen",
+"zusammen kochen",
+"uns morgen treffen"
+],
+"fillEn": [
+"go to the cinema",
+"cook together",
+"meet tomorrow"
+]
+},
+{
+"de": "Ich kann ... leider nicht.",
+"en": "I'm afraid I can't ...",
+"fill": [
+"heute",
+"am Samstag",
+"diese Woche"
+],
+"fillEn": [
+"today",
+"on Saturday",
+"this week"
+]
+},
+{
+"de": "Treffen wir uns ...?",
+"en": "Shall we meet ...?",
+"fill": [
+"um sieben",
+"am Bahnhof",
+"bei mir"
+],
+"fillEn": [
+"at seven",
+"at the station",
+"at my place"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Hast du heute Abend Zeit?",
+"en": "Are you free tonight?"
+},
+{
+"w": "B",
+"de": "Heute geht's leider nicht. Passt dir Samstag?",
+"en": "Today doesn't work, sorry. Does Saturday work for you?"
+},
+{
+"w": "A",
+"de": "Ja! Wollen wir was essen gehen?",
+"en": "Yes! Shall we go out to eat?"
+},
+{
+"w": "B",
+"de": "Gute Idee. Um sieben am Bahnhof?",
+"en": "Good idea. At seven at the station?"
+},
+{
+"w": "A",
+"de": "Passt. Dann bis Samstag!",
+"en": "Works for me. See you on Saturday then!"
+},
+{
+"w": "B",
+"de": "Bis dann, ich freue mich!",
+"en": "See you then, looking forward to it!"
+}
+],
+"tip": "After 'Wollen wir' the action goes to the very end: Wollen wir morgen ins Kino gehen? The time and place sit in the middle."
+},
+{
+"id": "p-geburtstag",
+"de": "Geburtstag",
+"en": "Birthday",
+"lv": "A1",
+"when": [],
+"place": "friends",
+"intro": "You congratulate people on the day, and at work the birthday person brings the cake.",
+"words": [
+{
+"de": "der Geburtstag",
+"en": "birthday",
+"pl": "die Geburtstage"
+},
+{
+"de": "der Kuchen",
+"en": "cake",
+"pl": "die Kuchen"
+},
+{
+"de": "die Kerze",
+"en": "candle",
+"pl": "die Kerzen"
+},
+{
+"de": "die Karte",
+"en": "card",
+"pl": "die Karten"
+},
+{
+"de": "die Feier",
+"en": "party, celebration",
+"pl": "die Feiern"
+},
+{
+"de": "der Gast",
+"en": "guest",
+"pl": "die Gäste"
+},
+{
+"de": "gratulieren",
+"en": "to congratulate",
+"pl": ""
+},
+{
+"de": "feiern",
+"en": "to celebrate, to party",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Alles Gute zum Geburtstag!",
+"en": "Happy birthday!",
+"who": "a",
+"use": "On the day itself, never before."
+},
+{
+"de": "Herzlichen Glückwunsch!",
+"en": "Congratulations!",
+"who": "a",
+"use": "Birthday, new job, wedding, baby, exam."
+},
+{
+"de": "Alles Gute nachträglich!",
+"en": "Happy belated birthday!",
+"who": "a",
+"use": "When the birthday was a few days ago."
+},
+{
+"de": "Wie alt wirst du?",
+"en": "How old are you turning?",
+"who": "f",
+"use": "Fine with friends. Do not ask your boss."
+},
+{
+"de": "Ich habe Kuchen mitgebracht!",
+"en": "I've brought cake!",
+"who": "a",
+"use": "At work on your own birthday."
+},
+{
+"de": "Danke für die Einladung!",
+"en": "Thanks for inviting me!",
+"who": "a",
+"use": "When you arrive or when you leave."
+},
+{
+"de": "Ich hoffe, es gefällt dir.",
+"en": "I hope you like it.",
+"who": "f",
+"use": "When you hand over your present."
+},
+{
+"de": "Das ist aber lieb von dir!",
+"en": "That's so sweet of you!",
+"who": "f",
+"use": "When you get a present or a card."
+}
+],
+"start": [
+{
+"de": "Ich habe ... Geburtstag.",
+"en": "My birthday is ...",
+"fill": [
+"heute",
+"morgen",
+"im Mai"
+],
+"fillEn": [
+"today",
+"tomorrow",
+"in May"
+]
+},
+{
+"de": "Ich wünsche dir ...",
+"en": "I wish you ...",
+"fill": [
+"alles Gute",
+"viel Glück",
+"einen schönen Tag"
+],
+"fillEn": [
+"all the best",
+"lots of luck",
+"a lovely day"
+]
+},
+{
+"de": "Ich wünsche mir ...",
+"en": "For a present I'd like ...",
+"fill": [
+"ein Fahrrad",
+"neue Kopfhörer",
+"einen Gutschein"
+],
+"fillEn": [
+"a bike",
+"new headphones",
+"a gift card"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Alles Gute zum Geburtstag!",
+"en": "Happy birthday!"
+},
+{
+"w": "B",
+"de": "Danke! Schön, dass du da bist.",
+"en": "Thanks! It's great that you're here."
+},
+{
+"w": "A",
+"de": "Das ist für dich.",
+"en": "This is for you."
+},
+{
+"w": "B",
+"de": "Oh, das ist aber lieb von dir!",
+"en": "Oh, that's so sweet of you!"
+},
+{
+"w": "A",
+"de": "Ich hoffe, es gefällt dir.",
+"en": "I hope you like it."
+},
+{
+"w": "B",
+"de": "Ja, super! Möchtest du Kuchen?",
+"en": "Yes, it's great! Would you like some cake?"
+}
+],
+"tip": "Never say happy birthday before the day. Many Germans believe it brings bad luck. A day late is fine: 'nachträglich'."
+},
+{
+"id": "p-kennenlernen",
+"de": "Leute kennenlernen",
+"en": "Meeting new people",
+"lv": "A1",
+"when": [],
+"place": "friends",
+"intro": "New people nearly always ask where you are from, what you do and how long you have been here.",
+"words": [
+{
+"de": "der Name",
+"en": "name",
+"pl": "die Namen"
+},
+{
+"de": "der Beruf",
+"en": "job, profession",
+"pl": "die Berufe"
+},
+{
+"de": "die Firma",
+"en": "company",
+"pl": "die Firmen"
+},
+{
+"de": "das Land",
+"en": "country",
+"pl": "die Länder"
+},
+{
+"de": "die Stadt",
+"en": "town, city",
+"pl": "die Städte"
+},
+{
+"de": "die Sprache",
+"en": "language",
+"pl": "die Sprachen"
+},
+{
+"de": "wohnen",
+"en": "to live (somewhere)",
+"pl": ""
+},
+{
+"de": "kennenlernen",
+"en": "to get to know, to meet",
+"pl": ""
+}
+],
+"say": [
+{
+"de": "Hi, ich bin Alex. Und du?",
+"en": "Hi, I'm Alex. And you?",
+"who": "f",
+"use": "Relaxed start. Use your own first name."
+},
+{
+"de": "Freut mich!",
+"en": "Nice to meet you!",
+"who": "a",
+"use": "Right after you hear the other name."
+},
+{
+"de": "Woher kommst du?",
+"en": "Where are you from?",
+"who": "f",
+"use": "Ask at a party, a course or in a new team."
+},
+{
+"de": "Was machst du beruflich?",
+"en": "What do you do for a living?",
+"who": "f",
+"use": "The normal way to ask about someone's job."
+},
+{
+"de": "Ich arbeite als Ingenieur.",
+"en": "I work as an engineer.",
+"who": "a",
+"use": "The answer. No ein before the job."
+},
+{
+"de": "Ich bin seit zwei Jahren hier.",
+"en": "I've been here for two years.",
+"who": "a",
+"use": "Answer to: Wie lange bist du schon hier?"
+},
+{
+"de": "Ich lerne noch Deutsch.",
+"en": "I'm still learning German.",
+"who": "a",
+"use": "Say it early, then people speak more slowly."
+},
+{
+"de": "Wollen wir uns duzen?",
+"en": "Shall we call each other du?",
+"who": "s",
+"use": "From Sie to du. The boss or the older person offers it."
+}
+],
+"start": [
+{
+"de": "Ich komme aus ...",
+"en": "I'm from ...",
+"fill": [
+"Indien",
+"Spanien",
+"der Türkei"
+],
+"fillEn": [
+"India",
+"Spain",
+"Turkey"
+]
+},
+{
+"de": "Ich wohne seit ... hier.",
+"en": "I've lived here ...",
+"fill": [
+"einem Jahr",
+"drei Monaten",
+"2023"
+],
+"fillEn": [
+"for a year",
+"for three months",
+"since 2023"
+]
+},
+{
+"de": "Ich arbeite ...",
+"en": "I work ...",
+"fill": [
+"als Ingenieur",
+"in einem Büro",
+"bei einer kleinen Firma"
+],
+"fillEn": [
+"as an engineer",
+"in an office",
+"at a small company"
+]
+}
+],
+"talk": [
+{
+"w": "A",
+"de": "Hi, ich bin Mia. Und du?",
+"en": "Hi, I'm Mia. And you?"
+},
+{
+"w": "B",
+"de": "Ich bin Alex. Freut mich!",
+"en": "I'm Alex. Nice to meet you!"
+},
+{
+"w": "A",
+"de": "Wie lange bist du schon hier?",
+"en": "How long have you been here?"
+},
+{
+"w": "B",
+"de": "Seit zwei Jahren. Ich lerne noch Deutsch.",
+"en": "For two years. I'm still learning German."
+},
+{
+"w": "A",
+"de": "Du sprichst doch schon gut Deutsch!",
+"en": "But you already speak good German!"
+},
+{
+"w": "B",
+"de": "Danke! Was machst du beruflich?",
+"en": "Thanks! What do you do for a living?"
+}
+],
+"tip": "German uses the present with seit: 'Ich bin seit zwei Jahren hier.' If people switch to English, say 'Lieber auf Deutsch, bitte!'"
+}
+]

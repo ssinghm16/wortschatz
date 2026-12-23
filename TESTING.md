@@ -123,3 +123,5 @@ every finding:
 3. Android (Chrome): ⋮ → Install app; the same offline test.
 4. Real sync: make the token, connect on two devices, add a word on one, see it on the other;
    delete it on one, see it go on the other.
+
+**Calmer app, sentence patterns, mistakes, topics, sharing** (23 December 2026): all 1,911 combinations of start, idea and ending were generated, read by an AI German reviewer and corrected; the app's output equals the reviewed list (0 differences). Six kinds of session walked through with right and wrong answers, none stuck. 23 pages at 402, 820 and 1280 px: no overflow. Known: 1 of 30 storage tests fails, it covers the older Scriptable widget format. **Not checked by a human teacher, not tested on a real iPhone or iPad.**

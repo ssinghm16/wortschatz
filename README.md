@@ -48,6 +48,12 @@ The app looks for a new version when you open it or come back to it, and shows *
 Full colours need iOS/iPadOS 17.5 or newer, or a current Chrome, Edge or Firefox. Older
 browsers get a simpler colour scheme.
 
+## Share it
+
+- **With a friend:** they open the web app. It starts empty and keeps its own words; nothing is shared between copies.
+- **With a teacher:** `teacher.html` (published at `/lehrer/`) needs no install and no account. It turns a typed list, a PDF with text or a Word file into a link that adds the words, and it shows a learner's report when the learner sends one. Everything travels inside the link; nothing is stored on a server.
+- Sentence patterns, topics and "when do I say it" notes come from `content/build.json`, `content/packs.json` and `content/use.json` (`tools/make_build.py`, then `tools/merge_content.py --write`).
+
 ## Your data
 
 - **Backup:** Settings → Your data → *Download a backup (.json)*. **Restore:** *Restore a

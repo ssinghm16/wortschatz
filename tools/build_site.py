@@ -191,6 +191,17 @@ def main():
     io.open(os.path.join(out, 'index.html'), 'w', encoding='utf-8', newline='\n').write(page)
     for f in DATA:
         shutil.copyfile(os.path.join(ROOT, f), os.path.join(out, f))
+    # the teacher's page: a small page of its own at lehrer/, with the same link code as the app
+    codec = html[html.index('/*codec*/'):html.index('/*end codec*/')]
+    os.makedirs(os.path.join(out, 'lehrer'), exist_ok=True)
+    t = io.open(os.path.join(ROOT, 'teacher.html'), encoding='utf-8').read()
+    if t.count('/*CODEC*/') != 1:
+        sys.exit('teacher.html must contain /*CODEC*/ once')
+    io.open(os.path.join(out, 'lehrer', 'index.html'), 'w', encoding='utf-8', newline='\n').write(t.replace('/*CODEC*/', codec))
+    io.open(os.path.join(out, 'lehrer', 'manifest.webmanifest'), 'w', encoding='utf-8', newline='\n').write(json.dumps({
+        'name': 'Wörter für den Unterricht', 'short_name': 'Wörter schicken', 'start_url': './', 'scope': './', 'display': 'standalone', 'lang': 'de',
+        'background_color': '#ffffff', 'theme_color': '#ffffff',
+        'icons': [{'src': '../icons/icon-192.png', 'sizes': '192x192', 'type': 'image/png'}, {'src': '../icons/icon-512.png', 'sizes': '512x512', 'type': 'image/png'}]}, indent=1, ensure_ascii=False))
     # tricks and phrases for the iPhone widget: a small file of its own, so the widget never loads the whole lesson file
     x = json.load(io.open(os.path.join(ROOT, 'extras.json'), encoding='utf-8'))
     daily = {'v': dv, 'tips': [{'t': t['t'].replace('**', ''), 'say': t['say'].replace('**', '')} for t in x['tips']],
@@ -216,11 +227,11 @@ def main():
         ],
         # long-press the app icon on Android (and right-click in Windows) for these
         'shortcuts': [
+            {'name': 'Speak', 'short_name': 'Speak', 'url': './#speak', 'icons': shortcut_icon},
             {'name': 'Look up a word', 'short_name': 'Look up', 'url': './#lookup', 'icons': shortcut_icon},
             {'name': 'Check a sentence', 'short_name': 'Check', 'url': './#check', 'icons': shortcut_icon},
             {'name': 'Translate', 'short_name': 'Translate', 'url': './#translate', 'icons': shortcut_icon},
             {'name': 'Learn today', 'short_name': 'Learn', 'url': './#today', 'icons': shortcut_icon},
-            {'name': 'Flashcards', 'short_name': 'Cards', 'url': './#flash', 'icons': shortcut_icon},
         ],
     }
     io.open(os.path.join(out, 'manifest.webmanifest'), 'w', encoding='utf-8', newline='\n').write(json.dumps(manifest, indent=1, ensure_ascii=False))
