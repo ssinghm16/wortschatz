@@ -1196,6 +1196,37 @@ radial-gradient(75% 42% at 8% -2%,light-dark(#c3dcff,#143a68),transparent),radia
 @media(max-width:959px){.gcol{display:grid;gap:18px}}
 /* say 3 */
 #y3{max-width:560px;margin:0 auto;display:grid;gap:12px;text-align:center}.y3h{font-size:22px;font-weight:600;letter-spacing:.02em;color:var(--mut);overflow-wrap:anywhere}.y3m{display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:var(--in,var(--pan));box-shadow:var(--shine,none)}.y3m svg{width:32px;height:32px}
+/* the library by color */
+.o-verb{--t:light-dark(#e0a100,#ffcf66)}.o-gender{--t:light-dark(#1f6fe5,#8bb8ff)}.o-case{--t:light-dark(#0b8f86,#6fdcd3)}.o-order{--t:light-dark(#7a45c9,#c7a6f5)}.o-prep{--t:light-dark(#d9641a,#ffb07a)}.o-adj{--t:light-dark(#c9378a,#ff9fd0)}.o-word{--t:light-dark(#4b57d6,#aab4ff)}.o-sound{--t:light-dark(#0a86b8,#7dd3f7)}.o-time{--t:light-dark(#c4392f,#ffa198)}.o-talk{--t:light-dark(#2f8f3f,#8fe09c)}.o-hindi{--t:light-dark(#b8740a,#f0bd6a)}.o-work{--t:light-dark(#4d6480,#b3c5da)}.o-out{--t:light-dark(#0b8f86,#6fdcd3)}.o-home{--t:light-dark(#c9378a,#ff9fd0)}.o-stuck{--t:light-dark(#7a45c9,#c7a6f5)}
+.lbw{display:grid;gap:14px}.lbw>*{min-width:0;margin-block:0}.lbw .tph{margin:14px 0 0;text-align:center}.lbw .ttl{text-align:center}.lbw .lvn{text-align:center}.lbsub{margin:-6px 0 0;text-align:center;color:var(--mut);text-wrap:balance}
+.lbg{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.lbg li{display:grid;min-width:0}.lbg.c3{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.lbg:not(.c3) li:last-child:nth-child(odd){grid-column:1/-1}
+.lbt{display:grid;justify-items:center;align-content:center;gap:4px;min-height:132px;padding:14px 10px;text-align:center;text-decoration:none;color:var(--ink);border-radius:24px;border:1px solid var(--line);background:linear-gradient(170deg,color-mix(in srgb,var(--t) 20%,var(--in,var(--bg))),color-mix(in srgb,var(--t) 5%,var(--in,var(--bg))));transition:transform .15s}
+.lbt b{font-size:17px;font-weight:600;line-height:1.2;text-wrap:balance;overflow-wrap:anywhere}.lbt small{color:var(--mut);font-size:14px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-wrap:balance}.c3 .lbt{min-height:112px;padding:12px 6px}.c3 .lbt b{font-size:15px}
+.lbs{font:700 15px/1 var(--dsp);font-style:normal;display:inline-grid;place-items:center;min-width:44px;height:44px;padding:0 9px;border-radius:14px;color:light-dark(color-mix(in srgb,var(--t) 72%,#000),var(--t));background:color-mix(in srgb,var(--t) 22%,transparent);margin-bottom:4px;white-space:nowrap}.lbs.ic{padding:0;width:44px}.lbs svg,.lbr .lbs svg{width:24px;height:24px;margin:0;transform:none;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;display:block}
+.lbb{display:block;width:100%;max-width:84px;height:4px;border-radius:2px;background:color-mix(in srgb,var(--t,var(--mut)) 20%,transparent);overflow:hidden;margin-top:4px}.lbb i{display:block;height:100%;border-radius:2px;background:var(--t,var(--ink))}#lbd>.lbb{max-width:none;height:5px;margin:0 0 14px;--t:var(--ink)}
+.lbc{display:grid;justify-items:center;align-content:center;gap:14px;text-align:center;min-height:clamp(300px,100svh - 404px,500px);padding:26px 20px;border-radius:28px;border:1px solid var(--line);background:linear-gradient(170deg,color-mix(in srgb,var(--t) 20%,var(--in,var(--bg))),color-mix(in srgb,var(--t) 5%,var(--pan)));outline-offset:3px}.lbc>*{margin:0;max-width:100%;min-width:0}.lbc h2{font:700 clamp(23px,6vw,30px)/1.18 var(--dsp);text-wrap:balance;overflow-wrap:anywhere}.lbc h2.de{font-size:clamp(25px,6.8vw,34px)}.lbc p{text-wrap:pretty}.lbc .tdexs{display:grid;gap:12px;margin:0;justify-items:center}.lbc .tdexs li{font-size:19px}.lbc .qtab{margin:0;font-size:16px;background:var(--in);border-radius:14px;border-collapse:separate;border-spacing:0;border:0;overflow:hidden}.lbc .qtab :is(th,td){border:0;border-bottom:1px solid var(--line);padding:8px 12px;text-align:center}.lbc .qtab tr:last-child :is(th,td){border-bottom:0}.lbc .qtab thead th{background:color-mix(in srgb,var(--t) 16%,transparent);color:var(--ink)}.lbc .qtab td{font-weight:600}
+.lbtip{padding:10px 16px;border-radius:16px;background:color-mix(in srgb,var(--t) 14%,transparent);line-height:1.4}.lbm{width:100%}.lbm summary{cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;font-weight:600;list-style:none;border-radius:999px;color:light-dark(color-mix(in srgb,var(--t) 70%,#000),var(--t))}.lbm summary::-webkit-details-marker{display:none}.lbm summary::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}.lbm[open] summary::after{transform:translateY(2px) rotate(225deg)}.lbm>div{display:grid;gap:8px;padding:2px 0 4px;line-height:1.45}.lbm p{margin:0}
+.lbc .row{justify-content:center}.lbx{display:flex;align-items:center;justify-content:center;gap:8px;color:var(--mut);font-size:18px}.lbno svg,.lbyes svg{width:22px;height:22px;stroke-width:2.6;display:inline-block;vertical-align:-3px}.lbno{color:var(--bad)}.lbyes{color:var(--ok);margin-right:6px}.lbc .gcback{text-align:left;border:0;padding:0;width:100%}
+.lbn{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px;margin:14px 0;position:sticky;bottom:16px;z-index:5}.lbn>:is(button,a){min-height:52px;width:100%;font-size:18px;display:inline-flex;align-items:center;justify-content:center;gap:6px}.lbn span[role=status]{min-width:64px;text-align:center;font-weight:600;font-variant-numeric:tabular-nums;color:var(--mut)}.lbn svg{width:20px;height:20px;margin:0;flex:none}.flip{display:inline-flex;transform:scaleX(-1)}.lbn button[disabled]{opacity:.45}
+.lbls{margin:0;padding:0 0 10px;list-style:none;display:grid}.lbls button{width:100%;min-height:46px;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);color:var(--ink);font:inherit;padding:8px 4px}.lbls [aria-current]{font-weight:700}.lbx2{justify-content:center}.lbh .row{justify-content:center}.lbh{text-align:center}
+@media(max-width:759px){:root[data-ui=glass] .lbn{bottom:calc(92px + env(safe-area-inset-bottom))}}
+@media(min-width:760px){.lbg{grid-template-columns:repeat(4,minmax(0,1fr))}.lbg:not(.c3) li:last-child:nth-child(odd){grid-column:auto}.lbdk,.lbw #lbd{max-width:720px;width:100%;margin-inline:auto}}
+:root[data-ui=glass] :is(.lbt,.lbc){border:0;box-shadow:var(--shine),var(--sh1)}:root[data-ui=glass] .lbt:active{transform:scale(.97)}:root[data-ui=glass] .lbn{padding:6px;border-radius:999px;background:light-dark(rgb(255 255 255/.82),rgb(22 30 44/.88));-webkit-backdrop-filter:blur(22px) saturate(1.7);backdrop-filter:blur(22px) saturate(1.7);box-shadow:var(--shine),var(--sh1)}:root[data-ui=glass] .lbn .btn{background:color-mix(in srgb,var(--ink) 7%,transparent);box-shadow:none}
+:root[data-ui=glass] .lbc :is(.c-v,.c-s,.c-a,.c-d){border-radius:7px;padding:0 5px;font-weight:inherit;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+:root[data-ui=glass] .spw .lbr a{grid-template-columns:44px minmax(0,1fr) 20px;column-gap:14px}:root[data-ui=glass] .spw .hubl .lbs svg{width:24px;height:24px;grid-area:auto;transform:none;color:inherit;justify-self:center}:root[data-ui=glass] .lbr .lbs{grid-row:1/3;margin:0;align-self:center}:root[data-ui=glass] .lbr a>:is(b,span){grid-column:2}:root[data-ui=glass] .spw .lbr a>svg{grid-column:3}:root[data-ui=glass] .spw .hubl a>b:nth-last-child(2){grid-row:1/3;align-self:center}
+/* the older pages: name in the middle, the way back above it, no long introduction */
+:root[data-ui=glass] #gview :is(.ghead,.ghead .ttl){justify-content:center;text-align:center}:root[data-ui=glass] #gview .ghead{margin-bottom:14px}:root[data-ui=glass] #gview .ghead .ttl{width:100%}:root[data-ui=glass] #gview .ghead form{width:100%;max-width:520px}:root[data-ui=glass] #gview .gback1{margin:0 0 6px}:root[data-ui=glass] #gview .gcan{display:none}:root[data-ui=glass] .lbw .rdtools{justify-content:center}:root[data-ui=glass] .lbw .gcdue{text-align:center;justify-items:center;display:grid;gap:8px}
+#gview .gst:has(.dot[class*=o-]){grid-template-columns:52px minmax(0,1fr)}@media(min-width:760px){#gview .gst:has(.dot[class*=o-]){grid-template-columns:52px minmax(0,1fr) auto}}
+:root[data-ui=glass] .gst .dot[class*=o-]{width:46px;height:40px;margin:0;border:0;border-radius:13px;font:700 14px/1 var(--dsp);white-space:nowrap;color:light-dark(color-mix(in srgb,var(--t) 72%,#000),var(--t));background:color-mix(in srgb,var(--t) 22%,var(--bg))}:root[data-ui=glass] .done .gst .dot[class*=o-]{background:var(--t);color:var(--bg)}:root[data-ui=glass] .gline::before{left:22px}:root[data-ui=glass] .gst-t>span{-webkit-line-clamp:1}
+@media(max-width:699px){:root[data-ui=glass] :is(.tnrow,.scrollx){scrollbar-width:none}:root[data-ui=glass] :is(.tnrow,.scrollx)::-webkit-scrollbar{display:none}}
+#sp .lbsub{margin:8px 0 14px}:root[data-ui=glass] #sp .lbg+.lvn{text-align:center}
+/* the folds of a word and of the settings: a colored sign each */
+:root[data-ui=glass] :is(.cb .folds,.set) .fold>summary{justify-content:flex-start;gap:14px}:root[data-ui=glass] :is(.cb .folds,.set) .fold>summary>span{flex:1}:root[data-ui=glass] :is(.cb .folds,.set) .fold>summary::before{content:var(--g,"·");flex:none;width:44px;height:38px;border-radius:12px;display:grid;place-items:center;font:700 14px/1 var(--dsp);color:light-dark(color-mix(in srgb,var(--t) 72%,#000),var(--t));background:color-mix(in srgb,var(--t) 20%,transparent)}
+:root[data-ui=glass] .cb .folds .fold:nth-of-type(4n+1){--t:light-dark(#e0a100,#ffcf66);--g:"-en"}:root[data-ui=glass] .cb .folds .fold:nth-of-type(4n+2){--t:light-dark(#0b8f86,#6fdcd3);--g:"„ “"}:root[data-ui=glass] .cb .folds .fold:nth-of-type(4n+3){--t:light-dark(#7a45c9,#c7a6f5);--g:"?"}:root[data-ui=glass] .cb .folds .fold:nth-of-type(4n+4){--t:light-dark(#1f6fe5,#8bb8ff);--g:"+"}
+:root[data-ui=glass] .set .fold{--t:light-dark(#4d6480,#b3c5da)}:root[data-ui=glass] .set .fold[data-sf=level]{--t:light-dark(#1f6fe5,#8bb8ff);--g:"A2"}:root[data-ui=glass] .set .fold[data-sf=ai]{--t:light-dark(#7a45c9,#c7a6f5);--g:"AI"}:root[data-ui=glass] .set .fold[data-sf=cards]{--t:light-dark(#e0a100,#ffcf66);--g:"Aa"}:root[data-ui=glass] .set .fold[data-sf=voice]{--t:light-dark(#2f8f3f,#8fe09c);--g:"„ “"}:root[data-ui=glass] .set .fold[data-sf=sync]{--t:light-dark(#0a86b8,#7dd3f7);--g:"⇄"}:root[data-ui=glass] .set .fold[data-sf=data]{--t:light-dark(#d9641a,#ffb07a);--g:"↓"}
+/* two list rows that did not fit */
+.gcb summary{flex-wrap:wrap}.gcb summary .pill{white-space:normal;flex:none;max-width:100%}.gcb summary>span:last-child{flex:1 1 200px;min-width:0}
+.trow{grid-template-columns:minmax(0,1fr)}.trow b{overflow-wrap:normal}@media(min-width:760px){.trow{grid-template-columns:minmax(0,1fr) auto}}
 @media(prefers-reduced-transparency:reduce){:root[data-ui=glass]{--pan:light-dark(#fff,#1a202b);--in:light-dark(#fff,#262e3b);--fl:light-dark(#fff,#1f2632)}:root[data-ui=glass] body::before{background:var(--bg)}:root[data-ui=glass] .sheet .box{background:var(--bg)}}
 @media(prefers-contrast:more){:root[data-ui=glass]{--mut:light-dark(#2f3744,#d3d9e3);--line:light-dark(rgb(16 36 72/.4),rgb(255 255 255/.45))}}
 </style>
@@ -2594,6 +2625,8 @@ async function loadExtras() {
   return X;
 }
 const GSUBS = [['spoken', 'grammar-spoken', 'Spoken German'], ['quick', 'grammar-quick', 'Quick cards'], ['lessons', 'grammar-lessons', 'Lessons'], ['cheats', 'grammar-cheats', 'Cheat sheets'], ['sentences', 'grammar-sentences', 'Sentence building'], ['cards', 'grammar-cards', 'Grammar cards'], ['phrases', 'grammar-phrases', 'Redemittel'], ['daily', 'grammar-daily', 'Tricks and reads'], ['terms', 'grammar-terms', 'Grammar terms']];
+const SHELF_OLD = { quick: 1, daily: 1, spoken: 1 }; let gLib = null;
+const gbackUp = () => { if (!GL()) return; const b = $('#gview .gback1'), h = b && b.previousElementSibling; if (h && /ttl|ghead/.test(h.className)) h.before(b); };   // glass: the way back stands above the title
 const gsubNav = () => `<p class="gback1"><a class="lnk" href="#grammar">${ICON.back}${GL() ? 'Library' : 'Learn'}</a></p>`;
 const gLoading = (t) => `<h1 class="ttl">${esc(t)}</h1><p class="mut" style="margin-top:12px">Loading…</p>`;
 const gFailed = (t) => `<h1 class="ttl">${esc(t)}</h1>${gsubNav(gSub)}<p class="status err" style="margin-top:12px">This part could not load. Check your connection and open it again.</p>`;
@@ -2608,6 +2641,10 @@ async function renderGrammar() {
     renderChapter(gOpen);
     return 'chapter';
   }
+  if (gSub === 'lib') { renderLib(...gLib); return 'new'; }
+  if ((gSub === 'sits' || gSub === 'reads') && !GL()) dTab = gSub;
+  if (X && X.quick && shelfHTML[gSub] && (GL() || !SHELF_OLD[gSub])) { if (GL()) el.innerHTML = shelfHTML[gSub](); else el.innerHTML = dailyHTML(); return 'new'; }
+  if (gSub === 'sits' || gSub === 'reads') { el.innerHTML = gFailed(gSub === 'sits' ? 'When … say …' : 'Short reads'); return 'new'; }
   if (gSub === 'hub') { renderHub(); return 'new'; }
   if (gSub === 'cheats') { renderCheats(); return 'new'; }
   if (gSub === 'cheat') { renderCheat(csOpen); return 'new'; }
@@ -2629,7 +2666,7 @@ ${gsubNav('lessons')}
 function gRow(c, opts = {}) {
   const p = gstat(c.id), done = gDone(c.id);
   const meta = [`${gMinutes(c)} min`, p && p.best != null ? `quiz ${p.best}/${p.of}` : ''].filter(Boolean).join(', ');
-  return `<li class="${done ? 'done' : p ? 'seen' : ''}${opts.next ? ' next' : ''}"><button class="gst" data-act="gopen" data-id="${esc(c.id)}"><span class="dot" aria-hidden="true">${done ? ICON.check : ''}</span><span class="gst-t"><b>${fmt(c.title)}</b><span>${fmt(c.lede)}</span></span><span class="gst-m">${opts.level ? `<span class="pill">${esc(c.level)}</span>` : ''}<span>${esc(meta)}</span>${opts.next ? '<span class="pill due">Next</span>' : done ? '<span class="sr">done</span>' : ''}</span></button></li>`;
+  return `<li class="${done ? 'done' : p ? 'seen' : ''}${opts.next ? ' next' : ''}"><button class="gst" data-act="gopen" data-id="${esc(c.id)}"><span class="dot${GL() ? ` o-${lessonTo(c.id)}` : ''}" aria-hidden="true">${done ? ICON.check : GL() ? TO[lessonTo(c.id)][1] : ''}</span><span class="gst-t"><b>${fmt(c.title)}</b><span>${fmt(c.lede)}</span></span><span class="gst-m">${opts.level ? `<span class="pill">${esc(c.level)}</span>` : ''}<span>${esc(meta)}</span>${opts.next ? '<span class="pill due">Next</span>' : done ? '<span class="sr">done</span>' : ''}</span></button></li>`;
 }
 function renderGBody() {
   const box = $('#gbody'); if (!box || !G) return;
@@ -3052,7 +3089,7 @@ const GC_IVL = [0, 1, 3, 7, 16, 35, 90];
 const GC = { lv: null, q: [], shown: false, done: 0, active: false };
 const gcState = id => (S.prof.gcards || {})[id] || null;
 const gcDue = c => { const s = gcState(c.id); return !s || s.due <= endOfToday(); };
-const gcList = lv => (X && Array.isArray(X.cards) ? X.cards : []).filter(c => lv === 'all' || c.level === lv);
+const gcList = lv => (X && Array.isArray(X.cards) ? X.cards : []).filter(c => (lv === 'all' || c.level === lv) && (!GL() || lvOk(c.level)));
 function gcStart(lv) {
   const list = gcList(lv), seen = list.filter(c => gcState(c.id) && gcDue(c)), fresh = list.filter(c => !gcState(c.id));
   GC.q = seen.sort((a, b) => gcState(a.id).due - gcState(b.id).due).concat(lv === 'all' ? shuffle(fresh) : fresh).slice(0, 15);
@@ -3071,7 +3108,7 @@ function renderCards() {
   const el = $('#gview');
   if (!X || !Array.isArray(X.cards)) { el.innerHTML = gFailed('Grammar cards'); return; }
   const lv = GC.lv || 'all'; GC.lv = lv;
-  const seg = `<div class="seg" role="group" aria-label="Level">${['all'].concat(GLEVELS).map(l => { const d = gcList(l).filter(gcDue).length; return `<button data-act="gclvl" data-l="${l}" aria-pressed="${l === lv}">${l === 'all' ? 'All' : l}${d ? ` <span class="pill due">${d}</span>` : ''}</button>`; }).join('')}</div>`;
+  const seg = `<div class="seg" role="group" aria-label="Level">${['all'].concat(GL() ? lvList(GLEVELS) : GLEVELS).map(l => { const d = GL() ? 0 : gcList(l).filter(gcDue).length; return `<button data-act="gclvl" data-l="${l}" aria-pressed="${l === lv}">${l === 'all' ? 'All' : l}${d ? ` <span class="pill due">${d}</span>` : ''}</button>`; }).join('')}</div>`;
   const list = gcList(lv), due = list.filter(gcDue).length, learned = list.filter(c => { const s = gcState(c.id) || {}; return s.v === 5 ? (s.s || 0) >= 21 : s.b >= 3; }).length;
   let main;
   if (GC.active && GC.q.length) {
@@ -3080,8 +3117,9 @@ function renderCards() {
 <div class="rcard gccard"><span class="pill">${esc(c.topic || c.level)}</span><p class="gcfront">${fmt(c.front)}</p>${GC.shown ? cardBackHTML(c) : ''}</div>
 ${GC.shown ? `<div class="grades gcg"><button class="g0" data-act="gcgrade" data-ok="0">Again<small>${nextText(fsAll(gcCur(c.id), c.id)[0])}</small></button><button class="g3" data-act="gcgrade" data-ok="1">Got it<small>${nextText(fsAll(gcCur(c.id), c.id)[2])}</small></button></div>` : `<button class="pri showbtn" data-act="gcshow">Show the answer</button>`}`;
   } else {
-    main = `<div class="duebox gcdue"><div class="n">${due}</div><p>${due === 1 ? 'card' : 'cards'} to review ${lv === 'all' ? 'from all levels' : `at ${lv}`}, ${learned} of ${list.length} learned well.</p>${due ? `<button class="btn dark" data-act="gcstart">Start the cards</button>` : '<p>All done here for today. Try another level or browse the cards below.</p>'}</div>`;
+    main = `<div class="duebox gcdue"><div class="n">${due}</div><p>${due === 1 ? 'card' : 'cards'} to review${lv === 'all' ? GL() ? '' : ' from all levels' : ` at ${lv}`}, ${learned} of ${list.length} learned well.</p>${due ? `<button class="btn dark" data-act="gcstart">Start the cards</button>` : '<p>All done here for today. Try another level or browse the cards below.</p>'}</div>`;
   }
+  if (GL()) { el.innerHTML = `<div class="gcards spw lbw">${lbTop('Grammar cards', 'One rule on each card. Think first, then turn it over.')}${GC.active && GC.q.length ? '' : seg}<div class="rv">${main}</div>${GC.active && GC.q.length ? '' : `<h2 class="h3 tph">Look through them</h2>${lbTiles('cards', TO9.concat('talk'))}${lvNote()}`}</div>`; return; }
   el.innerHTML = `<div class="gcards"><div class="ghead"><h1 class="ttl">Grammar cards</h1>${seg}</div>
 ${gsubNav('cards')}
 <p class="gcan">One rule per card, in the Netzwerk way: the rule, the box, and the Aha! that makes it click. Say the answer in your head, flip the card, then tell the app if you knew it. Cards you know come back less often.</p>
@@ -3497,6 +3535,7 @@ ${bd.rules.length ? `<div class="bdrs">${bd.rules.slice(0, 4).map(r => `<details
 
 // ---------- Learn: the hub page
 function renderHub() {
+  if (GL()) { $('#gview').innerHTML = hubGlassHTML(); return; }
   const lv = G ? gLv() : capLv(), nx = G && lvOk(lv) ? byLevel(lv).find(c => !gDone(c.id)) : null, row = ([h, t, d]) => `<a href="#${h}"><b>${t}</b><span>${d}</span>${ICON.back}</a>`;
   $('#gview').innerHTML = `<div class="ghubp spw"><h1 class="ttl">${GL() ? 'Library' : 'Learn'}</h1>
 ${nx ? `<div class="hero" style="margin:14px 0"><p class="hk">${gstat(nx.id) ? 'Go on with this lesson' : 'Next lesson'}</p><h2>${fmt(nx.title)}</h2><p class="hp mut">${fmt(nx.lede)}</p><div class="row"><button class="pri" data-act="gopen" data-id="${esc(nx.id)}">${gstat(nx.id) ? 'Go on' : 'Start'}</button></div></div>` : ''}
@@ -3524,7 +3563,7 @@ function renderCheats() {
   const groups = [...new Set(CS_GROUPS.concat(list.map(c => c.group)))].filter(g => list.some(c => c.group === g));
   el.innerHTML = `<div class="gcheats"><div class="ghead"><h1 class="ttl">Cheat sheets</h1></div>${gsubNav('cheats')}
 <p class="gcan">Each topic on one page: the idea that makes it click, the tables, the tricks and observations that make it easier, and the traps. Tap a topic.</p>
-${list.length ? groups.map(g => `<h2 class="h2">${esc(g)}</h2><div class="csg">${list.filter(c => c.group === g).map(c => `<a class="cst" href="#${esc(c.id)}"><span class="pill">${esc(c.level || '')}</span><b>${fmt(c.title)}</b><span>${fmt(c.idea)}</span></a>`).join('')}</div>`).join('') : '<p class="panel">The cheat sheets are being written and checked, and appear here soon.</p>'}${lvNote()}</div>`;
+${GL() && list.length ? lbGrid(TO9.flatMap(t => list.filter(c => lessonTo(c.id) === t)).map(c => lbTile(c.id, lessonTo(c.id), esc(TO[lessonTo(c.id)][1]), fmt(c.title.replace(/ *[(–].*$/, '')), fmt((/[(–] *([^)]*)/.exec(c.title) || ['', ''])[1])))) : list.length ? groups.map(g => `<h2 class="h2">${esc(g)}</h2><div class="csg">${list.filter(c => c.group === g).map(c => `<a class="cst" href="#${esc(c.id)}"><span class="pill">${esc(c.level || '')}</span><b>${fmt(c.title)}</b><span>${fmt(c.idea)}</span></a>`).join('')}</div>`).join('') : '<p class="panel">The cheat sheets are being written and checked, and appear here soon.</p>'}${lvNote()}</div>`;
 }
 function renderCheat(id) {
   const el = $('#gview'), list = csAll(), c = list.find(x => x.id === id);
@@ -3562,6 +3601,7 @@ function colChanged(col) {
   if (col === 'topics' && S.view === 'topic' && TP.id && !$('#tp h1')) renderTopic(TP.id);
   if (col === 'stories' && S.view === 'review' && rmode === 'story' && !ST.cur) renderStories();
   if (col === 'topics' && S.view === 'grammar' && gSub === 'phrases') { renderPhraseList(); rdFillTopics(); }
+  if (col === 'topics' && S.view === 'grammar' && gSub === 'lib' && LB.k === 'rede') { if (/^my-/.test(LB.g) && !S.topics.get(LB.g)) location.hash = 'grammar-phrases'; else lbPaint(false); }
   if (col === 'checks' && S.view === 'check' && !CK.busy) renderChecks();
 }
 function listenCols() {
@@ -3877,8 +3917,8 @@ function renderStories() {
   el.innerHTML = `<div class="panel stmake"><h2 class="h2">A story from your words</h2><p class="mut">Claude writes a short story at your level (${esc(S.prof.level)}) using the words you are learning. Read it, listen to it, and tap any word to see what it means there and how it is usually used.</p>
 <p class="lbl">Which words</p><div class="seg stsrc" role="group" aria-label="Which words">${srcs.map(([v, l]) => `<button data-act="stsrc" data-v="${v}" aria-pressed="${ST.src === v}">${l}</button>`).join('')}</div>
 ${ST.src === 'list' ? `<select class="sel" id="stList" aria-label="List">${lists.map(([l, n]) => `<option value="${esc(l)}" ${l === ST.list ? 'selected' : ''}>${esc(l)} (${n})</option>`).join('')}</select>` : ''}
-<div class="chips stw">${ws.length ? ws.map(w => `<button class="chip" data-act="stdrop" data-id="${esc(w.id)}" aria-label="Leave out ${esc(w.word)}">${w.pos === 'noun' && w.article ? `<span class="a-${gcls(w)}">${esc(w.article)}</span>` : ''}<span>${esc(w.word)}</span><i aria-hidden="true">×</i></button>`).join('') : '<p class="mut">No words here yet. Look up or add a few words first.</p>'}</div>
-<div class="row stopt"><span class="mut">${ws.length} word${ws.length === 1 ? '' : 's'}. Tap one to leave it out.</span><button class="lnk" data-act="stshuffle">Other words</button></div>
+${GL() ? `<details class="fold" data-sf="stw" ${S.sf && S.sf.stw ? 'open' : ''}><summary><span><b>${ws.length} word${ws.length === 1 ? '' : 's'} in the story</b><small>${esc(ws.slice(0, 4).map(w => w.word).join(', '))}${ws.length > 4 ? ' …' : ''}</small></span></summary>` : ''}<div class="chips stw">${ws.length ? ws.map(w => `<button class="chip" data-act="stdrop" data-id="${esc(w.id)}" aria-label="Leave out ${esc(w.word)}">${w.pos === 'noun' && w.article ? `<span class="a-${gcls(w)}">${esc(w.article)}</span>` : ''}<span>${esc(w.word)}</span><i aria-hidden="true">×</i></button>`).join('') : '<p class="mut">No words here yet. Look up or add a few words first.</p>'}</div>
+<div class="row stopt"><span class="mut">${ws.length} word${ws.length === 1 ? '' : 's'}. Tap one to leave it out.</span><button class="lnk" data-act="stshuffle">Other words</button></div>${GL() ? '</details>' : ''}
 <p class="lbl">Length</p><div class="seg" role="group" aria-label="Length">${[['short', 'Short'], ['medium', 'Medium'], ['long', 'Long']].map(([v, l]) => `<button data-act="stlen" data-v="${v}" aria-pressed="${ST.len === v}">${l}</button>`).join('')}</div>
 <input class="field sttheme" id="stTheme" value="${esc(ST.theme)}" placeholder="Setting (optional), e.g. at work, a trip to Berlin" autocorrect="off" aria-label="Setting">
 <div class="row"><button class="pri" data-act="stmake" ${ws.length < 3 ? 'disabled' : ''}>Write the story</button></div><p class="status" id="stMakeStat" aria-live="polite"></p></div>
@@ -4031,11 +4071,12 @@ async function rdTopic(q, moreId) {
     const fresh = (Array.isArray(obj.phrases) ? obj.phrases : []).map(normPhrase).filter(Boolean).slice(0, 16);
     if (!fresh.length) throw { code: 'invalid_json' };
     const id = old ? old.id : 'my-' + (slug('', q).slice(0, 40) || Date.now().toString(36));
-    const cur = old || S.topics.get(id);
+    const cur = S.topics.get(id); if (old && !cur) return;   // deleted while it was written
     const add = cur ? fresh.filter(p => !cur.phrases.some(o => phraseKey(o.de) === phraseKey(p.de))) : fresh;
     const t = cur ? Object.assign({}, cur, { phrases: cur.phrases.concat(add) }) : { id, own: true, title: str(obj.title, 80) || q, de: str(obj.de, 80) || q, intro: str(obj.intro, 400), phrases: add, created: Date.now() };
     putDoc('topics', t); RD.open = t.id; RD.q = ''; const i = $('#rq'); if (i) i.value = '';
     say_(cur ? `Added ${add.length} new phrase${add.length === 1 ? '' : 's'}.` : '');
+    if (GL() && !cur && location.hash === '#grammar-phrases') { location.hash = 'lib/' + encodeURIComponent(t.id) + '/rede'; return; }
     renderPhraseList();
     const d = $(`.rcat[data-id="${CSS.escape(t.id)}"]`); if (d) d.scrollIntoView({ block: 'start', behavior: SMOOTH() });
   } catch (e) { say_(errMsg(e), true); }
@@ -4072,25 +4113,28 @@ function rdFillTopics() { const s = $('#rdTopicSel'); if (!s) return; const cur 
 function renderPhrases() {
   const el = $('#gview');
   const ready = X && Array.isArray(X.rede);
-  el.innerHTML = `<div class="grede"><div class="ghead"><h1 class="ttl">Redemittel</h1><form class="gsearch" data-form="gsearch" role="search"><input class="field" id="rq" type="search" value="${esc(RD.q)}" placeholder="Search: Meinung, Termin, Störung…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Search the phrases"></form></div>
-${gsubNav('phrases')}
-<p class="gcan">Ready-made phrases for everyday life, work and the exam, from A1 to C1. Learn them as whole blocks: tap the speaker to hear one, and add the ones you want to your review.</p>
-${ready ? '' : '<p class="panel">The phrase bank is loading. Meanwhile, Claude can write phrases for any topic below.</p>'}
-<div class="panel rdmine"><h3>Your own topics and phrases</h3>
+  const mineHTML = `<div class="panel rdmine"><h3>Your own topics and phrases</h3>
 <p class="mut">Type any topic, for example meetings, your work or a phone call, and Claude writes a set of phrases for it. Or add a phrase you came across. Your topics sync to all your devices.</p>
 <form class="askf rdask" data-form="rdmore"><input class="field" name="q" placeholder="A topic, e.g. meetings, pump maintenance" aria-label="A topic for new phrases" autocorrect="off"><button class="pri">Make phrases</button></form>
 <div class="chips rdpre">${RD_PRESETS.map(t => `<button class="chip" data-act="rdpreset" data-t="${esc(t)}">${esc(t)}</button>`).join('')}</div>
 <details class="rdown"><summary>Add a phrase of your own</summary>
 <form class="stack" data-form="rdown"><input class="field" name="de" placeholder="German phrase or sentence" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="German phrase"><input class="field" name="en" placeholder="What it means (optional)" aria-label="English meaning"><div class="row"><select class="sel" name="t" id="rdTopicSel" aria-label="Topic"></select><button class="pri">Check and save</button></div></form><div id="rdownOut" aria-live="polite"></div></details>
-<p class="status" id="rdstat" aria-live="polite"></p></div>
+<p class="status" id="rdstat" aria-live="polite"></p></div>`;
+  el.innerHTML = `<div class="grede${GL() ? ' spw lbw' : ''}"><div class="ghead"><h1 class="ttl">Redemittel</h1><form class="gsearch" data-form="gsearch" role="search"><input class="field" id="rq" type="search" value="${esc(RD.q)}" placeholder="Search: Meinung, Termin, Störung…" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Search the phrases"></form></div>
+${GL() ? '' : gsubNav('phrases')}
+<p class="gcan">Ready-made phrases for everyday life, work and the exam, from A1 to C1. Learn them as whole blocks: tap the speaker to hear one, and add the ones you want to your review.</p>
+${ready ? '' : '<p class="panel">The phrase bank is loading. Meanwhile, Claude can write phrases for any topic below.</p>'}
+${GL() ? '' : mineHTML}
 <div class="row rdtools"><div class="seg" role="group" aria-label="Which phrases"><button data-act="rdcore" data-v="1" aria-pressed="${!!RD.core}">Most useful</button><button data-act="rdcore" data-v="0" aria-pressed="${!RD.core}">All, also formal</button></div><div class="seg" role="group" aria-label="Level">${[['all', 'All'], ...lvList(LEVELS).map(l => [l, l])].map(([v, l]) => `<button data-act="rdlv" data-v="${v}" aria-pressed="${RD.lv === v}">${l}</button>`).join('')}</div></div>
 <div id="rdlist"></div></div>`;
+  if (GL()) { const h = $('.ghead', el), f = $('form', h); h.outerHTML = lbTop('Redemittel', 'Ready-made phrases. Learn each one as a whole.'); $('.lbsub', el).after(f); $('.gcan', el).remove(); $('.grede', el).insertAdjacentHTML('beforeend', `<details class="fold" data-sf="rdmine" ${S.sf && S.sf.rdmine ? 'open' : ''}><summary><span><b>Your own topics</b><small>Add a phrase, or let the AI write some</small></span></summary>${mineHTML}</details>`); }
   $('.grede', el).insertAdjacentHTML('beforeend', lvNote()); rdFillTopics(); renderPhraseList();
 }
 function renderPhraseList() {
   const box = $('#rdlist'); if (!box) return;
   const q = fold(RD.q);
   const cats = myTopics().concat(RD.extra ? [RD.extra] : [], rdAll());
+  if (GL() && !q) { box.innerHTML = lbGrid(cats.map(c => { const L = lbItems('rede', c.id), n = L.length; if (!n && !c.own) return ''; const s = lbPos('rede', c.id, L)[1]; return lbTile(`lib/${encodeURIComponent(c.id)}/rede`, lbTone('rede', c.id), ICO.rede, esc(c.de || c.title), !n ? 'Nothing at your level yet' : s ? `${s} of ${n}` : esc(c.title), s, n); }).filter(Boolean)) || '<p class="empty">No phrases at this level.</p>'; return; }
   let html = '';
   for (const c of cats) {
     const items = (c.phrases || []).map((p, i) => ({ p, i })).filter(({ p }) => rdLvOk(p) && (!RD.core || q || c.own || c === RD.extra || p.core) && (!q || fold([p.de, p.en, p.note, p.ex && p.ex.de].join(' ')).includes(q) || fold([c.title, c.de].join(' ')).includes(q)));
@@ -4768,7 +4812,7 @@ function parseHash(h) {
   const td = /^today\/([a-z0-9-]{1,40})$/.exec(h);
   if (td) return { v: 'today', sub: 'hub', one: td[1] };
   const sp = /^speak\/(build|who|start|now)(?:\/(w-[a-z0-9-]{1,40}))?$/.exec(h); if (sp) return { v: 'speak', sub: sp[1], way: sp[2] };
-  const cd = /^code\/(c-[a-z0-9-]{1,40})$/.exec(h); if (cd) return { v: 'codes', sub: 'one', id2: cd[1] }; if (h === 'tips') return { v: 'codes', sub: 'tips' };
+  const cd = /^code\/(c-[a-z0-9-]{1,40})$/.exec(h); if (cd) return { v: 'codes', sub: 'one', id2: cd[1] }; { const c1 = /^codes\/(verb|gender|case|word)$/.exec(h); if (c1) return { v: 'codes', sub: c1[1] }; } if (h === 'tips') return { v: 'codes', sub: 'tips' };
   const tp = /^topic\/([a-z0-9-]{1,60})$/.exec(h); if (tp) return { v: 'topic', sub: 'hub', id2: tp[1] };
   const li = /^list\/([zp][\w-]+)$/.exec(h); if (li) return { v: 'home', sub: 'hub', list: li[1] };
   const wm = /^wm\/(.{1,2000})$/.exec(h); if (wm) return { v: 'mistakes', sub: 'hub', wm: wm[1] };
@@ -4776,7 +4820,8 @@ function parseHash(h) {
   if (h === 'stories') return { v: 'review', sub: 'story' };
   if (/^g-[a-z0-9-]+$/.test(h)) return { v: 'grammar', sub: 'lessons', id: h.slice(2) };
   if (/^cs-[a-z0-9-]+$/.test(h)) return { v: 'grammar', sub: 'cheat', id: h };
-  const subs = { 'grammar-spoken': 'spoken', 'grammar-quick': 'quick', grammar: 'hub', 'grammar-lessons': 'lessons', 'grammar-cheats': 'cheats', 'grammar-sentences': 'sentences', 'grammar-cards': 'cards', 'grammar-terms': 'terms', 'grammar-phrases': 'phrases', 'grammar-daily': 'daily' };
+  const subs = { 'grammar-spoken': 'spoken', 'grammar-quick': 'quick', grammar: 'hub', 'grammar-lessons': 'lessons', 'grammar-cheats': 'cheats', 'grammar-sentences': 'sentences', 'grammar-cards': 'cards', 'grammar-terms': 'terms', 'grammar-phrases': 'phrases', 'grammar-daily': 'daily', 'grammar-sits': 'sits', 'grammar-reads': 'reads' };
+  { const lb = /^lib\/([^/]{1,60})(?:\/([a-z]{3,6}))?$/.exec(h); if (lb) { let g = ''; try { g = decodeURIComponent(lb[1]); } catch (e) {} if (/^[\w* …-]{1,60}$/.test(g)) return { v: 'grammar', sub: 'lib', lib: [g, lb[2] || ''] }; } }
   if (Object.prototype.hasOwnProperty.call(subs, h)) return { v: 'grammar', sub: subs[h] };
   return { v: VIEWS.includes(h) && h !== 'topic' ? h : 'home', sub: 'hub' };
 }
@@ -4866,14 +4911,15 @@ async function route() {
   if (v === 'topic') { const go = () => { if (S.hkey === key) renderTopic(r.id2); }; if (X && packGet(r.id2)) go(); else Promise.all([loadExtras(), S.colsP]).then(go, go); }
   if (v === 'mistakes') renderMistakes();
   if (v === 'translate') renderTranslate();
-  if (v === 'today') renderToday(r.one);
+  if (v === 'today') { if (prevView !== 'today') S.tdFrom = prevKey || ''; renderToday(r.one); }
   if (v === 'flash') { renderFlash(); flTimer(); }
   { const cb = $('#ckback'); if (cb) cb.hidden = !(v === 'check' && S.fromToday && T.d === dayKey()); if (v === 'today') S.fromToday = false; }
   if (v === 'words') renderWords();
   if (v === 'review') { if (r.sub === 'story') rmode = 'story'; else if (h === 'review' && rmode === 'story') rmode = 'cards'; renderReview(); }
   if (v === 'grammar') {
-    gSub = r.sub; gOpen = r.sub === 'lessons' ? (r.id || null) : null; csOpen = r.sub === 'cheat' ? r.id : null;
+    gSub = r.sub; gLib = r.lib || null; S.prevG = prevKey || ''; gOpen = r.sub === 'lessons' ? (r.id || null) : null; csOpen = r.sub === 'cheat' ? r.id : null;
     const res = await renderGrammar();
+    gbackUp();
     if (S.hkey !== key || res === 'chapter') return;
     window.scrollTo(0, scrollAt[key] || 0);
     if (gOpen) gTrack();
@@ -5010,7 +5056,7 @@ const ACT = {
     toast(`Added ${idx.length} word${idx.length > 1 ? 's' : ''} to your list.`);
     showPicker(p);
   },
-  glvl: b => { gLevel = b.dataset.l; gQuery = ''; if (location.hash.slice(1) !== 'grammar-lessons') location.hash = 'grammar-lessons'; else { renderGrammar(); window.scrollTo(0, 0); } },
+  glvl: b => { gLevel = b.dataset.l; gQuery = ''; if (location.hash.slice(1) !== 'grammar-lessons') location.hash = 'grammar-lessons'; else { renderGrammar().then(gbackUp); window.scrollTo(0, 0); } },
   gopen: b => { closeSheet(); gFromList = S.view === 'grammar' && !gOpen && gSub === 'lessons'; gFromSearch = gFromList && !!gQuery.trim(); location.hash = 'g-' + b.dataset.id; },
   gback: () => { if (gFromList) { gFromList = false; history.back(); } else location.hash = 'grammar-lessons'; },
   testvoice: () => say('Guten Morgen! Wie geht es dir? Ich hätte gern einen Kaffee.'),
@@ -5113,9 +5159,9 @@ Object.assign(ACT, {
   },
   discmore: () => { if (S.pick && S.pick.mode === 'topic') discover('topic', S.pick.topic, true); },
   rdadd: b => { const p = rdFind(b.dataset.k), c = catOf(String(b.dataset.k).split('|')[0]); if (p && rdStore(p, c ? (c.de || c.title) : '')) { b.disabled = true; b.innerHTML = ICON.check + 'In your words'; toast('Added to your words.'); } else if (p) toast('That phrase is already in your words.'); },
-  rdaddall: b => { const c = catOf(b.dataset.c); if (!c) return; let n = 0; for (const p of c.phrases || []) if (rdLvOk(p) && rdStore(p, c.de || c.title)) n++; const d = b.closest('.rcat'); if (d) $$('[data-act="rdadd"]', d).forEach(x => { x.disabled = true; x.innerHTML = ICON.check + 'In your words'; }); toast(n ? `Added ${n} phrase${n > 1 ? 's' : ''} to your words.` : 'They are all in your words already.'); },
+  rdaddall: b => { const c = catOf(b.dataset.c); if (!c) return; let n = 0; const lb = b.closest('.lbdk'); for (const p of lb ? lbItems('rede', b.dataset.c).map(x => x.p) : c.phrases || []) if (rdLvOk(p) && rdStore(p, c.de || c.title)) n++; if (lb) lbPaint(false); const d = b.closest('.rcat'); if (d) $$('[data-act="rdadd"]', d).forEach(x => { x.disabled = true; x.innerHTML = ICON.check + 'In your words'; }); toast(n ? `Added ${n} phrase${n > 1 ? 's' : ''} to your words.` : 'They are all in your words already.'); },
   rdpreset: b => rdTopic(b.dataset.t),
-  rdtmore: b => rdTopic('', b.dataset.c),
+  rdtmore: async b => { if (b.disabled) return; b.disabled = true; try { await rdTopic('', b.dataset.c); } finally { b.disabled = false; } },
   rdtdel: b => { const t = S.topics.get(b.dataset.c); if (!t) return; delDoc('topics', t.id); toast(`Deleted “${t.de || t.title}”. Phrases you added stay in your words.`, { label: 'Undo', fn: () => putDoc('topics', t) }); },
   golist: b => { closeSheet(); wList = b.dataset.l; wFilter = 'all'; const q = $('#wq'); if (q) q.value = ''; if (location.hash.slice(1) !== 'words') location.hash = 'words'; else renderWords(); window.scrollTo(0, 0); },
   wlist: b => { wList = b.dataset.l; wShow = 300; renderWords(); },
@@ -6772,6 +6818,8 @@ function keepFocus(root, draw) {
   if (t) t.focus({ preventScroll: true });
 }
 function tdPaint(keep) { if (keep) keepFocus($('#td'), () => tdDraw(true)); else tdDraw(); }
+// where a single card was opened from
+const tdFrom = k => { const f = /^lib\/([^/]+)\//.exec(S.tdFrom || ''), [h, t] = !GL() ? ['grammar-daily', 'Tricks and reads'] : k === 'read' ? ['grammar-reads', 'Short reads'] : k === 'sit' ? ['grammar-sits', 'When … say …'] : f ? [S.tdFrom, TO[f[1]] ? TO[f[1]][0] : 'Back'] : k === 'talk' ? ['grammar-spoken', 'Everyday talk'] : ['grammar-daily', 'Tricks and mistakes']; return `<p><a class="lnk" href="#${esc(h)}">${ICON.back}${esc(t)}</a></p>`; };
 function tdDraw(keep) {
   const el = $('#td'); if (!el || S.view !== 'today') return;
   document.body.classList.remove('wpopen');
@@ -6780,7 +6828,7 @@ function tdDraw(keep) {
   while (st && !v) { T.i += dir; if (T.i < 0) { T.i = 0; dir = 1; } st = T.steps[T.i]; v = st && TDK[st.k](st); }
   if (!st) { tdFinish(); return; }
   const n = T.steps.length, single = T.d === 'one';
-  el.innerHTML = `${single ? `<p><a class="lnk" href="#grammar-daily">${ICON.back}Tricks and reads</a></p>` : `<div class="tdbar">${GL() && T.i ? `<button class="iconbtn" data-act="tdback" aria-label="Back">${ICON.back}</button>` : `<a class="iconbtn" href="#home" aria-label="Close the session">${ICON.x}</a>`}<div class="tdprog" role="progressbar" aria-label="Today’s session" aria-valuemin="0" aria-valuemax="${n}" aria-valuenow="${T.i}"><i style="width:${Math.round(T.i / n * 100)}%"></i></div><span class="mut">${T.i + 1} of ${n}</span></div>`}
+  el.innerHTML = `${single ? tdFrom(st.k) : `<div class="tdbar">${GL() && T.i ? `<button class="iconbtn" data-act="tdback" aria-label="Back">${ICON.back}</button>` : `<a class="iconbtn" href="#home" aria-label="Close the session">${ICON.x}</a>`}<div class="tdprog" role="progressbar" aria-label="Today’s session" aria-valuemin="0" aria-valuemax="${n}" aria-valuenow="${T.i}"><i style="width:${Math.round(T.i / n * 100)}%"></i></div><span class="mut">${T.i + 1} of ${n}</span></div>`}
 <article class="tdstep" data-k="${st.k}"><p class="tdtag" tabindex="-1">${v.tag}</p>${v.html}</article>
 <div class="tdfoot">${GL() ? '' : T.i && !single ? '<button class="btn" data-act="tdback">Back</button>' : '<span></span>'}<div class="row">${v.foot || `<button class="pri" data-act="tdnext">${single ? 'Next one' : T.i === n - 1 ? 'Finish' : 'Next'}</button>`}</div></div><div class="wpop" id="tdpop" hidden></div>`;
   if (!keep) { window.scrollTo(0, 0); const t = $('.tdtag', el); if (t && S.tdMoved) t.focus({ preventScroll: true }); }
@@ -7275,7 +7323,7 @@ Object.assign(ACT, {
   tdend: b => { T.ans['e' + T.i] = Number(b.dataset.i); tdSave(); tdPaint(true); const st = T.steps[T.i], q = kOf(st); if (q) say(kitSay(q.s, q.x, kEnds(q.s, q.x)[T.ans['e' + T.i]]).de, true); },
   tdmore: () => { tdBuild(T.mode); if (T.steps.length) { S.tdMoved = true; tdPaint(); } else location.hash = 'mistakes'; },
   missx: b => { missOk(b.dataset.id, true); renderMistakes(); }, msall: () => { S.msAll = true; renderMistakes(); },
-  lvall: () => { S.prof.allLv = !S.prof.allLv; saveProf(); if (S.view === 'grammar') renderGrammar(); else renderSpeak(); },
+  lvall: () => { S.prof.allLv = !S.prof.allLv; saveProf(); if (S.view === 'grammar') renderGrammar().then(gbackUp); else if (S.view === 'codes') route(); else renderSpeak(); },
   cap: b => { const v = b.dataset.v; S.prof.cap = v; S.prof.level = v; gLevel = null; saveProf(); renderLive(); },
 });
 
@@ -7418,7 +7466,7 @@ ${PLACE() === 'f' ? '' : `<p class="lvn"><button class="lnk" data-act="sptech">$
     body = `${placeSeg()}${W.length ? reel('w', 'Situation', W.map(w => ({ t: esc(w.sit), en: 1, s: esc(w.k.en) })), i, k => { SP.w = W[k].id; $('#who').innerHTML = wayHTML(W[k]); spSave(); }) : ''}<div id="who" aria-live="polite">${wayHTML(W[i])}</div>`;
   } else if (SP.tab === 'start') {
     const B = KIT().bank.filter(b => lvOk(b.lv)), cs = [...new Set(B.map(b => b.c))]; if (!cs.includes(SP.c)) SP.c = cs[0];
-    body = `<p class="tdsay">I want to …</p><div class="chips" role="group" aria-label="I want to">${cs.map(c => `<button class="chip" data-act="spc" data-v="${esc(c)}" aria-pressed="${c === SP.c}">${esc(c[0].toLowerCase() + c.slice(1))}</button>`).join('')}</div>
+    if (GL()) body = `<p class="lbsub">What do you want to do?</p>${lbTiles('start', cs)}${lvNote()}`; else body = `<p class="tdsay">I want to …</p><div class="chips" role="group" aria-label="I want to">${cs.map(c => `<button class="chip" data-act="spc" data-v="${esc(c)}" aria-pressed="${c === SP.c}">${esc(c[0].toLowerCase() + c.slice(1))}</button>`).join('')}</div>
 <ul class="plist2">${B.filter(b => b.c === SP.c).map(b => { const s = S.words.has(rdId({ de: b.de })); return `<li><p class="pde" lang="de">${esc(b.de)}</p><p class="exen">${esc(b.en)}${WHO[b.who] ? ` <span class="pill">${WHO[b.who]}</span>` : ''}</p><p class="mut">${esc(b.next[0].toUpperCase() + b.next.slice(1))}.</p><p class="exl"><span lang="de">${esc(b.ex)}</span> ${spk(b.ex)}<br><small class="mut">${esc(b.exEn)}</small></p><button class="lnk" data-act="spbank" data-i="${KIT().bank.indexOf(b)}" ${s ? 'disabled' : ''}>${s ? 'In my words' : 'Keep this one'}</button></li>`; }).join('')}</ul>${lvNote()}`;
   } else {
     const now = packsNow(), rest = packs().filter(p => !now.includes(p) && !(p.when || []).length), own = myTopics().filter(t => packOf(t)), card = (p, h) => `<a class="now" href="#topic/${esc(p.id)}"><small>${esc(h)}</small><b lang="de">${esc(p.say[0].de)}</b><span>${esc(p.en)}</span></a>`;
@@ -7444,7 +7492,7 @@ Object.assign(ACT, {
   sprnd: () => { const g = spFix().s.g, s = pickN(kStarts().filter(q => SP.test || q.g === g), 1)[0], x = pickN(kIdeas(s), 1)[0], E = kEnds(s, x); SP.s = s.id; SP[spX(s)] = x.id; SP.e = E.length && Math.random() < .4 ? pickN(E, 1)[0].id : ''; SP.hide = !!SP.test; spSave(); renderSpeak(); },
   sphide: () => { SP.test = !SP.test; SP.hide = SP.test; renderSpeak(); scrollTo(0, 0); }, spshow: () => { SP.hide = false; renderSpeak(); const { s, x, e } = spFix(); say(kitSay(s, x, e).de, true); },
   spkeep: () => { const { s, x, e } = spFix(), o = kitSay(s, x, e); toast(rdStore({ de: o.de, en: o.en, level: s.lv, note: patInfo(s.s).trick }, 'My sentences') ? 'Kept in your words, list “My sentences”.' : 'You have this one already.'); },
-  spbank: b => { const x = KIT().bank[Number(b.dataset.i)]; rdStore({ de: x.de, en: x.en, level: x.lv, note: x.next[0].toUpperCase() + x.next.slice(1), ex: { de: x.ex, en: x.exEn } }, 'Starters and endings'); renderSpeak(); },
+  spbank: b => { const x = KIT().bank[Number(b.dataset.i)]; rdStore({ de: x.de, en: x.en, level: x.lv, note: x.next[0].toUpperCase() + x.next.slice(1), ex: { de: x.ex, en: x.exEn } }, 'Starters and endings'); if (S.view === 'speak') renderSpeak(); else lbPaint(); },
   tptab: b => { TP.tab = b.dataset.v; renderTopic(TP.id); }, tpall: () => { TP.all = true; renderTopic(TP.id); },
   tpfill: b => { TP.f[b.dataset.i] = Number(b.dataset.k); renderTopic(TP.id); },
   tpkeep: b => { const p = packGet(TP.id), x = p.say[Number(b.dataset.i)]; rdStore({ de: x.de, en: x.en, level: p.lv, note: x.use }, p.en); renderTopic(TP.id); },
@@ -7459,6 +7507,7 @@ FORMS.hlook = f => { const q = f.q.value.trim(); if (q) { f.q.value = ''; locati
 
 // ---------- quick codes: see a small sign, know at once what it means (content/codes.json)
 const CODE_C = [['tense', 'When? The time in the verb'], ['gender', 'der, die or das?'], ['plural', 'One or many?'], ['case', 'Akk. or Dat.?'], ['meaning', 'What could this word mean?'], ['verb', 'Clues at the verb'], ['sound', 'Sound like a German']];
+const CODE_TO = { verb: ['tense', 'verb'], gender: ['gender', 'plural'], case: ['case'], word: ['meaning'] };
 const codes = () => ((X && X.codes) || []).filter(c => lvOk(c.lv)), codeP = id => (S.prof.code || {})[id], codeGot = id => ((codeP(id) || {}).n || 0) > 0;
 const CG = { id: '', i: -1, a: null, r: [] };   // the small game: which code, which question, the answer, right or wrong so far
 // the next code: one that waits for its second look, else the first new one
@@ -7485,8 +7534,8 @@ async function renderCodes(sub, id) {
     if (CG.id !== id) Object.assign(CG, { id, i: -1, a: null, r: [] });
     keepFocus(el, () => { el.innerHTML = `<p class="backl"><a class="lnk" href="#codes">${ICON.back}All codes</a></p><h1 class="sr">Quick code</h1>${codeHTML(c)}`; }); return;
   }
-  const L = codes(), got = L.filter(c => codeGot(c.id)).length, nx = codeNow(); CG.id = '';
-  el.innerHTML = `<p class="backl"><a class="lnk" href="#grammar">${ICON.back}${GL() ? 'Library' : 'Learn'}</a></p><h1 class="ttl">Quick codes</h1><p class="tdsay">See a small sign in a word and you can guess the rest. No tables.</p>
+  const only = CODE_TO[sub], L = codes().filter(c => !only || only.includes(c.cat)), got = L.filter(c => codeGot(c.id)).length, nx = only ? null : codeNow(); CG.id = '';
+  el.innerHTML = `<p class="backl"><a class="lnk" href="#${only ? 'lib/' + sub : 'grammar'}">${ICON.back}${only ? TO[sub][0] : GL() ? 'Library' : 'Learn'}</a></p><h1 class="ttl">Quick codes</h1><p class="tdsay">See a small sign in a word and you can guess the rest. No tables.</p>
 ${nx ? `<div class="hero"><p class="hk">${got ? `${got} of ${L.length} cracked` : 'Start here'}</p><p class="csee" lang="de">${cSee(nx.see)}</p><p class="hp">What does this tell you? One minute.</p><div class="row"><a class="pri" href="#code/${nx.id}">Crack this code</a></div></div>` : ''}
 ${CODE_C.map(([k, t]) => { const C = L.filter(c => c.cat === k); return C.length ? `<h2 class="h3 tph">${t}</h2><ul class="cgrid">${C.map(c => `<li><a href="#code/${c.id}"><b lang="de">${cSee(c.see)}</b><small>${esc(c.says)}</small>${codeGot(c.id) ? ICON.check + '<span class="sr">cracked</span>' : ''}</a></li>`).join('')}</ul>` : ''; }).join('')}${lvNote()}`;
 }
@@ -7922,6 +7971,104 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape' && !e.default
 const setFold = (k, t, sub, html, open) => `<details class="fold" data-sf="${k}" ${(S.sf && k in S.sf ? S.sf[k] : open) ? 'open' : ''}><summary><span><b>${t}</b><small>${sub}</small></span></summary>${html}</details>`;
 function setGo(id) { const t = document.getElementById('set-' + id) || document.querySelector(`[data-sf="${CSS.escape(id)}"]`); if (!t) return; const d = t.closest('details'); if (d) d.open = true; t.scrollIntoView({ block: 'start' }); }
 const aiLine = () => C ? 'Claude answers here, with your own Claude account.' : aiActive().length ? `${PROV[aiActive()[0]].name} answers for you now.` : 'No AI connected. Most things work without one; for the rest you can ask a chatbot website with copy and paste.';
+
+// ---------- the library by color (glass design): every topic has its own color and a small German sign, everything about it on one page, and one card at a time
+const TO = { verb: ['Verbs', 'ge…t', 'What you do, and when'], gender: ['der, die, das', 'der', 'Which article, and the plural'], case: ['Akk. and Dat.', 'den', 'den, dem, mich, mir'], order: ['Word order', '1 2 3', 'Where the verb goes'], prep: ['Prepositions', 'in', 'in, auf, mit, zu …'], adj: ['Adjectives', '-er', 'Endings, better, best'], word: ['Words', 'Aa', 'Guess and remember words'], sound: ['Sounds', 'ä ö ü', 'Say it and spell it'], time: ['Time, numbers', '8:30', 'Clock, dates, counting'],
+  talk: ['Sound natural', 'mal', 'Small words, small talk'], hindi: ['Hindi and German', 'ko', 'What is the same, what is not'], work: ['At work', 'CAD', ''], out: ['Out and about', 'Zug', ''], home: ['Home and health', 'Arzt', ''], stuck: ['When you are stuck', 'Äh …', ''] };
+const TO9 = ['verb', 'gender', 'case', 'order', 'prep', 'adj', 'word', 'sound', 'time'];
+const lessonTo = id => { const s = String(id || ''); for (const [k, r] of [['verb', /sein-haben/], ['sound', /sound|spelling/], ['time', /time|number/], ['gender', /gender|plural(?!.)/], ['prep', /prep|two-way|da-wo/], ['adj', /adjective|comparison/], ['case', /accus|dative|cases|pronoun|possess|genitive|n-decl|whose/], ['word', /word-form|nomen-verb/], ['talk', /particle/], ['order', /word-order|subord|connect|conjunct|relative|question|negation|zu-inf|infinitive|correlat|temporal|indirect|nominal/]]) if (r.test(s)) return k; return 'verb'; };
+const GRP_TO = { Verbs: 'verb', Pronouns: 'case', Prepositions: 'prep', Articles: 'gender', 'Gender and plural': 'gender', 'Word order': 'order', Questions: 'order', 'Small words': 'talk', 'Time and numbers': 'time', Adjectives: 'adj', 'Nouns and cases': 'case', Sentences: 'order', 'Sounds and spelling': 'sound', 'B2 and beyond': 'order' };
+const CAT_TO = { vocabulary: 'word', 'false-friends': 'word', verbs: 'verb', gender: 'gender', plural: 'gender', 'word-order': 'order', cases: 'case', speaking: 'talk', work: 'talk', hindi: 'hindi', pronunciation: 'sound', spelling: 'sound', prepositions: 'prep' };
+const WHY_TO = { 'y-perfekt': 'order', 'y-reflexive': 'verb', 'y-future': 'verb', 'y-passive': 'verb', 'y-dative-person': 'case', 'y-cases-postpositions': 'case', 'y-genitive': 'case', 'y-gender-adjective': 'adj', 'y-du-sie': 'talk', 'y-particles': 'talk', 'y-haben-hunger': 'verb', 'y-es-gibt': 'case' };
+// single cards whose own label does not say where a learner looks for them
+const ID_TO = {}; for (const [k, L] of Object.entries({ adj: 't-122 t-123 t-124 t-049 f-090', order: 'c-nicht-kein c-wenn-als-wann t-022 t-053 t-071 t-079 f-008 f-009 f-010 f-042 a1-c18 a1-c20 a2-c1', prep: 'c-da-wo-words t-036 t-066 f-031 f-032 f-033 f-048 b1-c13 a1-c25', verb: 't-080 t-050', gender: 't-069 b2-c23', word: 'f-062' })) for (const id of L.split(' ')) ID_TO[id] = k;
+const sitTo = t => /doctor|\bill\b|pharmacy|neighbour|landlord|heating|flat/i.test(t) ? 'home' : /train|bakery|supermarket|shop|bill|tip|restaurant|waiter|clothes|seat|eat certain|bump|says sorry/i.test(t) ? 'out' : /colleague|work|tool|drawing|machine|meeting|small talk|part does|boss|customer|screen|video|phone|deadline|finish|email|ready|task|technical|\bplan\b|promise|appointment|check first|discussion|firm/i.test(t) ? 'work' : 'stuck';
+const TALK_TONE = ['talk', 'time', 'word', 'verb', 'prep', 'gender', 'out', 'work', 'order'];
+const svg1 = d => `<svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`;
+const ICO = { quick: svg1('<rect x="4" y="5" width="16" height="14" rx="3"/><path d="M4 10h16M10 10v9"/>'), tips: svg1('<path d="M9 17h6M10 20h4M8 14a6 6 0 1 1 8 0c-.8.7-1 1.500-1 3H9c0-1.500-.2-2.300-1-3z"/>'), fixes: svg1('<path d="M4 7l5 5M9 7l-5 5M12 16l3 3 6-7"/>'), cards: svg1('<rect x="4" y="8" width="13" height="11" rx="3"/><path d="M8 5h9a3 3 0 0 1 3 3v7"/>'), why: svg1('<path d="M9 9a3 3 0 1 1 4.500 2.600c-1 .6-1.500 1.200-1.500 2.400M12 18v.1"/><circle cx="12" cy="12" r="9"/>'), sits: svg1('<path d="M5 5h14a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-7l-4 4v-4H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/>'), talk: svg1('<path d="M4 5h10v7H9l-3 3v-3H4zM17 9h3v7h-2v3l-3-3h-4"/>'), rede: svg1('<path d="M10 7H5v6h4c0 2-1 3-3 4M19 7h-5v6h4c0 2-1 3-3 4"/>'), who: svg1('<circle cx="8" cy="9" r="3"/><circle cx="16.500" cy="10" r="2.500"/><path d="M3 19c0-3 2-5 5-5s5 2 5 5M15 14.500c3-.5 6 1.500 6 4.500"/>'), book: svg1('<path d="M12 6c-2-1.500-5-2-8-1.500V18c3-.5 6 0 8 1.500 2-1.500 5-2 8-1.500V4.500C17 4 14 4.500 12 6zM12 6v13.500"/>'), read: svg1('<path d="M6 4h9l4 4v12H6zM9 11h7M9 15h7"/>'), code: svg1('<path d="M9 7l-5 5 5 5M15 7l5 5-5 5"/>'), start: svg1('<path d="M5 5h14a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2h-7l-4 4v-4H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2zM10 7.500l4 3-4 3z"/>'), past: svg1('<path d="M4 12a8 8 0 1 0 3-6.200M4 4v4h4M12 8v4.500l3 2"/>'), list: svg1('<path d="M9 7h11M9 12h11M9 17h11M4.500 7h.1M4.500 12h.1M4.500 17h.1"/>'), build: svg1('<rect x="3" y="9" width="5" height="6" rx="1.500"/><rect x="10" y="9" width="4" height="6" rx="1.500"/><rect x="16" y="9" width="5" height="6" rx="1.500"/>'), abc: svg1('<path d="M4 18l4-12 4 12M5.500 14h5M15 18V9M15 13.500a2.800 2.800 0 1 1 0 3"/>'), learn: svg1('<path d="M3 9l9-4 9 4-9 4zM7 11.500V16c3 2.500 7 2.500 10 0v-4.500"/>') };
+const fdet = (t, h) => h ? `<details class="lbm"><summary>${t}</summary><div>${h}</div></details>` : '';
+const exls = L => `<ul class="tdexs">${L.map(e => `<li><span lang="de">${mk(e.de)}</span> ${spk(e.de)}${e.f ? ` <span class="pill">${esc(e.f)}</span>` : ''}<small>${esc(e.en)}</small></li>`).join('')}</ul>`;
+const hiOn = () => S.prof.hindi !== false;
+// a kind of card: its name, what it is, all its cards, the group of a card, its title in the list, and the card itself: first the thing to see, the long text only on a tap
+const LK = {
+  quick: { t: 'Cheat cards', s: 'A small table and a trick', all: () => X.quick.filter(x => x.id[0] === 'c'), g: x => ID_TO[x.id] || GRP_TO[x.group] || 'verb', n: x => esc(x.title), h: c => `<h2>${esc(c.title)}</h2><table class="qtab"><thead><tr>${c.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${c.rows.map(r => `<tr>${r.map((v, j) => j ? `<td lang="de">${esc(v)}</td>` : `<th>${esc(v)}</th>`).join('')}</tr>`).join('')}</tbody></table><p class="lbtip">${esc(c.trick)}</p>${c.exDe ? exls([{ de: c.exDe, en: c.exEn }]) : ''}${hiOn() && c.hi ? fdet('A link to Hindi', `<p>${esc(c.hi)}</p>`) : ''}` },
+  tips: { t: 'Tricks', s: 'One small thing to notice', all: () => X.tips, g: x => ID_TO[x.id] || (/^a1-(time|numbers)$/.test(x.lesson) ? 'time' : CAT_TO[x.cat] || 'word'), n: x => fmt(x.t), h: x => `<h2>${fmt(x.t)}</h2>${exls(x.ex)}${fdet('Why is that so?', `<p>${fmt(x.say)}</p>`)}<div class="row"><a class="btn" href="#today/${x.id}">Try a question</a></div>` },
+  fixes: { t: 'Common mistakes', s: 'Wrong, right, and why', all: () => X.fixes, g: x => ID_TO[x.id] || lessonTo(x.lesson), n: x => `<s lang="de">${esc(x.wrong)}</s>`, h: x => `<p class="lbx"><span class="lbno">${ICON.x}</span><s lang="de">${esc(x.wrong)}</s></p><h2 class="de"><span class="lbyes">${ICON.check}</span><span lang="de">${esc(x.right)}</span></h2><p>${esc(x.en)} ${spk(x.right)}</p>${fdet('Why?', `<p>${fmt(x.why)}</p>`)}` },
+  cards: { t: 'Grammar cards', s: 'Think first, then turn it over', all: () => X.cards, g: x => ID_TO[x.id] || lessonTo(x.lesson), n: x => esc(x.topic), h: x => `<h2>${fmt(x.front)}</h2>${LB.show ? cardBackHTML(x) : '<div class="row"><button class="btn" data-act="lbshow">Show the answer</button></div>'}` },
+  why: { t: 'Why it is built so', s: 'Word by word, next to English', all: () => X.quick.filter(x => x.id[0] === 'y'), g: x => WHY_TO[x.id] || 'order', n: x => esc(x.title), h: y => `<h2>${esc(y.title)}</h2>${exls([{ de: y.de, en: y.en }])}<p class="lbtip">Word by word: ${esc(y.lit)}</p>${fdet('Why?', `<p>${esc(y.rule)}</p>${/hindi/i.test(y.link) && !hiOn() ? '' : `<p>${esc(y.link)}</p>`}`)}` },
+  sits: { t: 'When … say …', s: 'A situation and what to say', all: () => X.sits, g: x => sitTo(x.when), n: x => esc(x.when), h: x => `<h2>${esc(x.when)}</h2>${exls(x.say)}${x.tip ? fdet('Good to know', `<p>${fmt(x.tip)}</p>`) : ''}` },
+  learn: { t: 'How to learn', s: 'Small habits', all: () => X.learn, g: () => 'talk', n: x => esc(x.t), h: x => `<h2>${esc(x.t)}</h2><p>${esc(x.say)}</p><p class="lbtip">${esc(x.do)}</p>` },
+  talk: { t: 'Everyday talk', s: 'What people really say', all: () => X.talk.flatMap((c, i) => c.items.map(x => Object.assign({ gi: 'c' + i }, x))), ok: x => TK.who === 'all' || (TK.who === 'a' ? x.who === 'a' : x.who !== 'a'), g: x => x.gi, n: x => esc(x.de), h: x => { const saved = S.words.has(rdId(x)); return `<h2 class="de" lang="de">${esc(x.de)}</h2><p>${esc(x.en)} ${spk(x.de.replace(/\.{2,}/g, ' '))}</p><p>${talkTag(x)}</p>${exls([x.ex])}${fdet('How to use it', `${x.std ? `<p>Neutral: <span lang="de">${esc(x.std)}</span></p>` : ''}<p>${esc(x.tip)}</p>`)}<div class="row"><button class="btn" data-act="tkadd" data-id="${esc(x.id)}" ${saved ? 'disabled' : ''}>${saved ? `${ICON.check}In your words` : 'Keep it'}</button></div>`; } },
+  rede: { t: 'Redemittel', s: 'Ready-made phrases', all: () => myTopics().concat(RD.extra ? [RD.extra] : [], rdAll()).flatMap(c => (c.phrases || []).map((p, i) => ({ p, k: c.id + '|' + i, gi: c.id, own: c.own || c === RD.extra }))), lv: x => x.p.level, ok: x => rdLvOk(x.p) && (!RD.core || x.own || x.p.core), g: x => x.gi, n: x => esc(plain(x.p.de)), h: ({ p, k }) => { const saved = S.words.has(rdId(p)), d = plain(p.de); return `<h2 class="de" lang="de">${fmt(p.de)}</h2><p>${esc(p.en || '')} ${spk(d.replace(/\.{2,}|…/g, ' '))}</p>${p.reg && p.reg !== 'neutral' ? `<p><span class="pill">${esc(p.reg)}</span></p>` : ''}${p.ex && p.ex.de ? exls([{ de: plain(p.ex.de), en: p.ex.en || '' }]) : ''}${p.note ? fdet('How to use it', `<p>${fmt(p.note)}</p>`) : ''}<div class="row"><button class="btn" data-act="rdadd" data-k="${esc(k)}" ${saved ? 'disabled' : ''}>${saved ? `${ICON.check}In your words` : 'Keep it'}</button></div>`; } },
+  start: { t: 'Starters', s: 'How to begin', all: () => KIT().bank.map((b, i) => Object.assign({ i }, b)), g: x => x.c, n: x => esc(x.de), h: b => { const saved = S.words.has(rdId({ de: b.de })); return `<h2 class="de" lang="de">${esc(b.de)}</h2><p>${esc(b.en)} ${spk(b.de.replace(/…|\.{2,}/g, ' '))}</p>${WHO[b.who] ? `<p><span class="pill">${WHO[b.who]}</span></p>` : ''}${exls([{ de: b.ex, en: b.exEn }])}<p class="lbtip">${esc(b.next[0].toUpperCase() + b.next.slice(1))}.</p><div class="row"><button class="btn" data-act="spbank" data-i="${b.i}" ${saved ? 'disabled' : ''}>${saved ? `${ICON.check}In your words` : 'Keep it'}</button></div>`; } },
+};
+const LB = { k: '', g: '', show: false, from: '', end: false }, lbLoad = () => ls.get('wb.lib', {}) || {};
+const lbItems = (k, g) => { const K = LK[k]; return K.all().filter(x => lvOk(K.lv ? K.lv(x) : x.lv || x.level) && (!K.ok || K.ok(x)) && (g === '*' || K.g(x) === g)); };
+// the place is kept by the card itself, so another level or filter does not move it: { c: the card, s: the cards seen }
+const lbId = x => String(x.id || x.k || x.de), lbPos = (k, g, L) => { const p = lbLoad()[k + '/' + g] || {}, n = L.length; if (!p.c) return [0, n && p.s ? L.filter(x => p.s.includes(lbId(x))).length : 0]; let i = L.findIndex(x => lbId(x) === p.c); if (i < 0) { const A = LK[k].all(), at = A.findIndex(x => lbId(x) === p.c); i = Math.max(0, L.findIndex(x => A.indexOf(x) > at)); if (at < 0) i = 0; } return [i, L.filter(x => (p.s || []).includes(lbId(x))).length]; };
+const lbTone = (k, g) => TO[g] ? g : k === 'talk' ? TALK_TONE[Number(g.slice(1)) % 9] || 'talk' : k === 'start' ? TALK_TONE[Math.max(0, [...new Set(KIT().bank.map(b => b.c))].indexOf(g)) % 9] : k === 'rede' ? TALK_TONE[Math.max(0, rdAll().findIndex(c => c.id === g)) % 9] : 'talk';
+const lbName = (k, g) => g === '*' ? LK[k].t : TO[g] ? TO[g][0] : k === 'talk' ? (X.talk[Number(g.slice(1))] || {}).title || 'Everyday talk' : k === 'rede' ? (c => c ? c.de || c.title : 'Redemittel')(myTopics().concat(RD.extra ? [RD.extra] : [], rdAll()).find(c => c.id === g)) : g;
+const lbTile = (href, tone, sign, name, sub, seen, n) => `<li><a class="lbt o-${tone}" href="#${href}"><i class="lbs${sign[0] === '<' ? ' ic' : ''}" lang="de" aria-hidden="true">${sign}</i><b>${name}</b>${sub ? `<small>${sub}</small>` : ''}${n ? `<span class="lbb" role="img" aria-label="${seen} of ${n} seen"><i style="width:${Math.round(seen / n * 100)}%"></i></span>` : ''}</a></li>`;
+const lbGrid = (L, c = '') => `<ul class="lbg ${c}">${L.join('')}</ul>`;
+// all groups of one kind as tiles
+const lbTiles = (k, groups) => lbGrid(groups.map(g => { const L = lbItems(k, g), n = L.length; if (!n) return ''; const s = lbPos(k, g, L)[1]; return lbTile(`lib/${encodeURIComponent(g)}/${k}`, lbTone(k, g), TO[g] ? esc(TO[g][1]) : ICO[k], esc(lbName(k, g)), s ? `${s} of ${n}` : `${n} card${n > 1 ? 's' : ''}`, s, n); }).filter(Boolean));
+const lbTop = (t, sub, back = 'grammar', bt = 'Library') => `<p class="backl"><a class="lnk" href="#${back}">${ICON.back}${esc(bt)}</a></p><h1 class="ttl">${t}</h1>${sub ? `<p class="lbsub">${sub}</p>` : ''}`;
+
+function hubGlassHTML() {
+  const lv = G ? gLv() : capLv(), nx = G && lvOk(lv) ? byLevel(lv).find(c => !gDone(c.id)) : null, r = ([h, tone, ic, t, d]) => `<a href="#${h}" class="o-${tone}"><i class="lbs ic" aria-hidden="true">${ICO[ic]}</i><b>${t}</b><span>${d}</span>${ICON.back}</a>`;
+  return `<div class="ghubp spw lbw"><h1 class="ttl">Library</h1>
+<h2 class="h3 tph">Pick a topic</h2>${lbGrid(TO9.map(k => lbTile('lib/' + k, k, esc(TO[k][1]), TO[k][0])), 'c3')}
+<h2 class="h3 tph">Talk to people</h2>${lbGrid([lbTile('grammar-spoken', 'talk', ICO.talk, 'Everyday talk', 'What people really say'), lbTile('speak/who', 'gender', ICO.who, 'Sie or du', 'Boss, colleague, friend'), lbTile('grammar-sits', 'prep', ICO.sits, 'When … say …', 'Work, train, doctor'), lbTile('grammar-phrases', 'word', ICO.rede, 'Redemittel', 'Ready-made phrases')])}
+<h2 class="h3 tph">Read and guess</h2>${lbGrid([lbTile('codes', 'verb', ICO.code, 'Quick codes', '-ung = die'), lbTile('stories', 'case', ICO.book, 'Stories', 'With your own words'), lbTile('grammar-reads', 'order', ICO.read, 'Short reads', 'One minute each'), lbTile('today/past', 'adj', ICO.past, 'The past', 'habe or bin, ge…t')])}
+${nx ? `<h2 class="h3 tph">${gstat(nx.id) ? 'Go on with this lesson' : 'Next lesson'}</h2><div class="hero o-${lessonTo(nx.id)} lbh"><h2>${fmt(nx.title)}</h2><div class="row"><button class="pri" data-act="gopen" data-id="${esc(nx.id)}">${gstat(nx.id) ? 'Go on' : 'Start'}</button><a class="btn" href="#grammar-lessons">All lessons</a></div></div>` : ''}
+<h2 class="h3 tph">Look it up</h2><div class="hubl lbr">${[['grammar-quick', 'case', 'quick', 'Cheat cards', 'A small table and a trick'], ['grammar-cheats', 'gender', 'read', 'Cheat sheets', 'One topic on one page'], ['grammar-daily', 'verb', 'tips', 'Tricks and mistakes', 'By topic'], ['grammar-cards', 'adj', 'cards', 'Grammar cards', 'Question, then answer'], ['grammar-sentences', 'order', 'build', 'Sentence building', 'Tenses and word order'], ...(hiOn() ? [['lib/hindi/tips', 'hindi', 'why', 'Hindi and German', 'What is the same, what is not']] : []), ['grammar-terms', 'sound', 'abc', 'Grammar terms', 'Akkusativ, Partizip …'], ...(nx ? [] : [['grammar-lessons', 'time', 'learn', 'All lessons', 'One small page at a time']]), ['tips', 'talk', 'list', 'Tips you opened', 'To read again']].map(r).join('')}</div></div>`;
+}
+// one topic: every kind of card about it, its cheat sheets and its lessons
+function topicHTML(g) {
+  const T = TO[g], ks = ['quick', 'tips', 'fixes', 'cards', 'why'].map(k => [k, lbItems(k, g).length]).filter(x => x[1]), row = c => `<a href="#${c.id.startsWith('cs-') ? c.id : 'g-' + c.id}"><b>${fmt(c.title)}</b>${ICON.back}</a>`;
+  const cs = csAll().filter(c => lvOk(c.level) && lessonTo(c.id) === g), Ls = (G || []).filter(c => lvOk(c.level) && lessonTo(c.id) === g), cd = CODE_TO[g] && codes().some(c => CODE_TO[g].includes(c.cat));
+  return `<div class="spw lbw">${lbTop(T[0], T[2])}${lbGrid(ks.map(([k, n]) => { const s = lbPos(k, g, lbItems(k, g))[1]; return lbTile(`lib/${g}/${k}`, g, ICO[k], LK[k].t, s ? `${s} of ${n}` : LK[k].s, s, n); }).concat(cd ? [lbTile('codes/' + g, g, ICO.code, 'Quick codes', 'See it, know it')] : []))}
+${cs.length ? `<h2 class="h3 tph">Cheat sheets</h2><div class="hubl">${cs.map(row).join('')}</div>` : ''}${Ls.length ? `<h2 class="h3 tph">Lessons</h2><div class="hubl">${Ls.map(row).join('')}</div>` : ''}${lvNote()}</div>`;
+}
+// one card at a time, with the same two keys as in the widgets
+function deckHTML() {
+  const { k, g } = LB, L = lbItems(k, g), n = L.length; if (!n) return `<p class="empty">Nothing here at your level yet.</p>${lvNote()}`;
+  const i = lbPos(k, g, L)[0], tone = g === '*' ? LK[k].g(L[i]) : lbTone(k, g), nx = LB.end && TO[g] && TO9.includes(g) ? ['quick', 'tips', 'fixes', 'cards', 'why'].find(q => q !== k && (Q => Q.length && lbPos(q, g, Q)[1] < Q.length)(lbItems(q, g))) : '';
+  const nav = (b, m, f) => `<div class="lbn">${b}<span role="status">${m}</span>${f}</div>`, back = d => `<button class="btn" data-act="lbgo" data-d="-1" ${d ? 'disabled' : ''}>${ICON.back}Back</button>`;
+  if (LB.end) return `<article class="lbc o-${tone} fin"><i class="lbs ic">${ICON.check}</i><h2>All ${n} seen</h2><p>They stay here. Come back when one of them turns up in real life.</p><div class="row"><button class="btn" data-act="lbto" data-i="0">From the start</button>${nx ? `<a class="pri" href="#lib/${g}/${nx}">${LK[nx].t}</a>` : ''}</div></article>${nav(back(false), 'Done', `<a class="pri" href="#${LB.from}">Finish</a>`)}`;
+  return `<span class="lbb" aria-hidden="true"><i style="width:${Math.round((i + 1) / n * 100)}%"></i></span><article class="lbc o-${tone}" aria-label="Card ${i + 1} of ${n}">${LK[k].h(L[i])}</article>
+${nav(back(!i), `${i + 1} / ${n}`, `<button class="pri" data-act="lbgo" data-d="1">Next<span class="flip">${ICON.back}</span></button>`)}
+${n > 2 ? `<details class="fold lba" data-sf="lba"><summary><span><b>All ${n}</b><small>Jump to one</small></span></summary><ol class="lbls">${L.map((x, j) => `<li><button data-act="lbto" data-i="${j}" ${j === i ? 'aria-current="true"' : ''}>${LK[k].n(x)}</button></li>`).join('')}</ol></details>` : ''}`;
+}
+function lbMark(x, stay) { const P = lbLoad(), key = LB.k + '/' + LB.g, p = P[key] && P[key].s ? P[key] : { c: '', s: [] }, id = x ? lbId(x) : ''; if (!stay) p.c = id; if (id && !p.s.includes(id)) p.s.push(id); P[key] = p; ls.set('wb.lib', P); }
+function lbPaint(focus) { const b = $('#lbd'); if (!b) return; const h = document.activeElement, a = h && b.contains(h) && h.dataset.act && h.dataset.act !== 'lbto' ? `[data-act="${h.dataset.act}"]${h.dataset.d ? `[data-d="${h.dataset.d}"]` : ''}` : ''; b.innerHTML = deckHTML(); const t = a && $(a + ':not([disabled])', b); if (t) t.focus({ preventScroll: true }); else if (a && focus !== false) { const c = $('.lbc', b); if (c) { c.tabIndex = -1; c.focus({ preventScroll: true }); } } }
+function lbOpen(k, g) { if (LB.k !== k || LB.g !== g) Object.assign(LB, { k, g, show: false, end: false }); const L = lbItems(k, g), x = L[lbPos(k, g, L)[0]], p = lbLoad()[k + '/' + g]; if (x) { if (LB.id !== lbId(x)) LB.show = false; LB.id = lbId(x); lbMark(x, !!(p && p.c) && p.c !== lbId(x)); } return `<div id="lbd">${deckHTML()}</div>`; }
+function lbMove(i) { const L = lbItems(LB.k, LB.g), n = L.length; if (i < 0) return; LB.show = false; LB.end = i >= n; lbMark(L[i]); LB.id = i < n ? lbId(L[i]) : ''; lbPaint(); const c = $('#lbd'), h = $('header'), y = c && c.getBoundingClientRect().top; if (c && y < (h ? h.offsetHeight : 0)) scrollBy(0, y - (h ? h.offsetHeight : 0) - 8); }
+const lbGo = d => { const L = lbItems(LB.k, LB.g), n = L.length, i = lbPos(LB.k, LB.g, L)[0]; if (LB.end) { if (d < 0) lbMove(n - 1); return; } lbMove(i + d); };
+function renderLib(g, k) {
+  const el = $('#gview'), K = LK[k]; if (!X || !X.quick) { el.innerHTML = gFailed('Library'); return; }
+  if (!k) { if (!TO[g]) { location.replace('#grammar'); return; } if (!TO9.includes(g)) { location.replace(`#lib/${g}/tips`); return; } el.innerHTML = topicHTML(g); return; }
+  if (!K || (g !== '*' && !K.all().some(x => K.g(x) === g))) { location.replace('#grammar'); return; }
+  const shelf = { quick: 'grammar-quick', tips: 'grammar-daily', fixes: 'grammar-daily', why: 'grammar-quick', cards: 'grammar-cards', sits: 'grammar-sits', talk: 'grammar-spoken', rede: 'grammar-phrases', learn: 'grammar-daily', start: 'speak/start' }[k], nm = { 'grammar-quick': 'Cheat cards', 'grammar-daily': 'Tricks and mistakes', 'grammar-cards': 'Grammar cards', 'grammar-sits': 'When … say …', 'grammar-spoken': 'Everyday talk', 'grammar-phrases': 'Redemittel', 'speak/start': 'Speak' };
+  const pd = /^lib\/([^/]+)\//.exec(S.prevG || ''); if (pd && decodeURIComponent(pd[1]) !== g) LB.from = ''; if (S.prevG !== undefined && !pd) LB.from = S.prevG === shelf || S.prevG === 'grammar' || (TO9.includes(g) && S.prevG === 'lib/' + g) ? S.prevG : ''; if (!LB.from || (LB.from.startsWith('lib/') && LB.from !== 'lib/' + g)) LB.from = TO9.includes(g) && ['quick', 'tips', 'fixes', 'cards', 'why'].includes(k) ? 'lib/' + g : g === 'hindi' ? 'grammar' : shelf;
+  LB.end = false; const own = k === 'rede' && myTopics().find(t => t.id === g);
+  el.innerHTML = `<div class="spw lbw lbdk">${lbTop(esc(lbName(k, g)), g === '*' ? '' : K.t, LB.from, LB.from === 'grammar' ? 'Library' : LB.from.startsWith('lib/') ? TO[g][0] : nm[LB.from] || 'Back')}${lbOpen(k, g)}${k === 'rede' ? `<div class="row lbx2"><button class="lnk" data-act="rdaddall" data-c="${esc(g)}">Keep all of them</button>${own ? `<button class="lnk" data-act="rdtmore" data-c="${esc(g)}">More phrases</button><button class="lnk" data-act="rdtdel" data-c="${esc(g)}">Delete topic</button>` : ''}</div>${own ? '<p class="status" id="rdstat" aria-live="polite"></p>' : ''}` : ''}</div>`;
+}
+const shelfHTML = {
+  quick: () => `<div class="spw lbw">${lbTop('Cheat cards', 'A small table and one trick. Pick a color.')}${lbTiles('quick', TO9.concat('talk'))}<h2 class="h3 tph">Why it is built so</h2>${lbTiles('why', ['order', 'verb', 'case', 'talk', 'adj'])}${lvNote()}</div>`,
+  daily: () => { if (!['tips', 'fixes', 'learn'].includes(dTab)) dTab = 'tips'; return `<div class="spw lbw">${lbTop('Tricks and mistakes', '')}<div class="seg wide" role="group" aria-label="Kind">${[['tips', 'Tricks'], ['fixes', 'Mistakes'], ['learn', 'How to learn']].map(([k, l]) => `<button data-act="dtab" data-v="${k}" aria-pressed="${dTab === k}">${l}</button>`).join('')}</div>${dTab === 'learn' ? (LB.from = 'grammar', LB.end = false, lbOpen('learn', '*')) : lbTiles(dTab, TO9.concat('talk', hiOn() ? 'hindi' : []))}${lvNote()}</div>`; },
+  sits: () => `<div class="spw lbw">${lbTop('When … say …', 'A situation, and what people say then.')}${lbTiles('sits', ['work', 'out', 'home', 'stuck'])}${lvNote()}</div>`,
+  reads: () => { const seen = S.prof.seenT || {}, L = X.reads.filter(x => lvOk(x.lv)); return `<div class="spw lbw">${lbTop('Short reads', 'One minute each. Tap a word to see what it means.')}<div class="hubl">${L.map(x => `<a href="#today/${x.id}"><b lang="de">${esc(x.title)}</b><span>${esc(x.en)}${seen[x.id] ? ' · read' : ''}</span>${ICON.back}</a>`).join('')}</div>${lvNote()}</div>`; },
+  spoken: () => `<div class="spw lbw">${lbTop('Everyday talk', 'What people really say, and to whom.')}<div class="seg wide" role="group" aria-label="Who do you talk to?">${[['all', 'All'], ['a', 'With anyone'], ['f', 'With friends']].map(([v, l]) => `<button data-act="tkwho" data-v="${v}" aria-pressed="${TK.who === v}">${l}</button>`).join('')}</div>${lbTiles('talk', X.talk.map((_, i) => 'c' + i))}<h2 class="h3 tph">More</h2>${lbGrid([lbTile('lib/talk/tips', 'talk', TO.talk[1], TO.talk[0], 'Tricks'), lbTile('grammar-sits', 'prep', ICO.sits, 'When … say …', 'Work, train, doctor')])}${lvNote()}</div>`,
+};
+Object.assign(ACT, {
+  lbgo: b => lbGo(Number(b.dataset.d)), lbto: b => { const d = b.closest('details'); if (d) d.open = false; if (S.sf) S.sf.lba = false; lbMove(Number(b.dataset.i)); const c = $('#lbd .lbc'); if (c) { c.tabIndex = -1; c.focus({ preventScroll: true }); } }, lbshow: () => { LB.show = true; lbPaint(); },
+});
+// a swipe over the card and the arrow keys do the same as the two keys
+{ let p = null; document.addEventListener('touchstart', e => { const c = e.touches.length === 1 && e.target.closest && e.target.closest('#lbd .lbc'); p = c && !e.target.closest('table,.ltwrap') ? [e.touches[0].clientX, e.touches[0].clientY] : null; }, { passive: true });
+  document.addEventListener('touchend', e => { if (!p) return; const t = e.changedTouches[0], x = t.clientX - p[0], y = t.clientY - p[1]; p = null; if (Math.abs(x) > 56 && Math.abs(x) > 1.8 * Math.abs(y) && !String(getSelection())) lbGo(x < 0 ? 1 : -1); }, { passive: true });
+  document.addEventListener('keydown', e => { if (!/^Arrow(Left|Right)$/.test(e.key) || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey || !$('#sheet').hidden) return; const b = $('#lbd'), a = document.activeElement; if (!b || !b.getClientRects().length || (a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))) return; e.preventDefault(); lbGo(e.key === 'ArrowRight' ? 1 : -1); }); }
+
 
 draftRestore();
 try { const last = ls.get('wb.last', ''); if (!location.hash && last && Date.now() - ls.get('wb.lastT', 0) < 6e5 && parseHash(last).v !== 'home') history.replaceState(null, '', '#' + last); } catch (e) {}

@@ -12,6 +12,8 @@ paid service is needed.
 - **One path a day:** learn 3 new things, say 3 out loud, use one sentence pattern. Two numbers grow:
   what you understand and what you can say.
 - **Two designs:** a glass one and the older one. Settings, first line *Design*, switches; words and progress stay the same.
+- **Library by color:** nine topics, each with its own color and a small German sign (*ge…t*, *der*, *den*, *1 2 3*).
+  One card at a time with Back and Next, a swipe or the arrow keys; long explanations open on a tap.
 - **Learn 3, then test them:** a word, a sentence and a quick code to look at first, then questions about
   exactly these three. What you miss comes back; what you know fills your collection. No streaks.
 - **Quick codes:** 40 small signs that tell you something at once (*-ung* is die, *ge-...-t* is the past).
