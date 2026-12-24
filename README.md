@@ -9,6 +9,9 @@ paid service is needed.
 - Look up words: article, plural, forms, separable verbs, example sentences. A built-in
   dictionary of about 22,600 words works offline, about 13,900 of them with example sentences
   (*More sentences with this word*); you can also type in your own words.
+- **One path a day:** learn 3 new things, say 3 out loud, use one sentence pattern. Two numbers grow:
+  what you understand and what you can say.
+- **Two designs:** a glass one and the older one. Settings, first line *Design*, switches; words and progress stay the same.
 - **Learn 3, then test them:** a word, a sentence and a quick code to look at first, then questions about
   exactly these three. What you miss comes back; what you know fills your collection. No streaks.
 - **Quick codes:** 40 small signs that tell you something at once (*-ung* is die, *ge-...-t* is the past).

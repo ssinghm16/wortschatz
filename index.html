@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Mein Wortschatz</title>
-<script>/* the Appearance setting (this device only), applied before the first paint so the page does not flash */ try { const t = JSON.parse(localStorage.getItem('wb.theme')); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}</script>
+<script>/* the Appearance setting (this device only), applied before the first paint so the page does not flash */ try { const t = JSON.parse(localStorage.getItem('wb.theme')); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+/* the design (Settings, Design): the new glass one, unless the old one was chosen or the browser is too old for it */ try { let u = null; try { u = JSON.parse(localStorage.getItem('wb.ui')); } catch (e) {} if (u !== 'classic' && CSS.supports('color', 'light-dark(#000,#fff)')) document.documentElement.dataset.ui = 'glass'; } catch (e) {}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" crossorigin="anonymous" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
@@ -1039,6 +1040,164 @@ a.chip{text-decoration:none}.tpask+.status{min-height:0;margin:0 0 18px}
 .spw .hubl a,.homew .hubl a{--t:light-dark(#0c5f6b,#7fd9e6);border-color:color-mix(in srgb,var(--t) 28%,var(--line));background:color-mix(in srgb,var(--t) 8%,var(--bg))}.spw .hubl a:nth-child(4n+2),.homew .hubl a:nth-child(4n+2){--t:light-dark(#6b3fa0,#c7a6f5)}.spw .hubl a:nth-child(4n+3),.homew .hubl a:nth-child(4n+3){--t:light-dark(#8a5a00,#ffcf66)}.spw .hubl a:nth-child(4n+4),.homew .hubl a:nth-child(4n+4){--t:var(--die)}.spw .hubl b,.homew .hubl b{color:var(--t);line-height:1.2;overflow-wrap:anywhere}
 @media(max-width:600px){.spb .kitr{display:grid;grid-template-columns:48px 1.5fr 1fr 1fr}.spb .kitr .btn,.spb .kitr .pri{padding:0 6px;border-radius:16px}}
 @media(min-width:800px){.spw .hubl{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(min-width:601px){.spb .kitr{display:flex;justify-content:center}}
+/* ==== v33 "glass": a second design beside the first one. It is only on when <html data-ui="glass"> is set (Settings, Design), so the design above stays untouched.
+   Glass is for what floats: the bar, the round buttons, sheets, the sentence that stays on top. Content lies on calm, see-through panes.
+   The colour of the page comes from the soft light behind it; strong colour only means grammar (der, die, das, verb, subject, object) */
+:root[data-ui=glass]{
+--bg:light-dark(#f2f5fa,#0d1118);--ink:light-dark(#10141b,#f4f6f9);--mut:light-dark(#4a5464,#b0b8c6);
+--line:light-dark(rgb(16 36 72/.12),rgb(255 255 255/.13));--pan:light-dark(rgb(255 255 255/.6),rgb(255 255 255/.075));
+--in:light-dark(rgb(255 255 255/.78),rgb(255 255 255/.09));--trk:light-dark(rgb(16 36 72/.075),rgb(255 255 255/.085));
+--fl:light-dark(rgb(250 252 255/.68),rgb(34 41 54/.62));--rim:light-dark(rgb(255 255 255/.95),rgb(255 255 255/.2));
+--sh:0 10px 30px light-dark(rgb(22 44 84/.14),rgb(0 0 0/.42));--sh1:0 4px 18px light-dark(rgb(22 44 84/.05),transparent);
+--shine:inset 0 1px 0 var(--rim),inset 0 0 0 .5px var(--rim);
+--dsp:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI Variable Display","Segoe UI",Roboto,system-ui,sans-serif;--txt:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI Variable Text","Segoe UI",Roboto,system-ui,sans-serif}
+:root[data-ui=glass]{background:var(--bg)}
+:root[data-ui=glass] body{background:none;letter-spacing:-.008em}
+:root[data-ui=glass] body::before{content:"";position:fixed;inset:0;height:100lvh;z-index:-1;pointer-events:none;background:
+radial-gradient(75% 42% at 8% -2%,light-dark(#c3dcff,#143a68),transparent),radial-gradient(70% 38% at 104% 16%,light-dark(#c9efe6,#0c4445),transparent),radial-gradient(80% 42% at 96% 98%,light-dark(#ffe3c4,#43290f),transparent),radial-gradient(75% 44% at -6% 88%,light-dark(#d5e0ff,#1a2b57),transparent),var(--bg)}
+:root[data-ui=glass] :is(h1,h2,h3,.ttl,.big,.csee,.l3n,.tdt,.sttitle){letter-spacing:-.022em}
+:root[data-ui=glass] .ttl{font-size:clamp(29px,6.6vw,38px);line-height:1.12}
+/* the floating bar: four places in one capsule, looking up in its own circle */
+:root[data-ui=glass] .top{background:none;border:0;padding-bottom:6px;pointer-events:none}
+:root[data-ui=glass] .top>*{pointer-events:auto}
+:root[data-ui=glass] .top::before{content:"";position:absolute;inset:0 0 -12px;z-index:-1;background:linear-gradient(light-dark(rgb(226 237 252/.95),rgb(14 24 39/.95)) 74%,transparent)}
+:root[data-ui=glass] .brand{font:600 17px/1 var(--txt);letter-spacing:-.015em}
+:root[data-ui=glass] :is(.iconbtn,.sync){background:var(--fl);border:0;border-radius:999px;box-shadow:var(--shine),var(--sh1)}
+:root[data-ui=glass] .top .iconbtn{-webkit-backdrop-filter:blur(18px) saturate(1.7);backdrop-filter:blur(18px) saturate(1.7);box-shadow:var(--shine),var(--sh)}
+:root[data-ui=glass] .sync:not([data-s=err]):not([data-s=offline]){display:none}
+:root[data-ui=glass] .tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) 8px 58px;gap:0;background:none;border:0;align-items:stretch}
+:root[data-ui=glass] .tabs::before{content:"";grid-area:1/1/2/5;z-index:-1;margin:-4px;border-radius:999px}
+:root[data-ui=glass] .tabs::before,:root[data-ui=glass] .tabs a[data-v=lookup]{background:var(--fl);-webkit-backdrop-filter:blur(22px) saturate(1.8);backdrop-filter:blur(22px) saturate(1.8);box-shadow:var(--shine),var(--sh)}
+:root[data-ui=glass] .tabs a{grid-row:1;flex-direction:column;justify-content:center;gap:2px;font-size:12.5px;font-weight:600;min-height:52px;padding:4px 2px;border-radius:999px;color:var(--ink);background:none}
+:root[data-ui=glass] .tabs a:nth-child(1){grid-column:1}:root[data-ui=glass] .tabs a:nth-child(2){grid-column:2}:root[data-ui=glass] .tabs a:nth-child(4){grid-column:3}:root[data-ui=glass] .tabs a:nth-child(5){grid-column:4}
+:root[data-ui=glass] .tabs a[data-v=lookup]{grid-column:6;margin:-4px -4px -4px 0;border-radius:50%}
+:root[data-ui=glass] .tabs a[data-v=lookup] span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+:root[data-ui=glass] .tabs a[aria-current=page]{background:light-dark(rgb(16 36 72/.1),rgb(255 255 255/.16));color:var(--ink)}
+:root[data-ui=glass] .tabs a[data-v=lookup][aria-current=page]{background:var(--ink);color:var(--bg)}
+:root[data-ui=glass] .tabs a[aria-current=page] svg{fill:color-mix(in srgb,currentColor 22%,transparent)}
+@media(max-width:759px){:root[data-ui=glass] .tabs{position:fixed;left:20px;right:20px;bottom:calc(max(14px,env(safe-area-inset-bottom) - 6px));padding:0;max-width:480px;margin:0 auto;z-index:40}
+:root[data-ui=glass] body{padding-bottom:calc(92px + env(safe-area-inset-bottom))}
+:root[data-ui=glass] main{padding-top:8px}}
+@media(min-width:760px){:root[data-ui=glass] .tabs{position:absolute;left:50%;right:auto;bottom:auto;top:calc(12px + env(safe-area-inset-top));transform:translateX(-50%);padding:0;width:min(470px,54vw)}
+:root[data-ui=glass] .tabs a{min-height:44px;flex-direction:row;font-size:15px}:root[data-ui=glass] .tabs a:not([data-v=lookup]) svg{display:none}
+:root[data-ui=glass] .top{min-height:calc(74px + env(safe-area-inset-top))}:root[data-ui=glass] .brand{flex:1}
+:root[data-ui=glass] .tabs{grid-template-columns:repeat(4,minmax(0,1fr)) 10px 48px}:root[data-ui=glass] body{padding-bottom:24px}:root[data-ui=glass] .toast{bottom:28px}}
+/* buttons, switches, fields */
+:root[data-ui=glass] :is(.pri,.btn,.chip,.tnrow button,.lnk,.rl){border-radius:999px;font-weight:600}
+:root[data-ui=glass] .pri,:root[data-ui=glass] .btn.dark{background:linear-gradient(light-dark(#2a313d,#ffffff),light-dark(#10141b,#dfe5ee));color:light-dark(#fff,#10141b);border:0;box-shadow:inset 0 1px 0 light-dark(rgb(255 255 255/.28),#ffffff),0 6px 18px light-dark(rgb(16 24 40/.2),rgb(0 0 0/.35))}
+:root[data-ui=glass] .btn{background:var(--in);border:0;box-shadow:var(--shine),0 0 0 .5px var(--line),var(--sh1)}
+:root[data-ui=glass] .btn[aria-pressed=true],:root[data-ui=glass] .chip[aria-pressed=true],:root[data-ui=glass] .tnrow button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+:root[data-ui=glass] :is(.chip,.tnrow button,.umls button,.rl){background:var(--in);border:0;box-shadow:0 0 0 1px var(--line)}
+:root[data-ui=glass] .chip[aria-pressed=true]{box-shadow:none}
+:root[data-ui=glass] .umls button{border-radius:14px}
+:root[data-ui=glass] :is(.seg,.lkmode){background:var(--trk);border:0;border-radius:999px;padding:3px;overflow:visible;gap:0}
+:root[data-ui=glass] :is(.seg button,.seg a,.lkmode a){background:none;border:0;border-radius:999px;min-height:40px;font-size:16px;font-weight:600;color:var(--mut);position:relative}
+:root[data-ui=glass] :is(.seg button,.seg a,.lkmode a)::after{content:"";position:absolute;inset:-3px 0}
+:root[data-ui=glass] :is(.seg button[aria-pressed=true],.seg a[aria-current=page],.lkmode a[aria-current=page]){background:light-dark(#fff,rgb(255 255 255/.19));color:var(--ink);box-shadow:0 2px 8px light-dark(rgb(22 44 84/.16),transparent),inset 0 1px 0 light-dark(transparent,rgb(255 255 255/.18))}
+:root[data-ui=glass] .seg.wide{gap:0}:root[data-ui=glass] .seg.wide>*{padding:4px 6px}
+:root[data-ui=glass] .set .seg:not(.wide){border-radius:22px}
+:root[data-ui=glass] :is(.field,.sel,.search input,.wctl select,.gtop select,.askf input){background:var(--in);border:0;border-radius:18px;box-shadow:0 0 0 1px var(--line)}
+:root[data-ui=glass] :is(.field,.sel,.search input):focus-visible{outline:3px solid var(--der)}
+:root[data-ui=glass] .search :is(input,.pri){height:54px;border-radius:999px;font-size:17px}
+:root[data-ui=glass] .search input{padding-left:22px}
+/* panes */
+:root[data-ui=glass] :is(.panel,.hero,.kitout,.l3card,.rcard,.tdcard,.card,.dnote,.res,.now,.aic,.strow,.frame,.stbody,.who3 li,.forms,.vfacts,.ltwrap,.cknext,.duebox,.gnext,.drow,.rcat,.glv,.empty,.gex,.exbox,.cgrid a){background:var(--pan);border:0!important;box-shadow:var(--shine),var(--sh1)}
+:root[data-ui=glass] :is(.panel,.hero,.kitout,.rcard,.tdcard,.card,.l3card,.stbody){border-radius:28px}
+:root[data-ui=glass] :is(.who3 li,.cgrid a,.now,.aic,.strow,.frame,.dnote,.res){border-radius:24px}
+:root[data-ui=glass] .hero h2{font-size:clamp(23px,5.8vw,30px);line-height:1.18}
+:root[data-ui=glass] .glv[aria-pressed=true]{background:var(--ink)}
+:root[data-ui=glass] .forms div{background:none}:root[data-ui=glass] .forms{gap:0}
+:root[data-ui=glass] .panel h3,:root[data-ui=glass] .h3{font-size:19px}
+:root[data-ui=glass] .kitout.live{background:var(--fl);-webkit-backdrop-filter:blur(24px) saturate(1.7);backdrop-filter:blur(24px) saturate(1.7);box-shadow:var(--shine),var(--sh)}
+:root[data-ui=glass] .head{background-image:linear-gradient(170deg,rgb(255 255 255/.2),transparent 45%)}
+:root[data-ui=glass] .head.g-verb{background-color:var(--yel);color:#15171b}:root[data-ui=glass] .head.g-verb .hbtn{color:#15171b;background:rgb(16 24 40/.1)}
+:root[data-ui=glass] .head h2{font-size:clamp(34px,8vw,58px)}
+:root[data-ui=glass] :is(.gtip,.aha,.csidea,.corr,.lnkb){background:var(--pan)!important;border:0;border-radius:20px;padding:14px 18px;box-shadow:var(--shine)}
+:root[data-ui=glass] .big{font-size:clamp(33px,8vw,54px)}:root[data-ui=glass] .csee{font-size:clamp(34px,9.6vw,52px)}:root[data-ui=glass] .csee.cq{font-size:clamp(25px,6.8vw,34px)}
+:root[data-ui=glass] .tdprog,:root[data-ui=glass] .prog .bar{height:6px;background:var(--trk)}:root[data-ui=glass] .tdprog i,:root[data-ui=glass] .prog .bar i{background:var(--ink);border-radius:3px}
+:root[data-ui=glass] .gbar{height:10px;border-radius:5px;gap:2px;background:none}:root[data-ui=glass] .gbar i{border-radius:5px}
+:root[data-ui=glass] .day{font-size:16px;color:var(--mut)}
+:root[data-ui=glass] :is(.grades button,.tdo){border:0;background:var(--in);box-shadow:0 0 0 1px var(--line)}
+:root[data-ui=glass] .tdo{border-radius:20px;min-height:54px}
+:root[data-ui=glass] .tdo.ok{box-shadow:0 0 0 2.5px var(--ok);background:color-mix(in srgb,var(--ok) 12%,var(--in))}:root[data-ui=glass] .tdo.no{box-shadow:0 0 0 2.5px var(--bad)}
+:root[data-ui=glass] .grades button{border-radius:20px}
+:root[data-ui=glass] :is(.gtop,.tdfoot,.lsnav){background:none}
+:root[data-ui=glass] .gtop{background:light-dark(rgb(236 242 251/.94),rgb(14 22 35/.94));margin-inline:-8px;padding-inline:8px;border:0}
+:root[data-ui=glass] .rlc{border:0;border-radius:24px;background:none}:root[data-ui=glass] .rlc[aria-selected=true]{background:var(--in);box-shadow:var(--shine),0 0 0 1px var(--line),var(--sh1)}
+:root[data-ui=glass] .rlc b{font-size:18px}:root[data-ui=glass] .rlh b{font-size:16px}
+:root[data-ui=glass] .rln .iconbtn{background:none;box-shadow:none}
+/* lists like in the phone's own settings: one pane, rows with a line between them */
+:root[data-ui=glass] :is(.spw,.homew) .hubl{grid-template-columns:minmax(0,1fr);gap:0;background:var(--pan);border-radius:26px;box-shadow:var(--shine),var(--sh1);padding:4px 18px}
+:root[data-ui=glass] :is(.spw,.homew) .hubl a{grid-template-columns:minmax(0,1fr) 20px;justify-items:start;text-align:left;min-height:64px;padding:11px 0;gap:1px 12px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;grid-column:auto}
+:root[data-ui=glass] :is(.spw,.homew) .hubl a:last-child{border-bottom:0}
+:root[data-ui=glass] :is(.spw,.homew) .hubl b{color:var(--ink);font-size:17px;font-weight:600}:root[data-ui=glass] :is(.spw,.homew) .hubl span{font-size:15px}
+:root[data-ui=glass] :is(.spw,.homew) .hubl svg{display:block;width:18px;height:18px;grid-column:2;grid-row:1/3;align-self:center}
+@media(min-width:800px){:root[data-ui=glass] .spw .hubl{grid-template-columns:1fr 1fr;column-gap:36px}:root[data-ui=glass] .spw .hubl a:nth-last-child(2):nth-child(odd){border-bottom:0}}
+:root[data-ui=glass] .fold{border-color:var(--line)}
+/* learning cards: tinted glass in the colour of the article */
+:root[data-ui=glass] .t-verb{--t:light-dark(#f2b200,#ffcf66)}
+:root[data-ui=glass] :is(.l3c,.l3card):is(.t-say,.t-code){--t:var(--mut);background:var(--in)}
+:root[data-ui=glass] :is(.l3card,.gs,.plist2) :is(.c-v,.c-s,.c-a,.c-d){border-radius:7px;padding:0 5px;font-weight:inherit;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+:root[data-ui=glass] :is(.l3card,.l3c) :is(.c-v,.c-a,.c-d,.c-m,.c-f,.c-n){font-weight:inherit}
+@media(prefers-color-scheme:dark){:root[data-ui=glass]:not([data-theme=light]) .l3card.t-verb{background:color-mix(in srgb,var(--t) 34%,var(--bg))}}:root[data-ui=glass][data-theme=dark] .l3card.t-verb{background:color-mix(in srgb,var(--t) 34%,var(--bg))}
+:root[data-ui=glass] .l3card{padding:26px 20px}
+:root[data-ui=glass] .l3card[class*="t-"]{background:linear-gradient(170deg,color-mix(in srgb,var(--t) 24%,light-dark(rgb(255 255 255/.55),rgb(255 255 255/.03))),color-mix(in srgb,var(--t) 7%,var(--pan)))}
+:root[data-ui=glass] .l3card[class*="t-"]:is(.t-say,.t-code){background:var(--in)}
+:root[data-ui=glass] .l3card h2{font-size:clamp(33px,9.4vw,48px)}:root[data-ui=glass] .l3card h2.s{font-size:clamp(24px,6.4vw,32px)}
+:root[data-ui=glass] .l3o .btn{border-radius:22px;background:var(--in)}
+:root[data-ui=glass] .l3b :is(.pri,.btn){border-radius:999px;font-size:18px}
+:root[data-ui=glass] .l3c{border:0;border-radius:20px;background:linear-gradient(170deg,color-mix(in srgb,var(--t,var(--mut)) 20%,var(--in)),var(--in));box-shadow:var(--shine),var(--sh1)}
+:root[data-ui=glass] .l3c:is(.t-say,.t-code){background:var(--in)}:root[data-ui=glass] .l3c.t-say b{font-size:14px;line-height:1.3;-webkit-hyphens:auto;hyphens:auto}:root[data-ui=glass] .l3c.t-say{padding-inline:6px}:root[data-ui=glass] .l3c.t-say b.xs{font-size:13px;letter-spacing:-.01em}
+:root[data-ui=glass] .l3f i.new{background:var(--ink)}
+:root[data-ui=glass] .l3n{font-size:58px}
+/* sheets */
+:root[data-ui=glass] .sheet{background:light-dark(rgb(20 34 60/.28),rgb(0 0 0/.5))}
+:root[data-ui=glass] .sheet .box{background:light-dark(rgb(244 247 252/.9),rgb(20 25 34/.9));-webkit-backdrop-filter:blur(30px) saturate(1.6);backdrop-filter:blur(30px) saturate(1.6);border-radius:32px;box-shadow:var(--shine),var(--sh)}
+:root[data-ui=glass] :is(.wpop){background:var(--bg);border:0;border-radius:28px;box-shadow:var(--shine),var(--sh)}
+:root[data-ui=glass] .toast{border-radius:999px;box-shadow:var(--sh)}
+:root[data-ui=glass] .set h2{font-size:27px}:root[data-ui=glass] .set h3{font-size:17px}
+@media(max-width:600px){:root[data-ui=glass] .sheet .box{border-radius:32px 32px 0 0}:root[data-ui=glass] :is(.tdfoot,.lsnav){box-shadow:none;bottom:calc(88px + env(safe-area-inset-bottom));border:0;pointer-events:none}:root[data-ui=glass] :is(.tdfoot,.lsnav) :is(button,a){pointer-events:auto}}
+@media(max-width:385px){:root[data-ui=glass] .seg.wide>*{font-size:14.5px;padding:4px 2px}}
+/* one lesson step is one pane */
+:root[data-ui=glass] .tdstep{background:var(--pan);border-radius:28px;box-shadow:var(--shine),var(--sh1);padding:22px 20px}
+@media(max-width:759px){:root[data-ui=glass] .wtop{text-align:center}:root[data-ui=glass] :is(.wact,.glab){justify-content:center}}
+:root[data-ui=glass] .rvtop{display:grid;justify-items:center;gap:12px;text-align:center}
+:root[data-ui=glass] #rmode{border-radius:26px;width:100%;max-width:640px}
+:root[data-ui=glass] .tdfoot .row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);width:100%;gap:10px}:root[data-ui=glass] .tdfoot .row>*{min-width:0;width:100%;min-height:54px;font-size:18px}
+:root[data-ui=glass] .tdbar .iconbtn{margin-left:0}
+:root[data-ui=glass] .tdstep{text-align:center}:root[data-ui=glass] .tdstep :is(.kitl,.sbpool,.sbans,.kits,.cleg,.chips){justify-content:center}:root[data-ui=glass] .tdstep :is(dl,ul:not(.l3t),ol,table){text-align:left}
+.plab{margin:16px 0 6px;text-align:center;color:var(--mut);font-size:15px;font-weight:500}.gh .plab{margin:4px 0 -10px}:root[data-ui=glass] #tp>.mut{text-align:center;text-wrap:balance}:root[data-ui=glass] .l3card p{text-wrap:balance}
+:root[data-ui=glass] #sp .h3{text-align:center}:root[data-ui=glass] #sp .tabs2{margin:4px 0 14px}
+:root[data-ui=glass] .who3 .iconbtn,:root[data-ui=glass] .who3 .ib{flex:0 0 44px;width:44px;height:44px;min-width:44px}
+.uisw{margin:14px 0 6px}.uisw h3{margin-bottom:8px}.uisw p{margin:8px 0 0}
+/* Today: one path */
+.gh{display:grid;gap:18px}.ghd{text-align:center;display:grid;gap:2px;margin-top:2px}.ghd p{margin:0;color:var(--mut);font-weight:500}
+:root[data-ui=glass] .gh .seg{margin:0;width:100%}
+.gp{background:var(--pan);border-radius:32px;box-shadow:var(--shine),var(--sh1);padding:22px 18px 18px;display:grid;gap:16px}
+.gph{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;align-items:center;padding:0 4px}.gph h2{font:700 25px/1.15 var(--dsp);text-wrap:balance}.gph p{color:var(--mut);margin:2px 0 0;font-size:16px}
+.ring{position:relative;width:64px;height:64px;display:grid;place-items:center;font:700 19px/1 var(--dsp);font-variant-numeric:tabular-nums}.ring svg{position:absolute;inset:0;width:64px;height:64px;stroke-width:6;transform:rotate(-90deg)}.ring .t{stroke:var(--trk)}.ring .v{stroke:var(--ink);transition:stroke-dashoffset .5s}
+.ring>svg.ck{position:static;width:28px;height:28px;stroke-width:2.6;transform:none}
+.gps{list-style:none;margin:0;padding:0;display:grid;gap:6px}.gps li{border-radius:22px;padding:2px 14px}.gps li.cur{background:var(--in);box-shadow:var(--shine),var(--sh1);padding:2px 14px 14px}
+.gps li>a:first-child{display:grid;grid-template-columns:30px minmax(0,1fr) auto;gap:12px;align-items:center;min-height:56px;text-decoration:none}.gps b{font-size:17px;font-weight:600;display:block;line-height:1.25}.gps small{color:var(--mut);font-size:15px;white-space:nowrap}
+.gps i{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:600 15px/1 var(--txt);box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--mut) 55%,transparent);color:var(--mut)}.gps i svg{width:17px;height:17px;stroke-width:2.8}
+.gps .cur i{background:var(--ink);color:var(--bg);box-shadow:none}.gps .ok i{background:color-mix(in srgb,var(--ok) 18%,transparent);color:var(--ok);box-shadow:none}.gps .ok b{color:var(--mut);font-weight:500}
+.gpv{text-align:center}.gpv .kits{font-size:20px;line-height:1.55}.gpv .kitl{justify-content:center;margin:0}.gpv .l3t{margin:0}.gpv ul.sy{list-style:none;margin:0;padding:0;display:grid;gap:4px;color:var(--mut)}.gpv p{margin:0}
+.gps .pri{display:flex;min-height:54px;font-size:18px;margin-top:14px}.gps .gsh{min-height:44px;display:flex;justify-content:center;align-items:center;margin-bottom:-10px}
+.gn{background:var(--pan);border-radius:28px;box-shadow:var(--shine),var(--sh1);padding:18px 20px;display:grid;gap:14px}
+.gn2{display:grid;grid-template-columns:1fr 1fr;text-align:center}.gn2 div+div{border-left:1px solid var(--line)}.gn2 b{display:block;font:700 38px/1.05 var(--dsp);letter-spacing:-.03em;font-variant-numeric:tabular-nums}.gn2 span{color:var(--mut);font-size:15px}
+.gnb2{width:100%;max-width:340px;justify-self:center;height:10px;border-radius:5px;background:color-mix(in srgb,var(--ink) 16%,transparent);overflow:hidden}.gnb2 i{display:block;height:100%;border-radius:5px;background:var(--ink)}
+.gn>p{margin:0;text-align:center;color:var(--mut);font-size:15px;text-wrap:balance}
+.wk{display:grid;grid-template-columns:repeat(7,1fr);justify-items:center;border-top:1px solid var(--line);padding-top:14px}.wk span{display:grid;justify-items:center;gap:6px;color:var(--mut);font-size:13px}.wk i{width:12px;height:12px;border-radius:50%;background:var(--trk)}.wk .on i{background:var(--ink)}.wk .td{color:var(--ink);font-weight:700}.wk .td:not(.on) i{background:none;box-shadow:inset 0 0 0 2px var(--mut)}
+.gs{background:var(--pan);border-radius:28px;box-shadow:var(--shine),var(--sh1);padding:18px 20px;display:grid;grid-template-columns:minmax(0,1fr) 48px;gap:2px 12px;align-items:center;text-align:left}.gs p{margin:0;grid-column:1;color:var(--mut)}.gs .de{font:700 23px/1.25 var(--dsp);letter-spacing:-.02em;color:var(--ink)}.gs .iconbtn{grid-column:2;grid-row:1/4;width:48px;height:48px}.gs a{grid-column:1/-1}
+.gl{background:var(--pan);border-radius:28px;box-shadow:var(--shine),var(--sh1);padding:4px 18px;display:grid}.gl a{display:grid;grid-template-columns:30px minmax(0,1fr) auto 18px;gap:12px;align-items:center;min-height:56px;text-decoration:none;border-bottom:1px solid var(--line);font-weight:600;font-size:17px}.gl a:last-child{border:0}.gl a>svg:first-child{color:var(--mut)}.gl a>svg:last-child{width:17px;height:17px;transform:rotate(180deg);color:var(--mut)}.gl small{color:var(--mut);font-weight:500;font-size:15px}
+:root[data-ui=glass] .gh .setup{background:var(--pan);border:0;border-radius:28px;box-shadow:var(--shine),var(--sh1);padding:2px 18px;margin:0}
+.gnew{background:var(--in);border-radius:24px;box-shadow:var(--shine),var(--sh1);padding:14px 18px;display:grid;gap:10px;text-align:center}.gnew p{margin:0}.gnew .row{justify-content:center}
+@media(min-width:960px){:root[data-ui=glass] .homew:has(.gh){max-width:1060px}.gh{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);align-items:start;gap:22px 26px}.gh>.ghd,.gh>.gfull{grid-column:1/-1}:root[data-ui=glass] .gh>.gfull.seg{width:min(560px,100%);justify-self:center}.gcol{display:grid;gap:22px}}
+@media(max-width:959px){.gcol{display:grid;gap:18px}}
+/* say 3 */
+#y3{max-width:560px;margin:0 auto;display:grid;gap:12px;text-align:center}.y3h{font-size:22px;font-weight:600;letter-spacing:.02em;color:var(--mut);overflow-wrap:anywhere}.y3m{display:grid;place-items:center;width:72px;height:72px;border-radius:50%;background:var(--in,var(--pan));box-shadow:var(--shine,none)}.y3m svg{width:32px;height:32px}
+@media(prefers-reduced-transparency:reduce){:root[data-ui=glass]{--pan:light-dark(#fff,#1a202b);--in:light-dark(#fff,#262e3b);--fl:light-dark(#fff,#1f2632)}:root[data-ui=glass] body::before{background:var(--bg)}:root[data-ui=glass] .sheet .box{background:var(--bg)}}
+@media(prefers-contrast:more){:root[data-ui=glass]{--mut:light-dark(#2f3744,#d3d9e3);--line:light-dark(rgb(16 36 72/.4),rgb(255 255 255/.45))}}
 </style>
 </head>
 <body>
@@ -1068,13 +1227,15 @@ a.chip{text-decoration:none}.tpask+.status{min-height:0;margin:0 0 18px}
 
 <section class="view" id="v-learn3" hidden><div class="spw" id="l3"></div></section>
 
+<section class="view" id="v-say3" hidden><div class="spw" id="y3"></div></section>
+
 <section class="view" id="v-lookup">
   <h1 class="sr">Look up a word</h1>
   <nav class="lkmode" aria-label="Look up, check or translate"><a href="#lookup" data-m="lookup">Look up</a><a href="#check" data-m="check">Check a sentence</a><a href="#translate" data-m="translate">Translate</a></nav>
   <div class="lk">
     <div>
       <form class="search" data-form="lookup" role="search">
-        <div class="sbox"><input id="q" type="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search" placeholder="Type a German or English word" aria-label="Word to look up"><button type="button" class="sclr" data-act="lkclear" aria-label="Clear the search" title="Clear (Esc)" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+        <div class="sbox"><input id="q" type="search" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search" placeholder="German or English word" aria-label="Word to look up"><button type="button" class="sclr" data-act="lkclear" aria-label="Clear the search" title="Clear (Esc)" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
         <button class="pri" type="submit">Look up</button>
       </form>
       <div class="umls" id="umls"><button type="button">ä</button><button type="button">ö</button><button type="button">ü</button><button type="button">ß</button><button type="button" class="up">Ä</button><button type="button" class="up">Ö</button><button type="button" class="up">Ü</button></div>
@@ -1213,7 +1374,7 @@ const endOfToday = () => addDays(startOfDay(), 1) - 1;
 const whenText = t => { const d = Math.round((startOfDay(t) - startOfDay()) / DAY); return d <= 0 ? 'later today' : d === 1 ? 'tomorrow' : d < 7 ? 'on ' + new Date(t).toLocaleDateString('en-GB', { weekday: 'long' }) : 'on ' + new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }); };
 const fold = s => String(s || '').toLowerCase().replace(/ä|ae/g, 'a').replace(/ö|oe/g, 'o').replace(/ü|ue/g, 'u').replace(/ß/g, 'ss').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, ' ').trim();
 // bump when grammar.json, extras.json or dict.json change, so devices fetch the new copy instead of a cached one
-const DATA_V = '27';
+const DATA_V = '28';
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const an = L => (/^A/.test(L) ? 'an ' : 'a ') + L;
 const ALL_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -1451,7 +1612,7 @@ function connect() {
         for (const [k, v] of Object.entries(S.prof.gram || {})) { const r = gram[k] || {}; const m = Object.assign({}, r, v); if (r.best != null && !(v.best >= r.best)) { m.best = r.best; m.of = r.of; } if (v.done == null && r.done != null) m.done = r.done; gram[k] = m; }
         S.prof.gram = gram;
         S.prof.gcards = Object.assign({}, remote.gcards, S.prof.gcards);
-        const j = mergeProf(S.prof, remote); S.prof.seenT = j.seenT; S.prof.lt = j.lt; S.prof.miss = j.miss; S.prof.pat = j.pat; S.prof.mins = j.mins; if (!S.prof.cap && j.cap) S.prof.cap = j.cap; // tricks and reads seen on either device
+        const j = mergeProf(S.prof, remote); S.prof.seenT = j.seenT; S.prof.lt = j.lt; S.prof.miss = j.miss; S.prof.pat = j.pat; S.prof.mins = j.mins; for (const k of ['got', 'code', 'mv', 'act']) S.prof[k] = j[k]; if (!S.prof.cap && j.cap) S.prof.cap = j.cap; // tricks and reads seen on either device
         return;
       }
       const old = !(remote.v >= 3);
@@ -1858,7 +2019,7 @@ function cardHTML(w, o = {}) {
   }
   const vi = verbInfo(w);
   if (vi && vi.pfx) forms.push(`<span lang="de">trennbar: ${esc(vi.inf.slice(0, vi.pfx.length))} | ${esc(vi.inf.slice(vi.pfx.length))}</span>`);
-  else if (vi && vi.insep) forms.push('untrennbar');
+  else if (vi && vi.insep) forms.push('<span>stays together (<span lang="de">untrennbar</span>)</span>');
   const tags = [];
   if (w.level) tags.push(`<span class="tag">Level <b>${esc(w.level)}</b></span>`);
   if (POS_TERM[w.pos]) tags.push(`<button class="tag tagb" data-act="termw" data-w="${POS_TERM[w.pos]}">What is ${/^[aeiou]/.test(w.pos) ? 'an' : 'a'} ${esc(w.pos)}?</button>`);
@@ -1880,7 +2041,7 @@ function cardHTML(w, o = {}) {
   else if (saved) foot = `<span class="okt">${o.existed || o.saved ? `In your words since ${esc(added)}` : 'Saved to your words'}</span><button class="lnk" data-act="edit">Edit</button><button class="lnk" data-act="del">Remove</button><button class="lnk" data-act="fresh">${S.prof.fast ? 'Check again carefully' : 'Look up again'}</button>`;
   else foot = `<button class="pri" data-act="save">Save to my words</button>`;
   return `<article class="card" data-wid="${esc(w.id)}">
-<div class="head g-${g}"><div><div class="art"${w.pos === 'noun' && w.article && !isPlOnly(w) ? ' lang="de"' : ''}>${w.pos === 'noun' && w.article ? esc(isPlOnly(w) ? 'die (plural)' : w.article) : esc(w.pos)}</div><h2 lang="de">${esc(w.word)}</h2>${forms.length ? `<div class="hforms">${forms.map(f => `<span>${f}</span>`).join('')}</div>` : ''}</div>
+<div class="head g-${g}${w.pos === 'verb' ? ' g-verb' : ''}"><div><div class="art"${w.pos === 'noun' && w.article && !isPlOnly(w) ? ' lang="de"' : ''}>${w.pos === 'noun' && w.article ? esc(isPlOnly(w) ? 'die (plural)' : w.article) : esc(w.pos)}</div><h2 lang="de">${esc(w.word)}</h2>${forms.length ? `<div class="hforms">${forms.map(f => `<span>${f}</span>`).join('')}</div>` : ''}</div>
 <button class="hbtn" data-act="say" data-t="${esc((w.pos === 'noun' && w.article ? w.article + ' ' : '') + w.word)}" aria-label="Pronounce">${ICON.spk}</button></div>
 <div class="cb">
 ${o.dup && !(saved && o.dup.w && o.dup.w.id === w.id) ? dupHTML(o.dup, o.typed) : ''}
@@ -2114,7 +2275,7 @@ function renderWords() {
   const cnt = a => nouns.filter(w => w.article === a).length;
   const known = all.filter(isKnown).length, due = all.filter(isDue).length;
   const ready = S.loaded || S.gotRemote;
-  $('#wsum').textContent = all.length ? `${all.length} word${all.length === 1 ? '' : 's'}, ${known} known well, ${due} due today` : ready ? 'Nothing saved yet' : 'Loading your words…';
+  $('#wsum').textContent = all.length ? `${all.length} word${all.length === 1 ? '' : 's'}, ${known} known well${due ? `, ${due} to repeat today` : ''}` : ready ? 'Nothing saved yet' : 'Loading your words…';
   $('#gwrap').innerHTML = nouns.length ? `<div class="gbar" role="img" aria-label="Nouns by gender">${ARTS.map(a => `<i class="${a}" style="width:${(cnt(a) / nouns.length * 100).toFixed(1)}%"></i>`).join('')}</div><div class="glab">${ARTS.map(a => `<span><span class="a-${a}">${a}</span> ${cnt(a)} nouns</span>`).join('')}</div>` : '';
   $('#wf').innerHTML = WF.map(([k, l]) => `<button class="chip" data-act="wf" data-f="${k}" aria-pressed="${k === wFilter}">${l}</button>`).join('');
   const q = fold($('#wq').value), lv = $('#wlvl').value, sort = $('#wsort').value;
@@ -2433,7 +2594,7 @@ async function loadExtras() {
   return X;
 }
 const GSUBS = [['spoken', 'grammar-spoken', 'Spoken German'], ['quick', 'grammar-quick', 'Quick cards'], ['lessons', 'grammar-lessons', 'Lessons'], ['cheats', 'grammar-cheats', 'Cheat sheets'], ['sentences', 'grammar-sentences', 'Sentence building'], ['cards', 'grammar-cards', 'Grammar cards'], ['phrases', 'grammar-phrases', 'Redemittel'], ['daily', 'grammar-daily', 'Tricks and reads'], ['terms', 'grammar-terms', 'Grammar terms']];
-const gsubNav = () => `<p class="gback1"><a class="lnk" href="#grammar">${ICON.back}Learn</a></p>`;
+const gsubNav = () => `<p class="gback1"><a class="lnk" href="#grammar">${ICON.back}${GL() ? 'Library' : 'Learn'}</a></p>`;
 const gLoading = (t) => `<h1 class="ttl">${esc(t)}</h1><p class="mut" style="margin-top:12px">Loading…</p>`;
 const gFailed = (t) => `<h1 class="ttl">${esc(t)}</h1>${gsubNav(gSub)}<p class="status err" style="margin-top:12px">This part could not load. Check your connection and open it again.</p>`;
 async function renderGrammar() {
@@ -3337,9 +3498,9 @@ ${bd.rules.length ? `<div class="bdrs">${bd.rules.slice(0, 4).map(r => `<details
 // ---------- Learn: the hub page
 function renderHub() {
   const lv = G ? gLv() : capLv(), nx = G && lvOk(lv) ? byLevel(lv).find(c => !gDone(c.id)) : null, row = ([h, t, d]) => `<a href="#${h}"><b>${t}</b><span>${d}</span>${ICON.back}</a>`;
-  $('#gview').innerHTML = `<div class="ghubp spw"><h1 class="ttl">Learn</h1>
+  $('#gview').innerHTML = `<div class="ghubp spw"><h1 class="ttl">${GL() ? 'Library' : 'Learn'}</h1>
 ${nx ? `<div class="hero" style="margin:14px 0"><p class="hk">${gstat(nx.id) ? 'Go on with this lesson' : 'Next lesson'}</p><h2>${fmt(nx.title)}</h2><p class="hp mut">${fmt(nx.lede)}</p><div class="row"><button class="pri" data-act="gopen" data-id="${esc(nx.id)}">${gstat(nx.id) ? 'Go on' : 'Start'}</button></div></div>` : ''}
-<div class="hubl">${[['learn3', 'Learn 3, then test them', 'A word, a sentence and a quick code'], ['codes', 'Quick codes', 'See an ending, guess the meaning'], ['speak/who', 'Sie or du', 'The same thing to your boss, a colleague, a friend'], ['today/past', 'The past in two taps', 'habe or bin, then the ge- word'], ['grammar-quick', 'Cheat cards', 'Small tables with a trick: ich, mich, mir …'], ['grammar-spoken', 'How people really talk', 'Everyday phrases, and who you can say them to'], ['stories', 'Short stories', 'Read and listen, with your own words'], ['grammar-lessons', 'All lessons', 'One small page at a time']].map(row).join('')}</div>
+<div class="hubl">${[['learn3', 'Learn 3, then test them', 'A word, a sentence and a quick code'], ['codes', 'Quick codes', 'See an ending, guess the meaning'], ['speak/who', 'Sie or du', 'The same thing to your boss, a colleague, a friend'], ['today/past', 'The past in two taps', 'habe or bin, then the ge- word'], ['grammar-quick', 'Cheat cards', 'Small tables with a trick: ich, mich, mir …'], ['grammar-spoken', 'How people really talk', 'Everyday phrases, and who you can say them to'], ['stories', 'Short stories', 'Read and listen, with your own words'], ['grammar-lessons', 'All lessons', 'One small page at a time']].filter(r => !GL() || !['learn3', 'speak/who'].includes(r[0])).map(row).join('')}</div>
 <details class="fold" data-sf="hub" ${S.sf && S.sf.hub ? 'open' : ''}><summary><span><b>More to look things up</b><small>Cheat sheets, Redemittel, terms</small></span></summary><div class="hubl">${[['grammar-cheats', 'Cheat sheets', 'One topic on one page'], ['grammar-phrases', 'Redemittel', 'Phrases for work, opinions and exams'], ['grammar-daily', 'Tricks and reads', 'Short things worth knowing'], ['tips', 'Tips you opened', 'Every tip of the day, to read again'], ['grammar-sentences', 'Sentence building', 'Tenses side by side, and word order'], ['grammar-cards', 'Grammar cards', 'One rule per card'], ['grammar-terms', 'Grammar terms', 'Akkusativ, Partizip … in plain English'], ['check', 'Check a sentence', 'What to fix, and why']].map(row).join('')}</div></details></div>`;
 }
 
@@ -4455,13 +4616,14 @@ function say(text, quiet) {
 function settingsHTML() {
   const p = S.prof, n = S.pend.size;
   // each group is named after its heading, so screen readers say what the buttons are for
-  const SEG_L = { setlvl: 'Your level', settheme: 'Appearance', setfast: 'Lookups', setret: 'How much to remember', setdir: 'Flashcards show', setexp: 'Explain the grammar', sethi: 'Compare with Hindi', setvoice: 'Voice' };
+  const SEG_L = { setlvl: 'Your level', settheme: 'Appearance', setui: 'Design', setfast: 'Lookups', setret: 'How much to remember', setdir: 'Flashcards show', setexp: 'Explain the grammar', sethi: 'Compare with Hindi', setvoice: 'Voice' };
   const seg = (act, cur, opts) => `<div class="seg" role="group" aria-label="${SEG_L[act] || ''}">${opts.map(([v, l]) => `<button data-act="${act}" data-v="${v}" aria-pressed="${String(v) === String(cur)}">${l}</button>`).join('')}</div>`;
   const sync = S.mode === 'cloud' ? (n ? `Saving ${n} change${n > 1 ? 's' : ''} to your Claude account…` : 'Everything is saved to your Claude account. Open this page on your iPhone, iPad or PC and you see the same words.')
     : S.mode === 'offline' ? `You are offline. ${n ? `${n} change${n > 1 ? 's are' : ' is'} kept on this device and will sync when you are back online.` : 'Your words are kept on this device until you are back online.'}`
     : S.mode === 'loading' ? 'Connecting to your Claude account…' : 'Your words are saved on this device only. Open this page in claude.ai or the Claude app while signed in to sync them between devices.';
   return `<div class="set"><h2>Settings</h2>
 <p class="mut">${esc(aiLine())}</p>
+<div class="uisw"><h3>Design</h3>${seg('setui', GL() ? 'glass' : 'classic', [['glass', 'New, glass'], ['classic', 'Old']])}<p class="mut">Same words, same progress. Switch as often as you like, on this device.</p></div>
 ${setFold('level', 'My level and the look', `${esc(capLv())}, light or dark`, `<div><h3>Your level</h3>${seg('setlvl', capLv(), LEVELS.map(l => [l, l]))}<p>You see things up to this level. <button class="lnk" data-act="lvset">${p.allLv ? 'Show only my level' : 'Show higher levels too'}</button></p></div>
 <div><h3>Appearance</h3>${seg('settheme', document.documentElement.dataset.theme || 'auto', [['auto', 'Automatic'], ['light', 'Light'], ['dark', 'Dark']])}<p>Automatic uses the same light or dark look as your phone or computer. This choice is saved on this device only.</p></div>
 `)}
@@ -4587,7 +4749,7 @@ function toastTimer() { clearTimeout(S.toastT); S.toastT = setTimeout(() => { $(
 }
 
 // ---------- routing
-const VIEWS = ['home', 'speak', 'topic', 'mistakes', 'codes', 'learn3', 'lookup', 'check', 'translate', 'today', 'flash', 'words', 'review', 'add', 'grammar'];
+const VIEWS = ['home', 'speak', 'topic', 'mistakes', 'codes', 'learn3', 'say3', 'lookup', 'check', 'translate', 'today', 'flash', 'words', 'review', 'add', 'grammar'];
 const scrollAt = {};
 function parseHash(h) {
   // #lookup/Haus and #lookup?q=Haus open the lookup on that word (links from the iPhone widget and elsewhere)
@@ -4680,7 +4842,7 @@ async function route() {
   if (ST.playing && S.hkey !== key) stStop();
   ls.set('wb.last', key); ls.set('wb.lastT', Date.now());
   for (const x of VIEWS) $('#v-' + x).hidden = x !== v;
-  $$('#tabs a').forEach(a => a.setAttribute('aria-current', a.dataset.v === ({ check: 'lookup', translate: 'lookup', today: 'home', mistakes: 'home', topic: 'speak', codes: 'grammar', learn3: 'home', flash: 'words', review: 'words', add: 'words' }[v] || v) ? 'page' : 'false'));
+  $$('#tabs a').forEach(a => a.setAttribute('aria-current', a.dataset.v === ({ check: 'lookup', translate: 'lookup', today: 'home', mistakes: 'home', topic: 'speak', codes: 'grammar', learn3: 'home', say3: 'home', flash: 'words', review: 'words', add: 'words' }[v] || v) ? 'page' : 'false'));
   $$('.lkmode a').forEach(a => a.setAttribute('aria-current', a.dataset.m === v ? 'page' : 'false'));
   if (v === 'lookup' || v === 'check' || v === 'translate') S.lastL = v;
   const lTab = $('#tabs a[data-v=lookup]'); if (lTab) lTab.setAttribute('href', '#' + (v === 'lookup' || v === 'check' || v === 'translate' ? 'lookup' : (S.lastL || 'lookup')));
@@ -4700,7 +4862,7 @@ async function route() {
   const gTab = $('#tabs a[data-v=grammar]'); if (gTab) gTab.setAttribute('href', '#' + (v === 'grammar' ? 'grammar' : (S.lastG || 'grammar')));
   if (v === 'home') renderHome();
   if (v === 'speak') { if (['build', 'who', 'start', 'now'].includes(r.sub)) SP.tab = r.sub; if (r.way) { SP.w = r.way; if (X && X.ways && !ways().some(w => w.id === r.way)) S.prof.place = ''; } renderSpeak(); }
-  if (v === 'codes') renderCodes(r.sub, r.id2); if (v === 'learn3') renderLearn3(); if (v === 'home' && prevKey !== key) { S.mvOpen = false; renderHome(); }
+  if (v === 'codes') renderCodes(r.sub, r.id2); if (v === 'learn3') renderLearn3(); if (v === 'say3') renderSay3(); if (v === 'home' && prevKey !== key) { S.mvOpen = false; renderHome(); }
   if (v === 'topic') { const go = () => { if (S.hkey === key) renderTopic(r.id2); }; if (X && packGet(r.id2)) go(); else Promise.all([loadExtras(), S.colsP]).then(go, go); }
   if (v === 'mistakes') renderMistakes();
   if (v === 'translate') renderTranslate();
@@ -5079,15 +5241,22 @@ document.addEventListener('click', e => {
   const o = d.parentElement.nextElementSibling; if (o && o.classList.contains('calday')) o.textContent = d.title;
 });
 // appearance: Automatic, Light or Dark. Kept in localStorage 'wb.theme' on this device only; it is not synced or put in backups.
-const THEME_C = { light: '#ffffff', dark: '#0f1216' };
+const GL = () => document.documentElement.dataset.ui === 'glass', UI = { v: '', note: 0 };   // UI: the choice of this visit, for a browser that saves nothing
+const THEME_C = { light: '#ffffff', dark: '#0f1216' }, THEME_G = { light: '#e2edfc', dark: '#0e1827' };
 function applyTheme(t) {
   t = t === 'light' || t === 'dark' ? t : '';
   const r = document.documentElement;
   if (t) r.dataset.theme = t; else delete r.dataset.theme;
   // the browser bar follows the choice; Automatic gives back the values the page came with (light and dark)
-  $$('meta[name="theme-color"]').forEach(m => { if (m.dataset.c == null) m.dataset.c = m.content; m.content = t ? THEME_C[t] : m.dataset.c; });
+  $$('meta[name="theme-color"]').forEach(m => { if (m.dataset.c == null) m.dataset.c = m.content; const own = /dark/.test(m.media) ? 'dark' : 'light'; m.content = GL() ? THEME_G[t || own] : t ? THEME_C[t] : m.dataset.c; });
 }
-applyTheme(document.documentElement.dataset.theme);
+// the design: glass (new) or the first one. This device only, like the appearance
+function applyUI() {
+  const r = document.documentElement, on = (UI.v || ls.get('wb.ui', '')) !== 'classic' && typeof CSS !== 'undefined' && CSS.supports && CSS.supports('color', 'light-dark(#000,#fff)');
+  if (on) r.dataset.ui = 'glass'; else delete r.dataset.ui;
+  const n = $('#tabs a[data-v=grammar] span'); if (n) n.textContent = on ? 'Library' : 'Learn';
+  applyTheme(r.dataset.theme);}
+applyUI();
 Object.assign(ACT, {
   settheme: b => {
     const v = b.dataset.v;
@@ -5805,7 +5974,8 @@ function mergeProf(a, b) {
   // learn today: what was seen on either device counts as seen
   m.seenT = Object.assign({}, b.seenT); for (const [k, v] of Object.entries(a.seenT || {})) m.seenT[k] = Math.max(v, m.seenT[k] || 0);
   { const x = a.lt || {}, y = b.lt || {}; m.lt = { last: (x.last || '') > (y.last || '') ? x.last : y.last || '', n: Math.max(x.n || 0, y.n || 0) }; }
-  m.miss = mergeBy(a.miss, b.miss, 'u'); m.pat = mergeBy(a.pat, b.pat, 't'); m.code = mergeBy(a.code, b.code, 't'); m.mv = mergeBy(a.mv, b.mv, 't'); m.got = mergeBy(a.got, b.got, 't');
+  m.miss = mergeBy(a.miss, b.miss, 'u'); m.pat = mergeBy(a.pat, b.pat, 't'); m.code = mergeBy(a.code, b.code, 't'); m.mv = mergeBy(a.mv, b.mv, 't'); m.got = mergeBy(a.got, b.got, 't'); for (const k of Object.keys(m.got)) for (const f of ['s', 'y']) { const v = Math.max((((a.got || {})[k] || {})[f]) || 0, (((b.got || {})[k] || {})[f]) || 0); if (v) m.got[k] = Object.assign({}, m.got[k], { [f]: v }); }
+  m.act = Object.assign({}, b.act, a.act);
   m.mins = Object.assign({}, b.mins); for (const [k, v] of Object.entries(a.mins || {})) m.mins[k] = Math.max(v, m.mins[k] || 0);
   m.updated = Math.max(a.updated || 0, b.updated || 0);
   return m;
@@ -6281,7 +6451,8 @@ function cleanProf(p) {
   o.code = {}; if (obj(p.code)) for (const [k, v] of Object.entries(p.code)) if (/^c-[a-z0-9-]{1,40}$/.test(k) && obj(v)) o.code[k] = { n: n(v.n, 0, 5) ? Math.round(v.n) : 0, t: tstamp(v.t) || 1 };
   o.mv = {}; if (obj(p.mv)) for (const [k, v] of Object.entries(p.mv)) if (/^m\d{1,4}$/.test(k) && obj(v)) { const q = o.mv[k] = { ok: v.ok === true, t: tstamp(v.t) || 1, d: dk(v.d) }; if (typeof v.did === 'boolean') q.did = v.did; }
   if (obj(p.mvd) && dk(p.mvd.d) && /^m\d{1,4}$/.test(String(p.mvd.id))) o.mvd = { d: dk(p.mvd.d), id: String(p.mvd.id), r: str(p.mvd.r, 12), y: /^m\d{1,4}$/.test(String(p.mvd.y)) ? String(p.mvd.y) : '', n: n(p.mvd.n, 1, 999) ? Math.round(p.mvd.n) : 1 };
-  o.got = {}; if (obj(p.got)) for (const [k, v] of Object.entries(p.got).slice(0, 4000)) if (/^[wpc]:.{1,120}$/.test(k) && obj(v)) o.got[k] = Object.assign({ n: v.n > 0 ? 1 : 0, t: tstamp(v.t) || 1 }, tstamp(v.f) ? { f: tstamp(v.f) } : {});
+  o.got = {}; if (obj(p.got)) for (const [k, v] of Object.entries(p.got).slice(0, 4000)) if (/^[wpc]:.{1,120}$/.test(k) && obj(v)) o.got[k] = Object.assign({ n: v.n > 0 ? 1 : 0, t: tstamp(v.t) || 1 }, tstamp(v.f) ? { f: tstamp(v.f) } : {}, tstamp(v.s) ? { s: tstamp(v.s) } : {}, tstamp(v.y) ? { y: tstamp(v.y) } : {});
+  o.act = {}; if (obj(p.act)) for (const [k, v] of Object.entries(p.act)) if (/^\d{4}-\d\d-\d\d$/.test(k) && v) o.act[k] = 1;
   o.mins = {}; if (obj(p.mins)) for (const [k, v] of Object.entries(p.mins)) if (/^\d{4}-\d\d-\d\d$/.test(k) && n(v, 0, 1440)) o.mins[k] = Math.round(v);
   o.updated = tstamp(p.updated);
   return o;
@@ -6609,9 +6780,9 @@ function tdDraw(keep) {
   while (st && !v) { T.i += dir; if (T.i < 0) { T.i = 0; dir = 1; } st = T.steps[T.i]; v = st && TDK[st.k](st); }
   if (!st) { tdFinish(); return; }
   const n = T.steps.length, single = T.d === 'one';
-  el.innerHTML = `${single ? `<p><a class="lnk" href="#grammar-daily">${ICON.back}Tricks and reads</a></p>` : `<div class="tdbar"><a class="iconbtn" href="#home" aria-label="Close the session">${ICON.x}</a><div class="tdprog" role="progressbar" aria-label="Today’s session" aria-valuemin="0" aria-valuemax="${n}" aria-valuenow="${T.i}"><i style="width:${Math.round(T.i / n * 100)}%"></i></div><span class="mut">${T.i + 1} of ${n}</span></div>`}
+  el.innerHTML = `${single ? `<p><a class="lnk" href="#grammar-daily">${ICON.back}Tricks and reads</a></p>` : `<div class="tdbar">${GL() && T.i ? `<button class="iconbtn" data-act="tdback" aria-label="Back">${ICON.back}</button>` : `<a class="iconbtn" href="#home" aria-label="Close the session">${ICON.x}</a>`}<div class="tdprog" role="progressbar" aria-label="Today’s session" aria-valuemin="0" aria-valuemax="${n}" aria-valuenow="${T.i}"><i style="width:${Math.round(T.i / n * 100)}%"></i></div><span class="mut">${T.i + 1} of ${n}</span></div>`}
 <article class="tdstep" data-k="${st.k}"><p class="tdtag" tabindex="-1">${v.tag}</p>${v.html}</article>
-<div class="tdfoot">${T.i && !single ? '<button class="btn" data-act="tdback">Back</button>' : '<span></span>'}<div class="row">${v.foot || `<button class="pri" data-act="tdnext">${single ? 'Next one' : T.i === n - 1 ? 'Finish' : 'Next'}</button>`}</div></div><div class="wpop" id="tdpop" hidden></div>`;
+<div class="tdfoot">${GL() ? '' : T.i && !single ? '<button class="btn" data-act="tdback">Back</button>' : '<span></span>'}<div class="row">${v.foot || `<button class="pri" data-act="tdnext">${single ? 'Next one' : T.i === n - 1 ? 'Finish' : 'Next'}</button>`}</div></div><div class="wpop" id="tdpop" hidden></div>`;
   if (!keep) { window.scrollTo(0, 0); const t = $('.tdtag', el); if (t && S.tdMoved) t.focus({ preventScroll: true }); }
 }
 function tdStepDone() { const st = T.steps[T.i]; if (st && ['tip', 'sit', 'fix', 'read', 'talk', 'learn'].includes(st.k)) { if (/^own-/.test(st.id)) ls.set('wb.ownfix', [...ls.get('wb.ownfix', []), st.id].slice(-60)); else seenDaily(st.id); } }
@@ -7072,6 +7243,7 @@ function tdFinish() {
     const st = T.steps[0], L = (st && (st.k === 'talk' ? talkAll() : X[{ tip: 'tips', sit: 'sits', fix: 'fixes', read: 'reads', learn: 'learn' }[st.k]])) || [], j = st ? L.findIndex(x => x.id === st.id) : -1;
     location.hash = j >= 0 ? 'today/' + L[(j + 1) % L.length].id : 'grammar-daily'; return;
   }
+  actDay();
   if (T.pat && !T.end) { T.end = 1; patDone(T.pat, T.bad === 0); }
   if (T.mode !== 'past' && T.mode !== 'miss' && !tdDone()) { S.prof.lt = { last: dayKey(), n: ((S.prof.lt || {}).n || 0) + 1 }; saveProf(); }
   const p = T.pat && KIT() ? patInfo(T.pat) : null, m = missOpen().length;
@@ -7153,7 +7325,7 @@ function renderTopic(id) {
   if (!p) { el.innerHTML = '<p>This topic is not here any more.</p><p><a class="pri" href="#speak/now">All topics</a></p>'; return; }
   const own = S.topics.has(id), saved = x => S.words.has(rdId({ de: x.de }));
   const tabs = [['say', 'Say it', p.say.length], ['words', 'Words', p.words.length], ['talk', 'Mini talk', p.talk.length]].filter(t => t[2]);
-  const phrase = (x, i) => `<li><p class="pde" lang="de">${esc(x.de)} ${spk(x.de)}</p><p class="exen">${esc(x.en)}${WHO[x.who] ? ` <span class="pill">${WHO[x.who]}</span>` : ''}</p>${x.use ? `<p class="mut">${esc(x.use)}</p>` : ''}<button class="lnk" data-act="tpkeep" data-i="${i}" ${saved(x) ? 'disabled' : ''}>${saved(x) ? 'In my words' : 'Keep this one'}</button></li>`;
+  const phrase = (x, i) => `<li><p class="pde" lang="de"><span>${mk(x.de)}</span> ${spk(x.de)}</p><p class="exen">${esc(x.en)}${WHO[x.who] ? ` <span class="pill">${WHO[x.who]}</span>` : ''}</p>${x.use ? `<p class="mut">${esc(x.use)}</p>` : ''}<button class="lnk" data-act="tpkeep" data-i="${i}" ${saved(x) ? 'disabled' : ''}>${saved(x) ? 'In my words' : 'Keep this one'}</button></li>`;
   const start = (s, i) => { const n = TP.f[i] || 0, de = s.de.replace(/\s*(\.{3}|…)/, ' ' + s.fill[n]).trim().replace(/ +([?.!,])/g, '$1'), en = s.en.replace(/\s*(\.{3}|…)/, ' ' + (s.fillEn[n] || '…')).trim().replace(/ +([?.!,])/g, '$1'); return `<li><p class="pde" lang="de">${esc(de)} ${spk(de)}</p><p class="exen">${esc(en)}</p><div class="chips">${s.fill.map((f, k) => `<button class="chip" lang="de" data-act="tpfill" data-i="${i}" data-k="${k}" aria-pressed="${k === n}">${esc(f)}</button>`).join('')}</div></li>`; };
   el.innerHTML = `<p class="backl"><a class="lnk" href="#speak/now">${ICON.back}Topics</a></p><h1 class="ttl">${esc(p.en)}</h1><p class="mut"><span lang="de">${esc(p.de)}</span>. ${esc(p.intro)}</p>
 ${tabs.length > 1 ? `<div class="seg wide" role="group" aria-label="Part">${tabs.map(([k, l]) => `<button data-act="tptab" data-v="${k}" aria-pressed="${TP.tab === k}">${l}</button>`).join('')}</div>` : ''}
@@ -7210,7 +7382,7 @@ function kMove(s, x) {
   const P = kitParts(s, x), d = s.de.replace(/\*/g, ''), k = /\b(weil|dass|wenn|ob|warum)\b/i.exec(d), v = P[P.length - 1].t, m = KIT().moves && KIT().moves[s.s]; if (!m) return '';
   return esc(m.replace('{v}', '\u0001').replace('{k}', '\u0002').replace('{a}', '\u0003')).replace('\u0001', `<b lang="de">${esc(v)}</b>`).replace('\u0002', `<b lang="de">${esc(k && 'xd'.includes(s.s) ? k[0] : d.replace(/,$/, ''))}</b>`).replace('\u0003', `<b lang="de">${esc(x.aux || '')}</b>`);
 }
-const placeSeg = () => `<div class="seg wide place" role="group" aria-label="Where do you want to say it?">${[['o', 'At the office'], ['f', 'With friends'], ['', 'Both']].map(([k, l]) => `<button data-act="place" data-v="${k}" aria-pressed="${PLACE() === k}">${l}</button>`).join('')}</div>`;
+const placeSeg = () => `${GL() ? '<p class="plab">Sentences for</p>' : ''}<div class="seg wide place" role="group" aria-label="Where do you want to say it?">${(GL() ? [['o', 'Work'], ['f', 'Friends'], ['', 'Both']] : [['o', 'At the office'], ['f', 'With friends'], ['', 'Both']]).map(([k, l]) => `<button data-act="place" data-v="${k}" aria-pressed="${PLACE() === k}">${l}</button>`).join('')}</div>`;
 function spOut() {
   const { s, x, e } = spFix(), o = kitSay(s, x, e);
   return SP.hide ? `<p class="kiten big">${esc(o.en)}</p><button class="btn" data-act="spshow">Say it aloud, then tap here</button>` : `${kitHTML(s, x, e)}<p class="kiten">${esc(o.en)}</p><p class="kmove">${kMove(s, x)}</p>`;
@@ -7235,11 +7407,11 @@ function renderSpeak() {
   let body = '';
   if (SP.tab === 'build') {
     const { s, x, e } = spFix(), has = new Set(kStarts().map(q => q.g));
-    body = `${placeSeg()}${SP.test ? '' : `<div class="seg wide kind" role="group" aria-label="What do you want to say?">${SP_G.filter(([g]) => has.has(g)).map(([g, l]) => `<button data-act="spkind" data-v="${g}" aria-pressed="${s.g === g}">${l}</button>`).join('')}</div>`}
+    body = `${GL() ? '' : placeSeg()}${SP.test ? '' : `<div class="seg wide kind" role="group" aria-label="What do you want to say?">${SP_G.filter(([g]) => has.has(g)).map(([g, l]) => `<button data-act="spkind" data-v="${g}" aria-pressed="${s.g === g}">${l}</button>`).join('')}</div>`}
 <div class="kitout live" id="spo" aria-live="polite">${spOut()}</div>
 ${SP.test ? '' : spReelS() + spReelX() + spReelE()}
 <div class="kitr"><button class="iconbtn" id="sphear" data-act="say" data-t="${esc(kitSay(s, x, e).de)}" aria-label="Hear it" ${SP.hide ? 'hidden' : ''}>${ICON.spk}</button><button class="${SP.test ? 'pri' : 'btn'}" data-act="sprnd">Surprise me</button><button class="btn" data-act="sphide" aria-pressed="${!!SP.test}">Test me</button><button class="btn" data-act="spkeep">Keep</button></div>
-<details class="fold" id="spw">${spWhy()}</details>
+<details class="fold" id="spw">${spWhy()}</details>${GL() ? placeSeg() : ''}
 ${PLACE() === 'f' ? '' : `<p class="lvn"><button class="lnk" data-act="sptech">${S.prof.tech === false ? 'Show CAD and pump sentences too' : 'Hide CAD and pump sentences'}</button></p>`}`;
   } else if (SP.tab === 'who') {
     const W = ways(), i = Math.max(0, W.findIndex(w => w.id === SP.w));
@@ -7256,7 +7428,7 @@ ${own.length ? `<h2 class="h3 tph">My topics</h2><div class="chips">${own.slice(
 <h2 class="h3 tph">Every day</h2><div class="chips">${rest.map(p => `<a class="chip" href="#topic/${esc(p.id)}">${esc(p.en)}</a>`).join('')}</div>${lvNote()}`;
   }
   const tab = $('#sp .seg.tabs2'), y = scrollY;
-  keepFocus(el, () => { el.innerHTML = `<h1 class="ttl">Speak</h1><nav class="seg wide tabs2" aria-label="Speak">${[['build', 'Build'], ['who', 'Sie or du'], ['start', 'Starters'], ['now', 'Topics']].map(([k, l]) => `<a href="#speak/${k}" aria-current="${SP.tab === k ? 'page' : 'false'}">${l}</a>`).join('')}</nav>${body}`; });
+  keepFocus(el, () => { el.innerHTML = `<h1 class="${GL() ? 'sr' : 'ttl'}">Speak</h1><nav class="seg wide tabs2" aria-label="Speak">${[['build', 'Build'], ['who', 'Sie or du'], ['start', 'Starters'], ['now', 'Topics']].map(([k, l]) => `<a href="#speak/${k}" aria-current="${SP.tab === k ? 'page' : 'false'}">${l}</a>`).join('')}</nav>${body}`; });
   el.classList.toggle('spb', SP.tab === 'build'); { const h = $('header'), f = h && /sticky|fixed/.test(getComputedStyle(h).position) && h.getBoundingClientRect().top <= 0 && h.offsetWidth > h.offsetHeight ? h.offsetHeight : 0; el.style.setProperty('--hh', f + 'px'); }
   for (const id of ['s', 'x', 'e', 'w']) if (rlEl(id)) rlPut(id);
   if (tab && scrollY !== y) scrollTo(0, y);
@@ -7264,7 +7436,7 @@ ${own.length ? `<h2 class="h3 tph">My topics</h2><div class="chips">${own.slice(
 Object.assign(ACT, {
   rl: b => rlTo(b.dataset.rl, RL[b.dataset.rl].i + Number(b.dataset.d)),
   rlpick: b => { if (Date.now() - (S.dragT || 0) > 250) rlTo(b.dataset.rl, Number(b.dataset.i)); },
-  place: b => { S.prof.place = b.dataset.v; saveProf(); if (S.view === 'speak') renderSpeak(); else renderHome(); },
+  place: b => { S.prof.place = b.dataset.v; if (!(L3.i > 0 && L3.i < L3.row.length)) { L3.set = null; L3.row = []; } saveProf(); if (S.view === 'speak') renderSpeak(); else renderHome(); },
   sptech: () => { S.prof.tech = S.prof.tech === false; saveProf(); renderSpeak(); },
   spkind: b => { const g = b.dataset.v, L = kStarts().filter(q => q.g === g); SP.s = (L.find(q => q.id === (SP.last || {})[g]) || L[0]).id; spSave(); renderSpeak(); },
   spc: b => { SP.c = b.dataset.v; renderSpeak(); },
@@ -7306,7 +7478,7 @@ async function renderCodes(sub, id) {
   if (!X || !X.codes) { el.innerHTML = '<h1 class="ttl">Quick codes</h1><p class="mut" role="status">Loading…</p>'; await loadExtras(); if (S.view !== 'codes') return; if (!X || !X.codes) { el.innerHTML = '<h1 class="ttl">Quick codes</h1><p>Open the app once while you are online. After that it works offline.</p>'; return; } }
   if (sub === 'tips') {
     const L = mvAll().filter(m => mvP(m.id)).sort((a, b) => mvP(b.id).t - mvP(a.id).t);
-    el.innerHTML = `<p class="backl"><a class="lnk" href="#grammar">${ICON.back}Learn</a></p><h1 class="ttl">Tips you opened</h1>${L.length ? L.map(m => `<details class="fold"><summary><span>${esc(m.hook)}</span></summary><div class="tipd codeb">${mvTell(m)}</div></details>`).join('') : '<p class="tdsay">Your first tip waits on the Today page.</p>'}`; return;
+    el.innerHTML = `<p class="backl"><a class="lnk" href="#grammar">${ICON.back}${GL() ? 'Library' : 'Learn'}</a></p><h1 class="ttl">Tips you opened</h1>${L.length ? L.map(m => `<details class="fold"><summary><span>${esc(m.hook)}</span></summary><div class="tipd codeb">${mvTell(m)}</div></details>`).join('') : '<p class="tdsay">Your first tip waits on the Today page.</p>'}`; return;
   }
   if (sub === 'one') {
     const c = (X.codes || []).find(c => c.id === id); if (!c) { location.hash = 'codes'; return; }
@@ -7314,7 +7486,7 @@ async function renderCodes(sub, id) {
     keepFocus(el, () => { el.innerHTML = `<p class="backl"><a class="lnk" href="#codes">${ICON.back}All codes</a></p><h1 class="sr">Quick code</h1>${codeHTML(c)}`; }); return;
   }
   const L = codes(), got = L.filter(c => codeGot(c.id)).length, nx = codeNow(); CG.id = '';
-  el.innerHTML = `<p class="backl"><a class="lnk" href="#grammar">${ICON.back}Learn</a></p><h1 class="ttl">Quick codes</h1><p class="tdsay">See a small sign in a word and you can guess the rest. No tables.</p>
+  el.innerHTML = `<p class="backl"><a class="lnk" href="#grammar">${ICON.back}${GL() ? 'Library' : 'Learn'}</a></p><h1 class="ttl">Quick codes</h1><p class="tdsay">See a small sign in a word and you can guess the rest. No tables.</p>
 ${nx ? `<div class="hero"><p class="hk">${got ? `${got} of ${L.length} cracked` : 'Start here'}</p><p class="csee" lang="de">${cSee(nx.see)}</p><p class="hp">What does this tell you? One minute.</p><div class="row"><a class="pri" href="#code/${nx.id}">Crack this code</a></div></div>` : ''}
 ${CODE_C.map(([k, t]) => { const C = L.filter(c => c.cat === k); return C.length ? `<h2 class="h3 tph">${t}</h2><ul class="cgrid">${C.map(c => `<li><a href="#code/${c.id}"><b lang="de">${cSee(c.see)}</b><small>${esc(c.says)}</small>${codeGot(c.id) ? ICON.check + '<span class="sr">cracked</span>' : ''}</a></li>`).join('')}</ul>` : ''; }).join('')}${lvNote()}`;
 }
@@ -7413,15 +7585,16 @@ function l3Ask(x, kind, not) {
   const mix = (right, wrong) => { const o = shuffle([right, ...[...new Set(wrong)].filter(y => y && y !== right).slice(0, 2)]); return { o, a: o.indexOf(right) }; };
   // a code: first only what the card teaches. The exceptions come in a later set, with their reason
   if (x.c) { const all = x.c.q.filter(q => q.see + q.ask !== not), L = kind === 'old' ? all : all.filter(q => !q.x), q = L[Math.floor(Math.random() * L.length)]; return { t: q.ask, see: q.see, o: q.o, a: q.a, de: 1, id: q.see + q.ask, but: q.x ? q.why || x.c.but : '' }; }
-  if (x.y) { const far = L => shuffle(L).filter(y => y.de !== x.de && !l3Same(y.en, x.en) && !l3Same(y.de, x.de)), near = [...far(x.p.say), ...far(packs().filter(p => p !== x.p && !(p.when || []).length).flatMap(p => p.say))]; return again ? Object.assign({ t: 'What does it mean?', see: x.de, de: 1 }, mix(x.en, near.map(y => y.en))) : Object.assign({ t: 'Say it in German', see: x.en, od: 1 }, mix(x.de, near.map(y => y.de))); }
+  if (x.y) { const far = L => shuffle([...L]).filter(y => y.de !== x.de && !l3Same(y.en, x.en) && !l3Same(y.de, x.de)), near = [...far(x.p.say), ...far(packs().filter(p => p !== x.p && !(p.when || []).length).flatMap(p => p.say))]; return again ? Object.assign({ t: 'What does it mean?', see: x.de, de: 1 }, mix(x.en, near.map(y => y.en))) : Object.assign({ t: 'Say it in German', see: x.en, od: 1 }, mix(x.de, near.map(y => y.de))); }
   if (art) return { t: 'der, die or das?', see: '… ' + x.w.word, sub: x.en, o: ['der', 'die', 'das'], a: ARTS.indexOf(x.art), od: 1, de: 1, art: 1 };
   const pos = x.w.pos === 'noun' ? 'noun' : x.w.pos === 'verb' ? 'verb' : 'other', same = shuffle([...S.words.values()].filter(w => w.pos === x.w.pos && w.id !== x.w.id && w.english && !l3Mean(w.english).some(m => l3Mean(x.w.english).includes(m)))).slice(0, 4).map(w => l3Thing('w:' + w.id)), all = [...same.map(y => [y.de, y.en]), ...L3_X[pos]];
   const hole = !again && x.ex && x.w.pos !== 'noun' && new RegExp('(^|[^\\p{L}])' + x.w.word.replace(/[^\p{L}]/gu, '.') + '(?=$|[^\\p{L}])', 'iu').exec(x.ex.de);
   if (hole) return Object.assign({ t: 'Which word is missing?', see: x.ex.de.replace(hole[0], hole[0].slice(0, hole[0].length - x.w.word.length) + '___'), sub: x.ex.en, od: 1, de: 1 }, mix(x.de, all.map(y => y[0])));
   return again ? Object.assign({ t: 'What does it mean?', see: x.de, de: 1 }, mix(x.en, all.map(y => y[1]))) : Object.assign({ t: 'Say it in German', see: x.en, od: 1 }, mix(x.de, all.map(y => y[0])));
 }
-const l3Tint = x => x && x.art ? ` t-${x.art}` : x && x.w && x.w.pos === 'verb' ? ' t-verb' : x && x.c ? ' t-code' : x && x.y ? ' t-say' : '';
-const l3See = x => x.c ? cSee(x.de) : x.art ? `<span class="l3a">${x.art}</span> ${esc(x.w.word)}` : esc(x.de);
+const mk = de => { const m = GL() && X && X.marks && X.marks[de]; return m ? fmt(m) : esc(de); }, C_ID = { 'c-den': 'a', 'c-dem': 'd', 'c-dat-n': 'd' }, codeC = c => ({ der: 'm', die: 'f', das: 'n' })[c.art] || C_ID[c.id] || (['tense', 'verb'].includes(c.cat) ? 'v' : '');
+const l3Tint = x => x && x.c && GL() && x.c.art ? ` t-${x.c.art}` : x && x.art ? ` t-${x.art}` : x && x.w && x.w.pos === 'verb' ? ' t-verb' : x && x.c ? ' t-code' : x && x.y ? ' t-say' : '';
+const l3See = x => x.c ? GL() && codeC(x.c) ? `<span class="c-${codeC(x.c)}">${cSee(x.de)}</span>` : cSee(x.de) : x.y ? mk(x.de) : x.art ? `<span class="l3a">${x.art}</span> ${esc(x.w.word)}` : esc(x.de);
 const l3Dots = () => `<span class="l3d" role="img" aria-label="${L3.i >= L3.row.length ? 'All steps done' : `Step ${L3.i + 1} of ${L3.row.length}`}">${L3.row.map((r, i) => `<i class="${i < L3.i ? 'on' : i === L3.i ? 'cur' : ''}"></i>${i === 2 ? '<b></b>' : ''}`).join('')}</span>`;
 // every collected thing is one dot; the newest ones light up
 function l3Field(fresh) {
@@ -7430,7 +7603,7 @@ function l3Field(fresh) {
 }
 const l3Long = t => Math.max(...t.split(/[\s-]+/).map(w => w.length));
 const l3Names = { w: 'Word', p: 'Sentence', c: 'Code' };
-const l3Tiles = keys => `<ul class="l3t">${keys.map(k => { const x = l3Thing(k); return x ? `<li class="l3c${l3Tint(x)}"><small>${l3Names[k[0]]}</small><b lang="de" class="${x.de.length > 14 || l3Long(x.de) > 9 ? 's' : ''}${l3Long(x.de) > 13 ? ' xs' : ''}">${l3See(x)}</b></li>` : ''; }).join('')}</ul>`;
+const l3Tiles = keys => `<ul class="l3t">${keys.map(k => { const x = l3Thing(k); return x ? `<li class="l3c${l3Tint(x)}"><small>${l3Names[k[0]]}</small><b lang="de" class="${x.de.length > 14 || l3Long(x.de) > 9 ? 's' : ''}${l3Long(x.de) > (GL() ? 10 : 13) ? ' xs' : ''}">${x.y ? esc(x.de) : l3See(x)}</b></li>` : ''; }).join('')}</ul>`;
 function l3Hero() {
   if (!X || !X.codes) return ''; const run = L3.row.length && L3.i > 0 && L3.i < L3.row.length, s = run ? L3.row.slice(0, 3).map(r => r[1]) : l3Set(), n = l3Count(), d = l3Today(); if (s.length < 3) return '';
   return `<section class="l3h"><p class="hk">${d ? `${d} learned today` : 'New for you'}</p><h2>Learn 3, then test them</h2>${l3Tiles(s)}<a class="pri" href="#learn3" data-act="l3go">${run ? 'Go on' : d ? '3 more' : 'Start, 2 minutes'}</a>${n ? `<p class="mut">${n} ${n === 1 ? 'thing' : 'things'} in your collection</p>` : ''}</section>`;
@@ -7443,9 +7616,9 @@ async function renderLearn3() {
   let h;
   if (!mode) {
     const s = L3.row.slice(0, 3).map(r => r[1]), ok = s.filter(k => (l3Got()[k] || {}).n > 0), d = l3Today();
-    h = `${top(ok.length === 3 ? 'All three are yours' : ok.length ? `${ok.length} of 3 are yours` : 'Good start')}<div class="l3card">${l3Count() ? `<p class="l3n" role="status">${l3Count()}</p><p class="mut">${l3Count() === 1 ? 'thing' : 'things'} in your collection</p>` : '<p class="mut" role="status">You have seen them once. That is how it starts.</p>'}${l3Field(ok.length)}${l3Tiles(s)}<p>${ok.length < 3 ? 'What you missed comes back soon.' : d > 8 ? `${d} new things today. That is plenty. Tomorrow they sit better.` : 'Try to use one of them today.'}</p></div><div class="l3b"><button class="btn" data-act="l3quit">Enough</button><button class="pri" data-act="l3more">3 more</button></div>`;
+    h = `${top(ok.length === 3 ? 'All three are yours' : ok.length ? `${ok.length} of 3 are yours` : 'Good start')}<div class="l3card">${l3Count() ? `<p class="l3n" role="status">${l3Count()}</p><p class="mut">${l3Count() === 1 ? 'thing' : 'things'} ${GL() ? 'you understand' : 'in your collection'}</p>` : '<p class="mut" role="status">You have seen them once. That is how it starts.</p>'}${l3Field(ok.length)}${l3Tiles(s)}<p>${ok.length < 3 ? 'What you missed comes back soon.' : d > 8 ? `${d} new things today. That is plenty. Tomorrow they sit better.` : 'Try to use one of them today.'}</p></div>${pathNext('learn3', '<button class="btn" data-act="l3more">3 more</button>')}`;
   } else if (learn) {
-    h = `${top(`Learn ${L3.i + 1} of 3`)}<div class="l3card${l3Tint(x)}"><small class="l3k">${l3Names[key[0]]}</small><h2 lang="de" tabindex="-1" class="${x.de.length > 22 ? 's' : ''}">${l3See(x)}</h2><p class="l3en">${esc(x.en)}</p>${x.forms ? `<p class="mut" lang="de">${esc(x.forms)}</p>` : ''}${x.c ? '' : `<button class="btn l3s" data-act="say" data-t="${esc(x.de)}">${ICON.spk}Hear it</button>`}<div class="l3x">${x.c ? `<p>${esc(x.tip)}</p>` : ''}${x.ex ? `<p class="l3e" lang="de">${x.w ? hlWord(x.ex.de, x.w) : esc(x.ex.de)}</p><p class="mut">${esc(x.ex.en)}</p>` : ''}${x.c || !x.tip ? '' : `<p${x.ex ? ' class="l3tip"' : ''}>${esc(x.tip)}</p>`}</div></div><div class="l3b"><button class="pri" data-act="l3next">${L3.i < 2 ? 'Got it' : 'Test me'}</button></div>`;
+    h = `${top(`Learn ${L3.i + 1} of 3`)}<div class="l3card${l3Tint(x)}"><small class="l3k">${l3Names[key[0]]}</small><h2 lang="de" tabindex="-1" class="${x.de.length > 22 ? 's' : ''}">${l3See(x)}</h2><p class="l3en">${esc(x.en)}</p>${x.forms ? `<p class="mut" lang="de">${esc(x.forms)}</p>` : ''}${x.c ? '' : `<button class="btn l3s" data-act="say" data-t="${esc(x.de)}">${ICON.spk}Hear it</button>`}<div class="l3x">${x.c ? `<p>${esc(x.tip)}</p>` : ''}${x.ex ? `<p class="l3e" lang="de">${x.w ? hlWord(x.ex.de, x.w) : mk(x.ex.de)}</p><p class="mut">${esc(x.ex.en)}</p>` : ''}${x.c || !x.tip ? '' : `<p${x.ex ? ' class="l3tip"' : ''}>${esc(x.tip)}</p>`}</div></div><div class="l3b"><button class="pri" data-act="l3next">${L3.i < 2 ? 'Got it' : 'Test me'}</button></div>`;
   } else {
     const q = L3.q || (L3.q = l3Ask(x, mode === 'o' ? 'old' : L3.row[L3.i][2] || '', L3.row[L3.i][3])), done = L3.pick !== -1, ok = L3.pick === q.a;
     h = `${top(mode === 'o' ? 'Do you still know this one?' : L3.i < 6 ? `Test ${L3.i - 2} of 3` : 'Once more')}<div class="l3card${done && ok ? l3Tint(x) : ''}"><p class="l3k">${esc(q.t)}</p><h2 tabindex="-1" class="${q.see.length > 22 ? 's' : ''}"${q.de ? ' lang="de"' : ''}>${x.c ? cSee(q.see) : esc(q.see)}</h2>${q.sub ? `<p class="mut">${esc(q.sub)}</p>` : ''}<div class="l3o${q.o.every(o => o.length < 5) ? ' three' : ''}"${q.od ? ' lang="de"' : ''}>${q.o.map((o, i) => `<button class="btn tdo${done ? i === q.a ? ' ok' : i === L3.pick ? ' no' : '' : ''}" data-act="l3ans" data-i="${i}" ${done ? 'disabled' : ''}>${done && i === q.a ? ICON.check : ''}${esc(o)}</button>`).join('')}</div><div class="l3x" role="status">${done ? `<p><b>${ok ? 'Right!' : L3.pick === 9 ? 'Look once more.' : 'Not yet.'}</b> ${q.but ? `An exception. ${esc(q.but)}` : `<span lang="de">${x.c ? cSee(x.de) : esc(x.de)}</span> = ${esc(x.en)}`}</p>${x.ex && !q.but ? `<p class="mut" lang="de">${esc(x.ex.de)}</p>` : ''}` : ''}</div></div><div class="l3b">${done ? '<button class="pri" data-act="l3next">Next</button>' : '<button class="btn" data-act="l3ans" data-i="9">I don’t know yet</button>'}</div>`;
@@ -7455,14 +7628,14 @@ async function renderLearn3() {
 const l3Go = () => { L3.moved = true; renderLearn3(); scrollTo(0, 0); };
 Object.assign(ACT, {
   l3go: () => { if (L3.i >= L3.row.length) L3.row = []; location.hash = 'learn3'; },
-  l3next: () => { if (L3.row[L3.i] && L3.row[L3.i][0] !== 'l' && L3.pick === -1) return; L3.i++; L3.pick = -1; L3.q = null; if (L3.i >= L3.row.length) { L3.n++; L3.hist = [L3.row.slice(0, 3).map(r => r[1]), ...(L3.hist || [])].slice(0, 2); L3.set = null; } l3Go(); },
+  l3next: () => { if (L3.row[L3.i] && L3.row[L3.i][0] !== 'l' && L3.pick === -1) return; L3.i++; L3.pick = -1; L3.q = null; if (L3.i >= L3.row.length) { pathMark('l'); Y3.row = []; Y3.i = 0; L3.n++; L3.hist = [L3.row.slice(0, 3).map(r => r[1]), ...(L3.hist || [])].slice(0, 2); L3.set = null; } l3Go(); },
   l3back: () => { if (L3.i > 0 && L3.row[L3.i][0] === 'l') L3.i--; l3Go(); },
   l3quit: () => { location.hash = 'home'; },
   l3more: () => { L3.row = []; L3.i = 0; l3Go(); },
   l3ans: b => {
     const [mode, key] = L3.row[L3.i] || [], x = key && l3Thing(key), i = Number(b.dataset.i), q = L3.q; if (!x || mode === 'l' || !q || L3.pick !== -1) return;
-    L3.pick = i; const ok = i === q.a, first = !L3.row.slice(0, L3.i).some(r => r[0] !== 'l' && r[1] === key);
-    S.prof.got = Object.assign({}, S.prof.got, { [key]: Object.assign({ n: ok ? 1 : 0, t: Date.now() }, ok ? { f: (l3Got()[key] || {}).f || Date.now() } : {}) });
+    L3.pick = i; actDay(); const ok = i === q.a, first = !L3.row.slice(0, L3.i).some(r => r[0] !== 'l' && r[1] === key);
+    S.prof.got = Object.assign({}, S.prof.got, { [key]: Object.assign({ n: ok ? 1 : 0, t: Date.now() }, ok ? { f: (l3Got()[key] || {}).f || Date.now() } : {}, ...['s', 'y'].map(f => ((l3Got()[key] || {})[f] ? { [f]: l3Got()[key][f] } : {}))) });
     if (!ok && L3.row.filter(r => r[0] !== 'l' && r[1] === key).length < 2) L3.row.push(['t', key, q.art ? 'art' : 'again', q.id]);
     if (!ok && i !== 9) addMiss({ k: x.c ? (x.c.cat === 'gender' ? 'art' : x.c.cat === 'tense' ? 'past' : 'form') : q.t.startsWith('der,') ? 'art' : 'word', key: 'l3 ' + key, ask: `${q.t} ${q.see}`, right: q.o[q.a], wrong: q.o[i], why: q.but || x.tip || `${x.de} = ${x.en}` });
     if (first && x.w && (!ok || isNew(x.w))) gradeOne(x.w.id, ok ? 3 : 1);   // a word that is due keeps its own review: its card was shown a moment ago
@@ -7471,14 +7644,117 @@ Object.assign(ACT, {
   },
 });
 
+// ---------- say 3: what is already understood is said out loud, from English to German. You check yourself; nothing is recorded.
+// S.prof.got[key].s: when it was last said right, .y: when it last did not come. "I can say" counts what was right the last time. A code is said with its example
+let Y3 = { row: [], i: 0, show: false, hint: 0, bad: 0, left: 0 };
+const Y3T = {}, y3Is = v => !!v && v.n > 0 && !!v.s && v.s >= (v.y || 0), y3Said = () => Object.values(l3Got()).filter(y3Is).length;
+const isToday = t => !!t && dayKey(new Date(t)) === dayKey();
+function y3Thing(key) {
+  const x = l3Thing(key); if (!x) return null;
+  if (x.c) return { key, x, en: x.ex.en, de: x.ex.de, html: mk(x.ex.de), use: `${x.de}: ${x.en}` };
+  if (x.w && x.ex && x.ex.de && x.ex.en && x.ex.de.length < 62) return { key, x, en: x.ex.en, de: x.ex.de, html: hlWord(x.ex.de, x.w), use: '' };
+  if (!x.en) return null;
+  return { key, x, en: x.en, de: x.de, html: x.y ? mk(x.de) : x.art ? `<span class="a-${x.art}">${x.art}</span> ${esc(x.w.word)}` : esc(x.de), use: x.y ? x.tip : '' };
+}
+// first what was never said (the newest first, so today's three come right after learning them), then what was said longest ago, then words that were practised before; last what was tried today already.
+// No chance in it: the start page shows the same three that are asked
+function y3Plan() {
+  const G = l3Got(), tried = k => Math.max((G[k] || {}).y || 0, Y3T[k] || 0), R = {}, out = [], K = [...Object.keys(G).filter(k => G[k].n > 0), ...[...S.words.values()].filter(w => w.pos !== 'phrase' && !isNew(w) && !G['w:' + w.id]).map(w => 'w:' + w.id)];
+  for (const k of K) { const v = G[k], y = tried(k); R[k] = v && y3Is(v) ? isToday(v.s) ? [5, v.s] : [1, v.s] : isToday(y) ? [4, y] : v ? [0, y || -v.t] : [2, hashN(k + dayKey())]; }
+  for (const k of K.sort((p, q) => R[p][0] - R[q][0] || R[p][1] - R[q][1])) { if (out.length === 3) break; const t = y3Thing(k); if (t && !out.some(o => y3Thing(o).de === t.de)) out.push(k); }
+  return out;
+}
+const y3Start = () => { const p = y3Plan(); Y3 = { row: p, n: p.length, i: 0, show: false, hint: 0, bad: 0, left: 0, d: dayKey() }; return p.length > 0; };
+const y3Hint = t => t.split(' ').map(w => w.replace(/[\p{L}\p{N}]+/gu, m => m[0] + '·'.repeat(Math.min(9, m.length - 1)))).join(' ');
+const Y3_MIC = '<span class="y3m" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H11l-5 4v-4H4z"/><path d="M8.5 10.5h.01M12 10.5h.01M15.500 10.500h.01"/></svg></span>';
+async function renderSay3() {
+  const el = $('#y3'); if (!el) return;
+  if (!X || !X.codes) { el.innerHTML = '<h1 class="ttl">Say 3 out loud</h1><p class="mut" role="status">Loading…</p>'; await loadExtras(); try { await S.localP; } catch (e) {} if (S.view !== 'say3') return; if (!X || !X.codes) { el.innerHTML = '<h1 class="ttl">Say 3 out loud</h1><p>Open the app once while you are online. After that it works offline.</p>'; return; } }
+  if (!Y3.i && !Y3.show && !Y3.hint) Y3.row = [];   // nothing answered yet: what was learned in the meantime comes first
+  if ((!Y3.row.length || (Y3.i < Y3.row.length && !y3Thing(Y3.row[Y3.i]))) && !y3Start()) { el.innerHTML = `<h1 class="ttl">Say 3 out loud</h1><div class="l3card"><p>First learn 3 things. Then you say exactly these.</p></div><div class="l3b"><a class="pri" href="#learn3" data-act="l3go">Learn 3 first</a></div>`; return; }
+  const top = t => `<div class="l3top"><button class="iconbtn" data-act="l3quit" aria-label="Close">${ICON.x}</button><span class="l3d" role="img" aria-label="${Math.min(Y3.i + 1, Y3.row.length)} of ${Y3.row.length}">${Y3.row.map((r, i) => `<i class="${i < Y3.i ? 'on' : i === Y3.i ? 'cur' : ''}"></i>`).join('')}</span><span class="iconbtn" style="visibility:hidden"></span></div><p class="hk">${t}</p>`;
+  let h;
+  if (Y3.i >= Y3.row.length) {
+    const n = y3Said(), U = l3Count(), ok = Y3.n - Y3.left;
+    h = `${top(ok === Y3.n ? `All ${Y3.n} said out loud`.replace('All 1 ', 'One ') : ok ? `${ok} of ${Y3.n} said out loud` : 'Good start')}<div class="l3card"><p class="l3n" role="status">${n}</p><p class="mut">${n === 1 ? 'thing' : 'things'} you can say</p>${GL() ? numBar(n, U) : ''}<p>${Y3.left ? 'What did not come yet comes back soon. Hearing yourself is the practice.' : Y3.bad ? `${Y3.bad === 1 ? 'One' : Y3.bad} needed a second try. That is how it sticks.` : 'Understanding became speaking. That is the hard part.'}</p></div>${pathNext('say3', '<button class="btn" data-act="y3more">3 more</button>')}`;
+  } else {
+    const t = y3Thing(Y3.row[Y3.i]), tint = Y3.show ? l3Tint(t.x) : '';
+    h = `${top(Y3.i < Y3.n ? 'Say it in German, out loud' : 'Once more, out loud')}<div class="l3card${tint}">${Y3.show ? `<h2 lang="de" tabindex="-1" class="${t.de.length > 16 ? 's' : ''}">${t.html}</h2><p class="l3en">${esc(t.en)}</p><button class="btn l3s" data-act="say" data-t="${esc(t.de)}">${ICON.spk}Hear it</button>${t.use ? `<p class="mut">${esc(t.use)}</p>` : ''}` : `${Y3_MIC}<h2 tabindex="-1" class="s">${esc(t.en)}</h2><p class="y3h" lang="de" role="status">${Y3.hint ? esc(y3Hint(t.de)) : ''}</p>${Y3.hint ? '' : '<button class="btn l3s" data-act="y3hint">First letters</button>'}`}</div><div class="l3b">${Y3.show ? '<button class="btn" data-act="y3no">Not yet</button><button class="pri" data-act="y3yes">I said it</button>' : '<button class="pri" data-act="y3show">Show the German</button>'}</div>`;
+  }
+  el.innerHTML = `<h1 class="sr">Say 3 out loud</h1>${h}`; const f = $('h2[tabindex]', el); if (f && Y3.moved) f.focus({ preventScroll: true });
+}
+const y3Go = () => { Y3.moved = true; Y3.show = false; Y3.hint = 0; if (Y3.i >= Y3.row.length) pathMark('s'); renderSay3(); scrollTo(0, 0); };
+Object.assign(ACT, {
+  y3go: () => { if (Y3.i >= Y3.row.length || Y3.d !== dayKey()) Y3 = { row: [], i: 0, show: false, hint: 0, bad: 0, left: 0 }; location.hash = 'say3'; },
+  y3hint: () => { Y3.hint = 1; renderSay3(); },
+  y3show: () => { Y3.show = true; Y3.moved = true; renderSay3(); },
+  y3more: () => { y3Start(); y3Go(); },
+  y3yes: () => { const k = Y3.row[Y3.i]; if (!k || !Y3.show) return; const o = l3Got()[k], now = Date.now(); S.prof.got = Object.assign({}, S.prof.got, { [k]: Object.assign({}, o || { f: 1 }, { n: 1, t: now, s: now }) }); actDay(); saveProf(); Y3.i++; y3Go(); },
+  y3no: () => { const k = Y3.row[Y3.i]; if (!k || !Y3.show) return; const o = l3Got()[k]; Y3T[k] = Date.now(); if (o) S.prof.got = Object.assign({}, S.prof.got, { [k]: Object.assign({}, o, { y: Date.now() }) }); actDay(); saveProf(); if (Y3.i < Y3.n) { Y3.row.push(k); Y3.bad++; } else Y3.left++; Y3.i++; y3Go(); },
+});
+
+// ---------- the new start page: one path of three steps, one button, one pair of numbers
+const pathDay = () => { const d = ls.get('wb.path', {}); return d && d.d === dayKey() ? d : {}; }, pathMark = k => ls.set('wb.path', Object.assign({ d: dayKey() }, pathDay(), { [k]: 1 }));
+function path3() {
+  const V = Object.values(l3Got()), d = pathDay(), run = L3.i > 0 && L3.i < L3.row.length, run2 = Y3.i > 0 && Y3.i < Y3.row.length;
+  return [
+    { k: 'learn3', act: 'l3go', t: 'Learn 3 new things', m: '2 min', ok: !!d.l || (!run && V.filter(v => v.n > 0 && isToday(v.f)).length > 1), go: run ? 'Go on' : 'Start' },
+    { k: 'say3', act: 'y3go', t: 'Say 3 out loud', m: '1 min', ok: !!d.s || (!run2 && V.filter(v => isToday(v.s)).length > 1), go: run2 ? 'Go on' : 'Start speaking' },
+    { k: 'today', act: '', t: 'Use one sentence pattern', m: '5 min', ok: tdDone(), go: 'Start' }];
+}
+// the buttons at the end of a step: on to the next open step of today, or home
+function pathNext(k, more) {
+  if (!GL()) return `<div class="l3b"><button class="btn" data-act="l3quit">Enough</button>${more.replace('"btn"', '"pri"')}</div>`;
+  const P = path3(), i = P.findIndex(p => p.k === k), n = [...P.slice(i + 1), ...P.slice(0, i)].find(p => !p.ok);
+  return `<div class="l3b">${more}${n ? `<a class="pri" href="#${n.k}" ${n.act ? `data-act="${n.act}"` : ''}>${{ learn3: 'Next: learn 3', say3: 'Next: say them', today: 'Next: 1 pattern' }[n.k]}</a>` : '<button class="pri" data-act="l3quit">Done for today</button>'}</div>${n ? '<p><button class="lnk" data-act="l3quit">Enough for now</button></p>' : ''}`;
+}
+const numBar = (a, b) => `<div class="gnb2" role="img" aria-label="${a} of ${b}"><i style="width:${b ? Math.round(Math.min(1, a / b) * 100) : 0}%"></i></div>`;
+const GI = { build: '<path d="M4 7h7v5H4zM13 7h7v5h-7zM4 15h11"/>', who: '<circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.500"/><path d="M2.500 19c.6-3.600 2.700-5.500 5.500-5.500s4.900 1.900 5.500 5.500M15.500 14c3-.4 5.200 1.300 6 4.500"/>', code: '<path d="M4 9h16M4 15h16M10 4L8 20M16 4l-2 16"/>', miss: '<path d="M4 12a8 8 0 1 0 2.600-5.900M4 4v4h4"/>', word: '<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/>' };
+// a day with any German in it: learned, said, built or reviewed (S.prof.act, also from the other device)
+const actDay = () => { const k = dayKey(); if ((S.prof.act || {})[k]) return; const o = Object.assign({}, S.prof.act, { [k]: 1 }); for (const d of Object.keys(o).sort().slice(0, -60)) delete o[d]; S.prof.act = o; saveProf(); };
+function weekHTML() {
+  const mon = -((new Date().getDay() + 6) % 7), days = S.prof.days || {}, on = new Set([...Object.keys(days).filter(k => days[k] > 0), ...Object.keys(S.prof.act || {})]);
+  for (const v of Object.values(l3Got())) { if (v.t) on.add(dayKey(new Date(v.t))); if (v.f > 1) on.add(dayKey(new Date(v.f))); if (v.s) on.add(dayKey(new Date(v.s))); }
+  const L = ['M', 'T', 'W', 'T', 'F', 'S', 'S'].map((l, i) => { const k = dayKey(new Date(addDays(startOfDay(), mon + i))); return { l, on: on.has(k), td: k === dayKey() }; }), n = L.filter(x => x.on).length;
+  return `<div class="wk" role="img" aria-label="German on ${n} of 7 days this week">${L.map(x => `<span class="${x.on ? 'on' : ''}${x.td ? ' td' : ''}"><i></i>${x.l}</span>`).join('')}</div>`;
+}
+const uiNote = () => UI.note || ls.get('wb.uinote', 0);
+function glassHome(hi, m, due) {
+  const P = path3(), nOk = P.filter(p => p.ok).length, cur = P.findIndex(p => !p.ok), c = P[cur], C2 = 2 * Math.PI * 29, U = l3Count(), Y = y3Said();
+  const pv = () => {
+    if (!X || !X.codes || !KIT()) return '';
+    if (c.k === 'learn3') { const s = L3.row.length && L3.i > 0 && L3.i < L3.row.length ? L3.row.slice(0, 3).map(r => r[1]) : l3Set(); return s.length < 3 ? '' : l3Tiles(s); }
+    if (c.k === 'say3') { const s = (Y3.i > 0 && Y3.i < Y3.row.length ? Y3.row.slice(0, Y3.n) : y3Plan()).map(y3Thing).filter(Boolean); return s.length ? `<ul class="sy">${s.map(t => `<li>${esc(t.en)}</li>`).join('')}</ul>` : '<p class="mut">First learn 3. Then you say exactly these.</p>'; }
+    const p = patNow(), s = kStarts().find(s => p.sh.includes(s.s)), x = kIdeas(s)[0]; return kitHTML(s, x);
+  };
+  const date = new Date().toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }), n = X && nowPhrase(), cn = X && X.codes && codeNow(), run = c && c.k === 'today' && T.d === dayKey() && T.v === 31 && T.i > 0;
+  const li = ([h, i, t, s]) => `<a href="#${h}"><svg viewBox="0 0 24 24" aria-hidden="true">${GI[i]}</svg><span>${t}</span><small>${s}</small>${ICON.back}</a>`;
+  return `<div class="gh"><div class="ghd"><p>${esc(date)}</p><h1 class="ttl" lang="de">${hi}</h1></div>
+<div class="gcol"><section class="gp" aria-labelledby="gpT"><div class="gph"><div class="ring" role="img" aria-label="${nOk} of 3 steps done"><svg viewBox="0 0 64 64"><circle class="t" cx="32" cy="32" r="29"/>${nOk ? `<circle class="v" cx="32" cy="32" r="29" stroke-dasharray="${C2.toFixed(1)}" stroke-dashoffset="${(C2 * (1 - nOk / 3)).toFixed(1)}"/>` : ''}</svg>${c ? `<span aria-hidden="true">${nOk}/3</span>` : ICON.check.replace('<svg', '<svg class="ck"')}</div><div><h2 id="gpT">${c ? nOk ? 'Go on with today' : 'Your German today' : 'Done for today'}</h2><p>${c ? nOk ? `${3 - nOk} small ${nOk === 2 ? 'step' : 'steps'} left` : 'Learn it, say it, use it' : 'Now it needs sleep, not more study'}</p></div></div>
+<ol class="gps">${P.map((p, i) => `<li class="${p.ok ? 'ok' : i === cur ? 'cur' : ''}"><a href="#${p.k}" ${p.act ? `data-act="${p.act}"` : p.ok ? 'data-act="tdagain"' : ''}><i aria-hidden="true">${p.ok ? ICON.check : i + 1}</i><b>${p.t}${p.ok ? '<span class="sr"> (done)</span>' : ''}</b><small>${p.ok ? 'again' : p.m}</small></a>${i === cur ? `<div class="gpv">${pv()}</div><a class="pri" href="#${c.k}" ${c.act ? `data-act="${c.act}"` : ''}>${run ? 'Go on' : c.go}</a>${c.k === 'today' && !run ? '<a class="lnk gsh" href="#today/short">Only 2 minutes</a>' : ''}` : ''}</li>`).join('')}</ol></section>
+${!uiNote() ? `<div class="gnew"><p><b>New design.</b> <span class="mut">Same words, same progress.</span></p><div class="row"><button class="btn" data-act="uinote">Keep it</button><button class="btn" data-act="setui" data-v="classic">Old design</button></div></div>` : S.prof.cap || lvIx(S.prof.level) > 2 ? '' : `<div class="panel ask1"><h2 class="h3">What feels comfortable right now?</h2><div class="seg">${[['A1', 'A1, just starting'], ['A2', 'A2, simple talk'], ['B1', 'B1, everyday life']].map(([v, l]) => `<button data-act="cap" data-v="${v}">${l}</button>`).join('')}</div><p class="mut">You only see things up to that level. You can change it in Settings.</p></div>`}
+${placeSeg()}</div><div class="gcol"><section class="gn"><div class="gn2"><div><b>${U}</b><span>I understand</span></div><div><b>${Y}</b><span>I can say</span></div></div>${numBar(Y, U)}<p>${!U ? 'Learn your first 3. Then the numbers start.' : Y >= U ? 'Everything you know, you can also say.' : 'Close the gap: say what you already understand.'}</p>${weekHTML()}</section>
+${n ? `<section class="gs"><p>${n.season ? 'People say this right now' : 'Use this one today'}</p><p class="de" lang="de">${mk(n.x.de)}</p><p>${esc(n.x.en)}</p><button class="iconbtn" data-act="say" data-t="${esc(n.x.de)}" aria-label="Hear it">${ICON.spk}</button><a class="lnk" href="#topic/${n.id}">More like this</a></section>` : ''}
+</div><div class="gcol">${tipHTML()}</div>
+<nav class="gl" aria-label="Short practice">${[['speak/build', 'build', 'Build a sentence', 'swipe'], ['speak/who', 'who', 'Sie or du', 'who says what'], cn && ['code/' + cn.id, 'code', 'Quick code', esc(cn.see)], due && ['review/start', 'word', 'My words', `${due} ready`], m && ['mistakes', 'miss', 'My mistakes', `${m} open`]].filter(Boolean).map(li).join('')}</nav>
+${setupHTML()}</div>`;
+}
+Object.assign(ACT, {
+  setui: b => { const v = b.dataset.v === 'classic' ? 'classic' : 'glass'; UI.v = v; UI.note = 1; ls.set('wb.ui', v); ls.set('wb.uinote', 1); applyUI(); setTopH(); $$('[data-act="setui"]').forEach(x => x.setAttribute('aria-pressed', x.dataset.v === v)); const h = S.view; if (h === 'home') renderHome(); else route(); toast((v === 'glass' ? 'New design is on.' : 'The old design is back. Settings, first line, switches again.') + (ls.get('wb.ui', '') === v ? '' : ' Your browser saves nothing, so only until you close the app.')); },
+  uinote: () => { UI.note = 1; ls.set('wb.uinote', 1); renderHome(); },
+});
+
 // ---------- the start page: the tip of the day, one thing to do, one search box, small extras
+let HOME_D = '';
+document.addEventListener('visibilitychange', () => { const h = new Date().getHours(); if (document.visibilityState === 'visible' && S.view === 'home' && HOME_D && HOME_D !== dayKey() + (h < 11 ? 'Guten Morgen' : h < 18 ? 'Guten Tag' : 'Guten Abend')) renderHome(); });
 function renderHome() {
   { const ch = $('#connhint'), t = connHintHTML(); if (ch && ch.innerHTML !== t && (!t || !ch.firstChild)) ch.innerHTML = t; }
   const el = $('#home'); if (!el || S.view !== 'home') return;
   const a = document.activeElement; if (a && el.contains(a) && a.tagName === 'INPUT' && a.value) return; // do not take away what they are typing
   const foc = !!(a && el.contains(a) && a.name === 'q');
-  if (!KIT()) loadExtras().then(() => { if (S.view !== 'home') return; if (KIT()) renderHome(); else { const k = $('#home .hero .hk'); if (k) k.textContent = 'Open the app once while you are online. After that it works offline.'; } });
+  if (!KIT()) loadExtras().then(() => { if (S.view !== 'home') return; if (KIT()) renderHome(); else { const k = $('#home .hero .hk') || $('#home .gpv'); if (k) k.textContent = 'Open the app once while you are online. After that it works offline.'; } });
   const h = new Date().getHours(), hi = h < 11 ? 'Guten Morgen' : h < 18 ? 'Guten Tag' : 'Guten Abend', done = tdDone(), m = missOpen().length, due = buildQueue().length, open = $('#home .setup'), was = open && open.open;
+  HOME_D = dayKey() + hi; if (GL()) { el.innerHTML = glassHome(hi, m, due); const s1 = $('#home .setup'); if (s1 && was) s1.open = true; return; }
   let hero = '<div class="hero"><p class="hk">Loading…</p></div>';
   if (KIT()) {
     const run = !done && T.d === dayKey() && T.v === 31 && T.i > 0 ? T : null, p = PATS.find(q => run && q.id === run.pat) || patNow(), I = patInfo(p.id), s = kStarts().find(s => p.sh.includes(s.s)), x = kIdeas(s)[0];

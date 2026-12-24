@@ -215,11 +215,11 @@ Say what you think|A2|a|Ich finde es gut, dass ...|I like it that ...|the verb g
 Say what you think|A2|a|Meiner Meinung nach ...|In my opinion ...|the verb comes straight after it|Meiner Meinung nach ist das kein Problem.|In my opinion that's no problem.
 Say what you think|A2|a|Ehrlich gesagt ...|To be honest ...|the verb comes straight after it|Ehrlich gesagt habe ich keine Lust.|To be honest, I don't feel like it.
 Say what you think|A2|a|Kommt drauf an.|It depends.|a full answer by itself|Kommst du mit? – Kommt drauf an.|Are you coming? – It depends.
-Win time to think|A1|a|Moment, ...|One moment, ...|then a normal sentence|Moment, ich muss kurz überlegen.|One moment, I need to think.
-Win time to think|A1|a|Also, ...|So, ... / Well, ...|then a normal sentence|Also, ich komme aus Indien.|So, I come from India.
-Win time to think|A1|a|Wie sagt man ... auf Deutsch?|How do you say ... in German?|put the English word in|Wie sagt man „screw“ auf Deutsch?|How do you say "screw" in German?
-Win time to think|A2|a|Na ja, ...|Well, ...|then a normal sentence|Na ja, es geht so.|Well, it's so-so.
-Win time to think|A2|a|Wie soll ich sagen ...|How should I put it ...|then a normal sentence|Es ist, wie soll ich sagen, ein bisschen kompliziert.|It's, how should I put it, a bit complicated.
+Buy time to think|A1|a|Moment, ...|One moment, ...|then a normal sentence|Moment, ich muss kurz überlegen.|One moment, I need to think.
+Buy time to think|A1|a|Also, ...|So, ... / Well, ...|then a normal sentence|Also, ich komme aus Indien.|So, I come from India.
+Buy time to think|A1|a|Wie sagt man ... auf Deutsch?|How do you say ... in German?|put the English word in|Wie sagt man „screw“ auf Deutsch?|How do you say "screw" in German?
+Buy time to think|A2|a|Na ja, ...|Well, ...|then a normal sentence|Na ja, es geht so.|Well, it's so-so.
+Buy time to think|A2|a|Wie soll ich sagen ...|How should I put it ...|then a normal sentence|Es ist, wie soll ich sagen, ein bisschen kompliziert.|It's, how should I put it, a bit complicated.
 Ask politely|A1|a|Ich hätte gern ...|I'd like ...|a thing, in the Akk.: einen, eine, ein|Ich hätte gern einen Kaffee.|I'd like a coffee.
 Ask politely|A1|f|Kannst du mir ...?|Can you ... me?|second verb at the end|Kannst du mir helfen?|Can you help me?
 Ask politely|A2|s|Könnten Sie mir sagen, ...?|Could you tell me ...?|question word, verb last|Könnten Sie mir sagen, wo das Büro ist?|Could you tell me where the office is?

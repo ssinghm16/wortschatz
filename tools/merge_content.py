@@ -130,6 +130,11 @@ for c in codes:
         L = [w for w in nouns if any(e and w[0].lower().endswith(e) and len(w[0]) > len(e) + 1 for e in (c['end'], c.get('end2')))]
         if len(L) >= 20: c['hit'] = [sum(1 for w in L if w[2] in (c['art'], g[c['art']])), len(L)]; print('code', c['id'], c['hit'])
 
+# the parts of a sentence in color (marks): without the marks it must be the sentence itself, and the sentence must still be in a topic or a code
+marks = J('content/marks.json'); said = {x['de'] for p in J('content/packs.json') for x in p['say']} | {x['de'] for c in codes for x in c['ex']}
+for de, m in marks.items():
+    if re.sub(r'\{[vsadk]:([^{}]+)\}', r'\1', m) != de or de not in said: problems.append('marks: ' + de)
+
 def dump_arr(items):
     return '[\n' + ',\n'.join(json.dumps(x, ensure_ascii=False, separators=(',', ':')) for x in items) + '\n]'
 
@@ -138,7 +143,7 @@ if '--write' in sys.argv:
     keys = [('frames', frames), ('practice', practice), ('cards', cards), ('terms', terms), ('rede', rede), ('cheats', cheats), ('tips', tips), ('sits', sits), ('fixes', fixes), ('reads', reads), ('talk', talk), ('learn', learn), ('quick', quick), ('tenses', J('content/tenses.json'))]
     # sentence kit (tools/make_build.py), topic packs, and when to say a word
     one = lambda f: json.dumps(J('content/%s.json' % f), ensure_ascii=False, separators=(',', ':'))
-    out = '{\n' + ',\n'.join(['"%s": %s' % (k, dump_arr(v)) for k, v in keys] + ['"%s": %s' % (k, one(k)) for k in ('build', 'packs', 'use')] + ['"%s": %s' % (k, dump_arr(v)) for k, v in (('ways', ways), ('codes', codes), ('moves', moves))]) + '\n}\n'
+    out = '{\n' + ',\n'.join(['"%s": %s' % (k, dump_arr(v)) for k, v in keys] + ['"%s": %s' % (k, one(k)) for k in ('build', 'packs', 'use', 'marks')] + ['"%s": %s' % (k, dump_arr(v)) for k, v in (('ways', ways), ('codes', codes), ('moves', moves))]) + '\n}\n'
     open(os.path.join(SRC, 'extras.json'), 'w', encoding='utf-8').write(out)
     json.load(open(os.path.join(SRC, 'extras.json'), encoding='utf-8'))
     json.load(open(os.path.join(SRC, 'grammar.json'), encoding='utf-8'))
