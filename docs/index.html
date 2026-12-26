@@ -1044,27 +1044,29 @@ a.chip{text-decoration:none}.tpask+.status{min-height:0;margin:0 0 18px}
    Glass is for what floats: the bar, the round buttons, sheets, the sentence that stays on top. Content lies on calm, see-through panes.
    The colour of the page comes from the soft light behind it; strong colour only means grammar (der, die, das, verb, subject, object) */
 :root[data-ui=glass]{
---bg:light-dark(#f2f5fa,#0d1118);--ink:light-dark(#10141b,#f4f6f9);--mut:light-dark(#4a5464,#b0b8c6);
---line:light-dark(rgb(16 36 72/.12),rgb(255 255 255/.13));--pan:light-dark(rgb(255 255 255/.6),rgb(255 255 255/.075));
---in:light-dark(rgb(255 255 255/.78),rgb(255 255 255/.09));--trk:light-dark(rgb(16 36 72/.075),rgb(255 255 255/.085));
---fl:light-dark(rgb(250 252 255/.68),rgb(34 41 54/.62));--rim:light-dark(rgb(255 255 255/.95),rgb(255 255 255/.2));
+--bg:light-dark(#f2f5fa,#0a0c10);--ink:light-dark(#10141b,#f3f5f8);--mut:light-dark(#4a5464,#a7afbc);
+--line:light-dark(rgb(16 36 72/.12),rgb(255 255 255/.1));--pan:light-dark(rgb(255 255 255/.6),#16191f);
+--in:light-dark(rgb(255 255 255/.78),#21252d);--trk:light-dark(rgb(16 36 72/.075),rgb(255 255 255/.09));
+--fl:light-dark(rgb(250 252 255/.68),rgb(44 49 59/.66));--rim:light-dark(rgb(255 255 255/.95),rgb(255 255 255/.1));
 --sh:0 10px 30px light-dark(rgb(22 44 84/.14),rgb(0 0 0/.42));--sh1:0 4px 18px light-dark(rgb(22 44 84/.05),transparent);
 --shine:inset 0 1px 0 var(--rim),inset 0 0 0 .5px var(--rim);
 --dsp:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI Variable Display","Segoe UI",Roboto,system-ui,sans-serif;--txt:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI Variable Text","Segoe UI",Roboto,system-ui,sans-serif}
 :root[data-ui=glass]{background:var(--bg)}
 :root[data-ui=glass] body{background:none;letter-spacing:-.008em}
 :root[data-ui=glass] body::before{content:"";position:fixed;inset:0;height:100lvh;z-index:-1;pointer-events:none;background:
-radial-gradient(75% 42% at 8% -2%,light-dark(#c3dcff,#143a68),transparent),radial-gradient(70% 38% at 104% 16%,light-dark(#c9efe6,#0c4445),transparent),radial-gradient(80% 42% at 96% 98%,light-dark(#ffe3c4,#43290f),transparent),radial-gradient(75% 44% at -6% 88%,light-dark(#d5e0ff,#1a2b57),transparent),var(--bg)}
+radial-gradient(75% 42% at 8% -2%,light-dark(#c3dcff,transparent),transparent),radial-gradient(70% 38% at 104% 16%,light-dark(#c9efe6,transparent),transparent),radial-gradient(80% 42% at 96% 98%,light-dark(#ffe3c4,transparent),transparent),radial-gradient(75% 44% at -6% 88%,light-dark(#d5e0ff,transparent),transparent),radial-gradient(120% 46% at 50% -8%,light-dark(transparent,#18202e),transparent),var(--bg)}
 :root[data-ui=glass] :is(h1,h2,h3,.ttl,.big,.csee,.l3n,.tdt,.sttitle){letter-spacing:-.022em}
 :root[data-ui=glass] .ttl{font-size:clamp(29px,6.6vw,38px);line-height:1.12}
 /* the floating bar: four places in one capsule, looking up in its own circle */
 :root[data-ui=glass] .top{background:none;border:0;padding-bottom:6px;pointer-events:none}
 :root[data-ui=glass] .top>*{pointer-events:auto}
-:root[data-ui=glass] .top::before{content:"";position:absolute;inset:0 0 -12px;z-index:-1;background:linear-gradient(light-dark(rgb(226 237 252/.95),rgb(14 24 39/.95)) 74%,transparent)}
+:root[data-ui=glass] .top::before{content:"";position:absolute;inset:0 0 -12px;z-index:-1;background:linear-gradient(light-dark(rgb(226 237 252/.95),rgb(19 25 36/.96)) 74%,transparent)}
 :root[data-ui=glass] .brand{font:600 17px/1 var(--txt);letter-spacing:-.015em}
 :root[data-ui=glass] :is(.iconbtn,.sync){background:var(--fl);border:0;border-radius:999px;box-shadow:var(--shine),var(--sh1)}
 :root[data-ui=glass] .top .iconbtn{-webkit-backdrop-filter:blur(18px) saturate(1.7);backdrop-filter:blur(18px) saturate(1.7);box-shadow:var(--shine),var(--sh)}
-:root[data-ui=glass] .sync:not([data-s=err]):not([data-s=offline]){display:none}
+:root[data-ui=glass] .top .sync{-webkit-backdrop-filter:blur(18px) saturate(1.7);backdrop-filter:blur(18px) saturate(1.7);box-shadow:var(--shine),var(--sh);font-weight:600}
+:root[data-ui=glass] .sync i{width:13px;height:13px;flex:none}:root[data-ui=glass] .sync[data-s=ok] i{background:light-dark(#1f9d49,#35d06a);box-shadow:0 0 0 4px color-mix(in srgb,light-dark(#1f9d49,#35d06a) 24%,transparent)}:root[data-ui=glass] .sync[data-s=wait] i{background:light-dark(#e0a100,#ffcf66);box-shadow:0 0 0 4px color-mix(in srgb,light-dark(#e0a100,#ffcf66) 26%,transparent)}
+@media(max-width:1179px){:root[data-ui=glass] .sync{padding:0;width:44px;justify-content:center}:root[data-ui=glass] .sync span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
 :root[data-ui=glass] .tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr)) 8px 58px;gap:0;background:none;border:0;align-items:stretch}
 :root[data-ui=glass] .tabs::before{content:"";grid-area:1/1/2/5;z-index:-1;margin:-4px;border-radius:999px}
 :root[data-ui=glass] .tabs::before,:root[data-ui=glass] .tabs a[data-v=lookup]{background:var(--fl);-webkit-backdrop-filter:blur(22px) saturate(1.8);backdrop-filter:blur(22px) saturate(1.8);box-shadow:var(--shine),var(--sh)}
@@ -1093,7 +1095,7 @@ radial-gradient(75% 42% at 8% -2%,light-dark(#c3dcff,#143a68),transparent),radia
 :root[data-ui=glass] :is(.seg,.lkmode){background:var(--trk);border:0;border-radius:999px;padding:3px;overflow:visible;gap:0}
 :root[data-ui=glass] :is(.seg button,.seg a,.lkmode a){background:none;border:0;border-radius:999px;min-height:40px;font-size:16px;font-weight:600;color:var(--mut);position:relative}
 :root[data-ui=glass] :is(.seg button,.seg a,.lkmode a)::after{content:"";position:absolute;inset:-3px 0}
-:root[data-ui=glass] :is(.seg button[aria-pressed=true],.seg a[aria-current=page],.lkmode a[aria-current=page]){background:light-dark(#fff,rgb(255 255 255/.19));color:var(--ink);box-shadow:0 2px 8px light-dark(rgb(22 44 84/.16),transparent),inset 0 1px 0 light-dark(transparent,rgb(255 255 255/.18))}
+:root[data-ui=glass] :is(.seg button[aria-pressed=true],.seg a[aria-current=page],.lkmode a[aria-current=page]){background:light-dark(#fff,#363c47);color:var(--ink);box-shadow:0 2px 8px light-dark(rgb(22 44 84/.16),transparent),inset 0 1px 0 light-dark(transparent,rgb(255 255 255/.18))}
 :root[data-ui=glass] .seg.wide{gap:0}:root[data-ui=glass] .seg.wide>*{padding:4px 6px}
 :root[data-ui=glass] .set .seg:not(.wide){border-radius:22px}
 :root[data-ui=glass] :is(.field,.sel,.search input,.wctl select,.gtop select,.askf input){background:var(--in);border:0;border-radius:18px;box-shadow:0 0 0 1px var(--line)}
@@ -1122,7 +1124,7 @@ radial-gradient(75% 42% at 8% -2%,light-dark(#c3dcff,#143a68),transparent),radia
 :root[data-ui=glass] .tdo.ok{box-shadow:0 0 0 2.5px var(--ok);background:color-mix(in srgb,var(--ok) 12%,var(--in))}:root[data-ui=glass] .tdo.no{box-shadow:0 0 0 2.5px var(--bad)}
 :root[data-ui=glass] .grades button{border-radius:20px}
 :root[data-ui=glass] :is(.gtop,.tdfoot,.lsnav){background:none}
-:root[data-ui=glass] .gtop{background:light-dark(rgb(236 242 251/.94),rgb(14 22 35/.94));margin-inline:-8px;padding-inline:8px;border:0}
+:root[data-ui=glass] .gtop{background:light-dark(rgb(236 242 251/.94),rgb(17 21 29/.95));margin-inline:-8px;padding-inline:8px;border:0}
 :root[data-ui=glass] .rlc{border:0;border-radius:24px;background:none}:root[data-ui=glass] .rlc[aria-selected=true]{background:var(--in);box-shadow:var(--shine),0 0 0 1px var(--line),var(--sh1)}
 :root[data-ui=glass] .rlc b{font-size:18px}:root[data-ui=glass] .rlh b{font-size:16px}
 :root[data-ui=glass] .rln .iconbtn{background:none;box-shadow:none}
@@ -1141,18 +1143,19 @@ radial-gradient(75% 42% at 8% -2%,light-dark(#c3dcff,#143a68),transparent),radia
 :root[data-ui=glass] :is(.l3card,.l3c) :is(.c-v,.c-a,.c-d,.c-m,.c-f,.c-n){font-weight:inherit}
 @media(prefers-color-scheme:dark){:root[data-ui=glass]:not([data-theme=light]) .l3card.t-verb{background:color-mix(in srgb,var(--t) 34%,var(--bg))}}:root[data-ui=glass][data-theme=dark] .l3card.t-verb{background:color-mix(in srgb,var(--t) 34%,var(--bg))}
 :root[data-ui=glass] .l3card{padding:26px 20px}
-:root[data-ui=glass] .l3card[class*="t-"]{background:linear-gradient(170deg,color-mix(in srgb,var(--t) 24%,light-dark(rgb(255 255 255/.55),rgb(255 255 255/.03))),color-mix(in srgb,var(--t) 7%,var(--pan)))}
+:root[data-ui=glass] .l3card[class*="t-"]{background:linear-gradient(170deg,color-mix(in srgb,var(--t) 18%,light-dark(rgb(255 255 255/.55),#16191f)),color-mix(in srgb,var(--t) 7%,var(--pan)))}
 :root[data-ui=glass] .l3card[class*="t-"]:is(.t-say,.t-code){background:var(--in)}
-:root[data-ui=glass] .l3card h2{font-size:clamp(33px,9.4vw,48px)}:root[data-ui=glass] .l3card h2.s{font-size:clamp(24px,6.4vw,32px)}
+:root[data-ui=glass] .l3card h2{font-size:clamp(33px,9.4vw,48px)}:root[data-ui=glass] .l3card h2.s{font-size:clamp(24px,6.4vw,32px);line-height:1.34}
 :root[data-ui=glass] .l3o .btn{border-radius:22px;background:var(--in)}
 :root[data-ui=glass] .l3b :is(.pri,.btn){border-radius:999px;font-size:18px}
-:root[data-ui=glass] .l3c{border:0;border-radius:20px;background:linear-gradient(170deg,color-mix(in srgb,var(--t,var(--mut)) 20%,var(--in)),var(--in));box-shadow:var(--shine),var(--sh1)}
-:root[data-ui=glass] .l3c:is(.t-say,.t-code){background:var(--in)}:root[data-ui=glass] .l3c.t-say b{font-size:14px;line-height:1.3;-webkit-hyphens:auto;hyphens:auto}:root[data-ui=glass] .l3c.t-say{padding-inline:6px}:root[data-ui=glass] .l3c.t-say b.xs{font-size:13px;letter-spacing:-.01em}
+:root[data-ui=glass] .l3c{border:0;border-radius:20px;background:var(--pan);background:linear-gradient(170deg,color-mix(in srgb,var(--t,var(--mut)) 16%,var(--in)),var(--in));box-shadow:var(--shine),var(--sh1);min-height:84px;padding:12px 10px;gap:3px}:root[data-ui=glass] .l3c:is(.t-say,.t-code){background:var(--in)}
+:root[data-ui=glass] .l3c b{font-size:19px;overflow-wrap:break-word;text-wrap:balance}:root[data-ui=glass] .l3c small{font-size:15px;line-height:1.3;text-wrap:balance}.l3w{grid-template-columns:repeat(2,minmax(0,1fr))}.l3w>.t-say{grid-column:1/-1}:root[data-ui=glass] .l3w>.t-say b{font-size:21px;line-height:1.3}.l3w>.t-say :is(.c-v,.c-s,.c-a,.c-d){border-radius:6px;padding:0 4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.l3r{grid-template-columns:minmax(0,1fr)}:root[data-ui=glass] .l3r .l3c{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);min-height:56px;justify-items:start;align-items:center;text-align:left;padding:8px 16px}:root[data-ui=glass] .l3r .l3c small{justify-self:end;text-align:right}
 :root[data-ui=glass] .l3f i.new{background:var(--ink)}
 :root[data-ui=glass] .l3n{font-size:58px}
 /* sheets */
 :root[data-ui=glass] .sheet{background:light-dark(rgb(20 34 60/.28),rgb(0 0 0/.5))}
-:root[data-ui=glass] .sheet .box{background:light-dark(rgb(244 247 252/.9),rgb(20 25 34/.9));-webkit-backdrop-filter:blur(30px) saturate(1.6);backdrop-filter:blur(30px) saturate(1.6);border-radius:32px;box-shadow:var(--shine),var(--sh)}
+:root[data-ui=glass] .sheet .box{background:light-dark(rgb(244 247 252/.9),rgb(18 21 27/.95));-webkit-backdrop-filter:blur(30px) saturate(1.6);backdrop-filter:blur(30px) saturate(1.6);border-radius:32px;box-shadow:var(--shine),var(--sh)}
 :root[data-ui=glass] :is(.wpop){background:var(--bg);border:0;border-radius:28px;box-shadow:var(--shine),var(--sh)}
 :root[data-ui=glass] .toast{border-radius:999px;box-shadow:var(--sh)}
 :root[data-ui=glass] .set h2{font-size:27px}:root[data-ui=glass] .set h3{font-size:17px}
@@ -1171,7 +1174,7 @@ radial-gradient(75% 42% at 8% -2%,light-dark(#c3dcff,#143a68),transparent),radia
 :root[data-ui=glass] .who3 .iconbtn,:root[data-ui=glass] .who3 .ib{flex:0 0 44px;width:44px;height:44px;min-width:44px}
 .uisw{margin:14px 0 6px}.uisw h3{margin-bottom:8px}.uisw p{margin:8px 0 0}
 /* Today: one path */
-.gh{display:grid;gap:18px}.ghd{text-align:center;display:grid;gap:2px;margin-top:2px}.ghd p{margin:0;color:var(--mut);font-weight:500}
+.gh{display:grid;gap:18px}.ghd{text-align:center;display:grid;gap:2px;margin-top:2px}.ghd p{margin:0;color:var(--mut);font-weight:500}.ghd .tpb{margin-top:8px}
 :root[data-ui=glass] .gh .seg{margin:0;width:100%}
 .gp{background:var(--pan);border-radius:32px;box-shadow:var(--shine),var(--sh1);padding:22px 18px 18px;display:grid;gap:16px}
 .gph{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;align-items:center;padding:0 4px}.gph h2{font:700 25px/1.15 var(--dsp);text-wrap:balance}.gph p{color:var(--mut);margin:2px 0 0;font-size:16px}
@@ -1200,18 +1203,18 @@ radial-gradient(75% 42% at 8% -2%,light-dark(#c3dcff,#143a68),transparent),radia
 .o-verb{--t:light-dark(#e0a100,#ffcf66)}.o-gender{--t:light-dark(#1f6fe5,#8bb8ff)}.o-case{--t:light-dark(#0b8f86,#6fdcd3)}.o-order{--t:light-dark(#7a45c9,#c7a6f5)}.o-prep{--t:light-dark(#d9641a,#ffb07a)}.o-adj{--t:light-dark(#c9378a,#ff9fd0)}.o-word{--t:light-dark(#4b57d6,#aab4ff)}.o-sound{--t:light-dark(#0a86b8,#7dd3f7)}.o-time{--t:light-dark(#c4392f,#ffa198)}.o-talk{--t:light-dark(#2f8f3f,#8fe09c)}.o-hindi{--t:light-dark(#b8740a,#f0bd6a)}.o-work{--t:light-dark(#4d6480,#b3c5da)}.o-out{--t:light-dark(#0b8f86,#6fdcd3)}.o-home{--t:light-dark(#c9378a,#ff9fd0)}.o-stuck{--t:light-dark(#7a45c9,#c7a6f5)}
 .lbw{display:grid;gap:14px}.lbw>*{min-width:0;margin-block:0}.lbw .tph{margin:14px 0 0;text-align:center}.lbw .ttl{text-align:center}.lbw .lvn{text-align:center}.lbsub{margin:-6px 0 0;text-align:center;color:var(--mut);text-wrap:balance}
 .lbg{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.lbg li{display:grid;min-width:0}.lbg.c3{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.lbg:not(.c3) li:last-child:nth-child(odd){grid-column:1/-1}
-.lbt{display:grid;justify-items:center;align-content:center;gap:4px;min-height:132px;padding:14px 10px;text-align:center;text-decoration:none;color:var(--ink);border-radius:24px;border:1px solid var(--line);background:linear-gradient(170deg,color-mix(in srgb,var(--t) 20%,var(--in,var(--bg))),color-mix(in srgb,var(--t) 5%,var(--in,var(--bg))));transition:transform .15s}
+.lbt{display:grid;justify-items:center;align-content:center;gap:4px;min-height:132px;padding:14px 10px;text-align:center;text-decoration:none;color:var(--ink);border-radius:24px;border:1px solid var(--line);background:var(--pan);transition:transform .15s}
 .lbt b{font-size:17px;font-weight:600;line-height:1.2;text-wrap:balance;overflow-wrap:anywhere}.lbt small{color:var(--mut);font-size:14px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-wrap:balance}.c3 .lbt{min-height:112px;padding:12px 6px}.c3 .lbt b{font-size:15px}
 .lbs{font:700 15px/1 var(--dsp);font-style:normal;display:inline-grid;place-items:center;min-width:44px;height:44px;padding:0 9px;border-radius:14px;color:light-dark(color-mix(in srgb,var(--t) 72%,#000),var(--t));background:color-mix(in srgb,var(--t) 22%,transparent);margin-bottom:4px;white-space:nowrap}.lbs.ic{padding:0;width:44px}.lbs svg,.lbr .lbs svg{width:24px;height:24px;margin:0;transform:none;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;display:block}
 .lbb{display:block;width:100%;max-width:84px;height:4px;border-radius:2px;background:color-mix(in srgb,var(--t,var(--mut)) 20%,transparent);overflow:hidden;margin-top:4px}.lbb i{display:block;height:100%;border-radius:2px;background:var(--t,var(--ink))}#lbd>.lbb{max-width:none;height:5px;margin:0 0 14px;--t:var(--ink)}
-.lbc{display:grid;justify-items:center;align-content:center;gap:14px;text-align:center;min-height:clamp(300px,100svh - 404px,500px);padding:26px 20px;border-radius:28px;border:1px solid var(--line);background:linear-gradient(170deg,color-mix(in srgb,var(--t) 20%,var(--in,var(--bg))),color-mix(in srgb,var(--t) 5%,var(--pan)));outline-offset:3px}.lbc>*{margin:0;max-width:100%;min-width:0}.lbc h2{font:700 clamp(23px,6vw,30px)/1.18 var(--dsp);text-wrap:balance;overflow-wrap:anywhere}.lbc h2.de{font-size:clamp(25px,6.8vw,34px)}.lbc p{text-wrap:pretty}.lbc .tdexs{display:grid;gap:12px;margin:0;justify-items:center}.lbc .tdexs li{font-size:19px}.lbc .qtab{margin:0;font-size:16px;background:var(--in);border-radius:14px;border-collapse:separate;border-spacing:0;border:0;overflow:hidden}.lbc .qtab :is(th,td){border:0;border-bottom:1px solid var(--line);padding:8px 12px;text-align:center}.lbc .qtab tr:last-child :is(th,td){border-bottom:0}.lbc .qtab thead th{background:color-mix(in srgb,var(--t) 16%,transparent);color:var(--ink)}.lbc .qtab td{font-weight:600}
+.lbc{display:grid;justify-items:center;align-content:center;gap:14px;text-align:center;min-height:clamp(300px,100svh - 404px,500px);padding:26px 20px;border-radius:28px;border:1px solid var(--line);background:linear-gradient(170deg,color-mix(in srgb,var(--t) 12%,var(--pan)),var(--pan) 60%);outline-offset:3px}.lbc>*{margin:0;max-width:100%;min-width:0}.lbc h2{font:700 clamp(23px,6vw,30px)/1.18 var(--dsp);text-wrap:balance;overflow-wrap:anywhere}.lbc h2.de{font-size:clamp(25px,6.8vw,34px)}.lbc p{text-wrap:pretty}.lbc .tdexs{display:grid;gap:12px;margin:0;justify-items:center}.lbc .tdexs li{font-size:19px}.lbc .qtab{margin:0;font-size:16px;background:var(--in);border-radius:14px;border-collapse:separate;border-spacing:0;border:0;overflow:hidden}.lbc .qtab :is(th,td){border:0;border-bottom:1px solid var(--line);padding:8px 12px;text-align:center}.lbc .qtab tr:last-child :is(th,td){border-bottom:0}.lbc .qtab thead th{background:color-mix(in srgb,var(--t) 16%,transparent);color:var(--ink)}.lbc .qtab td{font-weight:600}
 .lbtip{padding:10px 16px;border-radius:16px;background:color-mix(in srgb,var(--t) 14%,transparent);line-height:1.4}.lbm{width:100%}.lbm summary{cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;font-weight:600;list-style:none;border-radius:999px;color:light-dark(color-mix(in srgb,var(--t) 70%,#000),var(--t))}.lbm summary::-webkit-details-marker{display:none}.lbm summary::after{content:"";width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}.lbm[open] summary::after{transform:translateY(2px) rotate(225deg)}.lbm>div{display:grid;gap:8px;padding:2px 0 4px;line-height:1.45}.lbm p{margin:0}
 .lbc .row{justify-content:center}.lbx{display:flex;align-items:center;justify-content:center;gap:8px;color:var(--mut);font-size:18px}.lbno svg,.lbyes svg{width:22px;height:22px;stroke-width:2.6;display:inline-block;vertical-align:-3px}.lbno{color:var(--bad)}.lbyes{color:var(--ok);margin-right:6px}.lbc .gcback{text-align:left;border:0;padding:0;width:100%}
 .lbn{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:10px;margin:14px 0;position:sticky;bottom:16px;z-index:5}.lbn>:is(button,a){min-height:52px;width:100%;font-size:18px;display:inline-flex;align-items:center;justify-content:center;gap:6px}.lbn span[role=status]{min-width:64px;text-align:center;font-weight:600;font-variant-numeric:tabular-nums;color:var(--mut)}.lbn svg{width:20px;height:20px;margin:0;flex:none}.flip{display:inline-flex;transform:scaleX(-1)}.lbn button[disabled]{opacity:.45}
 .lbls{margin:0;padding:0 0 10px;list-style:none;display:grid}.lbls button{width:100%;min-height:46px;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);color:var(--ink);font:inherit;padding:8px 4px}.lbls [aria-current]{font-weight:700}.lbx2{justify-content:center}.lbh .row{justify-content:center}.lbh{text-align:center}
 @media(max-width:759px){:root[data-ui=glass] .lbn{bottom:calc(92px + env(safe-area-inset-bottom))}}
 @media(min-width:760px){.lbg{grid-template-columns:repeat(4,minmax(0,1fr))}.lbg:not(.c3) li:last-child:nth-child(odd){grid-column:auto}.lbdk,.lbw #lbd{max-width:720px;width:100%;margin-inline:auto}}
-:root[data-ui=glass] :is(.lbt,.lbc){border:0;box-shadow:var(--shine),var(--sh1)}:root[data-ui=glass] .lbt:active{transform:scale(.97)}:root[data-ui=glass] .lbn{padding:6px;border-radius:999px;background:light-dark(rgb(255 255 255/.82),rgb(22 30 44/.88));-webkit-backdrop-filter:blur(22px) saturate(1.7);backdrop-filter:blur(22px) saturate(1.7);box-shadow:var(--shine),var(--sh1)}:root[data-ui=glass] .lbn .btn{background:color-mix(in srgb,var(--ink) 7%,transparent);box-shadow:none}
+:root[data-ui=glass] :is(.lbt,.lbc){border:0;box-shadow:var(--shine),var(--sh1)}:root[data-ui=glass] .lbt:active{transform:scale(.97)}:root[data-ui=glass] .lbn{padding:6px;border-radius:999px;background:light-dark(rgb(255 255 255/.82),rgb(38 43 52/.88));-webkit-backdrop-filter:blur(22px) saturate(1.7);backdrop-filter:blur(22px) saturate(1.7);box-shadow:var(--shine),var(--sh1)}:root[data-ui=glass] .lbn .btn{background:color-mix(in srgb,var(--ink) 7%,transparent);box-shadow:none}
 :root[data-ui=glass] .lbc :is(.c-v,.c-s,.c-a,.c-d){border-radius:7px;padding:0 5px;font-weight:inherit;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 :root[data-ui=glass] .spw .lbr a{grid-template-columns:44px minmax(0,1fr) 20px;column-gap:14px}:root[data-ui=glass] .spw .hubl .lbs svg{width:24px;height:24px;grid-area:auto;transform:none;color:inherit;justify-self:center}:root[data-ui=glass] .lbr .lbs{grid-row:1/3;margin:0;align-self:center}:root[data-ui=glass] .lbr a>:is(b,span){grid-column:2}:root[data-ui=glass] .spw .lbr a>svg{grid-column:3}:root[data-ui=glass] .spw .hubl a>b:nth-last-child(2){grid-row:1/3;align-self:center}
 /* the older pages: name in the middle, the way back above it, no long introduction */
@@ -1224,10 +1227,26 @@ radial-gradient(75% 42% at 8% -2%,light-dark(#c3dcff,#143a68),transparent),radia
 :root[data-ui=glass] :is(.cb .folds,.set) .fold>summary{justify-content:flex-start;gap:14px}:root[data-ui=glass] :is(.cb .folds,.set) .fold>summary>span{flex:1}:root[data-ui=glass] :is(.cb .folds,.set) .fold>summary::before{content:var(--g,"·");flex:none;width:44px;height:38px;border-radius:12px;display:grid;place-items:center;font:700 14px/1 var(--dsp);color:light-dark(color-mix(in srgb,var(--t) 72%,#000),var(--t));background:color-mix(in srgb,var(--t) 20%,transparent)}
 :root[data-ui=glass] .cb .folds .fold:nth-of-type(4n+1){--t:light-dark(#e0a100,#ffcf66);--g:"-en"}:root[data-ui=glass] .cb .folds .fold:nth-of-type(4n+2){--t:light-dark(#0b8f86,#6fdcd3);--g:"„ “"}:root[data-ui=glass] .cb .folds .fold:nth-of-type(4n+3){--t:light-dark(#7a45c9,#c7a6f5);--g:"?"}:root[data-ui=glass] .cb .folds .fold:nth-of-type(4n+4){--t:light-dark(#1f6fe5,#8bb8ff);--g:"+"}
 :root[data-ui=glass] .set .fold{--t:light-dark(#4d6480,#b3c5da)}:root[data-ui=glass] .set .fold[data-sf=level]{--t:light-dark(#1f6fe5,#8bb8ff);--g:"A2"}:root[data-ui=glass] .set .fold[data-sf=ai]{--t:light-dark(#7a45c9,#c7a6f5);--g:"AI"}:root[data-ui=glass] .set .fold[data-sf=cards]{--t:light-dark(#e0a100,#ffcf66);--g:"Aa"}:root[data-ui=glass] .set .fold[data-sf=voice]{--t:light-dark(#2f8f3f,#8fe09c);--g:"„ “"}:root[data-ui=glass] .set .fold[data-sf=sync]{--t:light-dark(#0a86b8,#7dd3f7);--g:"⇄"}:root[data-ui=glass] .set .fold[data-sf=data]{--t:light-dark(#d9641a,#ffb07a);--g:"↓"}
+/* the lists of the library: a name above each, the sign carries the colour */
+.lbw .grp{display:grid;gap:8px}.lbw .grp>h2{margin:10px 6px 0;font:600 15px/1.2 var(--txt);color:var(--mut);text-align:left;letter-spacing:0}:root[data-ui=glass] .lbw .grp .hubl{margin:0}
+.lbgo{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 16px;border-radius:26px;background:var(--pan);box-shadow:var(--shine),var(--sh1)}.lbgo .lbs{margin:0}.lbgo small{display:block;color:var(--mut);font-size:15px}.lbgo b{display:block;font-size:17px;font-weight:600;line-height:1.25;text-wrap:balance}.lbgo .pri{min-height:44px;padding:0 20px}
+.lbq{position:relative}.lbq .field{width:100%;height:50px;border-radius:999px;padding:0 20px 0 48px;font-size:17px}.lbq svg{position:absolute;left:17px;top:14px;width:22px;height:22px;color:var(--mut);pointer-events:none}:root[data-ui=glass] .lbq .field{border-radius:999px}#lbr{display:grid;gap:10px}#lbr p{text-align:center}
+.lbw .hubl button{display:grid;font:inherit;color:inherit;width:100%;text-align:left}
+@media(min-width:900px){.lb2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:start}:root[data-ui=glass] .spw .lb2 .hubl{grid-template-columns:minmax(0,1fr)}}@media(max-width:899px){.lb2{display:grid;gap:14px}}
+/* what the sync light means */
+.lamp{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:4px;font-size:16px}.lamp li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:8px;align-items:center;min-height:34px}.lamp .sync{border:0;background:none!important;box-shadow:none!important;min-height:0;padding:0;width:44px;justify-content:center}
+/* add: a photo, a file or text, open at once */
+.addm{display:grid;gap:14px;margin-bottom:14px}.add2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.addb{position:relative;display:grid;justify-items:center;align-content:center;gap:4px;min-height:136px;padding:16px 10px;text-align:center;border-radius:22px;border:1px solid var(--line);background:var(--in,var(--bg));cursor:pointer}.addb input{position:absolute;width:1px;height:1px;opacity:0}.addb svg{width:34px;height:34px;color:light-dark(#1f6fe5,#8bb8ff);stroke-width:1.7}.addb b{font-size:17px}.addb small{color:var(--mut);font-size:14px}.addb:focus-within{outline:3px solid var(--der);outline-offset:2px}.addb.over{border-color:var(--ink)}
+:root[data-ui=glass] #v-add{max-width:704px;margin-inline:auto}.addm textarea{min-height:104px}.addm .row>*{flex:1 1 auto}.addm .row>.sel{flex:1 1 170px;min-width:0}.addm .status{scroll-margin-bottom:120px}:root[data-ui=glass] :is(input,textarea)::placeholder{color:var(--mut);opacity:1}.addm.over .addb{border-color:var(--blue,#5b9dff)}.addm .row .pri{flex:2 1 160px;min-height:52px}.addm .files:empty,.addm .status:empty{display:none}
+.wact a[href="#add"] svg,.lkadd svg,.gl svg{flex:none}.lkadd{justify-self:start}:root[data-ui=glass] .lkadd{justify-self:center}:root[data-ui=glass] .landing>.mut{text-align:center}:root:not([data-ui=glass]) .gx{display:none}
+@media(max-width:600px){:root[data-ui=glass] .wact{grid-template-columns:repeat(2,minmax(0,1fr))}:root[data-ui=glass] .wact a[href="#add"]{grid-column:1/-1}}
+/* the topic of the day */
+.tpb{justify-self:center;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--in,var(--pan));box-shadow:var(--shine,none),0 0 0 1px var(--line);color:var(--ink);font:600 16px/1.2 var(--txt,inherit)}.tpb small{color:var(--mut);font-size:15px;font-weight:500}.tpb svg{width:16px;height:16px;transform:rotate(-90deg);color:var(--mut)}#sp .tpb{display:flex;margin:0 auto 12px}
+.tpl{display:grid;gap:14px;padding:24px 18px calc(24px + env(safe-area-inset-bottom))}.tpl h2{padding-right:52px}.tpl h3{margin:0 4px -6px;font-size:15px;color:var(--mut);font-weight:600}.tpl .tpg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.tpl .btn{min-height:50px;padding:6px 12px;border-radius:18px;white-space:normal;line-height:1.2;justify-content:center;text-align:center}.tpl .btn.all{grid-column:1/-1}
 /* two list rows that did not fit */
 .gcb summary{flex-wrap:wrap}.gcb summary .pill{white-space:normal;flex:none;max-width:100%}.gcb summary>span:last-child{flex:1 1 200px;min-width:0}
 .trow{grid-template-columns:minmax(0,1fr)}.trow b{overflow-wrap:normal}@media(min-width:760px){.trow{grid-template-columns:minmax(0,1fr) auto}}
-@media(prefers-reduced-transparency:reduce){:root[data-ui=glass]{--pan:light-dark(#fff,#1a202b);--in:light-dark(#fff,#262e3b);--fl:light-dark(#fff,#1f2632)}:root[data-ui=glass] body::before{background:var(--bg)}:root[data-ui=glass] .sheet .box{background:var(--bg)}}
+@media(prefers-reduced-transparency:reduce){:root[data-ui=glass]{--pan:light-dark(#fff,#16191f);--in:light-dark(#fff,#21252d);--fl:light-dark(#fff,#2a2f38)}:root[data-ui=glass] body::before{background:var(--bg)}:root[data-ui=glass] .sheet .box{background:var(--bg)}}
 @media(prefers-contrast:more){:root[data-ui=glass]{--mut:light-dark(#2f3744,#d3d9e3);--line:light-dark(rgb(16 36 72/.4),rgb(255 255 255/.45))}}
 </style>
 <link rel="manifest" href="manifest.webmanifest">
@@ -1239,7 +1258,7 @@ radial-gradient(75% 42% at 8% -2%,light-dark(#c3dcff,#143a68),transparent),radia
 <meta name="apple-mobile-web-app-title" content="Wortschatz">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="app-build" content="f816c14a7d">
+<meta name="app-build" content="7bbb97c689">
 </head>
 <body>
 <header class="top">
@@ -1323,7 +1342,7 @@ radial-gradient(75% 42% at 8% -2%,light-dark(#c3dcff,#143a68),transparent),radia
 <section class="view" id="v-words" hidden>
   <div class="wtop">
     <div><h1 class="ttl">My words</h1><p class="mut" id="wsum"></p></div>
-    <div><div class="wact"><a class="pri" href="#review">Practise <b id="cntDue"></b></a><a class="btn" href="#flash">Flashcards</a><a class="btn" href="#add">Add words</a></div><b id="cntWords" hidden></b><div id="gwrap"></div></div>
+    <div><div class="wact"><a class="pri" href="#review">Practise <b id="cntDue"></b></a><a class="btn" href="#flash">Flashcards</a><a class="btn" href="#add"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.500" r="3.700"/></svg><span>Add words<span class="gx">, a photo or text</span></span></a></div><b id="cntWords" hidden></b><div id="gwrap"></div></div>
   </div>
   <div class="wctl">
     <input class="field" id="wq" type="search" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Search German or English" autocomplete="off" aria-label="Search your words">
@@ -1352,24 +1371,17 @@ radial-gradient(75% 42% at 8% -2%,light-dark(#c3dcff,#143a68),transparent),radia
 <section class="view" id="v-add" hidden>
   <div class="addh"><h1 class="ttl">Add words</h1><button class="btn" data-act="addback">Close</button></div>
   <div class="addg">
-    <details class="fold addw" data-w="list"><summary><span><b>A list, a photo or a file</b><small>Also PDF, Word, or a link from your teacher</small></span></summary>
-      <div class="stack">
-        <label class="drop" id="drop">
-          <input type="file" id="file" multiple accept="image/*,.heic,.docx,.pdf,.txt,.csv,.md">
-          <b>Choose a photo, Word file, PDF or text file</b>
-          <span class="mut">or drop it here. Photos of signs, menus, letters, book pages and handwritten notes all work.</span>
-        </label>
-        <div class="files" id="files"></div>
-        <textarea class="field" id="paste" autocorrect="off" spellcheck="false" placeholder="Or paste a list of words (one per line) or any German text" aria-label="Words or German text to import"></textarea>
-        <div class="row">
-          <select class="sel" id="impKeep" aria-label="Which words"><option value="useful">Pick the useful words</option><option value="all">Take every word in my list</option></select>
-          <button class="pri" data-act="import">Find words</button>
-        </div>
-        <p class="status" id="impStatus" aria-live="polite"></p>
-        <div class="row" id="impAlt" hidden></div>
-        <p><button class="btn" data-act="shpaste">Paste from my teacher</button></p>
+    <section class="panel addm" aria-label="From a photo, a file or a text">
+      <div class="add2">
+        <label class="addb"><input type="file" id="pic" multiple accept="image/*"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.500" r="3.700"/></svg><b>Photo</b><small>Screenshot or camera</small></label>
+        <label class="addb" id="drop"><input type="file" id="file" multiple accept="image/*,.heic,.docx,.pdf,.txt,.csv,.md"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l5 5v13H6zM14 3v5h5M9 13h7M9 17h7"/></svg><b>File</b><small>PDF, Word or text</small></label>
       </div>
-    </details>
+      <div class="files" id="files"></div>
+      <textarea class="field" id="paste" autocorrect="off" spellcheck="false" placeholder="Or paste here: a list of words, a message, any German text" aria-label="Words or German text to import"></textarea>
+      <div class="row"><button class="btn" data-act="addclip">Paste</button><select class="sel" id="impKeep" aria-label="Which words"><option value="useful">Pick the useful words</option><option value="all">Take every word in my list</option></select><button class="pri" data-act="import">Find words</button></div>
+      <p class="status" id="impStatus" aria-live="polite"></p>
+      <div class="row" id="impAlt" hidden></div>
+    </section>
     <details class="fold addw" data-w="topic"><summary><span><b>A topic</b><small>For example pumps, or at the doctor</small></span></summary>
       <div class="stack">
         <button class="btn" data-act="disc" data-m="around">Words around the ones I saved</button>
@@ -1384,6 +1396,7 @@ radial-gradient(75% 42% at 8% -2%,light-dark(#c3dcff,#143a68),transparent),radia
       <div id="manBox"></div>
       <datalist id="manLists"></datalist>
     </details>
+    <p><button class="lnk" data-act="shpaste">I have a link or a list from my teacher</button></p>
   </div>
   <div class="out" id="impOut"></div>
 </section>
@@ -1415,7 +1428,7 @@ const endOfToday = () => addDays(startOfDay(), 1) - 1;
 const whenText = t => { const d = Math.round((startOfDay(t) - startOfDay()) / DAY); return d <= 0 ? 'later today' : d === 1 ? 'tomorrow' : d < 7 ? 'on ' + new Date(t).toLocaleDateString('en-GB', { weekday: 'long' }) : 'on ' + new Date(t).toLocaleDateString('en-GB', { day: 'numeric', month: 'short' }); };
 const fold = s => String(s || '').toLowerCase().replace(/ä|ae/g, 'a').replace(/ö|oe/g, 'o').replace(/ü|ue/g, 'u').replace(/ß/g, 'ss').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/\s+/g, ' ').trim();
 // bump when grammar.json, extras.json or dict.json change, so devices fetch the new copy instead of a cached one
-const DATA_V = '28';
+const DATA_V = '29';
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const an = L => (/^A/.test(L) ? 'an ' : 'a ') + L;
 const ALL_LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -1607,6 +1620,8 @@ async function writeProf() {
 function putWord(w) { w.updated = Date.now(); S.words.set(w.id, w); S.wv = (S.wv || 0) + 1; persist(); enqueue(w.id, { op: 'set', data: clone(w) }); renderLive(); }
 function removeWord(id) { S.words.delete(id); S.wv = (S.wv || 0) + 1; persist(); enqueue(id, { op: 'del', t: Date.now() }); renderLive(); }
 function setMode(m) { S.mode = m; renderSync(); }
+// what the light at the top means, in the sync settings
+const lampHTML = () => `<ul class="lamp">${[['ok', 'Everything is saved and synced'], ['wait', 'Saving or waiting. It goes on by itself'], ['offline', 'Offline: it syncs later by itself'], ['err', 'A problem: look here'], ['off', 'Only on this device, no sync']].map(([k, t]) => `<li><span class="sync" data-s="${k}"><i></i></span>${t}</li>`).join('')}</ul>`;
 function renderSync() {
   const n = S.pend.size + (profDirty && S.pdoc ? 1 : 0) + (S.db && S.db.pending ? S.db.pending() : 0);
   const off = navigator.onLine === false, gErr = () => SA_ON && GHS && GHS.err(); // read only once sync has started
@@ -1653,7 +1668,7 @@ function connect() {
         for (const [k, v] of Object.entries(S.prof.gram || {})) { const r = gram[k] || {}; const m = Object.assign({}, r, v); if (r.best != null && !(v.best >= r.best)) { m.best = r.best; m.of = r.of; } if (v.done == null && r.done != null) m.done = r.done; gram[k] = m; }
         S.prof.gram = gram;
         S.prof.gcards = Object.assign({}, remote.gcards, S.prof.gcards);
-        const j = mergeProf(S.prof, remote); S.prof.seenT = j.seenT; S.prof.lt = j.lt; S.prof.miss = j.miss; S.prof.pat = j.pat; S.prof.mins = j.mins; for (const k of ['got', 'code', 'mv', 'act']) S.prof[k] = j[k]; if (!S.prof.cap && j.cap) S.prof.cap = j.cap; // tricks and reads seen on either device
+        const j = mergeProf(S.prof, remote); S.prof.seenT = j.seenT; S.prof.lt = j.lt; S.prof.miss = j.miss; S.prof.pat = j.pat; S.prof.mins = j.mins; for (const k of ['got', 'code', 'mv', 'act', 'topic', 'topicT']) if (j[k] !== undefined) S.prof[k] = j[k]; if (!S.prof.cap && j.cap) S.prof.cap = j.cap; // tricks and reads seen on either device
         return;
       }
       const old = !(remote.v >= 3);
@@ -2475,9 +2490,12 @@ function answerArt(a) {
 
 // ---------- add more: files, photos, lists, discover
 const F = { files: [], parts: [], part: 0, imgs: [], keep: 'useful', source: 'list' };
-function setImpStatus(t, err) { const el = $('#impStatus'); el.textContent = t || ''; el.classList.toggle('err', !!err); }
+function setImpStatus(t, err) { const el = $('#impStatus'); el.textContent = t || ''; el.classList.toggle('err', !!err); if (err && el.offsetParent) el.scrollIntoView({ block: 'nearest', behavior: SMOOTH() }); }
+// short lines with no full stop are a list of words, not a text: then every line counts
+const isWordList = t => { const L = t.split(/\r?\n/).map(x => x.trim()).filter(Boolean); return L.length > 0 && L.filter(x => x.length < 70 && x.split(/\s+/).length < (L.length > 1 ? 10 : 4) && !/[.!?]$/.test(x)).length >= L.length * .8; };
 function renderFiles() { $('#files').innerHTML = F.files.map((f, i) => `<span class="fchip">${esc(f.name)}<button data-act="rmfile" data-i="${i}" aria-label="Remove ${esc(f.name)}">${ICON.x}</button></span>`).join(''); }
-function addFiles(list) { openAdd('list'); for (const f of list) if (F.files.length < 12) F.files.push(f); renderFiles(); setImpStatus(F.files.length ? 'Press Find words when you are ready.' : ''); }
+function addFiles(list) { openAdd('list'); for (const f of list) if (F.files.length < 12) F.files.push(f); renderFiles(); filesNote(); }
+const filesNote = () => setImpStatus(F.files.length ? `${F.files.length} ${F.files.length === 1 ? 'file' : 'files'} ready. Now press Find words.` : ''), filesOut = () => { if (F.files.length) { F.files = []; renderFiles(); } };
 function loadScript(src) { return new Promise((res, rej) => { const s = document.createElement('script'); s.crossOrigin = 'anonymous'; s.src = src; s.onload = res; s.onerror = () => rej({ code: 'lib' }); document.head.append(s); }); }
 async function docxText(f) {
   if (!window.JSZip) await loadScript('https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js');
@@ -2557,6 +2575,7 @@ async function runImport(next, viaBridge) {
       }
       text = text.trim();
       if (!text && !F.imgs.length) { setImpStatus('Choose a file or photo, or paste some words first.', true); return; }
+      if (F.keep !== 'all' && !F.imgs.length && isWordList(text)) F.keep = $('#impKeep').value = 'all';
       // offline only "Take every word in my list" can run (on the built-in dictionary, below)
       if (navigator.onLine === false && (F.imgs.length || F.keep !== 'all')) { setImpStatus(F.imgs.length ? 'You are offline. Reading photos needs the internet.' : 'You are offline. Picking the useful words needs the internet. Choose “Take every word in my list” to use the built-in dictionary, or add a word yourself below.', true); return; }
       if (F.imgs.length) {
@@ -3594,10 +3613,11 @@ ${lessons.length ? `<section><h2>Go deeper</h2><div class="stack">${lessons.map(
 }
 
 // ---------- Look up: a clean start page instead of an old word
+const I_CAM = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.500" r="3.700"/></svg>';
 function landingHTML() {
   const lk = w => w.looked || (w.source === 'lookup' ? (w.seen || w.added || 0) : 0);
   const recent = [...S.words.values()].filter(lk).sort((a, b) => lk(b) - lk(a)).slice(0, 8);
-  return `<div class="landing"><p class="mut">Type any word above, German or English. Spelling mistakes and missing umlauts are fine. Every word you look up is saved for review.</p>${recent.length ? `<p class="lhh">Your last searches</p><div class="chips">${recent.map(w => `<button class="chip" data-act="open" data-id="${esc(w.id)}">${w.pos === 'noun' && w.article ? `<span class="a-${gcls(w)}">${esc(w.article)}</span>` : ''}<span>${esc(w.word)}</span><small>${esc(w.english)}</small></button>`).join('')}</div>` : ''}</div>`;
+  return `<div class="landing"><p class="mut">Type any word above, German or English. Spelling mistakes and missing umlauts are fine. Every word you look up is saved for review.</p><a class="btn lkadd" href="#add">${I_CAM}Photo or text</a>${recent.length ? `<p class="lhh">Your last searches</p><div class="chips">${recent.map(w => `<button class="chip" data-act="open" data-id="${esc(w.id)}">${w.pos === 'noun' && w.article ? `<span class="a-${gcls(w)}">${esc(w.article)}</span>` : ''}<span>${esc(w.word)}</span><small>${esc(w.english)}</small></button>`).join('')}</div>` : ''}</div>`;
 }
 
 // ---------- more synced collections: your stories and your own phrase topics
@@ -4693,7 +4713,7 @@ ${setFold('voice', 'Voice', 'How German is read aloud', `<div><h3>Voice</h3>${SA
 ${voices.length ? `<label class="vsel"><span>German voice on this device</span><select class="sel" id="setVoiceName">${voices.slice().sort((a, b) => VOICE_RANK(b) - VOICE_RANK(a)).map(v => `<option value="${esc(v.name)}" ${bestVoice() && v.name === bestVoice().name ? 'selected' : ''}>${esc(v.name)} (${esc(v.lang)})</option>`).join('')}</select></label>` : ''}
 <div class="row" style="margin-top:10px"><button class="btn" data-act="testvoice">Listen to a test sentence</button></div>
 <p>${voices.length ? `This device has ${voices.length} German voice${voices.length > 1 ? 's' : ''}; the app picks the most natural one (Natural, Enhanced or Premium voices sound best).` : (SA_ON ? 'This device has no German voice yet.' : 'This device has no German voice, so Claude reads aloud.')} For a better German voice: on iPhone and iPad, Settings → Accessibility → Spoken Content → Voices → German, then download Anna (Enhanced) or a Premium voice. On Windows, Settings → Time & language → Speech → Add voices → Deutsch. Then reopen this page.</p></div>`)}
-${setFold('sync', 'Sync between my devices', 'The same words on phone, iPad and laptop', `${SA_ON ? ghHTML() : `<div><h3>Sync</h3><p style="color:var(--ink)">${esc(sync)}</p><div class="row" style="margin-top:10px"><button class="btn" data-act="syncnow">Sync now</button></div></div>`}`)}
+${setFold('sync', 'Sync between my devices', 'The same words on phone, iPad and laptop', `${SA_ON ? ghHTML() : `<div><h3>Sync</h3><p style="color:var(--ink)">${esc(sync)}</p>${lampHTML()}<div class="row" style="margin-top:10px"><button class="btn" data-act="syncnow">Sync now</button></div></div>`}`)}
 ${setFold('data', 'My data, backup, updates, widget', `${S.words.size} words`, `${diagHTML()}
 ${SA_ON ? saSetHTML() : `<div><h3>Your data</h3><div class="row"><button class="btn" data-act="exp" data-f="csv">Download for Anki or Excel (.csv)</button><button class="btn" data-act="exp" data-f="json">Download a backup (.json)</button><button class="btn" data-act="copyall">Copy the list</button><button class="btn" data-act="restore">Restore a backup</button><button class="btn" data-act="exp" data-f="widget">Widget snapshot (.json)</button></div><p>${S.words.size} words saved in your Claude account.</p><p><b>Using the app outside Claude?</b> It keeps its own words. Press <b>Copy all my words</b>, open <a href="https://ssinghm16.github.io/wortschatz/" target="_blank" rel="noopener noreferrer">ssinghm16.github.io/wortschatz</a> and press <b>Paste my words</b> there. Do it again whenever you have added words here.</p><div class="row"><button class="pri" data-act="copybk">Copy all my words</button><button class="btn" data-act="pastebk">Paste my words</button></div><p>Widget snapshot: the home-screen widget runs in the free Scriptable app on iPhone and iPad (it is not part of this app). Save the file to iCloud Drive → Scriptable.</p><p>When Claude cannot answer (for example when your usage limit is reached), lookups use a built-in dictionary from Wiktionary (CC BY-SA 4.0, via kaikki.org) with example sentences from tatoeba.org (CC BY 2.0 FR), and everything else can be asked in ChatGPT with one copy and paste.</p></div>
 <div><h3>On your iPhone and iPad</h3><p style="color:var(--ink)">Open this page's claude.ai link in the Claude app or in Safari while signed in to the same Claude account. In Safari, tap Share, then Add to Home Screen, to get an icon that opens it straight away. The page needs an internet connection to open; once it is open, reviews keep working if the connection drops and your changes sync when it returns.</p></div>
@@ -4916,7 +4936,7 @@ async function route() {
   if (v === 'grammar') S.lastG = key;
   const gTab = $('#tabs a[data-v=grammar]'); if (gTab) gTab.setAttribute('href', '#' + (v === 'grammar' ? 'grammar' : (S.lastG || 'grammar')));
   if (v === 'home') renderHome();
-  if (v === 'speak') { if (['build', 'who', 'start', 'now'].includes(r.sub)) SP.tab = r.sub; if (r.way) { SP.w = r.way; if (X && X.ways && !ways().some(w => w.id === r.way)) S.prof.place = ''; } renderSpeak(); }
+  if (v === 'speak') { if (['build', 'who', 'start', 'now'].includes(r.sub)) SP.tab = r.sub; if (r.way) { SP.w = SP.want = r.way; if (X && X.ways && ![...ways(), ...daySits(topicNow()).map(s => wayOf(s.w))].some(w => w.id === r.way)) S.prof.place = ''; } renderSpeak(); }
   if (v === 'codes') renderCodes(r.sub, r.id2); if (v === 'learn3') renderLearn3(); if (v === 'say3') renderSay3(); if (v === 'home' && prevKey !== key) { S.mvOpen = false; renderHome(); }
   if (v === 'topic') { const go = () => { if (S.hkey === key) renderTopic(r.id2); }; if (X && packGet(r.id2)) go(); else Promise.all([loadExtras(), S.colsP]).then(go, go); }
   if (v === 'mistakes') renderMistakes();
@@ -5053,7 +5073,7 @@ const ACT = {
   grade: b => grade(Number(b.dataset.g)),
   art: b => answerArt(b.dataset.a),
   dnext: () => { D.cur = null; renderDrill(); },
-  rmfile: b => { F.files.splice(Number(b.dataset.i), 1); renderFiles(); },
+  rmfile: b => { F.files.splice(Number(b.dataset.i), 1); renderFiles(); filesNote(); },
   import: () => { F.lname = ''; runImport(false); },
   nextpart: () => runImport(true),
   disc: b => discover(b.dataset.m, b.dataset.t),
@@ -5162,6 +5182,7 @@ Object.assign(ACT, {
     if (!idx.length && !had.length) { toast('Tick at least one word first.'); return; }
     for (const i of idx) storeWord(p.words[i], p.source, false, list);
     for (const w of had) putWord(withList(S.words.get(w.id), list));
+    filesOut();
     p.list = list;
     toast(`Added ${idx.length} word${idx.length === 1 ? '' : 's'}${list ? ` to “${list}”` : ''}.${had.length ? ` ${had.length} you already had ${had.length === 1 ? 'is' : 'are'} in that list now too.` : ''}`);
     showPicker(p);
@@ -5298,7 +5319,7 @@ document.addEventListener('click', e => {
 });
 // appearance: Automatic, Light or Dark. Kept in localStorage 'wb.theme' on this device only; it is not synced or put in backups.
 const GL = () => document.documentElement.dataset.ui === 'glass', UI = { v: '', note: 0 };   // UI: the choice of this visit, for a browser that saves nothing
-const THEME_C = { light: '#ffffff', dark: '#0f1216' }, THEME_G = { light: '#e2edfc', dark: '#0e1827' };
+const THEME_C = { light: '#ffffff', dark: '#0f1216' }, THEME_G = { light: '#e2edfc', dark: '#131924' };
 function applyTheme(t) {
   t = t === 'light' || t === 'dark' ? t : '';
   const r = document.documentElement;
@@ -5647,7 +5668,7 @@ document.addEventListener('change', e => {
   if (e.target.id === 'setVoiceName') { S.prof.voiceName = e.target.value; saveProf(); say('Guten Morgen! Wie geht es dir?'); }
   if (e.target.id === 'setNew') { S.prof.newPerDay = Math.max(0, Math.min(100, Math.round(Number(e.target.value) || 0))); saveProf(); renderDue(); }
   if (e.target.id === 'wlvl' || e.target.id === 'wsort') { wShow = 300; renderWords(); }
-  if (e.target.id === 'file') { addFiles(e.target.files); e.target.value = ''; }
+  if (e.target.id === 'file' || e.target.id === 'pic') { addFiles(e.target.files); e.target.value = ''; }
   if (e.target.id === 'restoreFile' && e.target.files[0]) { restore(e.target.files[0]); e.target.value = ''; }
 });
 let wqT = 0;
@@ -5659,14 +5680,15 @@ $('#umls').addEventListener('click', e => {
   i.focus(); try { i.setSelectionRange(s + 1, s + 1); } catch (er) {}
   syncClr();
 });
-const drop = $('#drop');
-['dragenter', 'dragover'].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.add('over'); }));
-['dragleave', 'drop'].forEach(t => drop.addEventListener(t, e => { e.preventDefault(); drop.classList.remove('over'); }));
+const drop = $('.addm'), dropF = e => e.dataTransfer && [...e.dataTransfer.types].includes('Files');
+['dragenter', 'dragover'].forEach(t => drop.addEventListener(t, e => { if (!dropF(e)) return; e.preventDefault(); drop.classList.add('over'); }));
+['dragleave', 'drop'].forEach(t => drop.addEventListener(t, e => { if (t === 'dragleave' ? drop.contains(e.relatedTarget) : !dropF(e)) return; e.preventDefault(); drop.classList.remove('over'); }));
 drop.addEventListener('drop', e => { if (e.dataTransfer && e.dataTransfer.files.length) addFiles(e.dataTransfer.files); });
 document.addEventListener('paste', e => {
-  if (S.view !== 'add' || !e.clipboardData) return;
+  if (!['add', 'home', 'words', 'lookup'].includes(S.view) || !e.clipboardData) return;
+  if (e.clipboardData.getData('text/plain').trim()) return;   // cells from Excel come as text and as a picture: the text is what is wanted
   const imgs = [...e.clipboardData.files].filter(f => /^image\//.test(f.type));
-  if (imgs.length) { e.preventDefault(); addFiles(imgs.map((f, i) => new File([f], `pasted-image-${i + 1}.png`, { type: f.type }))); }
+  if (imgs.length) { e.preventDefault(); if (S.view !== 'add') { closeSheet(); location.hash = 'add'; } addFiles(imgs.map((f, i) => new File([f], `pasted-image-${i + 1}.png`, { type: f.type }))); }
 });
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape' && !$('#sheet').hidden) { e.preventDefault(); closeSheet(); return; }
@@ -5949,7 +5971,7 @@ if (SA_ON) {
   renameAI(document.body);
   Object.assign(ERR, {
     no_claude: 'No AI is connected yet. In Settings → AI connections, add a free Gemini key (or a ChatGPT or Claude\u2060 key). Meanwhile the built-in dictionary works, and you can copy the request into the ChatGPT, Claude\u2060 or Gemini website.',
-    images_unavailable: 'Connect an AI in Settings → AI connections to read photos.',
+    images_unavailable: 'Reading a photo needs an AI (Settings → AI connections, a Gemini key is free). Without one, on iPhone or iPad: open the photo in Photos, hold your finger on the text, choose Copy, and paste it here.',
     bad_key: 'Your {p} key was not accepted. Check it in Settings → AI connections.',
     no_credit: 'Your {p} account has no API credit left. Add credit on the {f} website, or connect another AI in Settings.',
     model_missing: 'The {p} model in Settings was not found. Choose another model there.',
@@ -6033,6 +6055,7 @@ function mergeProf(a, b) {
   m.miss = mergeBy(a.miss, b.miss, 'u'); m.pat = mergeBy(a.pat, b.pat, 't'); m.code = mergeBy(a.code, b.code, 't'); m.mv = mergeBy(a.mv, b.mv, 't'); m.got = mergeBy(a.got, b.got, 't'); for (const k of Object.keys(m.got)) for (const f of ['s', 'y']) { const v = Math.max((((a.got || {})[k] || {})[f]) || 0, (((b.got || {})[k] || {})[f]) || 0); if (v) m.got[k] = Object.assign({}, m.got[k], { [f]: v }); }
   m.act = Object.assign({}, b.act, a.act);
   m.mins = Object.assign({}, b.mins); for (const [k, v] of Object.entries(a.mins || {})) m.mins[k] = Math.max(v, m.mins[k] || 0);
+  { const t = (a.topicT || 0) >= (b.topicT || 0) ? a : b; if (t.topicT) { m.topic = t.topic || ''; m.topicT = t.topicT; } }
   m.updated = Math.max(a.updated || 0, b.updated || 0);
   return m;
 }
@@ -6368,7 +6391,7 @@ function ghHTML() {
   const note = `<p class="mut">${secret} The token is stored only in this browser, for this web address. ${saShared('it')}</p>
 <p class="mut">GitHub’s free limits are 5,000 requests an hour per token and about 80 changes a minute. The app sends changes in groups, so normal use stays well below them.</p>`;
   const e = GHS && GHS.err(), renew = e && (e.code === 'gh_token' || e.code === 'gh_scope');
-  if (on) return `<div id="set-sync"><h3>Sync between your devices</h3><p style="color:var(--ink)" id="ghstat">${esc(ghStatus())}</p>
+  if (on) return `<div id="set-sync"><h3>Sync between your devices</h3><p style="color:var(--ink)" id="ghstat">${esc(ghStatus())}</p>${lampHTML()}
 ${renew ? `<p><a href="${tokUrl}" target="_blank" rel="noopener noreferrer">Make a new token</a> (keep only “gist” ticked and set an expiry date), then paste it here to sync again.</p>${tokIn}` : ''}
 <div class="row" style="margin-top:10px"><button class="btn" data-act="syncnow">Sync now</button><button class="btn" data-act="ghcopy">Copy the connection</button><button class="lnk" data-act="ghcode">Show the code for another device</button><button class="lnk" data-act="ghoff">Stop syncing on this device</button></div><p class="status" id="ghst" aria-live="polite"></p><p class="mut">“Copy the connection” is for a second place on your own devices, for example Safari: press “Paste the connection” there. It holds your token, so paste it nowhere else.</p>${note}</div>`;
   return `<div id="set-sync"><h3>Sync between your devices</h3><p>Your words are saved on this device. To see the same words on your iPhone, iPad and laptop, the app can keep one secret (unlisted) file in a free GitHub account.</p>
@@ -6502,12 +6525,12 @@ function cleanProf(p) {
   o.seenT = {}; if (obj(p.seenT)) for (const [k, v] of Object.entries(p.seenT)) if (/^[tsfr]-\d{1,4}$/.test(k) && n(v, 0, 1e6)) o.seenT[k] = Math.round(v);
   if (LEVELS.includes(p.cap)) o.cap = p.cap; for (const k of ['allLv', 'timeOn', 'hindi']) if (typeof p[k] === 'boolean') o[k] = p[k];
   o.miss = cleanMiss(p.miss); o.pat = {}; if (obj(p.pat)) for (const [k, v] of Object.entries(p.pat)) if (/^[kvipxzwd]$/.test(k) && obj(v)) o.pat[k] = { n: n(v.n, 0, 6) ? Math.round(v.n) : 0, t: tstamp(v.t) || 1 };
-  if (['', 'o', 'f'].includes(p.place)) o.place = p.place; if (typeof p.tech === 'boolean') o.tech = p.tech;
+  if (['', 'o', 'f'].includes(p.place)) o.place = p.place; if (typeof p.topic === 'string' && /^[a-z]{0,20}$/.test(p.topic)) o.topic = p.topic; if (p.topicT > 0) o.topicT = Number(p.topicT); if (typeof p.tech === 'boolean') o.tech = p.tech;
   const dk = v => /^\d{4}-\d\d-\d\d$/.test(String(v)) ? String(v) : '';
   o.code = {}; if (obj(p.code)) for (const [k, v] of Object.entries(p.code)) if (/^c-[a-z0-9-]{1,40}$/.test(k) && obj(v)) o.code[k] = { n: n(v.n, 0, 5) ? Math.round(v.n) : 0, t: tstamp(v.t) || 1 };
   o.mv = {}; if (obj(p.mv)) for (const [k, v] of Object.entries(p.mv)) if (/^m\d{1,4}$/.test(k) && obj(v)) { const q = o.mv[k] = { ok: v.ok === true, t: tstamp(v.t) || 1, d: dk(v.d) }; if (typeof v.did === 'boolean') q.did = v.did; }
   if (obj(p.mvd) && dk(p.mvd.d) && /^m\d{1,4}$/.test(String(p.mvd.id))) o.mvd = { d: dk(p.mvd.d), id: String(p.mvd.id), r: str(p.mvd.r, 12), y: /^m\d{1,4}$/.test(String(p.mvd.y)) ? String(p.mvd.y) : '', n: n(p.mvd.n, 1, 999) ? Math.round(p.mvd.n) : 1 };
-  o.got = {}; if (obj(p.got)) for (const [k, v] of Object.entries(p.got).slice(0, 4000)) if (/^[wpc]:.{1,120}$/.test(k) && obj(v)) o.got[k] = Object.assign({ n: v.n > 0 ? 1 : 0, t: tstamp(v.t) || 1 }, tstamp(v.f) ? { f: tstamp(v.f) } : {}, tstamp(v.s) ? { s: tstamp(v.s) } : {}, tstamp(v.y) ? { y: tstamp(v.y) } : {});
+  o.got = {}; if (obj(p.got)) for (const [k, v] of Object.entries(p.got).slice(0, 4000)) if (/^[wpcty]:.{1,120}$/.test(k) && obj(v)) o.got[k] = Object.assign({ n: v.n > 0 ? 1 : 0, t: tstamp(v.t) || 1 }, tstamp(v.f) ? { f: tstamp(v.f) } : {}, tstamp(v.s) ? { s: tstamp(v.s) } : {}, tstamp(v.y) ? { y: tstamp(v.y) } : {});
   o.act = {}; if (obj(p.act)) for (const [k, v] of Object.entries(p.act)) if (/^\d{4}-\d\d-\d\d$/.test(k) && v) o.act[k] = 1;
   o.mins = {}; if (obj(p.mins)) for (const [k, v] of Object.entries(p.mins)) if (/^\d{4}-\d\d-\d\d$/.test(k) && n(v, 0, 1440)) o.mins[k] = Math.round(v);
   o.updated = tstamp(p.updated);
@@ -7472,8 +7495,8 @@ ${SP.test ? '' : spReelS() + spReelX() + spReelE()}
 <details class="fold" id="spw">${spWhy()}</details>${GL() ? placeSeg() : ''}
 ${PLACE() === 'f' ? '' : `<p class="lvn"><button class="lnk" data-act="sptech">${S.prof.tech === false ? 'Show CAD and pump sentences too' : 'Hide CAD and pump sentences'}</button></p>`}`;
   } else if (SP.tab === 'who') {
-    const W = ways(), i = Math.max(0, W.findIndex(w => w.id === SP.w));
-    body = `${placeSeg()}${W.length ? reel('w', 'Situation', W.map(w => ({ t: esc(w.sit), en: 1, s: esc(w.k.en) })), i, k => { SP.w = W[k].id; $('#who').innerHTML = wayHTML(W[k]); spSave(); }) : ''}<div id="who" aria-live="polite">${wayHTML(W[i])}</div>`;
+    const T1 = daySits(topicNow()).map(s => wayOf(s.w)), W = [...T1, ...ways().filter(w => !T1.includes(w))], tid = (topicNow() || {}).id; if (tid) { if (SP.wt !== tid && !SP.want && T1[0]) SP.w = T1[0].id; SP.wt = tid; SP.want = ''; } const i = Math.max(0, W.findIndex(w => w.id === SP.w));
+    body = `${GL() ? topicBtn() : placeSeg()}${W.length ? reel('w', 'Situation', W.map(w => ({ t: esc(w.sit), en: 1, s: esc(w.k.en) })), i, k => { SP.w = W[k].id; $('#who').innerHTML = wayHTML(W[k]); spSave(); }) : ''}<div id="who" aria-live="polite">${wayHTML(W[i])}</div>`;
   } else if (SP.tab === 'start') {
     const B = KIT().bank.filter(b => lvOk(b.lv)), cs = [...new Set(B.map(b => b.c))]; if (!cs.includes(SP.c)) SP.c = cs[0];
     if (GL()) body = `<p class="lbsub">What do you want to do?</p>${lbTiles('start', cs)}${lvNote()}`; else body = `<p class="tdsay">I want to …</p><div class="chips" role="group" aria-label="I want to">${cs.map(c => `<button class="chip" data-act="spc" data-v="${esc(c)}" aria-pressed="${c === SP.c}">${esc(c[0].toLowerCase() + c.slice(1))}</button>`).join('')}</div>
@@ -7498,7 +7521,7 @@ Object.assign(ACT, {
   sptech: () => { S.prof.tech = S.prof.tech === false; saveProf(); renderSpeak(); },
   spkind: b => { const g = b.dataset.v, L = kStarts().filter(q => q.g === g); SP.s = (L.find(q => q.id === (SP.last || {})[g]) || L[0]).id; spSave(); renderSpeak(); },
   spc: b => { SP.c = b.dataset.v; renderSpeak(); },
-  waykeep: () => { const W = ways(), w = W.find(w => w.id === SP.w) || W[0]; let n = 0; for (const [k, t] of [['s', 'With Sie: boss, customer, stranger.'], ['k', 'With du: colleague.'], ['c', 'Between friends.']]) if (rdStore({ de: w[k].de, en: w[k].en, level: w.lv, note: t + ' ' + w.ch }, 'Sie or du')) n++; toast(n ? 'Kept in your words, list “Sie or du”.' : 'You have these already.'); },
+  waykeep: () => { const w = wayOf(SP.w) || ways()[0]; let n = 0; for (const [k, t] of [['s', 'With Sie: boss, customer, stranger.'], ['k', 'With du: colleague.'], ['c', 'Between friends.']]) if (rdStore({ de: w[k].de, en: w[k].en, level: w.lv, note: t + ' ' + w.ch }, 'Sie or du')) n++; toast(n ? 'Kept in your words, list “Sie or du”.' : 'You have these already.'); },
   sprnd: () => { const g = spFix().s.g, s = pickN(kStarts().filter(q => SP.test || q.g === g), 1)[0], x = pickN(kIdeas(s), 1)[0], E = kEnds(s, x); SP.s = s.id; SP[spX(s)] = x.id; SP.e = E.length && Math.random() < .4 ? pickN(E, 1)[0].id : ''; SP.hide = !!SP.test; spSave(); renderSpeak(); },
   sphide: () => { SP.test = !SP.test; SP.hide = SP.test; renderSpeak(); scrollTo(0, 0); }, spshow: () => { SP.hide = false; renderSpeak(); const { s, x, e } = spFix(); say(kitSay(s, x, e).de, true); },
   spkeep: () => { const { s, x, e } = spFix(), o = kitSay(s, x, e); toast(rdStore({ de: o.de, en: o.en, level: s.lv, note: patInfo(s.s).trick }, 'My sentences') ? 'Kept in your words, list “My sentences”.' : 'You have this one already.'); },
@@ -7521,7 +7544,7 @@ const CODE_TO = { verb: ['tense', 'verb'], gender: ['gender', 'plural'], case: [
 const codes = () => ((X && X.codes) || []).filter(c => lvOk(c.lv)), codeP = id => (S.prof.code || {})[id], codeGot = id => ((codeP(id) || {}).n || 0) > 0;
 const CG = { id: '', i: -1, a: null, r: [] };   // the small game: which code, which question, the answer, right or wrong so far
 // the next code: one that waits for its second look, else the first new one
-function codeNow() { const L = codes(), due = c => { const p = codeP(c.id); return p && Date.now() > p.t + [1, 3, 8, 21, 60][Math.min(p.n, 4)] * DAY; }; return L.find(c => !codeP(c.id)) && L.filter(due).length < 3 ? L.find(c => !codeP(c.id)) : L.filter(due)[0] || L.find(c => !codeP(c.id)) || L.slice().sort((a, b) => codeP(a.id).t - codeP(b.id).t)[0]; }
+function codeNow() { const L = codes(), tc = daySits(topicNow()).map(s => L.find(c => c.id === s.c)).find(c => c && !codeP(c.id)); if (tc) return tc; const due = c => { const p = codeP(c.id); return p && Date.now() > p.t + [1, 3, 8, 21, 60][Math.min(p.n, 4)] * DAY; }; return L.find(c => !codeP(c.id)) && L.filter(due).length < 3 ? L.find(c => !codeP(c.id)) : L.filter(due)[0] || L.find(c => !codeP(c.id)) || L.slice().sort((a, b) => codeP(a.id).t - codeP(b.id).t)[0]; }
 const cSee = t => esc(t).replace(/-/g, '\u2060-\u2060'); // no line break inside -iert
 const codeHit = c => c.hit ? `<p class="mut">In the dictionary of this app: ${c.hit[0]} of ${c.hit[1]} nouns with this ending are ${esc(c.art)}.</p>` : '';
 // a wrong guess: the exception only when the question was about it, else the rule once more
@@ -7602,36 +7625,63 @@ let L3 = { row: [], i: 0, pick: -1, q: null, n: 0 };
 const l3Got = () => S.prof.got || {}, l3Count = () => Object.values(l3Got()).filter(v => v.n > 0).length, l3Today = () => Object.values(l3Got()).filter(v => v.n > 0 && dayKey(new Date(v.f || v.t)) === dayKey()).length;
 const l3Ex = w => { const e = w.examples || {}, top = lvIx(capLv()); return LEVELS.filter((_, i) => i <= top).reverse().map(l => e[l]).find(Boolean) || Object.values(e)[0] || null; };
 const l3Short = t => { const a = String(t || '').split(/[;,(]/)[0].trim(); return a || String(t || ''); };
-// one thing, from its key: w:<word id>, p:<topic>.<number>, c:<code id>
+// the topic of the day (content/days.txt). Only the date decides, so the app and both widgets show the same three situations, also offline. Monday to Friday work, at the weekend free time; a topic picked by hand stays until it is changed
+const dayNo = () => { const d = new Date(); return Math.round(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 864e5); };
+function dayPick() {
+  const D = (X && X.days) || [], P = PLACE(), n = dayNo(), k = Math.floor((n + 3) / 7), w = (n + 3) % 7, O = D.filter(d => d.w === 'o'), F = D.filter(d => d.w === 'f'); if (!O.length || !F.length) return null;
+  return P ? (L => L[n % L.length])(P === 'o' ? O : F) : w < 5 ? O[(k * 5 + w) % O.length] : F[(k * 2 + w - 5) % F.length];
+}
+// the older design has no button for the topic, so there only the day decides
+const topicNow = () => (GL() && ((X && X.days) || []).find(d => d.id === S.prof.topic)) || dayPick();
+const wayOf = id => ((X && X.ways) || []).find(w => w.id === id), daySits = d => d ? d.s.filter(s => wayOf(s.w)) : [], dayOf = id => ((X && X.days) || []).find(d => d.s.some(s => s.w === id));
+const topicBtn = () => { const t = topicNow(); return t ? `<button class="tpb" data-act="topics"><small>${S.prof.topic ? 'Your topic' : 'Topic today'}</small>${esc(t.t)}${ICON.back}</button>` : ''; };
+Object.assign(ACT, {
+  topics: () => { const D = X.days, t = topicNow(), b = d => `<button class="btn" data-act="topicset" data-v="${d.id}" aria-pressed="${S.prof.topic === d.id}">${esc(d.t)}</button>`, g = (h, w) => `<h3>${h}</h3><div class="tpg">${D.filter(d => d.w === w).map(b).join('')}</div>`; openSheet(`<div class="tpl"><h2>Pick a topic</h2><p class="mut">Words, sentences and codes then come from this topic.</p><div class="tpg"><button class="btn all" data-act="topicset" data-v="" aria-pressed="${!S.prof.topic}">A new one every day (today: ${esc((dayPick() || t).t)})</button></div>${g('Work', 'o')}${g('Free time', 'f')}<p class="mut">The two widgets follow the topic of the day too. If you pick one here, pick the same in each widget: hold the widget, then Edit Widget.</p></div>`); },
+  topicset: b => { S.prof.topic = b.dataset.v; S.prof.topicT = Date.now(); if (!(L3.i > 0 && L3.i < L3.row.length)) { L3.set = null; L3.row = []; } saveProf(); closeSheet(); if (S.view === 'speak') renderSpeak(); else if (S.view === 'home') renderHome(); toast(`Topic: ${topicNow().t}`); },
+});
+// one thing, from its key: t:<situation>.<number> a word of the topic, y:<situation> its sentence, w:<word id>, p:<pack>.<number>, c:<code id>
 function l3Thing(key) {
   const id = key.slice(2);
   if (key[0] === 'w') {
     const w = S.words.get(id); if (!w) return null; const ex = l3Ex(w), v = w.pos === 'verb' && w.verb || {}, end = w.article && codes().find(c => c.art === w.article && c.id !== 'c-e' && [c.end, c.end2].some(e => e && w.word.length > e.length + 1 && w.word.endsWith(e)));
-    return { key, w, art: ARTS.includes(w.article) ? w.article : '', de: (ARTS.includes(w.article) ? w.article + ' ' : '') + w.word, en: l3Short(w.english), forms: w.plural ? 'die ' + w.plural : v.perfect ? 'er ' + v.perfect : '', ex, tip: end ? `${end.see} at the end: always ${end.art}.`.replace('always', end.id === 'c-er' ? 'mostly' : 'always') : '' };
+    return { key, w, o: w, art: ARTS.includes(w.article) ? w.article : '', de: (ARTS.includes(w.article) ? w.article + ' ' : '') + w.word, en: l3Short(w.english), forms: w.plural ? 'die ' + w.plural : v.perfect ? 'er ' + v.perfect : '', ex, tip: end ? `${end.see} at the end: always ${end.art}.`.replace('always', end.id === 'c-er' ? 'mostly' : 'always') : '' };
   }
   if (key[0] === 'c') { const c = ((X && X.codes) || []).find(c => c.id === id); return c ? { key, c, art: '', de: c.see, en: c.says, ex: c.ex[0], tip: c.how } : null; }
+  if (key[0] === 'y') { const y = wayOf(id); return y ? { key, y: { de: y.k.de, en: y.k.en }, p: { say: X.ways.filter(q => q.w === y.w).map(q => ({ de: q.k.de, en: q.k.en })) }, sit: y.sit, art: '', de: y.k.de, en: y.k.en, ex: y.also, tip: y.nat } : null; }
+  if (key[0] === 't') {
+    const k = id.lastIndexOf('.'), y = wayOf(id.slice(0, k)), d = y && dayOf(y.id), t = d && d.s.find(s => s.w === y.id).x[+id.slice(k + 1)]; if (!t) return null;
+    const word = t.art ? t.de.slice(4) : t.de, f = (t.f || '').split(', '), end = t.art && codes().find(c => c.art === t.art && c.id !== 'c-e' && [c.end, c.end2].some(e => e && word.length > e.length + 1 && word.endsWith(e)));
+    return { key, t, w: [...S.words.values()].find(w => w.word.toLowerCase() === word.toLowerCase() && (w.article || '') === (t.art || '')) || null, o: { word, pos: { n: 'noun', v: 'verb', a: 'other' }[t.k], article: t.art || '' }, art: t.art || '', de: t.de, en: t.en, forms: t.k === 'v' ? `er ${f[0]}, er ${f[2]}` : t.k === 'n' ? t.f || '' : t.f ? `${t.de}, ${t.f}` : '', ex: y.k, tip: end ? `${end.see} at the end: ${end.id === 'c-er' ? 'mostly' : 'always'} ${end.art}.` : '' };
+  }
   const k = id.lastIndexOf('.'), p = ((X && X.packs) || []).find(p => p.id === id.slice(0, k)), y = p && p.say[+id.slice(k + 1)]; return y ? { key, y, p, art: '', de: y.de, en: y.en, ex: null, tip: y.use } : null;
 }
-// one kind of thing, best first: missed (oldest first), new, known (longest ago first). Sentences for the season or the place come before the rest
-function l3Pool(kind) {
-  const G = l3Got(), pl = PLACE() || (typeof mvPlace === 'function' ? mvPlace() : 'o'), rest = k => (L3.hist || []).length > 1 && L3.hist.every(h => h.includes(k));
-  const L = kind === 'c' ? codes().map(c => ['c:' + c.id, c.lv === 'A1' ? 1 : 2]) : kind === 'w' ? [...S.words.values()].filter(w => w.english && w.pos !== 'phrase').map(w => ['w:' + w.id, isNew(w) ? 1 : isDue(w) ? 2 : 3])
-    : packs().filter(p => !(p.when || []).length || p.when.some(inRange)).flatMap(p => p.say.map((y, i) => ['p:' + p.id + '.' + i, p.place === (pl === 'o' ? 'work' : 'friends') || (p.when || []).length ? 1 : 2]));
-  // a thing missed in two sets one after the other pauses for one set
-  return L.map(([k, r]) => ({ k, known: !!(G[k] && G[k].n), miss: !!(G[k] && !G[k].n) && !rest(k), n: G[k] ? G[k].n ? 9 + G[k].t / 1e14 : rest(k) ? 8 : G[k].t / 1e14 : r + hashN(k + L3.n + dayKey()) * .9 })).sort((a, b) => a.n - b.n);
+// what belongs together is learned together: a word, the sentence it stands in and the code inside it. First today's topic (three situations, then their second words), then the learner's own new words, then the other topics
+function l3Groups() {
+  const G = l3Got(), kn = k => !!(G[k] && G[k].n), D = (X && X.days) || [], t = topicNow(), P = PLACE(), at = D.indexOf(t);
+  const grp = d => {
+    const W = daySits(d); if (!W.length) return [];
+    const A = W.map(s => { const c = X.codes.find(c => c.id === s.c), n = [`t:${s.w}.0`, `y:${s.w}`], x = `t:${s.w}.1`; return [...n, c && lvOk(c.lv) && !(kn('c:' + s.c) && !n.some(kn) && !kn(x)) ? 'c:' + s.c : x]; });
+    const B = W.map(s => `t:${s.w}.1`); for (const s of W) if (B.length < 3) B.push(`t:${s.w}.0`); return [...A, B];
+  };
+  const mine = new Set(D.flatMap(d => d.s.flatMap(s => s.x.map(x => x.de.toLowerCase())))), own = [...S.words.values()].filter(w => w.english && w.pos !== 'phrase' && !kn('w:' + w.id) && (isNew(w) || G['w:' + w.id]) && !mine.has(((w.article ? w.article + ' ' : '') + w.word).toLowerCase())).sort((a, b) => (G['w:' + b.id] ? 1 : 0) - (G['w:' + a.id] ? 1 : 0) || (b.added || 0) - (a.added || 0)).map(w => 'w:' + w.id), O = []; for (let i = 0; i + 3 <= own.length; i += 3) O.push(own.slice(i, i + 3));
+  return [...grp(t), ...O, ...[...D.slice(at + 1), ...D.slice(0, Math.max(0, at))].filter(d => !P || d.w === P).flatMap(grp)].filter(g => new Set(g).size === 3 && g.every(l3Thing));
 }
-// the next three: a word, a sentence and a code, at most two of them missed before. Something known only comes when nothing else is left
+// everything that was missed, of any kind, the oldest first
+const l3Missed = () => { const G = l3Got(); return Object.keys(G).filter(k => !G[k].n && l3Thing(k)).sort((a, b) => G[a].t - G[b].t); };
+// the next three: first the situations of the topic, then what was missed, then the first group with something new in it, but not the one that was done just now. The three situations of the topic also come when they were last seen more than 5 days ago. When everything is known: what was seen longest ago
 function l3Plan() {
-  const row = [], P = ['w', 'p', 'c'].map(l3Pool), n = () => row.filter(x => x.miss).length, add = (L, ok) => { const x = row.length < 3 && L.find(x => !row.includes(x) && ok(x) && (!x.miss || n() < 2) && l3Thing(x.k)); if (x) row.push(x); };
-  for (const L of P) add(L, x => !x.known);
-  for (let i = 0; i < 3; i++) for (const L of [P[1], P[0], P[2]]) add(L, x => !x.known);
-  for (let i = 0; i < 3; i++) for (const L of P) add(L, () => true);
-  return row.map(x => x.k);
+  const G = l3Got(), last = (L3.hist || [])[0] || [], rest = Date.now() - 5 * 864e5, all = l3Groups(), day = daySits(topicNow()).length, free = g => !g.some(k => last.includes(k)), open = all.map((g, i) => g.some(k => !(G[k] && G[k].n)) || (i < day && g.every(k => G[k].t < rest)) ? g : null);
+  const first = open.slice(0, day).find(g => g && free(g)); if (first) return first;
+  const left = open.filter(Boolean), M = l3Missed().filter(k => !last.includes(k)).slice(0, 3); if (M.length) { const m = [...new Set([...M, ...left.filter(free).flat().filter(k => !(G[k] && G[k].n))])].slice(0, 3); if (m.length === 3) return m; }
+  const g = left.find(free) || left[0]; if (g) return g;
+  const old = Object.keys(G).filter(l3Thing).sort((a, b) => G[a].t - G[b].t); return [...new Set([...codes().map(c => 'c:' + c.id).filter(k => !G[k]), ...old, ...codes().map(c => 'c:' + c.id)])].slice(0, 3);
 }
 // the set stays until it is done. If another device has learned one of these things in the meantime, there is a new set
-const l3Set = () => { const G = l3Got(); if (!L3.set || L3.set.length < 3 || L3.set.some(k => !l3Thing(k) || (G[k] && G[k].n && G[k].t > L3.setT))) { L3.set = l3Plan(); L3.setT = Date.now(); } return L3.set; };
+const l3Set = () => { const G = l3Got(), tp = (topicNow() || {}).id; if (!L3.set || L3.tp !== tp || L3.set.length < 3 || L3.set.some(k => !l3Thing(k) || (G[k] && G[k].n && G[k].t > L3.setT))) { L3.set = l3Plan(); L3.setT = Date.now(); L3.tp = tp; } return L3.set; };
+// a set that was only opened, on another day or topic, gives way to the one of today
+const l3Fresh = () => { if (L3.i === 0 && L3.row.length && L3.row.slice(0, 3).map(r => r[1]).join() !== l3Set().join()) L3.row = []; };
 function l3Start() {
-  const s = l3Set(); if (s.length < 3) return false; const G = l3Got(), old = Object.keys(G).filter(k => G[k].n > 0 && !s.includes(k) && l3Thing(k)).sort((a, b) => G[a].t - G[b].t)[0];
+  const s = l3Set(); if (s.length < 3) return false; const G = l3Got(), old = l3Missed().find(k => !s.includes(k)) || Object.keys(G).filter(k => G[k].n > 0 && !s.includes(k) && l3Thing(k)).sort((a, b) => G[a].t - G[b].t)[0];
   Object.assign(L3, { row: [['l', s[0]], ['l', s[1]], ['l', s[2]], ['t', s[1]], ['t', s[0]], ['t', s[2]], ...(old ? [['o', old]] : [])], i: 0, pick: -1, q: null }); return true;
 }
 const l3Mean = t => String(t || '').toLowerCase().replace(/\(.*?\)/g, '').split(/[;,\/]/).map(m => m.replace(/^\s*(to|the|a|an) /, '').trim()).filter(Boolean);
@@ -7645,15 +7695,15 @@ function l3Ask(x, kind, not) {
   // a code: first only what the card teaches. The exceptions come in a later set, with their reason
   if (x.c) { const all = x.c.q.filter(q => q.see + q.ask !== not), L = kind === 'old' ? all : all.filter(q => !q.x), q = L[Math.floor(Math.random() * L.length)]; return { t: q.ask, see: q.see, o: q.o, a: q.a, de: 1, id: q.see + q.ask, but: q.x ? q.why || x.c.but : '' }; }
   if (x.y) { const far = L => shuffle([...L]).filter(y => y.de !== x.de && !l3Same(y.en, x.en) && !l3Same(y.de, x.de)), near = [...far(x.p.say), ...far(packs().filter(p => p !== x.p && !(p.when || []).length).flatMap(p => p.say))]; return again ? Object.assign({ t: 'What does it mean?', see: x.de, de: 1 }, mix(x.en, near.map(y => y.en))) : Object.assign({ t: 'Say it in German', see: x.en, od: 1 }, mix(x.de, near.map(y => y.de))); }
-  if (art) return { t: 'der, die or das?', see: '… ' + x.w.word, sub: x.en, o: ['der', 'die', 'das'], a: ARTS.indexOf(x.art), od: 1, de: 1, art: 1 };
-  const pos = x.w.pos === 'noun' ? 'noun' : x.w.pos === 'verb' ? 'verb' : 'other', same = shuffle([...S.words.values()].filter(w => w.pos === x.w.pos && w.id !== x.w.id && w.english && !l3Mean(w.english).some(m => l3Mean(x.w.english).includes(m)))).slice(0, 4).map(w => l3Thing('w:' + w.id)), all = [...same.map(y => [y.de, y.en]), ...L3_X[pos]];
-  const hole = !again && x.ex && x.w.pos !== 'noun' && new RegExp('(^|[^\\p{L}])' + x.w.word.replace(/[^\p{L}]/gu, '.') + '(?=$|[^\\p{L}])', 'iu').exec(x.ex.de);
-  if (hole) return Object.assign({ t: 'Which word is missing?', see: x.ex.de.replace(hole[0], hole[0].slice(0, hole[0].length - x.w.word.length) + '___'), sub: x.ex.en, od: 1, de: 1 }, mix(x.de, all.map(y => y[0])));
+  if (art) return { t: 'der, die or das?', see: '… ' + x.o.word, sub: x.en, o: ['der', 'die', 'das'], a: ARTS.indexOf(x.art), od: 1, de: 1, art: 1 };
+  const pos = x.o.pos === 'noun' ? 'noun' : x.o.pos === 'verb' ? 'verb' : 'other', same = x.t ? shuffle(X.days.flatMap(d => d.s.flatMap(s => s.x)).filter(q => q.k === x.t.k && q.de !== x.de && !l3Mean(q.en).some(m => l3Mean(x.en).includes(m)))).slice(0, 4) : shuffle([...S.words.values()].filter(w => w.pos === x.w.pos && w.id !== x.w.id && w.english && !l3Mean(w.english).some(m => l3Mean(x.w.english).includes(m)))).slice(0, 4).map(w => l3Thing('w:' + w.id)), all = [...same.map(y => [y.de, y.en]), ...L3_X[pos]];
+  const hole = !again && x.ex && x.o.pos !== 'noun' && new RegExp('(^|[^\\p{L}])' + x.o.word.replace(/[^\p{L}]/gu, '.') + '(?=$|[^\\p{L}])', 'iu').exec(x.ex.de);
+  if (hole) return Object.assign({ t: 'Which word is missing?', see: x.ex.de.replace(hole[0], hole[0].slice(0, hole[0].length - x.o.word.length) + '___'), sub: x.ex.en, od: 1, de: 1 }, mix(x.de, all.map(y => y[0])));
   return again ? Object.assign({ t: 'What does it mean?', see: x.de, de: 1 }, mix(x.en, all.map(y => y[1]))) : Object.assign({ t: 'Say it in German', see: x.en, od: 1 }, mix(x.de, all.map(y => y[0])));
 }
 const mk = de => { const m = GL() && X && X.marks && X.marks[de]; return m ? fmt(m) : esc(de); }, C_ID = { 'c-den': 'a', 'c-dem': 'd', 'c-dat-n': 'd' }, codeC = c => ({ der: 'm', die: 'f', das: 'n' })[c.art] || C_ID[c.id] || (['tense', 'verb'].includes(c.cat) ? 'v' : '');
-const l3Tint = x => x && x.c && GL() && x.c.art ? ` t-${x.c.art}` : x && x.art ? ` t-${x.art}` : x && x.w && x.w.pos === 'verb' ? ' t-verb' : x && x.c ? ' t-code' : x && x.y ? ' t-say' : '';
-const l3See = x => x.c ? GL() && codeC(x.c) ? `<span class="c-${codeC(x.c)}">${cSee(x.de)}</span>` : cSee(x.de) : x.y ? mk(x.de) : x.art ? `<span class="l3a">${x.art}</span> ${esc(x.w.word)}` : esc(x.de);
+const l3Tint = x => x && x.c && GL() && x.c.art ? ` t-${x.c.art}` : x && x.art ? ` t-${x.art}` : x && x.o && x.o.pos === 'verb' ? ' t-verb' : x && x.c ? ' t-code' : x && x.y ? ' t-say' : '';
+const l3See = x => x.c ? GL() && codeC(x.c) ? `<span class="c-${codeC(x.c)}">${cSee(x.de)}</span>` : cSee(x.de) : x.y ? mk(x.de) : x.art ? `<span class="l3a">${x.art}</span> ${esc(x.o.word)}` : esc(x.de);
 const l3Dots = () => `<span class="l3d" role="img" aria-label="${L3.i >= L3.row.length ? 'All steps done' : `Step ${L3.i + 1} of ${L3.row.length}`}">${L3.row.map((r, i) => `<i class="${i < L3.i ? 'on' : i === L3.i ? 'cur' : ''}"></i>${i === 2 ? '<b></b>' : ''}`).join('')}</span>`;
 // every collected thing is one dot; the newest ones light up
 function l3Field(fresh) {
@@ -7661,8 +7711,8 @@ function l3Field(fresh) {
   return `<div class="l3f" role="img" aria-label="${n} things collected">${Array.from({ length: all }, (_, i) => `<i class="${i < n ? i >= n - (fresh || 0) ? 'on new' : 'on' : ''}"></i>`).join('')}</div>`;
 }
 const l3Long = t => Math.max(...t.split(/[\s-]+/).map(w => w.length));
-const l3Names = { w: 'Word', p: 'Sentence', c: 'Code' };
-const l3Tiles = keys => `<ul class="l3t">${keys.map(k => { const x = l3Thing(k); return x ? `<li class="l3c${l3Tint(x)}"><small>${l3Names[k[0]]}</small><b lang="de" class="${x.de.length > 14 || l3Long(x.de) > 9 ? 's' : ''}${l3Long(x.de) > (GL() ? 10 : 13) ? ' xs' : ''}">${x.y ? esc(x.de) : l3See(x)}</b></li>` : ''; }).join('')}</ul>`;
+const l3Names = { w: 'Word', t: 'Word', p: 'Sentence', y: 'Sentence', c: 'Code' };
+const l3Tiles = keys => GL() ? (L => `<ul class="l3t ${L.some(x => x.y) ? 'l3w' : 'l3r'}">${L.map(x => `<li class="l3c${l3Tint(x)}"><b lang="de">${l3See(x)}</b><small>${esc(x.en)}</small></li>`).join('')}</ul>`)(keys.map(l3Thing).filter(Boolean).sort((a, b) => (b.y ? 1 : 0) - (a.y ? 1 : 0))) : `<ul class="l3t">${keys.map(k => { const x = l3Thing(k); return x ? `<li class="l3c${l3Tint(x)}"><small>${l3Names[k[0]]}</small><b lang="de" class="${x.de.length > 14 || l3Long(x.de) > 9 ? 's' : ''}${l3Long(x.de) > (GL() ? 10 : 13) ? ' xs' : ''}">${x.y ? esc(x.de) : l3See(x)}</b></li>` : ''; }).join('')}</ul>`;
 function l3Hero() {
   if (!X || !X.codes) return ''; const run = L3.row.length && L3.i > 0 && L3.i < L3.row.length, s = run ? L3.row.slice(0, 3).map(r => r[1]) : l3Set(), n = l3Count(), d = l3Today(); if (s.length < 3) return '';
   return `<section class="l3h"><p class="hk">${d ? `${d} learned today` : 'New for you'}</p><h2>Learn 3, then test them</h2>${l3Tiles(s)}<a class="pri" href="#learn3" data-act="l3go">${run ? 'Go on' : d ? '3 more' : 'Start, 2 minutes'}</a>${n ? `<p class="mut">${n} ${n === 1 ? 'thing' : 'things'} in your collection</p>` : ''}</section>`;
@@ -7670,26 +7720,27 @@ function l3Hero() {
 async function renderLearn3() {
   const el = $('#l3'); if (!el) return;
   if (!X || !X.codes) { el.innerHTML = '<h1 class="ttl">Learn 3</h1><p class="mut" role="status">Loading…</p>'; await loadExtras(); if (S.view !== 'learn3') return; if (!X || !X.codes) { el.innerHTML = '<h1 class="ttl">Learn 3</h1><p>Open the app once while you are online. After that it works offline.</p>'; return; } }
-  if ((!L3.row.length || L3.row.some(r => !l3Thing(r[1]))) && !l3Start()) { el.innerHTML = '<h1 class="ttl">Learn 3</h1><p>There is nothing to learn at this level yet. Look up a word first.</p>'; return; }
-  const [mode, key] = L3.row[L3.i] || [], x = key && l3Thing(key), learn = mode === 'l', top = t => `<div class="l3top"><button class="iconbtn" data-act="${learn && L3.i ? 'l3back' : 'l3quit'}" aria-label="${learn && L3.i ? 'Card before' : 'Close'}">${learn && L3.i ? ICON.back : ICON.x}</button>${l3Dots()}${x && x.w ? `<button class="iconbtn" data-act="open" data-id="${esc(x.w.id)}" aria-label="All about this word"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.1"/></svg></button>` : '<span class="iconbtn" style="visibility:hidden"></span>'}</div><p class="hk">${t}</p>`;
+  l3Fresh(); if ((!L3.row.length || L3.row.some(r => !l3Thing(r[1]))) && !l3Start()) { el.innerHTML = '<h1 class="ttl">Learn 3</h1><p>There is nothing to learn at this level yet. Look up a word first.</p>'; return; }
+  const [mode, key] = L3.row[L3.i] || [], x = key && l3Thing(key), learn = mode === 'l', top = t => `<div class="l3top"><button class="iconbtn" data-act="${learn && L3.i ? 'l3back' : 'l3quit'}" aria-label="${learn && L3.i ? 'Card before' : 'Close'}">${learn && L3.i ? ICON.back : ICON.x}</button>${l3Dots()}${x && x.w ? `<button class="iconbtn" data-act="open" data-id="${esc(x.w.id)}" aria-label="All about this word"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8v.1"/></svg></button>` : x && x.t && learn ? `<button class="iconbtn" data-act="l3keep" aria-label="Keep this word in my words" title="Keep in my words"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>` : '<span class="iconbtn" style="visibility:hidden"></span>'}</div><p class="hk">${t}</p>`, tpn = learn && /^[ty]:/.test(key) ? dayOf(key.slice(2).replace(/\.\d$/, '')) : null;
   let h;
   if (!mode) {
     const s = L3.row.slice(0, 3).map(r => r[1]), ok = s.filter(k => (l3Got()[k] || {}).n > 0), d = l3Today();
     h = `${top(ok.length === 3 ? 'All three are yours' : ok.length ? `${ok.length} of 3 are yours` : 'Good start')}<div class="l3card">${l3Count() ? `<p class="l3n" role="status">${l3Count()}</p><p class="mut">${l3Count() === 1 ? 'thing' : 'things'} ${GL() ? 'you understand' : 'in your collection'}</p>` : '<p class="mut" role="status">You have seen them once. That is how it starts.</p>'}${l3Field(ok.length)}${l3Tiles(s)}<p>${ok.length < 3 ? 'What you missed comes back soon.' : d > 8 ? `${d} new things today. That is plenty. Tomorrow they sit better.` : 'Try to use one of them today.'}</p></div>${pathNext('learn3', '<button class="btn" data-act="l3more">3 more</button>')}`;
   } else if (learn) {
-    h = `${top(`Learn ${L3.i + 1} of 3`)}<div class="l3card${l3Tint(x)}"><small class="l3k">${l3Names[key[0]]}</small><h2 lang="de" tabindex="-1" class="${x.de.length > 22 ? 's' : ''}">${l3See(x)}</h2><p class="l3en">${esc(x.en)}</p>${x.forms ? `<p class="mut" lang="de">${esc(x.forms)}</p>` : ''}${x.c ? '' : `<button class="btn l3s" data-act="say" data-t="${esc(x.de)}">${ICON.spk}Hear it</button>`}<div class="l3x">${x.c ? `<p>${esc(x.tip)}</p>` : ''}${x.ex ? `<p class="l3e" lang="de">${x.w ? hlWord(x.ex.de, x.w) : mk(x.ex.de)}</p><p class="mut">${esc(x.ex.en)}</p>` : ''}${x.c || !x.tip ? '' : `<p${x.ex ? ' class="l3tip"' : ''}>${esc(x.tip)}</p>`}</div></div><div class="l3b"><button class="pri" data-act="l3next">${L3.i < 2 ? 'Got it' : 'Test me'}</button></div>`;
+    h = `${top(`${tpn ? esc(tpn.t) + ' · ' : ''}${L3.i + 1} of 3`)}<div class="l3card${l3Tint(x)}"><small class="l3k">${x.sit ? esc(x.sit) : l3Names[key[0]]}</small><h2 lang="de" tabindex="-1" class="${x.de.length > 22 ? 's' : ''}">${l3See(x)}</h2><p class="l3en">${esc(x.en)}</p>${x.forms ? `<p class="mut" lang="de">${esc(x.forms)}</p>` : ''}${x.c ? '' : `<button class="btn l3s" data-act="say" data-t="${esc(x.de)}">${ICON.spk}Hear it</button>`}<div class="l3x">${x.c ? `<p>${esc(x.tip)}</p>` : ''}${x.ex ? `${x.sit ? '<p class="mut">The same pattern somewhere else</p>' : ''}<p class="l3e" lang="de">${x.w && !x.t ? hlWord(x.ex.de, x.w) : mk(x.ex.de)}</p><p class="mut">${esc(x.ex.en)}</p>` : ''}${x.c || !x.tip ? '' : `<p${x.ex ? ' class="l3tip"' : ''}>${esc(x.tip)}</p>`}</div></div><div class="l3b"><button class="pri" data-act="l3next">${L3.i < 2 ? 'Got it' : 'Test me'}</button></div>`;
   } else {
-    const q = L3.q || (L3.q = l3Ask(x, mode === 'o' ? 'old' : L3.row[L3.i][2] || '', L3.row[L3.i][3])), done = L3.pick !== -1, ok = L3.pick === q.a;
+    const q = L3.q || (L3.q = l3Ask(x, mode === 'o' && (l3Got()[key] || {}).n ? 'old' : L3.row[L3.i][2] || '', L3.row[L3.i][3])), done = L3.pick !== -1, ok = L3.pick === q.a;
     h = `${top(mode === 'o' ? 'Do you still know this one?' : L3.i < 6 ? `Test ${L3.i - 2} of 3` : 'Once more')}<div class="l3card${done && ok ? l3Tint(x) : ''}"><p class="l3k">${esc(q.t)}</p><h2 tabindex="-1" class="${q.see.length > 22 ? 's' : ''}"${q.de ? ' lang="de"' : ''}>${x.c ? cSee(q.see) : esc(q.see)}</h2>${q.sub ? `<p class="mut">${esc(q.sub)}</p>` : ''}<div class="l3o${q.o.every(o => o.length < 5) ? ' three' : ''}"${q.od ? ' lang="de"' : ''}>${q.o.map((o, i) => `<button class="btn tdo${done ? i === q.a ? ' ok' : i === L3.pick ? ' no' : '' : ''}" data-act="l3ans" data-i="${i}" ${done ? 'disabled' : ''}>${done && i === q.a ? ICON.check : ''}${esc(o)}</button>`).join('')}</div><div class="l3x" role="status">${done ? `<p><b>${ok ? 'Right!' : L3.pick === 9 ? 'Look once more.' : 'Not yet.'}</b> ${q.but ? `An exception. ${esc(q.but)}` : `<span lang="de">${x.c ? cSee(x.de) : esc(x.de)}</span> = ${esc(x.en)}`}</p>${x.ex && !q.but ? `<p class="mut" lang="de">${esc(x.ex.de)}</p>` : ''}` : ''}</div></div><div class="l3b">${done ? '<button class="pri" data-act="l3next">Next</button>' : '<button class="btn" data-act="l3ans" data-i="9">I don’t know yet</button>'}</div>`;
   }
   el.innerHTML = `<h1 class="sr">Learn 3, then test them</h1>${h}`; const f = $('h2[tabindex]', el); if (f && L3.moved) f.focus({ preventScroll: true });
 }
 const l3Go = () => { L3.moved = true; renderLearn3(); scrollTo(0, 0); };
 Object.assign(ACT, {
-  l3go: () => { if (L3.i >= L3.row.length) L3.row = []; location.hash = 'learn3'; },
+  l3go: () => { if (L3.i >= L3.row.length) L3.row = []; l3Fresh(); location.hash = 'learn3'; },
   l3next: () => { if (L3.row[L3.i] && L3.row[L3.i][0] !== 'l' && L3.pick === -1) return; L3.i++; L3.pick = -1; L3.q = null; if (L3.i >= L3.row.length) { pathMark('l'); Y3.row = []; Y3.i = 0; L3.n++; L3.hist = [L3.row.slice(0, 3).map(r => r[1]), ...(L3.hist || [])].slice(0, 2); L3.set = null; } l3Go(); },
   l3back: () => { if (L3.i > 0 && L3.row[L3.i][0] === 'l') L3.i--; l3Go(); },
   l3quit: () => { location.hash = 'home'; },
+  l3keep: async () => { const x = l3Thing((L3.row[L3.i] || [])[1] || ''); if (!x || !x.t || x.w) return; await loadDict(); const o = x.o, h = DICT && dictHas(DICT, o.word) ? dictFind(o.word) : null, d = h && h.how === 'exact' ? dictWord(h.i) : null, w = d && d.pos === o.pos && (!o.article || d.article === o.article) ? Object.assign(d, { english: x.en }) : manualWord({ word: o.word, article: o.article, english: x.en, plural: o.article ? (x.t.f || '').replace(/^die /, '') : '' }, capLv()); if (w && !d) w.pos = o.pos === 'noun' || o.pos === 'verb' ? o.pos : /\s/.test(o.word) ? 'phrase' : 'other'; if (w && !S.words.has(w.id)) storeWord(w, 'topic', false, cleanList((dayOf(x.key.slice(2).replace(/\.\d$/, '')) || topicNow() || {}).t || '')); toast('Kept in your words.'); renderLearn3(); },
   l3more: () => { L3.row = []; L3.i = 0; l3Go(); },
   l3ans: b => {
     const [mode, key] = L3.row[L3.i] || [], x = key && l3Thing(key), i = Number(b.dataset.i), q = L3.q; if (!x || mode === 'l' || !q || L3.pick !== -1) return;
@@ -7711,6 +7762,7 @@ const isToday = t => !!t && dayKey(new Date(t)) === dayKey();
 function y3Thing(key) {
   const x = l3Thing(key); if (!x) return null;
   if (x.c) return { key, x, en: x.ex.en, de: x.ex.de, html: mk(x.ex.de), use: `${x.de}: ${x.en}` };
+  if (x.t) return { key, x, en: x.en, de: x.de, html: x.art ? `<span class="a-${x.art}">${x.art}</span> ${esc(x.o.word)}` : esc(x.de), use: x.ex.de };
   if (x.w && x.ex && x.ex.de && x.ex.en && x.ex.de.length < 62) return { key, x, en: x.ex.en, de: x.ex.de, html: hlWord(x.ex.de, x.w), use: '' };
   if (!x.en) return null;
   return { key, x, en: x.en, de: x.de, html: x.y ? mk(x.de) : x.art ? `<span class="a-${x.art}">${x.art}</span> ${esc(x.w.word)}` : esc(x.de), use: x.y ? x.tip : '' };
@@ -7768,7 +7820,7 @@ function pathNext(k, more) {
   return `<div class="l3b">${more}${n ? `<a class="pri" href="#${n.k}" ${n.act ? `data-act="${n.act}"` : ''}>${{ learn3: 'Next: learn 3', say3: 'Next: say them', today: 'Next: 1 pattern' }[n.k]}</a>` : '<button class="pri" data-act="l3quit">Done for today</button>'}</div>${n ? '<p><button class="lnk" data-act="l3quit">Enough for now</button></p>' : ''}`;
 }
 const numBar = (a, b) => `<div class="gnb2" role="img" aria-label="${a} of ${b}"><i style="width:${b ? Math.round(Math.min(1, a / b) * 100) : 0}%"></i></div>`;
-const GI = { build: '<path d="M4 7h7v5H4zM13 7h7v5h-7zM4 15h11"/>', who: '<circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.500"/><path d="M2.500 19c.6-3.600 2.700-5.500 5.500-5.500s4.900 1.900 5.500 5.500M15.500 14c3-.4 5.200 1.300 6 4.500"/>', code: '<path d="M4 9h16M4 15h16M10 4L8 20M16 4l-2 16"/>', miss: '<path d="M4 12a8 8 0 1 0 2.600-5.900M4 4v4h4"/>', word: '<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/>' };
+const GI = { build: '<path d="M4 7h7v5H4zM13 7h7v5h-7zM4 15h11"/>', who: '<circle cx="8" cy="8" r="3"/><circle cx="17" cy="9" r="2.500"/><path d="M2.500 19c.6-3.600 2.700-5.500 5.500-5.500s4.900 1.900 5.500 5.500M15.500 14c3-.4 5.200 1.300 6 4.500"/>', cam: '<path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13.500" r="3.700"/>', cal: '<path d="M5 6h14a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1zM4 11h16M9 3v5M15 3v5"/>', code: '<path d="M4 9h16M4 15h16M10 4L8 20M16 4l-2 16"/>', miss: '<path d="M4 12a8 8 0 1 0 2.600-5.900M4 4v4h4"/>', word: '<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/>' };
 // a day with any German in it: learned, said, built or reviewed (S.prof.act, also from the other device)
 const actDay = () => { const k = dayKey(); if ((S.prof.act || {})[k]) return; const o = Object.assign({}, S.prof.act, { [k]: 1 }); for (const d of Object.keys(o).sort().slice(0, -60)) delete o[d]; S.prof.act = o; saveProf(); };
 function weekHTML() {
@@ -7786,16 +7838,16 @@ function glassHome(hi, m, due) {
     if (c.k === 'say3') { const s = (Y3.i > 0 && Y3.i < Y3.row.length ? Y3.row.slice(0, Y3.n) : y3Plan()).map(y3Thing).filter(Boolean); return s.length ? `<ul class="sy">${s.map(t => `<li>${esc(t.en)}</li>`).join('')}</ul>` : '<p class="mut">First learn 3. Then you say exactly these.</p>'; }
     const p = patNow(), s = kStarts().find(s => p.sh.includes(s.s)), x = kIdeas(s)[0]; return kitHTML(s, x);
   };
-  const date = new Date().toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }), n = X && nowPhrase(), cn = X && X.codes && codeNow(), run = c && c.k === 'today' && T.d === dayKey() && T.v === 31 && T.i > 0;
+  const date = new Date().toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }), n = X && nowPhrase(), cn = X && X.codes && codeNow(), W3 = c && c.k === 'learn3' ? [] : daySits(topicNow()).map(s => wayOf(s.w)), sy = W3.length ? W3[(new Date().getHours() >> 2) % W3.length] : null, run = c && c.k === 'today' && T.d === dayKey() && T.v === 31 && T.i > 0;
   const li = ([h, i, t, s]) => `<a href="#${h}"><svg viewBox="0 0 24 24" aria-hidden="true">${GI[i]}</svg><span>${t}</span><small>${s}</small>${ICON.back}</a>`;
-  return `<div class="gh"><div class="ghd"><p>${esc(date)}</p><h1 class="ttl" lang="de">${hi}</h1></div>
+  return `<div class="gh"><div class="ghd"><p>${esc(date)}</p><h1 class="ttl" lang="de">${hi}</h1>${topicBtn()}</div>
 <div class="gcol"><section class="gp" aria-labelledby="gpT"><div class="gph"><div class="ring" role="img" aria-label="${nOk} of 3 steps done"><svg viewBox="0 0 64 64"><circle class="t" cx="32" cy="32" r="29"/>${nOk ? `<circle class="v" cx="32" cy="32" r="29" stroke-dasharray="${C2.toFixed(1)}" stroke-dashoffset="${(C2 * (1 - nOk / 3)).toFixed(1)}"/>` : ''}</svg>${c ? `<span aria-hidden="true">${nOk}/3</span>` : ICON.check.replace('<svg', '<svg class="ck"')}</div><div><h2 id="gpT">${c ? nOk ? 'Go on with today' : 'Your German today' : 'Done for today'}</h2><p>${c ? nOk ? `${3 - nOk} small ${nOk === 2 ? 'step' : 'steps'} left` : 'Learn it, say it, use it' : 'Now it needs sleep, not more study'}</p></div></div>
 <ol class="gps">${P.map((p, i) => `<li class="${p.ok ? 'ok' : i === cur ? 'cur' : ''}"><a href="#${p.k}" ${p.act ? `data-act="${p.act}"` : p.ok ? 'data-act="tdagain"' : ''}><i aria-hidden="true">${p.ok ? ICON.check : i + 1}</i><b>${p.t}${p.ok ? '<span class="sr"> (done)</span>' : ''}</b><small>${p.ok ? 'again' : p.m}</small></a>${i === cur ? `<div class="gpv">${pv()}</div><a class="pri" href="#${c.k}" ${c.act ? `data-act="${c.act}"` : ''}>${run ? 'Go on' : c.go}</a>${c.k === 'today' && !run ? '<a class="lnk gsh" href="#today/short">Only 2 minutes</a>' : ''}` : ''}</li>`).join('')}</ol></section>
 ${!uiNote() ? `<div class="gnew"><p><b>New design.</b> <span class="mut">Same words, same progress.</span></p><div class="row"><button class="btn" data-act="uinote">Keep it</button><button class="btn" data-act="setui" data-v="classic">Old design</button></div></div>` : S.prof.cap || lvIx(S.prof.level) > 2 ? '' : `<div class="panel ask1"><h2 class="h3">What feels comfortable right now?</h2><div class="seg">${[['A1', 'A1, just starting'], ['A2', 'A2, simple talk'], ['B1', 'B1, everyday life']].map(([v, l]) => `<button data-act="cap" data-v="${v}">${l}</button>`).join('')}</div><p class="mut">You only see things up to that level. You can change it in Settings.</p></div>`}
 ${placeSeg()}</div><div class="gcol"><section class="gn"><div class="gn2"><div><b>${U}</b><span>I understand</span></div><div><b>${Y}</b><span>I can say</span></div></div>${numBar(Y, U)}<p>${!U ? 'Learn your first 3. Then the numbers start.' : Y >= U ? 'Everything you know, you can also say.' : 'Close the gap: say what you already understand.'}</p>${weekHTML()}</section>
-${n ? `<section class="gs"><p>${n.season ? 'People say this right now' : 'Use this one today'}</p><p class="de" lang="de">${mk(n.x.de)}</p><p>${esc(n.x.en)}</p><button class="iconbtn" data-act="say" data-t="${esc(n.x.de)}" aria-label="Hear it">${ICON.spk}</button><a class="lnk" href="#topic/${n.id}">More like this</a></section>` : ''}
+${sy ? `<section class="gs"><p>${esc(sy.sit)}</p><p class="de" lang="de">${mk(sy.k.de)}</p><p>${esc(sy.k.en)}</p><button class="iconbtn" data-act="say" data-t="${esc(sy.k.de)}" aria-label="Hear it">${ICON.spk}</button><a class="lnk" href="#speak/who/${sy.id}">Say it to your boss or a friend</a></section>` : ''}
 </div><div class="gcol">${tipHTML()}</div>
-<nav class="gl" aria-label="Short practice">${[['speak/build', 'build', 'Build a sentence', 'swipe'], ['speak/who', 'who', 'Sie or du', 'who says what'], cn && ['code/' + cn.id, 'code', 'Quick code', esc(cn.see)], due && ['review/start', 'word', 'My words', `${due} ready`], m && ['mistakes', 'miss', 'My mistakes', `${m} open`]].filter(Boolean).map(li).join('')}</nav>
+<nav class="gl" aria-label="Short practice">${[['add', 'cam', 'Add a photo or text', 'new words'], n && n.season && ['topic/' + n.id, 'cal', 'People say this now', esc(n.p.en.split(/[ ,(]/)[0])], ['speak/build', 'build', 'Build a sentence', 'swipe'], ['speak/who', 'who', 'Sie or du', 'who says what'], cn && ['code/' + cn.id, 'code', 'Quick code', esc(cn.see)], due && ['review/start', 'word', 'My words', `${due} ready`], m && ['mistakes', 'miss', 'My mistakes', `${m} open`]].filter(Boolean).map(li).join('')}</nav>
 ${setupHTML()}</div>`;
 }
 Object.assign(ACT, {
@@ -7967,13 +8019,22 @@ Object.assign(ACT, {
 
 // ---------- add: one way at a time, and always a way out
 function openAdd(k) { $$('#v-add details.addw').forEach(d => { d.open = d.dataset.w === k; }); }
+// the Paste button: a copied picture or a copied text. Where the browser does not allow it, the box itself takes both
+ACT.addclip = async () => {
+  const box = $('#paste'), put = t => { box.value = (box.value.trim() ? box.value.trim() + '\n' : '') + t.trim(); draftNote(box); setImpStatus('Pasted. Now press Find words.'); };
+  try {
+    if (navigator.clipboard.read) { const L = await navigator.clipboard.read(), P = []; let t = ''; for (const c of L) { const x = c.types.includes('text/plain') ? await (await c.getType('text/plain')).text() : '', y = c.types.find(y => y.startsWith('image/')); if (x.trim()) t += (t ? '\n' : '') + x; else if (y) P.push(new File([await c.getType(y)], `pasted-image-${P.length + 1}.${y.split('/')[1]}`, { type: y })); } if (t.trim()) put(t); if (P.length) addFiles(P); if (P.length || t.trim()) return; }
+    else { const t = await navigator.clipboard.readText(); if (t.trim()) { put(t); return; } }
+    setImpStatus('Nothing is copied yet. Copy a picture or a text first.');
+  } catch (e) { box.focus(); setImpStatus('Press and hold in the box, then choose Paste.'); }
+};
 document.addEventListener('toggle', e => {
   const d = e.target; if (!d.matches) return;
   if (d.matches('#v-add details.addw') && d.open) $$('#v-add details.addw').forEach(x => { if (x !== d) x.open = false; });
   if (d.matches('details[data-sf]')) { S.sf = S.sf || {}; S.sf[d.dataset.sf] = d.open; }
 }, true);
 Object.assign(ACT, {
-  addback: () => { if (impCtl) { impCtl.abort(); impCtl = null; } discStop(); $('#impOut').innerHTML = ''; S.pick = null; setImpStatus(''); location.hash = 'words'; },
+  addback: () => { if (impCtl) { impCtl.abort(); impCtl = null; } discStop(); $('#impOut').innerHTML = ''; S.pick = null; filesOut(); setImpStatus(''); location.hash = 'words'; },
   impclose: () => { discStop(); if (impCtl) { impCtl.abort(); impCtl = null; } $('#impOut').innerHTML = ''; S.pick = null; setImpStatus(''); window.scrollTo(0, 0); },
   tdagain: (_b, e) => { e.preventDefault(); if (KIT()) { tdBuild(''); T.d = dayKey(); tdSave(); } location.hash = 'today'; },
 });
@@ -8025,14 +8086,33 @@ const lbTiles = (k, groups) => lbGrid(groups.map(g => { const L = lbItems(k, g),
 const lbTop = (t, sub, back = 'grammar', bt = 'Library') => `<p class="backl"><a class="lnk" href="#${back}">${ICON.back}${esc(bt)}</a></p><h1 class="ttl">${t}</h1>${sub ? `<p class="lbsub">${sub}</p>` : ''}`;
 
 function hubGlassHTML() {
-  const lv = G ? gLv() : capLv(), nx = G && lvOk(lv) ? byLevel(lv).find(c => !gDone(c.id)) : null, r = ([h, tone, ic, t, d]) => `<a href="#${h}" class="o-${tone}"><i class="lbs ic" aria-hidden="true">${ICO[ic]}</i><b>${t}</b><span>${d}</span>${ICON.back}</a>`;
+  const lv = G ? gLv() : capLv(), nx = G && lvOk(lv) ? byLevel(lv).find(c => !gDone(c.id)) : null, r = ([h, tone, ic, t, d]) => `<a href="#${h}" class="o-${tone}"><i class="lbs ic" aria-hidden="true">${ICO[ic]}</i><b>${t}</b><span>${d}</span>${ICON.back}</a>`, grp = (t, L) => `<section class="grp"><h2>${t}</h2><div class="hubl lbr">${L.map(r).join('')}</div></section>`;
+  const sum = k => !X || !X.quick ? [0, 0] : ['quick', 'tips', 'fixes', 'cards', 'why'].reduce((a, q) => { const L = lbItems(q, k); return [a[0] + lbPos(q, k, L)[1], a[1] + L.length]; }, [0, 0]);
+  setTimeout(() => { const q = $('#lbq'); if (q && q.value) lbFind(q.value); }, 0);
   return `<div class="ghubp spw lbw"><h1 class="ttl">Library</h1>
-<h2 class="h3 tph">Pick a topic</h2>${lbGrid(TO9.map(k => lbTile('lib/' + k, k, esc(TO[k][1]), TO[k][0])), 'c3')}
-<h2 class="h3 tph">Talk to people</h2>${lbGrid([lbTile('grammar-spoken', 'talk', ICO.talk, 'Everyday talk', 'What people really say'), lbTile('speak/who', 'gender', ICO.who, 'Sie or du', 'Boss, colleague, friend'), lbTile('grammar-sits', 'prep', ICO.sits, 'When … say …', 'Work, train, doctor'), lbTile('grammar-phrases', 'word', ICO.rede, 'Redemittel', 'Ready-made phrases')])}
-<h2 class="h3 tph">Read and guess</h2>${lbGrid([lbTile('codes', 'verb', ICO.code, 'Quick codes', '-ung = die'), lbTile('stories', 'case', ICO.book, 'Stories', 'With your own words'), lbTile('grammar-reads', 'order', ICO.read, 'Short reads', 'One minute each'), lbTile('today/past', 'adj', ICO.past, 'The past', 'habe or bin, ge…t')])}
-${nx ? `<h2 class="h3 tph">${gstat(nx.id) ? 'Go on with this lesson' : 'Next lesson'}</h2><div class="hero o-${lessonTo(nx.id)} lbh"><h2>${fmt(nx.title)}</h2><div class="row"><button class="pri" data-act="gopen" data-id="${esc(nx.id)}">${gstat(nx.id) ? 'Go on' : 'Start'}</button><a class="btn" href="#grammar-lessons">All lessons</a></div></div>` : ''}
-<h2 class="h3 tph">Look it up</h2><div class="hubl lbr">${[['grammar-quick', 'case', 'quick', 'Cheat cards', 'A small table and a trick'], ['grammar-cheats', 'gender', 'read', 'Cheat sheets', 'One topic on one page'], ['grammar-daily', 'verb', 'tips', 'Tricks and mistakes', 'By topic'], ['grammar-cards', 'adj', 'cards', 'Grammar cards', 'Question, then answer'], ['grammar-sentences', 'order', 'build', 'Sentence building', 'Tenses and word order'], ...(hiOn() ? [['lib/hindi/tips', 'hindi', 'why', 'Hindi and German', 'What is the same, what is not']] : []), ['grammar-terms', 'sound', 'abc', 'Grammar terms', 'Akkusativ, Partizip …'], ...(nx ? [] : [['grammar-lessons', 'time', 'learn', 'All lessons', 'One small page at a time']]), ['tips', 'talk', 'list', 'Tips you opened', 'To read again']].map(r).join('')}</div></div>`;
+<div class="lbq" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input class="field" id="lbq" type="search" placeholder="Find a rule: mir, weil, -ung, past …" aria-label="Search the library" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search" value="${esc(S.lbq || '')}"></div><div id="lbr" aria-live="polite"></div>
+<div id="lbrest" class="lbw">${nx ? `<div class="lbgo o-${lessonTo(nx.id)}"><i class="lbs" lang="de" aria-hidden="true">${esc(TO[lessonTo(nx.id)][1])}</i><div><small>${gstat(nx.id) ? 'Go on with' : 'Next lesson'}</small><b>${fmt(nx.title)}</b></div><button class="pri" data-act="gopen" data-id="${esc(nx.id)}">${gstat(nx.id) ? 'Go on' : 'Start'}</button></div>` : ''}
+<section class="grp"><h2>Grammar by topic</h2>${lbGrid(TO9.map(k => lbTile('lib/' + k, k, esc(TO[k][1]), TO[k][0], '', ...sum(k))), 'c3')}</section>
+<div class="lb2">${grp('Talk to people', [['speak/who', 'gender', 'who', 'Sie or du', 'Boss, colleague, friend'], ['grammar-spoken', 'talk', 'talk', 'Everyday talk', 'What people really say'], ['grammar-sits', 'prep', 'sits', 'When … say …', 'Work, train, doctor'], ['grammar-phrases', 'word', 'rede', 'Redemittel', 'Ready-made phrases']])}
+${grp('Read and practise', [['codes', 'verb', 'code', 'Quick codes', '-ung = die'], ['stories', 'case', 'book', 'Stories', 'With your own words'], ['grammar-reads', 'order', 'read', 'Short reads', 'One minute each'], ['today/past', 'adj', 'past', 'The past', 'habe or bin, ge…t']])}</div>
+<div class="lb2">${grp('Rules on one page', [['grammar-lessons', 'time', 'learn', 'All lessons', 'One small page at a time'], ['grammar-quick', 'case', 'quick', 'Cheat cards', 'A small table and a trick'], ['grammar-cheats', 'gender', 'read', 'Cheat sheets', 'One topic on one page'], ['grammar-sentences', 'order', 'build', 'Sentence building', 'Tenses and word order']])}
+${grp('Tips and answers', [['grammar-daily', 'verb', 'tips', 'Tricks and mistakes', 'By topic'], ['grammar-cards', 'adj', 'cards', 'Grammar cards', 'Question, then answer'], ['grammar-terms', 'sound', 'abc', 'Grammar terms', 'Akkusativ, Partizip …'], hiOn() ? ['lib/hindi/tips', 'hindi', 'why', 'Hindi and German', 'What is the same, what is not'] : ['tips', 'talk', 'list', 'Tips you opened', 'To read again']])}</div>${hiOn() ? '<p class="lvn"><a class="lnk" href="#tips">Tips you opened</a></p>' : ''}</div></div>`;
 }
+// the search over the library: every card, cheat sheet, lesson and quick code at the learner's level. A hit in the title comes first
+const lbTxt = v => v == null ? '' : typeof v === 'object' ? Object.entries(v).filter(([k]) => !/^(id|k|gi|lv|level|cat|lesson|group|who|a|i|own|p)$/.test(k) || (v[k] && typeof v[k] === 'object')).map(([, x]) => lbTxt(x)).join(' ') : String(v), lbBare = h => plain(String(h).replace(/<[^>]+>/g, ''));
+function lbFind(v) {
+  S.lbq = v; const o = $('#lbr'), rest = $('#lbrest'), q = fold(v).split(' ').filter(Boolean); if (!o || !rest) return; rest.hidden = q.join('').length > 1; if (!rest.hidden) { o.innerHTML = ''; return; }
+  const hit = (t, b) => { const T = fold(t), w = ' ' + T.replace(/[^\p{L}\p{N}]+/gu, ' '), B = ' ' + fold(b).replace(/[^\p{L}\p{N}]+/gu, ' '), z = q.map(x => ' ' + x.replace(/[^\p{L}\p{N}]+/gu, '')); return z.every(x => w.includes(x)) ? w.includes(z[0] + ' ') ? 4 : 3 : z.every(x => (w + B).includes(x + ' ')) ? 2 : z.every(x => (w + B).includes(x)) ? 1 : 0; }, R = [];
+  const add = (n, tone, sign, t, d, at) => { if (n) R.push({ n, h: `<a href="${at}" class="o-${tone}"><i class="lbs${sign[0] === '<' ? ' ic' : ''}" aria-hidden="true">${sign}</i><b>${t}</b><span>${d}</span>${ICON.back}</a>` }); };
+  if (!X || !X.quick) { loadExtras().then(() => { if (X && X.quick && S.view === 'grammar' && $('#lbq')) lbFind($('#lbq').value); }); o.innerHTML = '<p class="mut">Loading…</p>'; return; }
+  for (const k of ['quick', 'tips', 'cards', 'why', 'talk', 'sits', 'rede', 'fixes']) for (const x of LK[k].all()) { const K = LK[k]; if (!lvOk(K.lv ? K.lv(x) : x.lv || x.level) || (!hiOn() && K.g(x) === 'hindi')) continue; const t = k === 'fixes' ? x.right : lbBare(K.n(x)); add(hit(t, lbTxt(k === 'rede' ? x.p : hiOn() ? x : Object.assign({}, x, { hi: null }))), TO[K.g(x)] ? K.g(x) : 'talk', ICO[k], esc(t), K.t, `#lib/${encodeURIComponent(K.g(x))}/${k}" data-act="lbjump" data-k="${k}" data-g="${esc(K.g(x))}" data-id="${esc(lbId(x))}`); }
+  for (const c of codes()) add(hit(c.see + ' ' + (c.art || ''), c.says + ' ' + c.how + ' ' + lbTxt(c.ex)), 'verb', ICO.code, esc(c.see), 'Quick code: ' + esc(c.says), '#code/' + c.id);
+  for (const c of csAll()) if (lvOk(c.level)) add(hit(plain(c.title), ''), 'gender', ICO.read, fmt(c.title), 'Cheat sheet', '#' + (c.id.startsWith('cs-') ? c.id : 'g-' + c.id));
+  for (const c of G || []) if (lvOk(c.level)) add(hit(plain(c.title), ''), lessonTo(c.id), ICO.learn, fmt(c.title), 'Lesson, ' + esc(c.level), '#g-' + c.id);
+  R.sort((a, b) => b.n - a.n); o.innerHTML = R.length ? `<div class="hubl lbr">${R.slice(0, 12).map(x => x.h).join('')}</div>${R.length > 12 ? `<p class="mut">The 12 best of ${R.length}. One more word makes it exact.</p>` : ''}` : `<p class="mut">Nothing here for “${esc(v.trim())}”. For the meaning of a word, use <a href="#lookup/${encodeURIComponent(v.trim())}">Look up</a>.</p>`;
+}
+document.addEventListener('input', e => { if (e.target.id === 'lbq') lbFind(e.target.value); });
+ACT.lbjump = b => { const { k, g, id } = b.dataset, P = lbLoad(), y = k + '/' + g; if (k === 'rede') RD.core = false; if (k === 'talk') TK.who = 'all'; P[y] = { c: id, s: (P[y] || {}).s || [] }; ls.set('wb.lib', P); LB.k = ''; location.hash = `lib/${encodeURIComponent(g)}/${k}`; };
 // one topic: every kind of card about it, its cheat sheets and its lessons
 function topicHTML(g) {
   const T = TO[g], ks = ['quick', 'tips', 'fixes', 'cards', 'why'].map(k => [k, lbItems(k, g).length]).filter(x => x[1]), row = c => `<a href="#${c.id.startsWith('cs-') ? c.id : 'g-' + c.id}"><b>${fmt(c.title)}</b>${ICON.back}</a>`;

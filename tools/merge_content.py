@@ -130,10 +130,38 @@ for c in codes:
         L = [w for w in nouns if any(e and w[0].lower().endswith(e) and len(w[0]) > len(e) + 1 for e in (c['end'], c.get('end2')))]
         if len(L) >= 20: c['hit'] = [sum(1 for w in L if w[2] in (c['art'], g[c['art']])), len(L)]; print('code', c['id'], c['hit'])
 
+# one topic a day (content/days.txt): the app and both widgets show the same words, and every word stands in the sentence of its situation
+days, day_marks = [], {}
+W, K = {w['id']: w for w in ways}, {c['id'] for c in codes}
+for l in open(os.path.join(SRC, 'content/days.txt'), encoding='utf-8').read().split('\n'):
+    if l.startswith('## '): a, b, t = [x.strip() for x in l[3:].split(' | ')]; days.append({'id': a, 't': t, 'w': b, 's': []}); continue
+    if not l.strip() or l.startswith('#'): continue
+    f = [x.strip() for x in l.split(' | ')]; way = W.get('w-' + f[0])
+    if len(f) != 5 or not way or 'c-' + f[1] not in K: problems.append('days.txt: ' + l[:60]); continue
+    de = way['k']['de']; day_marks[de] = f[2]
+    if re.sub(r'\{[vsadk]:([^{}]+)\}', r'\1', f[2]) != de: problems.append('days.txt, not the sentence of the situation: ' + f[2])
+    x = []
+    for w in f[3:]:
+        g = w.split(';'); g += [''] * (5 - len(g)); art = g[0].split(' ')[0] if g[0].split(' ')[0] in ('der', 'die', 'das') and g[3] == 'n' else ''
+        form = g[4] or (g[0][len(art) + 1:] if art else g[0])
+        if g[3] not in ('n', 'v', 'a') or len(g) != 5 or (g[3] == 'n') != bool(art): problems.append('days.txt, word: ' + w)
+        at = 0
+        for part in form.split('...'):
+            at = de.find(part, at)
+            if at < 0: problems.append('days.txt: "%s" is not in "%s"' % (part, de)); break
+            at += len(part)
+        x.append({'de': g[0], 'en': g[1], **({'f': g[2]} if g[2] else {}), 'k': g[3], **({'art': art} if art else {}), **({'in': g[4]} if g[4] else {})})
+    days[-1]['s'].append({'w': way['id'], 'c': 'c-' + f[1], 'x': x})
+used = [s['w'] for d in days for s in d['s']]; words = [x['de'] for d in days for s in d['s'] for x in s['x']]
+if sorted(used) != sorted(W): problems.append('days.txt: situations missing or twice: %s' % (set(W) ^ set(used) or [u for u in used if used.count(u) > 1]))
+if len(set(words)) != len(words): problems.append('days.txt: word twice: %s' % sorted({w for w in words if words.count(w) > 1}))
+if any(len(d['s']) != 3 for d in days): problems.append('days.txt: a topic needs 3 situations')
+
 # the parts of a sentence in color (marks): without the marks it must be the sentence itself, and the sentence must still be in a topic or a code
 marks = J('content/marks.json'); said = {x['de'] for p in J('content/packs.json') for x in p['say']} | {x['de'] for c in codes for x in c['ex']}
 for de, m in marks.items():
     if re.sub(r'\{[vsadk]:([^{}]+)\}', r'\1', m) != de or de not in said: problems.append('marks: ' + de)
+marks = {**day_marks, **marks}
 
 def dump_arr(items):
     return '[\n' + ',\n'.join(json.dumps(x, ensure_ascii=False, separators=(',', ':')) for x in items) + '\n]'
@@ -143,7 +171,7 @@ if '--write' in sys.argv:
     keys = [('frames', frames), ('practice', practice), ('cards', cards), ('terms', terms), ('rede', rede), ('cheats', cheats), ('tips', tips), ('sits', sits), ('fixes', fixes), ('reads', reads), ('talk', talk), ('learn', learn), ('quick', quick), ('tenses', J('content/tenses.json'))]
     # sentence kit (tools/make_build.py), topic packs, and when to say a word
     one = lambda f: json.dumps(J('content/%s.json' % f), ensure_ascii=False, separators=(',', ':'))
-    out = '{\n' + ',\n'.join(['"%s": %s' % (k, dump_arr(v)) for k, v in keys] + ['"%s": %s' % (k, one(k)) for k in ('build', 'packs', 'use', 'marks')] + ['"%s": %s' % (k, dump_arr(v)) for k, v in (('ways', ways), ('codes', codes), ('moves', moves))]) + '\n}\n'
+    out = '{\n' + ',\n'.join(['"%s": %s' % (k, dump_arr(v)) for k, v in keys] + ['"%s": %s' % (k, one(k)) for k in ('build', 'packs', 'use')] + ['"marks": ' + json.dumps(marks, ensure_ascii=False, separators=(',', ':'))] + ['"%s": %s' % (k, dump_arr(v)) for k, v in (('ways', ways), ('codes', codes), ('moves', moves), ('days', days))]) + '\n}\n'
     open(os.path.join(SRC, 'extras.json'), 'w', encoding='utf-8').write(out)
     json.load(open(os.path.join(SRC, 'extras.json'), encoding='utf-8'))
     json.load(open(os.path.join(SRC, 'grammar.json'), encoding='utf-8'))

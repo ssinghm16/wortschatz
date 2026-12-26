@@ -716,7 +716,7 @@
 "de": "Hä? Was?",
 "en": "Huh? What?"
 },
-"ch": "ich habe Sie nicht verstanden is a full sentence. To a friend you just ask: was hast du gesagt?",
+"ch": "ich habe Sie nicht verstanden is a full sentence. To a colleague you just ask: was hast du gesagt?",
 "nat": "Hä? is normal between friends. To a stranger say Wie bitte?",
 "also": {
 "de": "Sorry, was hast du bestellt?",
@@ -834,8 +834,8 @@
 "en": "Thank you very much, it was delicious, but I'm full."
 },
 "k": {
-"de": "Danke, ich bin satt.",
-"en": "Thanks, I'm full."
+"de": "Danke, das war lecker, aber ich bin satt.",
+"en": "Thanks, that was delicious, but I'm full."
 },
 "c": {
 "de": "Puh, ich kann nicht mehr!",
@@ -1034,19 +1034,619 @@
 "en": "You're welcome!"
 },
 "k": {
-"de": "Gern, kein Problem!",
-"en": "Sure, no problem!"
+"de": "Gern geschehen, kein Problem!",
+"en": "You're welcome, no problem!"
 },
 "c": {
 "de": "Klar, kein Ding!",
 "en": "Sure, no big deal!"
 },
-"ch": "The polite Gern geschehen gets shorter: Gern. Friends say kein Ding, which means 'no big thing'.",
+"ch": "Gern geschehen fits for everybody. Many just say Gern. Friends say kein Ding, which means 'no big thing'.",
 "nat": "Do not answer with Willkommen. That word is only for guests who arrive.",
 "also": {
 "de": "Klar, kein Problem, ich warte.",
 "en": "Sure, no problem, I'll wait.",
 "ch": "Here you say yes to a request: you have time, you wait."
+}
+},
+{
+"id": "w-screw",
+"lv": "A1",
+"w": "o",
+"sit": "A part is missing",
+"s": {
+"de": "Hier fehlt leider eine Schraube. Haben Sie noch eine?",
+"en": "Unfortunately a screw is missing here. Do you have another one?"
+},
+"k": {
+"de": "Hier fehlt eine Schraube. Hast du noch eine?",
+"en": "A screw is missing here. Do you have another one?"
+},
+"c": {
+"de": "Eine Schraube fehlt. Hast du eine?",
+"en": "One screw is missing. Have you got one?"
+},
+"ch": "Hast du becomes Haben Sie. leider makes it polite.",
+"nat": "noch eine means one more. You do not need to say Schraube again.",
+"also": {
+"de": "Hier fehlt ein Stuhl. Hast du noch einen?",
+"en": "A chair is missing here. Do you have another one?",
+"ch": "der Stuhl: noch eine becomes noch einen."
+}
+},
+{
+"id": "w-weight",
+"lv": "A2",
+"w": "o",
+"sit": "A part is too heavy",
+"s": {
+"de": "Das Teil ist leider etwas zu schwer. Ginge es auch leichter?",
+"en": "Unfortunately the part is a bit too heavy. Could it be lighter?"
+},
+"k": {
+"de": "Das Teil ist zu schwer. Geht es auch leichter?",
+"en": "The part is too heavy. Can it be lighter?"
+},
+"c": {
+"de": "Viel zu schwer! Geht das auch leichter?",
+"en": "Much too heavy! Can that be lighter?"
+},
+"ch": "Geht es becomes Ginge es: could it instead of can it.",
+"nat": "Geht es auch ...? asks for another way and blames nobody.",
+"also": {
+"de": "Das Meeting ist zu lang. Geht es auch kürzer?",
+"en": "The meeting is too long. Can it be shorter?",
+"ch": "leichter becomes kürzer. The pattern stays."
+}
+},
+{
+"id": "w-repair",
+"lv": "A2",
+"w": "o",
+"sit": "The pump leaks",
+"s": {
+"de": "Die Pumpe ist leider undicht. Könnten Sie sie bitte reparieren?",
+"en": "Unfortunately the pump is leaking. Could you please repair it?"
+},
+"k": {
+"de": "Die Pumpe ist undicht. Kannst du sie reparieren?",
+"en": "The pump is leaking. Can you repair it?"
+},
+"c": {
+"de": "Die Pumpe tropft. Kriegst du das hin?",
+"en": "The pump is dripping. Can you fix it?"
+},
+"ch": "Könnten Sie sie: the big Sie is the person, the small sie is the pump.",
+"nat": "dicht means tight and un- means not. So undicht means it leaks.",
+"also": {
+"de": "Mein Fahrrad ist kaputt. Kannst du es reparieren?",
+"en": "My bike is broken. Can you repair it?",
+"ch": "das Fahrrad: sie becomes es."
+}
+},
+{
+"id": "w-noise",
+"lv": "A2",
+"w": "o",
+"sit": "A machine sounds strange",
+"s": {
+"de": "Die Maschine macht ein seltsames Geräusch. Hören Sie das auch?",
+"en": "The machine is making a strange noise. Do you hear it too?"
+},
+"k": {
+"de": "Die Maschine macht ein komisches Geräusch. Hörst du das?",
+"en": "The machine is making a strange noise. Do you hear that?"
+},
+"c": {
+"de": "Hörst du das? Klingt komisch!",
+"en": "Do you hear that? Sounds strange!"
+},
+"ch": "Hörst du becomes Hören Sie. seltsam is a little more formal than komisch.",
+"nat": "komisch often means strange, not funny.",
+"also": {
+"de": "Mein Auto macht ein komisches Geräusch.",
+"en": "My car is making a strange noise.",
+"ch": "Only the thing changes: mein Auto."
+}
+},
+{
+"id": "w-drill",
+"lv": "A2",
+"w": "o",
+"sit": "A hole is in the wrong place",
+"s": {
+"de": "Ich glaube, das Loch ist an der falschen Stelle. Sollen wir neu bohren?",
+"en": "I think the hole is in the wrong place. Should we drill again?"
+},
+"k": {
+"de": "Das Loch ist an der falschen Stelle. Müssen wir neu bohren?",
+"en": "The hole is in the wrong place. Do we have to drill again?"
+},
+"c": {
+"de": "Oh nein, das Loch sitzt falsch! Noch mal bohren?",
+"en": "Oh no, the hole is in the wrong place! Drill again?"
+},
+"ch": "Ich glaube makes it softer. Sollen wir asks what the boss wants.",
+"nat": "neu bohren means drill again, from the start.",
+"also": {
+"de": "Das Bild hängt an der falschen Stelle.",
+"en": "The picture is hanging in the wrong place.",
+"ch": "ist becomes hängt. an der falschen Stelle stays."
+}
+},
+{
+"id": "w-saved",
+"lv": "A2",
+"w": "o",
+"sit": "You cannot find a file",
+"s": {
+"de": "Wo haben Sie die Datei gespeichert?",
+"en": "Where did you save the file?"
+},
+"k": {
+"de": "Wo hast du die Datei gespeichert?",
+"en": "Where did you save the file?"
+},
+"c": {
+"de": "Wo ist denn die Datei? Ich find sie nicht.",
+"en": "Where is the file? I can't find it."
+},
+"ch": "hast du becomes haben Sie. gespeichert stays at the end.",
+"nat": "A short answer is enough: Im Ordner. That is in the folder.",
+"also": {
+"de": "Wo hast du den Schlüssel hingelegt?",
+"en": "Where did you put the key?",
+"ch": "gespeichert becomes hingelegt, for things you put down."
+}
+},
+{
+"id": "w-change",
+"lv": "A2",
+"w": "o",
+"sit": "You changed the model",
+"s": {
+"de": "Ich habe das Modell geändert. Könnten Sie es sich bitte ansehen?",
+"en": "I have changed the model. Could you please have a look at it?"
+},
+"k": {
+"de": "Ich habe das Modell geändert. Schaust du es dir mal an?",
+"en": "I have changed the model. Will you have a look at it?"
+},
+"c": {
+"de": "Hab das Modell geändert. Guck mal rein!",
+"en": "Changed the model. Take a look!"
+},
+"ch": "Schaust du es dir an becomes Könnten Sie es sich ansehen. dir becomes sich.",
+"nat": "ändern: make it different. wechseln: take another one, for example a new seal.",
+"also": {
+"de": "Ich habe meine Nummer geändert.",
+"en": "I have changed my number.",
+"ch": "das Modell becomes meine Nummer."
+}
+},
+{
+"id": "w-takesplace",
+"lv": "A2",
+"w": "o",
+"sit": "You ask if the meeting is on",
+"s": {
+"de": "Findet die Besprechung heute statt?",
+"en": "Is the meeting taking place today?"
+},
+"k": {
+"de": "Findet das Meeting heute statt?",
+"en": "Is the meeting taking place today?"
+},
+"c": {
+"de": "Ist heute Meeting?",
+"en": "Is there a meeting today?"
+},
+"ch": "das Meeting becomes die Besprechung, the German word for it.",
+"nat": "stattfinden splits: findet ... statt. The second half waits at the end.",
+"also": {
+"de": "Wann findet das Konzert statt?",
+"en": "When does the concert take place?",
+"ch": "Wann comes first, then the same verb."
+}
+},
+{
+"id": "w-pressure",
+"lv": "A2",
+"w": "o",
+"sit": "The pressure is too low",
+"s": {
+"de": "Der Druck ist zu niedrig. Könnten Sie ihn bitte noch einmal messen?",
+"en": "The pressure is too low. Could you please measure it again?"
+},
+"k": {
+"de": "Der Druck ist zu niedrig. Kannst du ihn noch mal messen?",
+"en": "The pressure is too low. Can you measure it again?"
+},
+"c": {
+"de": "Zu wenig Druck! Miss noch mal!",
+"en": "Too little pressure! Measure again!"
+},
+"ch": "noch mal becomes noch einmal, the full form.",
+"nat": "messen changes with du and er: ich messe, du misst, er misst.",
+"also": {
+"de": "Das Regal passt nicht. Kannst du es noch mal messen?",
+"en": "The shelf does not fit. Can you measure it again?",
+"ch": "der Druck: ihn. das Regal: es."
+}
+},
+{
+"id": "w-power",
+"lv": "A1",
+"w": "o",
+"sit": "The motor does not run",
+"s": {
+"de": "Der Motor läuft nicht. Ist der Strom eingeschaltet?",
+"en": "The motor is not running. Is the power switched on?"
+},
+"k": {
+"de": "Der Motor läuft nicht. Ist der Strom an?",
+"en": "The motor is not running. Is the power on?"
+},
+"c": {
+"de": "Motor läuft nicht. Strom an?",
+"en": "Motor not running. Power on?"
+},
+"ch": "an becomes eingeschaltet, the longer and more formal word.",
+"nat": "laufen is for people and for machines, like run in English.",
+"also": {
+"de": "Die Heizung läuft nicht. Ist sie an?",
+"en": "The heating is not running. Is it on?",
+"ch": "der Motor becomes die Heizung, so you say sie."
+}
+},
+{
+"id": "w-check",
+"lv": "A1",
+"w": "o",
+"sit": "Somebody should check a part",
+"s": {
+"de": "Könnten Sie bitte das Ventil kontrollieren?",
+"en": "Could you please check the valve?"
+},
+"k": {
+"de": "Kannst du das Ventil kontrollieren?",
+"en": "Can you check the valve?"
+},
+"c": {
+"de": "Check mal das Ventil!",
+"en": "Check the valve!"
+},
+"ch": "Kannst du becomes Könnten Sie bitte. The verb kontrollieren stays at the end.",
+"nat": "kontrollieren means to check. To control a machine is steuern.",
+"also": {
+"de": "Kannst du kurz die Rechnung kontrollieren?",
+"en": "Can you quickly check the bill?",
+"ch": "das Ventil becomes die Rechnung."
+}
+},
+{
+"id": "w-report",
+"lv": "A2",
+"w": "o",
+"sit": "Somebody waits for your report",
+"s": {
+"de": "Ich schreibe gerade den Bericht. Sie bekommen ihn morgen.",
+"en": "I am writing the report right now. You will get it tomorrow."
+},
+"k": {
+"de": "Ich schreibe gerade den Bericht. Er ist morgen fertig.",
+"en": "I am writing the report right now. It will be ready tomorrow."
+},
+"c": {
+"de": "Sitze noch am Bericht. Morgen ist er fertig.",
+"en": "Still working on the report. It'll be ready tomorrow."
+},
+"ch": "Sie bekommen ihn morgen is a small promise to the other person.",
+"nat": "gerade with a verb means right now: ich schreibe gerade = I am writing.",
+"also": {
+"de": "Ich koche gerade. Das Essen ist gleich fertig.",
+"en": "I am cooking right now. The food will be ready in a moment.",
+"ch": "gerade stays right after the verb."
+}
+},
+{
+"id": "w-department",
+"lv": "A2",
+"w": "o",
+"sit": "You meet somebody from another team",
+"s": {
+"de": "In welcher Abteilung arbeiten Sie?",
+"en": "Which department do you work in?"
+},
+"k": {
+"de": "In welcher Abteilung arbeitest du?",
+"en": "Which department do you work in?"
+},
+"c": {
+"de": "Und wo arbeitest du so?",
+"en": "And where do you work?"
+},
+"ch": "arbeitest du becomes arbeiten Sie.",
+"nat": "Your answer: Ich bin in der Konstruktion. That is the design department.",
+"also": {
+"de": "In welcher Stadt wohnst du?",
+"en": "Which city do you live in?",
+"ch": "Abteilung becomes Stadt, arbeiten becomes wohnen."
+}
+},
+{
+"id": "w-experience",
+"lv": "A2",
+"w": "o",
+"sit": "You need somebody who knows a program",
+"s": {
+"de": "Haben Sie Erfahrung mit diesem Programm?",
+"en": "Do you have experience with this program?"
+},
+"k": {
+"de": "Hast du Erfahrung mit dem Programm?",
+"en": "Do you have experience with the program?"
+},
+"c": {
+"de": "Kennst du dich mit dem Programm aus?",
+"en": "Do you know your way around the program?"
+},
+"ch": "Hast du becomes Haben Sie.",
+"nat": "die Erfahrung: what you know because you did it often. das Erlebnis: one special moment.",
+"also": {
+"de": "Hast du Erfahrung mit Hunden?",
+"en": "Do you have experience with dogs?",
+"ch": "After mit always Dat.: mit dem Programm, mit Hunden."
+}
+},
+{
+"id": "w-meet",
+"lv": "A1",
+"w": "f",
+"sit": "You ask where to meet",
+"s": {
+"de": "Wo sollen wir uns treffen?",
+"en": "Where should we meet?"
+},
+"k": {
+"de": "Wo treffen wir uns, am Bahnhof?",
+"en": "Where shall we meet, at the station?"
+},
+"c": {
+"de": "Treffen wir uns am Bahnhof?",
+"en": "Shall we meet at the station?"
+},
+"ch": "Wo sollen wir asks what the other person prefers. treffen goes to the end.",
+"nat": "wir treffen uns: German needs the uns, each other.",
+"also": {
+"de": "Um wie viel Uhr treffen wir uns?",
+"en": "What time shall we meet?",
+"ch": "Wo becomes Um wie viel Uhr."
+}
+},
+{
+"id": "w-angry",
+"lv": "A2",
+"w": "f",
+"sit": "Something annoys you",
+"s": {
+"de": "Ehrlich gesagt ärgere ich mich über den Lärm.",
+"en": "To be honest, the noise annoys me."
+},
+"k": {
+"de": "Ich ärgere mich über den Lärm.",
+"en": "The noise annoys me."
+},
+"c": {
+"de": "Der Lärm nervt!",
+"en": "The noise is annoying!"
+},
+"ch": "After Ehrlich gesagt the verb comes before ich: ärgere ich mich.",
+"nat": "sich ärgern über + Akk.: über den Lärm.",
+"also": {
+"de": "Ich ärgere mich über das Wetter.",
+"en": "The weather annoys me.",
+"ch": "den Lärm becomes das Wetter."
+}
+},
+{
+"id": "w-lookforward",
+"lv": "A2",
+"w": "f",
+"sit": "Something nice is coming",
+"s": {
+"de": "Ich freue mich schon sehr auf das Konzert.",
+"en": "I am really looking forward to the concert."
+},
+"k": {
+"de": "Ich freue mich auf das Konzert!",
+"en": "I am looking forward to the concert!"
+},
+"c": {
+"de": "Bald ist das Konzert! Mega!",
+"en": "The concert is soon! Awesome!"
+},
+"ch": "schon sehr makes it stronger and warmer.",
+"nat": "sich freuen auf: it comes later. sich freuen über: it is already here.",
+"also": {
+"de": "Ich freue mich auf deinen Besuch.",
+"en": "I am looking forward to your visit.",
+"ch": "der Besuch: auf deinen Besuch."
+}
+},
+{
+"id": "w-recommend",
+"lv": "A2",
+"w": "f",
+"sit": "You do not know what to order",
+"s": {
+"de": "Was können Sie uns empfehlen?",
+"en": "What can you recommend to us?"
+},
+"k": {
+"de": "Was kannst du empfehlen?",
+"en": "What can you recommend?"
+},
+"c": {
+"de": "Was ist hier gut?",
+"en": "What's good here?"
+},
+"ch": "kannst du becomes können Sie. uns = to us.",
+"nat": "empfehlen changes: ich empfehle, er empfiehlt.",
+"also": {
+"de": "Kannst du mir einen Arzt empfehlen?",
+"en": "Can you recommend a doctor to me?",
+"ch": "mir = to me, einen Arzt = what."
+}
+},
+{
+"id": "w-pay",
+"lv": "A1",
+"w": "f",
+"sit": "You want to pay and go",
+"s": {
+"de": "Wir möchten bitte zahlen.",
+"en": "We would like to pay, please."
+},
+"k": {
+"de": "Wollen wir zahlen? Ich möchte nach Hause.",
+"en": "Shall we pay? I'd like to go home."
+},
+"c": {
+"de": "Zahlen wir? Ich bin total kaputt.",
+"en": "Shall we pay? I'm worn out."
+},
+"ch": "You say this to the waiter: Wir möchten bitte zahlen. To a colleague at the table: Wollen wir zahlen?",
+"nat": "nach Hause = going home, zu Hause = being at home. kaputt means broken, and friends also say it for very tired.",
+"also": {
+"de": "Wollen wir gehen? Es ist spät.",
+"en": "Shall we go? It is late.",
+"ch": "zahlen becomes gehen. Wollen wir ...? works for everything."
+}
+},
+{
+"id": "w-tidy",
+"lv": "A2",
+"w": "f",
+"sit": "The kitchen is a mess",
+"s": {
+"de": "Die Küche ist nicht sauber. Könnten wir sie zusammen aufräumen?",
+"en": "The kitchen is not clean. Could we tidy it up together?"
+},
+"k": {
+"de": "Die Küche sieht schlimm aus. Räumen wir zusammen auf?",
+"en": "The kitchen looks terrible. Shall we tidy up together?"
+},
+"c": {
+"de": "Boah, die Küche! Hilfst du mir beim Aufräumen?",
+"en": "Wow, the kitchen! Will you help me tidy up?"
+},
+"ch": "With könnten, aufräumen stays in one piece at the end.",
+"nat": "aufräumen splits in a short sentence: Räumen wir auf?",
+"also": {
+"de": "Räumen wir am Samstag den Keller auf?",
+"en": "Shall we tidy up the basement on Saturday?",
+"ch": "The thing you tidy up is Akk.: den Keller."
+}
+},
+{
+"id": "w-walk",
+"lv": "A2",
+"w": "f",
+"sit": "The sun is shining",
+"s": {
+"de": "Hätten Sie Lust auf einen Spaziergang? Die Sonne scheint.",
+"en": "Would you like to go for a walk? The sun is shining."
+},
+"k": {
+"de": "Machen wir einen Spaziergang? Die Sonne scheint.",
+"en": "Shall we go for a walk? The sun is shining."
+},
+"c": {
+"de": "Komm, wir gehen raus! Ist so schön.",
+"en": "Come on, let's go outside! It's so nice."
+},
+"ch": "Hätten Sie Lust auf ... is the polite way to invite somebody.",
+"nat": "You can also say: Gehen wir spazieren?",
+"also": {
+"de": "Machen wir eine Pause? Ich bin müde.",
+"en": "Shall we take a break? I am tired.",
+"ch": "der Spaziergang: einen. die Pause: eine."
+}
+},
+{
+"id": "w-weather",
+"lv": "A2",
+"w": "f",
+"sit": "It has rained",
+"s": {
+"de": "Draußen ist alles nass. Nehmen Sie lieber eine Jacke mit.",
+"en": "Everything is wet outside. You had better take a jacket."
+},
+"k": {
+"de": "Draußen ist alles nass. Nimm deine Jacke mit!",
+"en": "Everything is wet outside. Take your jacket with you!"
+},
+"c": {
+"de": "Voll nass draußen! Nimm 'ne Jacke mit!",
+"en": "It's so wet outside! Take a jacket!"
+},
+"ch": "Nimm becomes Nehmen Sie. lieber makes it advice, not an order.",
+"nat": "nass is really wet. feucht is only a little wet.",
+"also": {
+"de": "Nimm deinen Schlüssel mit!",
+"en": "Take your key with you!",
+"ch": "die Jacke: deine. der Schlüssel: deinen."
+}
+},
+{
+"id": "w-holiday",
+"lv": "A2",
+"w": "f",
+"sit": "You talk about your holiday",
+"s": {
+"de": "Ich möchte mich im Urlaub einfach erholen. Und Sie?",
+"en": "I would simply like to relax on holiday. And you?"
+},
+"k": {
+"de": "Ich will mich im Urlaub einfach erholen. Und du?",
+"en": "I just want to relax on holiday. And you?"
+},
+"c": {
+"de": "Im Urlaub? Strand und schlafen!",
+"en": "On holiday? Beach and sleep!"
+},
+"ch": "will becomes möchte, which is softer. du becomes Sie.",
+"nat": "sich erholen: you get your energy back. sich ausruhen: you rest for a while.",
+"also": {
+"de": "Ich will mich am Wochenende ausruhen.",
+"en": "I want to rest at the weekend.",
+"ch": "im Urlaub becomes am Wochenende, erholen becomes ausruhen."
+}
+},
+{
+"id": "w-film",
+"lv": "A2",
+"w": "f",
+"sit": "You talk about a film",
+"s": {
+"de": "Wie hat Ihnen der Film gefallen? Ich fand ihn sehr spannend.",
+"en": "How did you like the film? I found it very exciting."
+},
+"k": {
+"de": "Wie hat dir der Film gefallen? Ich fand ihn spannend.",
+"en": "How did you like the film? I found it exciting."
+},
+"c": {
+"de": "Und, wie war der Film? Voll spannend, oder?",
+"en": "So, how was the film? Really exciting, right?"
+},
+"ch": "dir becomes Ihnen, because gefallen takes Dat.",
+"nat": "spannend: you want to know what happens next.",
+"also": {
+"de": "Wie hat dir das Museum gefallen? Ich fand es langweilig.",
+"en": "How did you like the museum? I found it boring.",
+"ch": "der Film: ihn. das Museum: es."
 }
 }
 ]

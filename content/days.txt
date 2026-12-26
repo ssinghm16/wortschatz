@@ -1,0 +1,92 @@
+# One topic a day, the same in the app and in both widgets (tools/merge_content.py turns this into extras.json, wort-widget reads it too).
+# "## id | o work, f free time | title", then one line for each situation of content/ways.json:
+# situation | quick code | its sentence for a colleague, with the colour marks | word | word
+# a word: article and word ; English ; plural, or he-form;past;perfect with commas ; kind n noun, v verb, a other ; how it looks in the sentence, when it differs (two parts with ...)
+## zeichnung | o | Drawings
+file | ung | {v:Kannst} {s:du} {d:mir} {a:die Zeichnung} {v:schicken}? | die Zeichnung;drawing;die Zeichnungen;n | schicken;to send;schickt, schickte, hat geschickt;v
+feedback | mal | {v:Kannst} {s:du} mal kurz {v:drüberschauen}? | kurz;short, quickly;kürzer;a | drüberschauen;to have a quick look;schaut drüber, schaute drüber, hat drübergeschaut;v
+ready | short | {s:Die Zeichnung} {v:ist} fertig. {s:Ich} {v:schick} {a:sie} {d:dir} gleich. | fertig;finished, ready;;a | gleich;in a moment;;a
+## mass | o | Dimensions
+dimension | today | {s:Das Maß hier} {v:stimmt} nicht, oder? | das Maß;dimension;die Maße;n | stimmen;to be right;stimmt, stimmte, hat gestimmt;v;stimmt
+why | pl-uml | Warum {v:ist} {s:die Wand} hier eigentlich so dick? | die Wand;wall;die Wände;n | eigentlich;actually;;a
+propose | den | {s:Wir} {v:könnten} {a:die Wand} doch dünner {v:machen}, oder? | dünn;thin;dünner;a;dünner | oder;or, at the end: right?;;a
+## teile | o | Parts and material
+material | e | {a:Welches Material} {v:nehmen} {s:wir} für die Welle? | das Material;material;die Materialien;n | die Welle;shaft, wave;die Wellen;n
+screw | st | Hier {v:fehlt} {s:eine Schraube}. {v:Hast} {s:du} noch {a:eine}? | die Schraube;screw;die Schrauben;n | fehlen;to be missing;fehlt, fehlte, hat gefehlt;v;fehlt
+weight | today | {s:Das Teil} {v:ist} zu schwer. {v:Geht} {s:es} auch leichter? | das Teil;machine part;die Teile;n | schwer;heavy;schwerer;a
+## pumpe | o | Pumps
+flow | last | {v:Stimmt} {s:der Durchfluss} so? | der Durchfluss;flow rate;die Durchflüsse;n | so;like this;;a
+datasheet | back | {v:Hast} {s:du} {a:das Datenblatt} zu der Pumpe? | das Datenblatt;data sheet;die Datenblätter;n | die Pumpe;pump;die Pumpen;n
+understood | no-ge | {v:Hab} {s:ich} {a:das} richtig {v:verstanden}: {s:Die Dichtung} {v:kommt} nach innen? | die Dichtung;seal;die Dichtungen;n | verstehen;to understand;versteht, verstand, hat verstanden;v;verstanden
+## test | o | Testing
+pressure | st | {s:Der Druck} {v:ist} zu niedrig. {v:Kannst} {s:du} {a:ihn} noch mal {v:messen}? | der Druck;pressure;;n | messen;to measure;misst, maß, hat gemessen;v
+power | prefix | {s:Der Motor} {v:läuft} nicht. {v:Ist} {s:der Strom} {v:an}? | der Strom;electricity, power;;n | laufen;to run, to walk;läuft, lief, ist gelaufen;v;läuft
+check | ieren | {v:Kannst} {s:du} {a:das Ventil} {v:kontrollieren}? | das Ventil;valve;die Ventile;n | kontrollieren;to check;kontrolliert, kontrollierte, hat kontrolliert;v
+## reparatur | o | Repairs
+repair | un | {s:Die Pumpe} {v:ist} undicht. {v:Kannst} {s:du} {a:sie} {v:reparieren}? | undicht;leaking, not tight;;a | reparieren;to repair;repariert, reparierte, hat repariert;v
+noise | st | {s:Die Maschine} {v:macht} {a:ein komisches Geräusch}. {v:Hörst} {s:du} {a:das}? | das Geräusch;noise;die Geräusche;n | komisch;strange, funny;;a;komisches
+drill | pl-uml | {s:Das Loch} {v:ist} an der falschen Stelle. {v:Müssen} {s:wir} neu {v:bohren}? | das Loch;hole;die Löcher;n | bohren;to drill;bohrt, bohrte, hat gebohrt;v
+## cad | o | CAD and files
+saved | ge-t | Wo {v:hast} {s:du} {a:die Datei} {v:gespeichert}? | die Datei;file;die Dateien;n | speichern;to save;speichert, speicherte, hat gespeichert;v;gespeichert
+change | split | {s:Ich} {v:habe} {a:das Modell} {v:geändert}. {v:Schaust} {s:du} {a:es} {d:dir} mal {v:an}? | das Modell;model;die Modelle;n | ändern;to change;ändert, änderte, hat geändert;v;geändert
+licence | mir | {v:Kannst} {s:du} {d:mir} kurz {v:helfen}? {s:Meine Lizenz} {v:geht} nicht. | die Lizenz;licence;die Lizenzen;n | helfen;to help;hilft, half, hat geholfen;v
+## fragen | o | Asking again
+meaning | back | Was {v:heißt} {s:Förderhöhe} genau? | heißen;to mean, to be called;heißt, hieß, hat geheißen;v;heißt | genau;exactly;;a
+slower | chen | {v:Kannst} {s:du} ein bisschen langsamer {v:reden}? | langsam;slow;langsamer;a;langsamer | reden;to talk;redet, redete, hat geredet;v
+dontknow | split | {v:Weiß} {s:ich} gerade nicht. {s:Ich} {v:frag} mal {v:nach}. | wissen;to know;weiß, wusste, hat gewusst;v;Weiß | nachfragen;to ask somebody;fragt nach, fragte nach, hat nachgefragt;v;frag...nach
+## meeting | o | Meetings
+meeting | today | Dienstag {v:kann} {s:ich} nicht. {v:Passt} {d:dir} {s:Donnerstag}? | passen;to suit, to fit;passt, passte, hat gepasst;v;Passt | der Dienstag;Tuesday;die Dienstage;n
+disagree | short | {s:Ich} {v:seh} {a:das} ein bisschen anders. | anders;different, differently;;a | sehen;to see;sieht, sah, hat gesehen;v;seh
+takesplace | split | {v:Findet} {s:das Meeting} heute {v:statt}? | stattfinden;to take place;findet statt, fand statt, hat stattgefunden;v;Findet...statt | heute;today;;a
+## zeit | o | Time
+deadline | st | Bis wann {v:brauchst} {s:du} {a:das}? | bis wann;by when;;a;Bis wann | brauchen;to need;braucht, brauchte, hat gebraucht;v;brauchst
+moretime | chen | {s:Ich} {v:brauche} noch {a:ein bisschen}. {v:Geht} {s:Freitag} auch? | noch;still, some more;;a | ein bisschen;a little;;a
+late | twins | Sorry, {s:ich} {v:komme} zehn Minuten später. | spät;late;später;a;später | die Minute;minute;die Minuten;n;Minuten
+## team | o | The team
+report | den | {s:Ich} {v:schreibe} gerade {a:den Bericht}. {s:Er} {v:ist} morgen fertig. | der Bericht;report;die Berichte;n | gerade;right now;;a
+department | ung | In welcher Abteilung {v:arbeitest} {s:du}? | die Abteilung;department;die Abteilungen;n | arbeiten;to work;arbeitet, arbeitete, hat gearbeitet;v;arbeitest
+experience | dem | {v:Hast} {s:du} {a:Erfahrung} mit dem Programm? | die Erfahrung;experience;die Erfahrungen;n | das Programm;program;die Programme;n
+## kollegen | o | Small talk at work
+kitchen | war | Morgen! Und, wie {v:war} {s:dein Wochenende}? | das Wochenende;weekend;die Wochenenden;n | der Morgen;morning;die Morgen;n
+lunch | mit | {v:Kommst} {s:du} {v:mit} zum Essen? | mitkommen;to come along;kommt mit, kam mit, ist mitgekommen;v;Kommst...mit | das Essen;food, meal;die Essen;n
+endtalk | short | Du, {s:ich} {v:muss} {v:weitermachen}. Bis später! | weitermachen;to carry on;macht weiter, machte weiter, hat weitergemacht;v | müssen;to have to;muss, musste, hat gemusst;v;muss
+## fehler | o | Mistakes and help
+mistake | back | {s:Ich} {v:hab} {a:einen Fehler} {v:gemacht}. In der Stückliste {v:fehlt} {s:ein Teil}. | der Fehler;mistake;die Fehler;n | die Stückliste;parts list;die Stücklisten;n
+sorry | war | {v:Tut} {d:mir} {v:leid}, {s:das} {v:war} mein Fehler. | Tut mir leid;I am sorry;;a | sein;to be;ist, war, ist gewesen;v;war
+thanks | e | Danke für deine Hilfe! | die Hilfe;help;die Hilfen;n | für;for;;a
+## frei | o | Sick, day off, home
+sick | short | Morgen! {s:Ich} {v:bin} krank und {v:bleib} heute zu Hause. | krank;ill, sick;;a | bleiben;to stay;bleibt, blieb, ist geblieben;v;bleib
+dayoff | dem | {v:Kann} {s:ich} am Freitag {v:freinehmen}? | freinehmen;to take a day off;nimmt frei, nahm frei, hat freigenommen;v | der Freitag;Friday;die Freitage;n
+home | last | {s:Ich} {v:mach} {a:Feierabend}. Bis morgen! | der Feierabend;end of the working day;die Feierabende;n | morgen;tomorrow;;a
+## kaffee | f | Coffee and drinks
+coffee | den | {v:Hast} {s:du} {a:Lust} auf einen Kaffee? | der Kaffee;coffee;die Kaffees;n | die Lust;being in the mood;;n
+drink | mir | Für mich {a:ein Wasser}, bitte. | das Wasser;water;;n | bitte;please;;a
+invite | split | {s:Ich} {v:lade} {a:dich} {v:ein}. | einladen;to invite;lädt ein, lud ein, hat eingeladen;v;lade...ein | dich;you (whom?);;a
+## plan | f | Making plans
+meet | dem | Wo {v:treffen} {s:wir} {a:uns}, am Bahnhof? | sich treffen;to meet;trifft sich, traf sich, hat sich getroffen;v;treffen...uns | wo;where;;a;Wo
+maybe | short | {s:Ich} {v:weiß} noch nicht. {s:Ich} {v:sag} {d:dir} morgen {a:Bescheid}. | Bescheid sagen;to let somebody know;sagt Bescheid, sagte Bescheid, hat Bescheid gesagt;v;sag...Bescheid | noch nicht;not yet;;a
+cancel | prefix | {s:Ich} {v:muss} für morgen leider {v:absagen}. | absagen;to cancel;sagt ab, sagte ab, hat abgesagt;v | leider;unfortunately;;a
+## gefuehle | f | Feelings
+lookforward | mir | {s:Ich} {v:freue} {a:mich} auf das Konzert! | sich freuen auf;to look forward to;freut sich, freute sich, hat sich gefreut;v;freue mich auf | das Konzert;concert;die Konzerte;n
+angry | den | {s:Ich} {v:ärgere} {a:mich} über den Lärm. | sich ärgern;to be annoyed;ärgert sich, ärgerte sich, hat sich geärgert;v;ärgere mich | der Lärm;loud noise;;n
+congrats | last | Glückwunsch! {s:Das} {v:freut} {a:mich} für dich. | der Glückwunsch;congratulations;die Glückwünsche;n | freuen;to make happy;freut, freute, hat gefreut;v;freut
+## essen | f | Eating out
+recommend | st | {a:Was} {v:kannst} {s:du} {v:empfehlen}? | empfehlen;to recommend;empfiehlt, empfahl, hat empfohlen;v | können;can, to be able to;kann, konnte, hat gekonnt;v;kannst
+full | war | Danke, {s:das} {v:war} lecker, aber {s:ich} {v:bin} satt. | satt;full, not hungry;;a | danke;thanks;;a;Danke
+pay | moechte | {v:Wollen} {s:wir} {v:zahlen}? {s:Ich} {v:möchte} nach Hause. | zahlen;to pay;zahlt, zahlte, hat gezahlt;v | nach Hause;home (going there);;a
+## zuhause | f | At home
+like | ung | {s:Deine Wohnung} {v:ist} echt schön. | die Wohnung;flat;die Wohnungen;n | echt;really;;a
+quiet | chen | {v:Kannst} {s:du} {a:die Musik} ein bisschen leiser {v:machen}? | leise;quiet;leiser;a;leiser | die Musik;music;;n
+tidy | split | {s:Die Küche} {v:sieht} schlimm {v:aus}. {v:Räumen} {s:wir} zusammen {v:auf}? | aufräumen;to tidy up;räumt auf, räumte auf, hat aufgeräumt;v;Räumen...auf | die Küche;kitchen;die Küchen;n
+## helfen | f | Helping each other
+borrow | er | {v:Kannst} {s:du} {d:mir} {a:einen Hammer} {v:leihen}? | der Hammer;hammer;die Hämmer;n | leihen;to lend;leiht, lieh, hat geliehen;v
+bring | short | {v:Soll} {s:ich} {d:dir} {a:was} {v:mitbringen}? | mitbringen;to bring along;bringt mit, brachte mit, hat mitgebracht;v | was;something (short for etwas);;a
+welcome | ge-en | Gern geschehen, kein Problem! | gern;gladly;lieber;a;Gern | das Problem;problem;die Probleme;n
+## draussen | f | Outside
+walk | e | {v:Machen} {s:wir} {a:einen Spaziergang}? {s:Die Sonne} {v:scheint}. | der Spaziergang;walk;die Spaziergänge;n | die Sonne;sun;;n
+weather | split | Draußen {v:ist} {s:alles} nass. {v:Nimm} {a:deine Jacke} {v:mit}! | nass;wet;;a | die Jacke;jacket;die Jacken;n
+holiday | mir | {s:Ich} {v:will} {a:mich} im Urlaub einfach {v:erholen}. Und du? | sich erholen;to relax, to recover;erholt sich, erholte sich, hat sich erholt;v;mich...erholen | der Urlaub;holiday;die Urlaube;n
+## freunde | f | Talking with friends
+howareyou | today | Hi, wie {v:geht}{s:'s} {d:dir}? | Wie geht's?;How are you?;;a;wie geht's | dir;to you;;a
+nothear | ge-t | Sorry, {a:was} {v:hast} {s:du} {v:gesagt}? | sagen;to say;sagt, sagte, hat gesagt;v;gesagt | haben;to have;hat, hatte, hat gehabt;v;hast
+film | ge-en | Wie {v:hat} {d:dir} {s:der Film} {v:gefallen}? {s:Ich} {v:fand} {a:ihn} spannend. | gefallen;to please, to be liked;gefällt, gefiel, hat gefallen;v | spannend;exciting;spannender;a
